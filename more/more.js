@@ -5,7 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
-['bf','Money',"Black Friday’s Record $13.1 Billion, And The AI Shoppers",'black-friday-online-spending-hit-a-record-131-billion-and-shoppers-arriving-from-ai-chatbots-grew-fastest'],
+['bf','Money',"Black Friday’s $13.1 Billion Online",'black-friday-online-spending-hit-a-record-131-billion-and-shoppers-arriving-from-ai-chatbots-grew-fastest'],
 ['sats','AI & Tech',"1 Million Satellites, Compared With Every One Today",'spacex-can-now-launch-1-million-satellites-35-times-as-many-as-have-been-launched-since-sputnik'],
 ['tg5','Money',"What Thanksgiving Dinner Costs, Item By Item",'thanksgiving-dinner-costs-6-more-this-year-but-only-last-years-took-less-work-to-pay-for'],
 ['tg4','Sports',"Thanksgiving’s 3 Hours Of Football Take 10",'on-thanksgiving-the-nfls-3-hours-of-game-clock-fill-more-than-10-hours-of-the-day'],
@@ -14,51 +14,51 @@ var PICKS=[
 ['tg3','Sports',"Lions vs. Cowboys On Thanksgiving",'the-lions-have-lost-more-thanksgiving-games-than-they-have-won-and-the-nfl-keeps-giving-them-one'],
 ['native','Culture',"The Loss After 1492, Seen In Antarctic Ice",'native-americans-numbered-fewer-than-300000-in-1900-and-the-2020-census-counted-97-million'],
 ['vax','Science',"Fewer Americans Call Childhood Vaccines Important",'fewer-americans-call-childhood-vaccines-important-than-in-2001-and-kindergarten-measles-shots-are-at-a-record-low'],
-['gta','AI & Tech',"GTA VI Set Two Internet Traffic Records",'gta-vi-set-two-internet-traffic-records-before-anyone-could-play-it'],
-['intl','Sports',"The NFL Is Playing A Record 9 Games Abroad",'the-nfl-is-playing-a-record-9-games-abroad-this-season-and-the-49ers-are-giving-up-a-home-game-worth-up-to-20-million'],
+['gta','AI & Tech',"GTA VI Set Two Internet Exchange Traffic Records",'gta-vi-set-two-internet-traffic-records-before-anyone-could-play-it'],
+['intl','Sports',"The 49ers Give Up A Home Game Worth Up To $20 Million",'the-nfl-is-playing-a-record-9-games-abroad-this-season-and-the-49ers-are-giving-up-a-home-game-worth-up-to-20-million'],
 ['restaurants','Business',"Only 2 Of The 10 Biggest Chains Made Forbes' Favorites",'only-2-of-americas-10-biggest-restaurant-chains-made-forbes-list-of-its-100-favorites'],
 ['faces','Science',"A Face Photo Predicted ER Deaths Better Than Warning Scores",'a-smartphone-photo-of-a-patients-face-flagged-who-would-die-within-30-days-better-than-hospital-warning-scores'],
 ['religion','Culture',"Most Christians Will Live In Africa By 2070",'more-than-half-of-the-worlds-christians-will-live-in-sub-saharan-africa-by-2070'],
 ['schools','Trending',"Big Districts Voted To Close 193 Schools",'big-school-districts-have-voted-to-close-193-schools-in-the-past-year-as-enrollment-falls'],
-['nsaout','Trending',"Apple And The NSA Went Down Tuesday",'the-nsas-classified-network-is-down-the-sixth-major-us-tech-outage-in-six-days'],
-['retail','Business',"Gas Stations Rang Up 30% More Than A Year Earlier",'gas-stations-took-in-30-more-than-a-year-ago-in-october-while-grocery-stores-barely-grew'],
+['nsaout','Trending',"Seven Major U.S. Tech Outages In Six Days",'the-nsas-classified-network-is-down-the-sixth-major-us-tech-outage-in-six-days'],
+['retail','Business',"Gas Station Sales Grew Four Times As Fast As Retail",'gas-stations-took-in-30-more-than-a-year-ago-in-october-while-grocery-stores-barely-grew'],
 ['aiworry','AI & Tech',"Concern About AI Outruns Excitement Five To One",'more-than-five-times-as-many-americans-are-more-concerned-than-excited-about-ai-up-from-about-two-to-one-in-2021'],
 ['stds','Science',"STIs Fell For A Third Year, Newborn Syphilis Rose For A 12th",'sti-cases-fell-for-a-third-straight-year-while-newborn-syphilis-rose-for-a-12th-to-nearly-4000-cases'],
-['wfh','Business',"Remote Work Fell Again, But Not Back To 2019",'remote-work-has-fallen-four-years-in-a-row-but-21-million-americans-still-work-from-home-more-than-twice-as-many-as-in-2019'],
+['wfh','Business',"Working From Home Fell For A Fourth Straight Year",'remote-work-has-fallen-four-years-in-a-row-but-21-million-americans-still-work-from-home-more-than-twice-as-many-as-in-2019'],
 ['rent','Business',"Two In Three Miami Renters Spend 30% Or More On Rent",'two-in-three-miami-renters-spend-30-or-more-of-their-income-on-rent-a-higher-share-than-in-new-york-or-san-francisco'],
-['munich','Sports',"NFL Home Teams Abroad Win Only 43% Of The Time",'nfl-home-teams-have-won-43-of-games-abroad-compared-with-56-in-their-own-stadiums'],
-['cfbstop','Sports',"The Ground Stop Moved Nine Saturday Kickoffs",'the-faa-ground-stop-moved-nine-college-football-games-one-all-the-way-to-sunday'],
-['measles','Science',"U.S. Measles Cases Pass 5,400, The Most Since 1991",'us-measles-cases-passed-5400-in-2026-the-most-since-1991-and-four-times-the-2019-outbreak'],
-['influencers','Culture',"The Power Of Influence: What Followers Of Health Influencers Do",'health-influencers-promote-something-in-38-of-their-posts-and-how-to-guides-are-the-most-common-pitch'],
-['groundstop','Trending',"FAA Grounds Flights For Third Time In History",'the-faa-has-halted-every-us-departure-only-three-times-and-the-nov-13-stop-is-the-first-to-start-after-noon'],
-['dating','Culture',"What Black Singles Want In A Partner, And What Rules One Out",'black-singles-agree-on-most-dating-priorities-but-81-of-women-and-50-of-men-say-financial-stability-matters'],
-['glp1','Science',"One In 10 U.S. Adults Took A GLP-1 Drug In The Past Year",'one-in-10-us-adults-took-a-glp-1-drug-in-the-past-year-and-nearly-half-of-those-with-diabetes-did'],
-['dp','Trending',"Death Penalty Support Fell Below Half For The First Time Since 1971",'support-for-the-death-penalty-fell-to-49-the-first-reading-below-half-since-1971'],
+['munich','Sports',"NFL Home Teams Win 43% Abroad, 56% At Home",'nfl-home-teams-have-won-43-of-games-abroad-compared-with-56-in-their-own-stadiums'],
+['cfbstop','Sports',"The Ground Stop Moved 9 Of 56 Saturday Games",'the-faa-ground-stop-moved-nine-college-football-games-one-all-the-way-to-sunday'],
+['measles','Science',"U.S. Measles Cases Are Double Last Year’s",'us-measles-cases-passed-5400-in-2026-the-most-since-1991-and-four-times-the-2019-outbreak'],
+['influencers','Culture',"Most Who Follow Health Influencers Have Tried Their Routines",'health-influencers-promote-something-in-38-of-their-posts-and-how-to-guides-are-the-most-common-pitch'],
+['groundstop','Trending',"Only The Third Nationwide Ground Stop In FAA History",'the-faa-has-halted-every-us-departure-only-three-times-and-the-nov-13-stop-is-the-first-to-start-after-noon'],
+['dating','Culture',"What Black Singles Want In A Partner",'black-singles-agree-on-most-dating-priorities-but-81-of-women-and-50-of-men-say-financial-stability-matters'],
+['glp1','Science',"One In 10 U.S. Adults Took A GLP-1 Drug",'one-in-10-us-adults-took-a-glp-1-drug-in-the-past-year-and-nearly-half-of-those-with-diabetes-did'],
+['dp','Trending',"Death Penalty Support Fell Below Half",'support-for-the-death-penalty-fell-to-49-the-first-reading-below-half-since-1971'],
 ['flock','Trending',"Georgia Has The Most Flock Cameras Per Resident",'georgia-has-80-flock-license-plate-cameras-per-100000-residents-the-most-of-any-state'],
  ['nbalead','Sports',"How Safe Is An NBA Lead?",'the-first-nba-team-to-lead-by-10-points-wins-three-games-out-of-four'],
- ['hate26','Trending',"Reported Hate Crimes Fell Again",'reported-hate-crimes-fell-for-a-second-straight-year-and-33-states-saw-declines-in-2025'],
- ['sinking1126','Science',"The Ground Under Medan, Indonesia, Dropped Nearly A Foot",'medan-indonesia-sank-about-a-foot-in-nine-years-seven-times-faster-than-the-sea-is-rising'],
+ ['hate26','Trending',"Reported Hate Crimes Fell 8% In 2025",'reported-hate-crimes-fell-for-a-second-straight-year-and-33-states-saw-declines-in-2025'],
+ ['sinking1126','Science',"Medan Is Sinking Seven Times Faster Than The Sea Rises",'medan-indonesia-sank-about-a-foot-in-nine-years-seven-times-faster-than-the-sea-is-rising'],
  ['fly26','Trending',"Flying Home For The Holidays Is Safer",'the-drive-to-the-airport-is-the-riskiest-part-of-a-holiday-flight'],
- ['luka40','Sports',"Luka Dončić Is Scoring Like Wilt",'luka-doncic-is-scoring-401-points-a-game-a-pace-only-wilt-chamberlain-has-topped'],
- ['canada26','Trending',"Canadians Are Still Skipping U.S. Trips",'canadians-made-25-fewer-trips-to-the-us-this-year-than-in-2024-while-their-trips-elsewhere-rose-12'],
+ ['luka40','Sports',"Luka’s 40.1 Points A Game, Next To Wilt’s",'luka-doncic-is-scoring-401-points-a-game-a-pace-only-wilt-chamberlain-has-topped'],
+ ['canada26','Trending',"Canadians Took 25% Fewer U.S. Trips",'canadians-made-25-fewer-trips-to-the-us-this-year-than-in-2024-while-their-trips-elsewhere-rose-12'],
  ['hormuz','Business',"The Strait Of Hormuz Has Gone Dark",'ship-crossings-through-the-strait-of-hormuz-have-fallen-94-since-the-iran-war-began'],
- ['coal1126','Science',"China's Emissions Have Stopped Rising",'chinas-emissions-have-been-flat-or-falling-since-march-2024-and-69-countries-now-emit-at-least-10-less-than-at-their-peak'],
- ['jobs1026','Business',"Employers Added 165,000 Jobs In October",'employers-added-165000-jobs-in-october-more-than-three-times-the-monthly-average-of-the-past-year'],
+ ['coal1126','Science',"China’s Emissions Have Been Flat Or Falling Since 2024",'chinas-emissions-have-been-flat-or-falling-since-march-2024-and-69-countries-now-emit-at-least-10-less-than-at-their-peak'],
+ ['jobs1026','Business',"October’s Jobs Gain Tripled The Monthly Average",'employers-added-165000-jobs-in-october-more-than-three-times-the-monthly-average-of-the-past-year'],
  ['territories','Trending',"American Samoa Could Lose 61% Of Its People By 2100",'american-samoa-is-projected-to-lose-61-of-its-population-by-2100-the-steepest-drop-among-us-territories'],
- ['firsts','Trending',"The First Black Woman Governor, The First Muslim Senator And More",'voters-elected-the-first-black-woman-governor-the-first-muslim-senator-and-a-record-number-of-women-governors'],
- ['trust','Trending',"Trust In National News Rose 6 Points In The Past Year",'trust-in-national-news-rose-6-points-in-the-past-year-to-62-still-well-below-the-76-of-2016'],
- ['friends','Culture',"One In Three Japanese Adults Say There's No One They Feel Close To",'one-in-three-japanese-adults-say-theres-no-one-they-feel-very-close-to-more-than-twice-the-us-share'],
- ['flourish','Science',"8 Of The 10 Richest Countries Rank In The Bottom Half On Flourishing",'in-the-worlds-largest-flourishing-study-8-of-the-10-richest-countries-rank-in-the-bottom-half'],
- ['aging','Trending',"Carter, Clinton And Nixon Appeared To Age Fastest In Office",'carter-clinton-and-nixon-appeared-to-age-fastest-in-office-in-a-face-models-reading-of-7000-photos'],
- ['aijobs','AI & Tech',"AI Already Covers Three-Quarters Of A Programmer's Tasks",'ai-already-covers-three-quarters-of-a-programmers-tasks-but-exposed-workers-arent-losing-jobs-yet'],
+ ['firsts','Trending',"A Night Of Firsts In The 2026 Midterms",'voters-elected-the-first-black-woman-governor-the-first-muslim-senator-and-a-record-number-of-women-governors'],
+ ['trust','Trending',"Trust In National News Rose 6 Points",'trust-in-national-news-rose-6-points-in-the-past-year-to-62-still-well-below-the-76-of-2016'],
+ ['friends','Culture',"Japan’s Missing Confidants",'one-in-three-japanese-adults-say-theres-no-one-they-feel-very-close-to-more-than-twice-the-us-share'],
+ ['flourish','Science',"8 Of The 10 Richest Countries Rank In The Bottom Half",'in-the-worlds-largest-flourishing-study-8-of-the-10-richest-countries-rank-in-the-bottom-half'],
+ ['aging','Trending',"Which Presidents Appeared To Age Fastest",'carter-clinton-and-nixon-appeared-to-age-fastest-in-office-in-a-face-models-reading-of-7000-photos'],
+ ['aijobs','AI & Tech',"The Most AI-Exposed Workers Aren’t Losing Jobs Yet",'ai-already-covers-three-quarters-of-a-programmers-tasks-but-exposed-workers-arent-losing-jobs-yet'],
  ['halloween','Culture',"There Are 14% Fewer Trick-Or-Treaters Per Household Than In 2010",'there-are-14-fewer-potential-trick-or-treaters-per-household-than-in-2010'],
- ['spend','Business',"Households Spent 8% More On Shelter, Three Times The Rise In Prices",'households-spent-8-more-on-shelter-in-2025-about-three-times-the-rise-in-consumer-prices'],
- ['wages','Business',"Wages Rose 3.1% But Fell 0.6% After Inflation",'wages-rose-31-over-the-year-to-september-but-fell-06-after-inflation'],
- ['engage','Trending',"A Record 56% Have Given The Midterm 'Quite A Lot' Of Thought",'a-record-56-of-americans-say-they-have-given-quite-a-lot-of-thought-to-the-midterm'],
- ['air','Business',"Card Partners Paid American Airlines Four Times Its Profit",'credit-card-partners-paid-american-airlines-62-billion-in-2025-four-times-its-operating-profit'],
+ ['spend','Business',"Shelter Spending Rose Three Times As Fast As Prices",'households-spent-8-more-on-shelter-in-2025-about-three-times-the-rise-in-consumer-prices'],
+ ['wages','Business',"Wages Fell 0.6% After Inflation",'wages-rose-31-over-the-year-to-september-but-fell-06-after-inflation'],
+ ['engage','Trending',"Midterm Interest Is At A Gallup High",'a-record-56-of-americans-say-they-have-given-quite-a-lot-of-thought-to-the-midterm'],
+ ['air','Business',"American’s Card Partners Paid 4x Its Profit",'credit-card-partners-paid-american-airlines-62-billion-in-2025-four-times-its-operating-profit'],
  ['tz','Trending',"Americans Live On Two Different Dates For 21 Hours A Day",'americans-are-living-on-two-different-dates-for-21-hours-of-every-day'],
  ['agency','Trending',"Americans Rate The Park Service Highest Of 12 Agencies And ICE Lowest",'americans-rate-the-national-park-service-highest-of-12-federal-agencies-and-ice-lowest'],
- ['crime','Trending',"Serious Violent Crime Fell 25% In A Federal Victims Survey",'americans-reported-19-fewer-property-crimes-and-25-fewer-serious-violent-crimes-to-a-federal-survey-in-2025-than-in-2024'],
+ ['crime','Trending',"Serious Violent Crime Fell 25% In A Federal Survey",'americans-reported-19-fewer-property-crimes-and-25-fewer-serious-violent-crimes-to-a-federal-survey-in-2025-than-in-2024'],
  ['mmc','Culture',"One Mickey Mouse Club Cast Produced Five Major-Award Winners",'one-mickey-mouse-club-cast-produced-five-major-award-winners-and-nearly-half-its-members-never-got-a-wikipedia-page'],
  ['renew','Science',"Renewables Now Make 3.8 Times As Much Electricity As Nuclear",'renewables-now-generate-more-than-three-times-as-much-of-the-worlds-electricity-as-nuclear-power-does'],
  ['values','Culture',"34% Say The Country Needs Honesty, And 13% Say Most Americans Share It",'americans-say-honesty-is-the-value-the-country-needs-most-yet-only-13-think-most-americans-share-it'],
@@ -222,6 +222,18 @@ function cards(el,feed){
   });
   el.innerHTML=h+'</div>';
 }
+
+/* Title sync: related cards inside post bodies take each story's current title from stories.json,
+   so a retitled story reads the same everywhere without re-pasting every post. Slugs never change. */
+(function(){
+  var rel=[].slice.call(document.querySelectorAll('.nid-rel a[href*="/stories/"]'));
+  if(!rel.length)return;
+  fetch(BASE+'stories.json?d='+new Date().toISOString().slice(0,13)).then(function(r){return r.json();}).then(function(j){
+    var t={};(j.stories||[]).forEach(function(s){t[s.slug]=s.title;});
+    rel.forEach(function(a){var s=(a.getAttribute('href')||'').replace(/\/$/,'').split('/').pop(),el=a.querySelector('.nid-rel-t');
+      if(el&&t[s])el.textContent=t[s];});
+  }).catch(function(){});
+})();
 
 if(!document.getElementById('nid-more-css')){var st=document.createElement('style');st.id='nid-more-css';st.textContent=CSS;document.head.appendChild(st);}
 var all=[].slice.call(document.querySelectorAll('.nid-more[data-auto]'));
