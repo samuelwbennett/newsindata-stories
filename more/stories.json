@@ -3,6 +3,12 @@
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
   {
+   "slug": "black-friday-online-spending-hit-a-record-131-billion-and-shoppers-arriving-from-ai-chatbots-grew-fastest",
+   "title": "Black Friday Online Spending Hit A Record 3.1 Billion, And Shoppers Arriving From AI Chatbots Grew Fastest",
+   "section": "Money",
+   "image": "https://stories.thenewsindata.com/bf/bf-lead.png"
+  },
+  {
    "slug": "spacex-can-now-launch-1-million-satellites-35-times-as-many-as-have-been-launched-since-sputnik",
    "title": "SpaceX Can Now Launch 1 Million Satellites, 35 Times As Many As Have Been Launched Since Sputnik",
    "section": "AI & Tech",
