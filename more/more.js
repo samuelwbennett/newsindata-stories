@@ -5,6 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['mip','Money',"Inflation Worry Has Tied Its 1982-Era High",'inflation-worry-has-tied-its-highest-level-since-1982'],
 ['bf','Money',"Black Friday’s $13.1 Billion Online",'black-friday-online-spending-hit-a-record-131-billion-and-shoppers-arriving-from-ai-chatbots-grew-fastest'],
 ['sats','AI & Tech',"1 Million Satellites, Compared With Every One Today",'spacex-can-now-launch-1-million-satellites-35-times-as-many-as-have-been-launched-since-sputnik'],
 ['tg5','Money',"Thanksgiving Dinner Costs Less Work Than Any Year But 2025",'thanksgiving-dinner-costs-6-more-this-year-but-only-last-years-took-less-work-to-pay-for'],
