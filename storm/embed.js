@@ -36,29 +36,38 @@ function lastTime(rs){var t=0;rs.forEach(function(r){if(r.last&&r.last>t)t=r.las
 /* ---- 1. the gauge: forecast vs. what has fallen ---- */
 function gauge(box,compact){
  var narrow=box.clientWidth<520;
- frame(box,'This Storm Could Drop Up To 3 Years Of L.A.’s Tap Water On The County',compact?null:'Each inch of rain on Los Angeles County’s 4,058 square miles of land is about 70 billion gallons of water');
+ frame(box,'This Storm Could Drop Up To 3 Years Of L.A.’s Tap Water On The County',compact?null:'Rain on L.A. County’s 4,058 square miles of land, compared with what the city’s taps use in a year');
  var lv=live(box,'Loading rain gauges…');
- var W=narrow?400:760,H=narrow?470:440,svg=el('svg',{viewBox:'0 0 '+W+' '+H});box.appendChild(svg);
- var gx=narrow?64:190,gw=narrow?84:130,top=26,bot=H-34,MAX=7,Y=function(v){return top+(MAX-v)/MAX*(bot-top);};
- var defs=el('defs');defs.innerHTML='<pattern id="nid-sm-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#eaf3fa"/><line x1="0" y1="0" x2="0" y2="7" stroke="'+WLIGHT+'" stroke-width="3"/></pattern><clipPath id="nid-sm-clip"><rect x="'+gx+'" y="'+top+'" width="'+gw+'" height="'+(bot-top)+'" rx="14"/></clipPath>';svg.appendChild(defs);
+ var W=narrow?400:760,L=narrow?12:20,R=narrow?12:20,MAX=6.5;
+ var X=function(v){return L+v/MAX*(W-L-R);};
+ var by=36,bh=narrow?52:70,ty=by+bh,yb=ty+(compact?30:50),yh=narrow?26:30,H=compact?ty+40:yb+yh+(narrow?34:30);
+ var svg=el('svg',{viewBox:'0 0 '+W+' '+H});box.appendChild(svg);
+ var defs=el('defs');defs.innerHTML='<pattern id="nid-sm-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#e6f1f9"/><line x1="0" y1="0" x2="0" y2="8" stroke="#bcd8ec" stroke-width="3.5"/></pattern><clipPath id="nid-sm-bar"><rect x="'+X(0)+'" y="'+by+'" width="'+(X(MAX)-X(0))+'" height="'+bh+'" rx="10"/></clipPath><linearGradient id="nid-sm-wg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3b8fc7"/><stop offset="1" stop-color="'+WDARK+'"/></linearGradient>';svg.appendChild(defs);
  var g=el('g');svg.appendChild(g);
- g.appendChild(el('rect',{x:gx,y:top,width:gw,height:bot-top,rx:14,fill:'#fff',stroke:INK,'stroke-width':2}));
- var cg=el('g',{'clip-path':'url(#nid-sm-clip)'});g.appendChild(cg);
- cg.appendChild(el('rect',{x:gx,y:Y(6),width:gw,height:Y(3)-Y(6),fill:'url(#nid-sm-hatch)'}));
- var water=el('rect',{x:gx,y:bot,width:gw,height:0,fill:WATER,opacity:.9});cg.appendChild(water);
- var surf=el('line',{x1:gx,x2:gx+gw,y1:bot,y2:bot,stroke:WDARK,'stroke-width':2});cg.appendChild(surf);
- for(var i=0;i<=MAX;i++){var y=Y(i);g.appendChild(el('line',{x1:gx-8,x2:gx,y1:y,y2:y,stroke:INK,'stroke-width':1.5}));T(g,gx-12,y+4,i+(i==1?' inch':i?'':''),{a:'end',s:12.5,w:'bold'});
-  if(i>0&&i<=6&&!compact){var gal=i*GAL_PER_INCH;var lbl=(gal/1e9).toFixed(0)+' billion gal.';var yrs=gal/LADWP_YR;var tx=gx+gw+14;
-   T(g,tx,y+4,narrow?lbl:lbl+' · '+(yrs<1?(yrs*12).toFixed(0)+' months':yrs.toFixed(1)+' years')+' of L.A. tap water',{s:narrow?11.5:13,f:i==3||i==6?INK:MUTED,w:i==3||i==6?'bold':'normal'});}}
- if(narrow){T(g,gx+gw/2,(Y(3)+Y(6))/2-4,'Forecast',{a:'middle',s:12,w:'bold',f:WDARK});T(g,gx+gw/2,(Y(3)+Y(6))/2+12,'3 to 6 in.',{a:'middle',s:12,w:'bold',f:WDARK});}else{T(g,gx-(narrow?44:52),(Y(3)+Y(6))/2-4,'Forecast',{a:'end',s:narrow?12:13.5,w:'bold',f:WDARK});T(g,gx-(narrow?44:52),(Y(3)+Y(6))/2+12,'3 to 6 in.',{a:'end',s:narrow?12:13.5,w:'bold',f:WDARK});g.appendChild(el('path',{d:'M'+(gx-(narrow?40:46))+','+Y(6)+'h6v'+(Y(3)-Y(6))+'h-6',fill:'none',stroke:WDARK,'stroke-width':1.5}));}
- if(narrow&&!compact){T(g,gx+gw+14,Y(3)+22,'3 in. = 1.4 years of',{s:11.5,f:INK});T(g,gx+gw+14,Y(3)+37,'L.A. tap water',{s:11.5,f:INK});T(g,gx+gw+14,Y(6)+22,'6 in. = 2.9 years',{s:11.5,f:INK,w:'bold'});}
- var lab=T(g,gx+gw/2,bot-8,'',{a:'middle',s:13,w:'bold',f:'#fff'});
+ g.appendChild(el('rect',{x:X(0),y:by,width:X(MAX)-X(0),height:bh,rx:10,fill:'#f4f7f6'}));
+ var cg=el('g',{'clip-path':'url(#nid-sm-bar)'});g.appendChild(cg);
+ cg.appendChild(el('rect',{x:X(3),y:by,width:X(6)-X(3),height:bh,fill:'url(#nid-sm-hatch)'}));
+ var water=el('rect',{x:X(0),y:by,width:0,height:bh,fill:'url(#nid-sm-wg)'});cg.appendChild(water);
+ for(var i=1;i<=6;i++)cg.appendChild(el('line',{x1:X(i),x2:X(i),y1:by,y2:by+bh,stroke:'#fff','stroke-width':1.5}));
+ g.appendChild(el('rect',{x:X(0),y:by,width:X(MAX)-X(0),height:bh,rx:10,fill:'none',stroke:INK,'stroke-width':1.6}));
+ for(var i=0;i<=6;i++){var x=X(i);T(g,x,ty+17,i?(i+(i==1?' inch':' in.')):'0',{a:i?'middle':'start',s:narrow?11.5:13,w:'bold'});
+  if(!compact&&i&&(!narrow||i%3==0))T(g,x,ty+32,Math.round(i*GAL_PER_INCH/1e9)+' billion gal.',{a:i==6&&narrow?'end':'middle',s:narrow?10.5:11.5,f:MUTED});}
+ g.appendChild(el('path',{d:'M'+X(3)+','+(by-4)+'V'+(by-10)+'H'+X(6)+'V'+(by-4),fill:'none',stroke:WDARK,'stroke-width':1.5}));
+ T(g,(X(3)+X(6))/2,by-15,narrow?'Forecast: 3 to 6 inches':'Forecast for most of L.A. County: 3 to 6 inches',{a:'middle',s:narrow?12:13.5,w:'bold',f:WDARK});
+ if(!compact){var yr=LADWP_YR/GAL_PER_INCH;for(var k=0;k<3;k++){var x0=X(k*yr),x1=X(Math.min((k+1)*yr,MAX));
+   g.appendChild(el('rect',{x:x0+1,y:yb,width:x1-x0-2,height:yh,rx:4,fill:k%2?'#dbe9df':'#c6dfcf'}));
+   var full=(k+1)*yr<=MAX;T(g,(x0+x1)/2,yb+yh/2+5,'Year '+(k+1)+(narrow||k?'':' of L.A. tap water'),{a:'middle',s:narrow?12:13.5,w:'bold',f:'#0b4f37'});}
+  T(g,X(0),yb+yh+18,narrow?'Each block: a year of L.A. tap water, 146 billion gallons':'Each green block is one year of water deliveries in Los Angeles, about 146 billion gallons, or '+yr.toFixed(1)+' inches across the county',{s:narrow?10.5:12,f:MUTED});}
+ var mk=el('g',{opacity:0});g.appendChild(mk);var mline=el('line',{x1:0,x2:0,y1:by-3,y2:by+bh+3,stroke:INK,'stroke-width':2.2});mk.appendChild(mline);
+ var mt=T(mk,0,by+bh/2+6,'',{a:'start',s:narrow?14:17,w:'bold',f:'#fff'});
  rain().then(function(rs){var a=laAvg(rs);if(a==null){lv.textContent='Live gauges unavailable right now';return;}
-  var y=Y(Math.min(a,MAX));water.style.transition=surf.style.transition='all 1.6s ease';
-  requestAnimationFrame(function(){water.setAttribute('y',y);water.setAttribute('height',bot-y);surf.setAttribute('y1',y);surf.setAttribute('y2',y);});
-  lab.textContent=a.toFixed(2)+' in.';if(bot-y<26){lab.setAttribute('y',y-8);lab.setAttribute('fill',WDARK);}
-  lv.textContent='Live: '+a.toFixed(2)+' in. so far, average of six L.A. County airport gauges since 10 p.m. Monday · updated '+clock(lastTime(rs));});
- if(!compact)src(box,'Forecast: National Weather Service, Los Angeles, for most of L.A. County; south-facing foothills could get 6 to 12 inches. Gallons: rainfall depth times 4,057.88 square miles of land (Census Bureau). Tap water: LADWP delivers about 146 billion gallons a year. Gauges: NWS airport observations at LAX, Santa Monica, Hawthorne, Long Beach, Burbank and Van Nuys, provisional.');
+  var x=X(Math.min(a,MAX));water.style.transition='width 1.8s ease';requestAnimationFrame(function(){water.setAttribute('width',Math.max(0,x-X(0)));});
+  var gal=a*GAL_PER_INCH,mo=gal/LADWP_YR*12;
+  mt.textContent=a.toFixed(2)+' in. so far';var inside=x-X(0)>(narrow?130:170);
+  if(inside){mt.setAttribute('x',x-10);mt.setAttribute('text-anchor','end');}else{mt.setAttribute('x',x+10);mt.setAttribute('fill',WDARK);}
+  mline.setAttribute('x1',x);mline.setAttribute('x2',x);setTimeout(function(){mk.style.transition='opacity .6s';mk.setAttribute('opacity',1);},1500);
+  lv.textContent='Live: '+a.toFixed(2)+' in. so far, about '+Math.round(gal/1e9)+' billion gallons or '+(mo<12?mo.toFixed(1)+' months':(mo/12).toFixed(1)+' years')+' of L.A. tap water · updated '+clock(lastTime(rs));});
+ if(!compact)src(box,'Forecast: National Weather Service, Los Angeles; south-facing foothills could get 6 to 12 inches. Gallons: rainfall depth times 4,057.88 square miles of land (Census Bureau). Tap water: LADWP delivers about 146 billion gallons a year. Live rain: average of NWS observations at LAX, Santa Monica, Hawthorne, Long Beach, Burbank and Van Nuys since 10 p.m. Monday, provisional.');
 }
 
 /* ---- 2. rain so far at each gauge ---- */
