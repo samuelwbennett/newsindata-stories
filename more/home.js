@@ -77,7 +77,7 @@ window.addEventListener('resize',function(){var l=document.querySelector('.nid .
 /* YouTube: home section, story card, Videos page section and the Videos nav link: social/yt.js */
 (function(){
   if(window.top!==window.self)return;
-  var s=document.createElement('script');s.src='https://stories.thenewsindata.com/social/yt.js?v=1';s.defer=true;
+  var s=document.createElement('script');s.src='https://stories.thenewsindata.com/social/yt.js?v=2';s.defer=true;
   (document.body||document.head).appendChild(s);
 })();
 /* Play band (home page, under the top story): play/home-band.js */

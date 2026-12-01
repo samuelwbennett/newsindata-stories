@@ -11,6 +11,11 @@ if(window.__nidYT)return; window.__nidYT=1;
 var CHANNEL='https://www.youtube.com/channel/UCx8lDIcLH8i2UcVhasDKVcg';
 var WEB='https://stories.thenewsindata.com/social/web/';
 var YT=[
+  {id:'wyD4hOgyo-4',len:'1:18',
+   t:'Fauci Warned Congress About Measles In 2019, Then Came 5,838 Cases',
+   d:'In 2019, Fauci and the CDC told Congress how contagious measles is. We cut their testimony against our charts of falling kindergarten vaccination and this year\u2019s record caseload.',
+   s:'fewer-americans-call-childhood-vaccines-important-than-in-2001-and-kindergarten-measles-shots-are-at-a-record-low',
+   img:'yt-wyD4hOgyo-4.jpg'},
   {id:'aOdKCACfcsw',len:'1:17',
    t:'Experts Warned Congress About 100,000 Satellites, Then The FCC Approved 1 Million',
    d:'In 2022, satellite experts told Congress that orbit was getting crowded. We cut their testimony against our charts of every satellite ever launched.',
