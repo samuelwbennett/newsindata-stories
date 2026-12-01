@@ -1,7 +1,13 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "the-us-and-eu-have-cut-sulfur-dioxide-emissions-94-since-their-peaks",
+   "title": "The U.S. And EU Have Cut Sulfur Dioxide Emissions 94% Since Their Peaks",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/so2/so2-lead.png"
+  },
   {
    "slug": "inflation-worry-has-tied-its-highest-level-since-1982",
    "title": "Inflation Worry Has Tied Its Highest Level Since 1982",

@@ -5,6 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['so2','Science',"Acid Rain's Main Ingredient Fell 94% In The U.S. And EU",'the-us-and-eu-have-cut-sulfur-dioxide-emissions-94-since-their-peaks'],
 ['mip','Money',"Inflation Worry Is At Its Highest Since 1982",'inflation-worry-has-tied-its-highest-level-since-1982'],
 ['bf','Money',"Black Friday’s $13.1 Billion Online",'black-friday-online-spending-hit-a-record-131-billion-and-shoppers-arriving-from-ai-chatbots-grew-fastest'],
 ['sats','AI & Tech',"1 Million Satellites, Compared With Every One Today",'spacex-can-now-launch-1-million-satellites-35-times-as-many-as-have-been-launched-since-sputnik'],
