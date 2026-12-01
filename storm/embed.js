@@ -39,7 +39,7 @@ function gauge(box,compact){
  frame(box,'This Storm Could Drop Up To 3 Years Of L.A.’s Tap Water On The County',compact?null:'Each inch of rain on Los Angeles County’s 4,058 square miles of land is about 70 billion gallons of water');
  var lv=live(box,'Loading rain gauges…');
  var W=narrow?400:760,H=narrow?470:440,svg=el('svg',{viewBox:'0 0 '+W+' '+H});box.appendChild(svg);
- var gx=narrow?60:150,gw=narrow?70:90,top=26,bot=H-34,MAX=7,Y=function(v){return top+(MAX-v)/MAX*(bot-top);};
+ var gx=narrow?64:190,gw=narrow?84:130,top=26,bot=H-34,MAX=7,Y=function(v){return top+(MAX-v)/MAX*(bot-top);};
  var defs=el('defs');defs.innerHTML='<pattern id="nid-sm-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#eaf3fa"/><line x1="0" y1="0" x2="0" y2="7" stroke="'+WLIGHT+'" stroke-width="3"/></pattern><clipPath id="nid-sm-clip"><rect x="'+gx+'" y="'+top+'" width="'+gw+'" height="'+(bot-top)+'" rx="14"/></clipPath>';svg.appendChild(defs);
  var g=el('g');svg.appendChild(g);
  g.appendChild(el('rect',{x:gx,y:top,width:gw,height:bot-top,rx:14,fill:'#fff',stroke:INK,'stroke-width':2}));
@@ -50,7 +50,7 @@ function gauge(box,compact){
  for(var i=0;i<=MAX;i++){var y=Y(i);g.appendChild(el('line',{x1:gx-8,x2:gx,y1:y,y2:y,stroke:INK,'stroke-width':1.5}));T(g,gx-12,y+4,i+(i==1?' inch':i?'':''),{a:'end',s:12.5,w:'bold'});
   if(i>0&&i<=6&&!compact){var gal=i*GAL_PER_INCH;var lbl=(gal/1e9).toFixed(0)+' billion gal.';var yrs=gal/LADWP_YR;var tx=gx+gw+14;
    T(g,tx,y+4,narrow?lbl:lbl+' · '+(yrs<1?(yrs*12).toFixed(0)+' months':yrs.toFixed(1)+' years')+' of L.A. tap water',{s:narrow?11.5:13,f:i==3||i==6?INK:MUTED,w:i==3||i==6?'bold':'normal'});}}
- T(g,gx+gw/2,Y(6)-8,'Forecast: 3 to 6 in.',{a:'middle',s:narrow?12:13.5,w:'bold',f:WDARK});
+ if(narrow){T(g,gx+gw/2,(Y(3)+Y(6))/2-4,'Forecast',{a:'middle',s:12,w:'bold',f:WDARK});T(g,gx+gw/2,(Y(3)+Y(6))/2+12,'3 to 6 in.',{a:'middle',s:12,w:'bold',f:WDARK});}else{T(g,gx-(narrow?44:52),(Y(3)+Y(6))/2-4,'Forecast',{a:'end',s:narrow?12:13.5,w:'bold',f:WDARK});T(g,gx-(narrow?44:52),(Y(3)+Y(6))/2+12,'3 to 6 in.',{a:'end',s:narrow?12:13.5,w:'bold',f:WDARK});g.appendChild(el('path',{d:'M'+(gx-(narrow?40:46))+','+Y(6)+'h6v'+(Y(3)-Y(6))+'h-6',fill:'none',stroke:WDARK,'stroke-width':1.5}));}
  if(narrow&&!compact){T(g,gx+gw+14,Y(3)+22,'3 in. = 1.4 years of',{s:11.5,f:INK});T(g,gx+gw+14,Y(3)+37,'L.A. tap water',{s:11.5,f:INK});T(g,gx+gw+14,Y(6)+22,'6 in. = 2.9 years',{s:11.5,f:INK,w:'bold'});}
  var lab=T(g,gx+gw/2,bot-8,'',{a:'middle',s:13,w:'bold',f:'#fff'});
  rain().then(function(rs){var a=laAvg(rs);if(a==null){lv.textContent='Live gauges unavailable right now';return;}
@@ -99,13 +99,16 @@ function river(box){
   svg.appendChild(el('path',{d:dA,fill:WLIGHT}));svg.appendChild(el('path',{d:s.map(function(p,i){return (i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1);}).join(''),fill:'none',stroke:WATER,'stroke-width':2.4}));
   var last=s[s.length-1],pk=s.reduce(function(m,p){return p[1]>m[1]?p:m;},s[0]);var pools=function(c){return c*3600*7.48052/POOL;};
   svg.appendChild(el('circle',{cx:X(last[0]),cy:Y(last[1]),r:5,fill:WDARK}));
-  T(svg,X(last[0])-8,Y(last[1])-12,last[1].toLocaleString()+' cu. ft./sec. ≈ '+Math.round(pools(last[1])).toLocaleString()+' Olympic pools an hour',{a:'end',s:narrow?11.5:13.5,w:'bold',f:WDARK});
+  T(svg,X(last[0])-10,Math.min(bot-8,Y(last[1])+22),last[1].toLocaleString()+' cu. ft./sec. ≈ '+Math.round(pools(last[1])).toLocaleString()+' Olympic pools an hour',{a:'end',s:narrow?11.5:13.5,w:'bold',f:WDARK});
   if(pk[0]!=last[0]&&pk[1]>last[1]*1.05){svg.appendChild(el('circle',{cx:X(pk[0]),cy:Y(pk[1]),r:4,fill:WATER}));T(svg,X(pk[0]),Y(pk[1])-10,'Peak '+pk[1].toLocaleString(),{a:'middle',s:12,f:WDARK,w:'bold'});}
   var a2=d[RIVERS[1][0]];lv.textContent='Live · USGS reading at '+clock(new Date(last[0]))+(a2&&a2.length?' · Arroyo Seco near Pasadena: '+a2[a2.length-1][1].toLocaleString()+' cu. ft./sec.':'');});
  src(box,'Source: U.S. Geological Survey gauges 11092450 (Los Angeles River at Sepulveda Dam) and 11098000 (Arroyo Seco near Pasadena), <a href="https://waterservices.usgs.gov">waterservices.usgs.gov</a>; provisional data. An Olympic pool holds about 660,000 gallons.');
 }
 
-function boot(){var m={'nid-sm-gauge':function(b){gauge(b,false);},'nid-sm-home':function(b){gauge(b,true);},'nid-sm-stations':stations,'nid-sm-river':river};Object.keys(m).forEach(function(id){var b=document.getElementById(id);if(b&&!b.dataset.done){b.dataset.done=1;m[id](b);}});}
+function stats(){var a=document.getElementById('nid-sm-sofar'),f=document.getElementById('nid-sm-ffw');
+ if(a)rain().then(function(rs){var v=laAvg(rs);if(v!=null)a.textContent=v.toFixed(2)+' in.';});
+ if(f)alerts().then(function(c){f.textContent=String(c.ffw);});}
+function boot(){var m={'nid-sm-gauge':function(b){gauge(b,false);},'nid-sm-home':function(b){gauge(b,true);},'nid-sm-stations':stations,'nid-sm-river':river};Object.keys(m).forEach(function(id){var b=document.getElementById(id);if(b&&!b.dataset.done){b.dataset.done=1;m[id](b);}});stats();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();setTimeout(boot,1500);
 /* refresh live charts every 10 minutes while the page is open */
 setInterval(function(){try{['nid-sm-rain-v1','nid-sm-river-v1','nid-sm-alerts-v1'].forEach(function(k){sessionStorage.removeItem(k);});}catch(e){}['nid-sm-gauge','nid-sm-home','nid-sm-stations','nid-sm-river'].forEach(function(id){var b=document.getElementById(id);if(b){b.dataset.done='';}});boot();},10*60000);

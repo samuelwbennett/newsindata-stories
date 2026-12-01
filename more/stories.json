@@ -3,6 +3,12 @@
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
   {
+   "slug": "this-storm-could-drop-up-to-3-years-of-las-tap-water-on-the-county",
+   "title": "This Storm Could Drop Up To 3 Years Of L.A.’s Tap Water On The County",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/storm/storm-lead.png"
+  },
+  {
    "slug": "the-us-and-eu-have-cut-sulfur-dioxide-emissions-94-since-their-peaks",
    "title": "The U.S. And EU Have Cut Sulfur Dioxide Emissions 94% Since Their Peaks",
    "section": "Science",
