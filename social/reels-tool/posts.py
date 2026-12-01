@@ -1724,6 +1724,95 @@ def naice():
 
 POSTS.update({"naice": naice})
 
+
+def measles6k():
+    """U.S. measles cases by year, one dot per 10 cases, 2000-2026 (CDC, as of Nov. 24, 2026)."""
+    import math
+    CASES = {2000:85,2001:116,2002:44,2003:56,2004:37,2005:66,2006:55,2007:43,2008:140,2009:72,2010:63,2011:220,2012:55,2013:187,2014:667,2015:191,2016:86,2017:120,2018:381,2019:1274,2020:13,2021:49,2022:121,2023:59,2024:285,2025:2289,2026:6039}
+    YEARS = sorted(CASES)
+    RUST = "#B8483A"
+    # timeline: (year, start time, duration)
+    sched = []; t = 1.6
+    for y in YEARS:
+        d = 0.16 if y < 2019 else (0.9 if y == 2019 else (0.22 if y < 2025 else (1.0 if y == 2025 else 2.6)))
+        sched.append((y, t, d)); t += d
+    T_END1 = t + 1.2          # hold on 6,039
+    S2 = T_END1               # hospitalizations + deaths
+    END = S2 + 7.5
+    NMAX = 604
+    CX, CY, SP = W / 2, 1022, 12.9
+    GA = math.pi * (3 - math.sqrt(5))
+    pos = [(CX + SP * math.sqrt(k + 0.5) * math.cos(k * GA), CY + SP * math.sqrt(k + 0.5) * math.sin(k * GA)) for k in range(NMAX)]
+    # hospitalized: 671 cases -> 67 dots, spread through the cluster
+    hosp = set(sorted(range(NMAX), key=lambda k: (k * 7919) % NMAX)[:67])
+    deaths = sorted(hosp, key=lambda k: (k * 104729) % NMAX)[:2]  # 12 deaths is 1.2 dots; mark with ring callout instead
+
+    def state(tt):
+        prev = 0; cur_year = YEARS[0]
+        for y, t0, d in sched:
+            if tt < t0: break
+            f = ease(min((tt - t0) / d, 1))
+            val = prev + (CASES[y] - prev) * f if y not in (2020,) else prev + (CASES[y] - prev) * f
+            cur_year = y; cur = val; prev = CASES[y]
+        else:
+            return YEARS[-1], CASES[YEARS[-1]]
+        return cur_year, (cur if tt >= sched[0][1] else 0)
+
+    def spark(c, tt, a, yy=1505):
+        x0, x1 = 150, 930; bw = (x1 - x0) / len(YEARS)
+        top = 120
+        cy_, _ = state(tt)
+        for i, y in enumerate(YEARS):
+            if y > cy_: break
+            v = CASES[y]; h = max(3, v / 6039 * top)
+            col = GREEN if y in (2019, 2025, 2026) else "#B9C6BF"
+            c.rect(x0 + i * bw + 3, yy - h, bw - 6, h, col, alpha=a, radius=3)
+        c.line([x0, x1], [yy, yy], color=INK, lw=2.5, alpha=a)
+        for y in (2000, 2010, 2019, 2026):
+            i = YEARS.index(y)
+            c.text(x0 + (i + .5) * bw, yy + 34, str(y), size=22, color=FAINT if y not in (2019, 2026) else INK, weight="bold" if y in (2019, 2026) else "normal", ha="center", alpha=a)
+        if cy_ >= 2019:
+            i = YEARS.index(2019); c.text(x0 + (i + .5) * bw, yy - 1274 / 6039 * top - 12, "1,274", size=21, color=MUTED, ha="center", alpha=a)
+        if cy_ >= 2025:
+            i = YEARS.index(2025); c.text(x0 + (i + .5) * bw, yy - 2289 / 6039 * top - 12, "2,289", size=21, color=MUTED, ha="center", alpha=a)
+
+    def draw(c, tt):
+        brand_block(c)
+        header(c, "Science · Health", ["U.S. Measles Cases Passed", "6,000 This Year"], ["Each dot is 10 confirmed cases"], title_size=58)
+        y, v = state(tt)
+        n = int(round(v / 10))
+        a2 = min(max((tt - S2) / 0.6, 0), 1)
+        for k in range(min(n, NMAX)):
+            x, yy = pos[k]
+            col = GREEN
+            if a2 > 0:
+                col = RUST if k in hosp else GREEN_LT
+            c.circle(x, yy, 5.2 if not (a2 > 0 and k in hosp) else 6.2, col)
+        # counter
+        if a2 < 1:
+            aa = 1 - a2
+            c.text(W / 2, 612, f"{int(round(v)):,}", size=88, weight="bold", ha="center", color=INK, alpha=aa)
+            c.text(W / 2, 652, f"cases in {y}" + (" (through Nov. 24)" if y == 2026 else ""), size=28, color=MUTED, ha="center", alpha=aa)
+        if a2 > 0:
+            f1 = ease_out((tt - S2 - 0.3) / 0.6); f2 = ease_out((tt - S2 - 2.6) / 0.6); f3 = ease_out((tt - S2 - 4.6) / 0.6)
+            if f1 > 0:
+                c.text(W / 2, 612, "671 hospitalized", size=70, weight="bold", ha="center", color=RUST, alpha=f1)
+                c.text(W / 2, 652, "11% of cases · red dots", size=28, color=MUTED, ha="center", alpha=f1)
+            if f2 > 0:
+                c.rect(130, 1376, 820, 82, "white", z=8, alpha=f2, radius=14)
+                c.text(W / 2, 1430, "12 deaths, up from 3 in 2025", size=44, weight="bold", ha="center", color=INK, alpha=f2, z=9)
+            if f3 > 0:
+                c.text(W / 2, 1510, "96% of cases were unvaccinated or of unknown status", size=28, color=INK, ha="center", alpha=f3, z=9)
+                c.text(W / 2, 1550, "Most since 1991 · 4.7 times the 2019 outbreak", size=28, color=MUTED, ha="center", alpha=f3, z=9)
+        if a2 < 1:
+            spark(c, tt, 1 - a2)
+        footer(c, "Source: CDC, confirmed measles cases, as of Nov. 24, 2026 (provisional)")
+        bottom_band(c)
+
+    return draw, END
+
+POSTS.update({"measles6k": measles6k})
+
 if __name__ == "__main__":
     name = sys.argv[1]
     draw, dur = POSTS[name]()
