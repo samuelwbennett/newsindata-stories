@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "eggs-kill-55-times-as-many-animals-as-beef-pork-and-lamb-combined",
+   "title": "Eggs Kill 5.5 Times As Many Animals As Beef, Pork And Lamb Combined",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/eggs/eggs-lead.png"
+  },
   {
    "slug": "this-storm-could-drop-up-to-3-years-of-las-tap-water-on-the-county",
    "title": "This Storm Could Drop Up To 3 Years Of L.A.’s Tap Water On The County",

@@ -5,6 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['eggs','Science',"13.8 Billion Chickens Killed For Eggs",'eggs-kill-55-times-as-many-animals-as-beef-pork-and-lamb-combined'],
 ['storm','Science',"Live: How Much Water The L.A. Storm Could Drop",'this-storm-could-drop-up-to-3-years-of-las-tap-water-on-the-county'],
 ['so2','Science',"Sulfur Dioxide Is Down 94% In The U.S. And EU",'the-us-and-eu-have-cut-sulfur-dioxide-emissions-94-since-their-peaks'],
 ['mip','Money',"Inflation Worry Is At Its Highest Since 1982",'inflation-worry-has-tied-its-highest-level-since-1982'],
