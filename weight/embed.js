@@ -60,13 +60,15 @@ function said(box,compact){
 function gap(box){
  var narrow=box.clientWidth<520;
  frame(box,'The Heavier People Are, The More Pounds They Leave Off','Average pounds the scale showed above (or below) the weight people reported, by measured weight');
- var W=narrow?400:760,H=narrow?320:340,L=narrow?38:46,R=narrow?62:80,top=34,bot=H-44;
+ var W=narrow?400:760,H=narrow?330:350,L=narrow?38:46,R=narrow?62:80,top=34,bot=H-50;
  var svg=el('svg',{viewBox:'0 0 '+W+' '+H});box.appendChild(svg);
  var n=GAP.labels.length,Y=function(v){return top+(14-v)/22*(bot-top);},X=function(i){return L+14+i*(W-L-R-28)/(n-1);};
  axisY(svg,L,R,W,Y,[-8,-4,0,4,8,12],'POUNDS',function(v){return (v>0?'+':'')+v;});
- svg.appendChild(el('line',{x1:L,x2:W-R,y1:Y(0),y2:Y(0),stroke:BLACK,'stroke-width':2}));
+ svg.appendChild(el('line',{x1:L,x2:W-R,y1:Y(0),y2:Y(0),stroke:BLACK,'stroke-width':1.5}));
+ svg.appendChild(el('line',{x1:L,x2:W-R,y1:bot,y2:bot,stroke:BLACK,'stroke-width':2}));
+ T(svg,(L+W-R)/2,bot+44,'MEASURED WEIGHT (POUNDS)',{a:'middle',s:10.5,w:'bold',f:BLACK});
  T(svg,X(4.5),Y(11),'↑ Said less than the scale',{a:'middle',s:12,f:MUTED});T(svg,X(4.5),Y(-5.5),'↓ Said more than the scale',{a:'middle',s:12,f:MUTED});
- GAP.labels.forEach(function(lb,i){var p=lb.split(' ');T(svg,X(i),bot+18,narrow&&p.length>1?p[0]:lb,{a:'middle',s:narrow?10:11.5,w:'bold',f:BLACK});if(narrow&&p.length>1)T(svg,X(i),bot+30,p[1],{a:'middle',s:10,w:'bold',f:BLACK});});
+ GAP.labels.forEach(function(lb,i){svg.appendChild(el('line',{x1:X(i),x2:X(i),y1:bot,y2:bot+5,stroke:BLACK,'stroke-width':2}));T(svg,X(i),bot+20,lb=='Under 130'?'<130':lb,{a:'middle',s:narrow?10:11.5,w:'bold',f:BLACK});});
  var lines=[];
  [['men',DGRAY,'Men'],['women',GREEN,'Women']].forEach(function(s){var v=GAP[s[0]],d=v.map(function(y,i){return (i?'L':'M')+X(i)+' '+Y(y);}).join(' ');
   var pth=el('path',{d:d,fill:'none',stroke:s[1],'stroke-width':s[0]=='women'?3.5:3,'stroke-linejoin':'round','stroke-linecap':'round'});svg.appendChild(pth);lines.push(pth);
