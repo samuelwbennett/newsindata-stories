@@ -5,7 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
-['weight','Science',"Women Who Say 150 Pounds Weigh 155",'women-who-say-they-weigh-150-pounds-actually-average-155'],
+['weight','Science',"Women Underreport Their Weight More Than Men",'women-who-say-they-weigh-150-pounds-actually-average-155'],
 ['eggs','Science',"13.8 Billion Chickens Killed For Eggs",'eggs-kill-55-times-as-many-animals-as-beef-pork-and-lamb-combined'],
 ['storm','Science',"Live: How Much Water The L.A. Storm Could Drop",'this-storm-could-drop-up-to-3-years-of-las-tap-water-on-the-county'],
 ['so2','Science',"Sulfur Dioxide Is Down 94% In The U.S. And EU",'the-us-and-eu-have-cut-sulfur-dioxide-emissions-94-since-their-peaks'],
