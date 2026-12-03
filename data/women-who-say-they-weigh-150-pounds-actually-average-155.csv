@@ -1,0 +1,49 @@
+chart,group,category,value,unit
+said,women_said_150,<=135,3,people
+said,women_said_150,140,4,people
+said,women_said_150,145,17,people
+said,women_said_150,150,47,people
+said,women_said_150,155,36,people
+said,women_said_150,160,21,people
+said,women_said_150,165,9,people
+said,women_said_150,170,2,people
+said,women_said_150,>=175,6,people
+said,men_said_180,<=160,6,people
+said,men_said_180,165,7,people
+said,men_said_180,170,17,people
+said,men_said_180,175,43,people
+said,men_said_180,180,40,people
+said,men_said_180,185,33,people
+said,men_said_180,190,17,people
+said,men_said_180,195,7,people
+said,men_said_180,>=200,9,people
+gap,women,under 130,-1.4,lb measured minus reported
+gap,women,130-149,0.5,lb measured minus reported
+gap,women,150-169,2.2,lb measured minus reported
+gap,women,170-189,3.3,lb measured minus reported
+gap,women,190-209,4.3,lb measured minus reported
+gap,women,210-239,5.1,lb measured minus reported
+gap,women,240-279,6.9,lb measured minus reported
+gap,women,280+,12.4,lb measured minus reported
+gap,men,under 130,-7.3,lb measured minus reported
+gap,men,130-149,-3.9,lb measured minus reported
+gap,men,150-169,-2.3,lb measured minus reported
+gap,men,170-189,0.0,lb measured minus reported
+gap,men,190-209,0.2,lb measured minus reported
+gap,men,210-239,1.4,lb measured minus reported
+gap,men,240-279,4.2,lb measured minus reported
+gap,men,280+,10.2,lb measured minus reported
+share,women,weighed 5+ lb more than reported,24,percent
+share,women,within 5 lb,65,percent
+share,women,weighed 5+ lb less than reported,11,percent
+share,men,weighed 5+ lb more than reported,20,percent
+share,men,within 5 lb,55,percent
+share,men,weighed 5+ lb less than reported,24,percent
+summary,women,n,4180,people
+summary,men,n,4104,people
+summary,women,mean gap,2.4,lb
+summary,men,mean gap,0.1,lb
+summary,women,mean absolute error,5.9,lb
+summary,men,mean absolute error,6.9,lb
+summary,women,answers ending in 0 or 5,57,percent
+summary,men,answers ending in 0 or 5,67,percent

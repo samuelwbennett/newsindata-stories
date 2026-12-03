@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "women-who-say-they-weigh-150-pounds-actually-average-155",
+   "title": "Women Who Say They Weigh 150 Pounds Actually Average 155",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/weight/weight-lead.png"
+  },
   {
    "slug": "eggs-kill-55-times-as-many-animals-as-beef-pork-and-lamb-combined",
    "title": "Eggs Kill 5.5 Times As Many Animals As Beef, Pork And Lamb Combined",
