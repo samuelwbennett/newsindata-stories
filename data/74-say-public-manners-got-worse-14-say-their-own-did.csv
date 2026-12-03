@@ -1,0 +1,41 @@
+chart,group,category,value,unit
+behaviors,all adults,Phone use around others,74,percent worse
+behaviors,all adults,How people who disagree about politics treat each other,74,percent worse
+behaviors,all adults,How people talk to each other online,70,percent worse
+behaviors,all adults,How children behave in public,65,percent worse
+behaviors,all adults,How people drive,63,percent worse
+behaviors,all adults,How customers treat workers in stores and restaurants,60,percent worse
+behaviors,all adults,How airline passengers behave on flights,56,percent worse
+behaviors,all adults,How fans behave at sporting events,47,percent worse
+behaviors,all adults,How neighbors treat each other,39,percent worse
+behaviors,all adults,How audiences behave at movie theaters,30,percent worse
+mirror,public behavior,worse,74,percent
+mirror,public behavior,about the same,12,percent
+mirror,public behavior,better,8,percent
+mirror,public behavior,not sure,6,percent
+mirror,own manners,worse,14,percent
+mirror,own manners,about the same,48,percent
+mirror,own manners,better,33,percent
+mirror,own manners,not sure,5,percent
+age,under 30,public behavior worse,57,percent
+age,65 and older,public behavior worse,86,percent
+age,under 30,driving worse,43,percent
+age,65 and older,driving worse,78,percent
+age,under 30,airline passengers worse,37,percent
+age,65 and older,airline passengers worse,67,percent
+age,under 30,movie audiences worse,34,percent
+age,65 and older,movie audiences worse,20,percent
+age,under 30,own manners better,48,percent
+age,65 and older,own manners better,25,percent
+causes,said public behavior worse,Social media,81,percent
+causes,said public behavior worse,Political divisions,66,percent
+causes,said public behavior worse,Behavior of political leaders,61,percent
+causes,said public behavior worse,Parents becoming less strict,60,percent
+causes,said public behavior worse,Smartphones,58,percent
+causes,said public behavior worse,Spending less time around other people,44,percent
+causes,said public behavior worse,Stress about money,40,percent
+causes,said public behavior worse,People becoming less religious,34,percent
+causes,said public behavior worse,Behavior of celebrities,32,percent
+causes,said public behavior worse,COVID-19 pandemic,32,percent
+causes,said public behavior worse,Television,30,percent
+causes,said public behavior worse,Video games,27,percent

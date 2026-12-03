@@ -5,6 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['manners','Culture',"74% Say Public Manners Got Worse; 14% Say Their Own Did",'74-say-public-manners-got-worse-14-say-their-own-did'],
 ['weight','Science',"Women Underreport Their Weight More Than Men",'women-who-say-they-weigh-150-pounds-actually-average-155'],
 ['eggs','Science',"13.8 Billion Chickens Killed For Eggs",'eggs-kill-55-times-as-many-animals-as-beef-pork-and-lamb-combined'],
 ['storm','Science',"Live: How Much Water The L.A. Storm Could Drop",'this-storm-could-drop-up-to-3-years-of-las-tap-water-on-the-county'],
