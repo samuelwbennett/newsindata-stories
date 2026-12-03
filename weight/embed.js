@@ -29,24 +29,29 @@ function axisY(svg,L,R,W,Y,ticks,lab,fmt){ticks.forEach(function(v){if(v)svg.app
 
 function said(box,compact){
  var narrow=box.clientWidth<520;
- frame(box,'What People Who Name A Round Weight Actually Weigh',compact?null:'Measured weight of adults who gave a CDC survey a round number; green is within 2.5 lb of it');
+ frame(box,'What People Who Name A Round Weight Actually Weigh',compact?null:'Measured weight, in pounds, of adults who told a CDC survey a round number; green is within 2.5 pounds of it');
  var W=narrow?400:760,gapX=narrow?0:48,pw=narrow?W:(W-gapX)/2,H1=narrow?250:280,H=narrow?H1*2+24:H1;
  var svg=el('svg',{viewBox:'0 0 '+W+' '+H});box.appendChild(svg);var bars=[];
  [[W150,'Women who said 150'],[M180,'Men who said 180']].forEach(function(P,k){
   var D=P[0],ox=narrow?0:k*(pw+gapX),oy=narrow?k*(H1+24):0,L=ox+34,top=oy+66,bot=oy+H1-28,n=D.bins.length,bw=(ox+pw-L)/n;
   var Y=function(v){return bot-v/58*(bot-top);};
   T(svg,ox+pw/2,oy+16,P[1],{a:'middle',s:narrow?16:17,w:'bold'});
-  T(svg,ox+pw/2,oy+36,'Average on the scale: '+D.avg.toFixed(1),{a:'middle',s:narrow?13:14,f:MUTED});
+  T(svg,ox+pw/2,oy+36,D.n+' people',{a:'middle',s:narrow?13:14,f:MUTED});
   axisY(svg,L,0,ox+pw,Y,[0,25,50],null);
   D.bins.forEach(function(b,i){var x=L+i*bw,hit=b[0]==D.said;
    var r=el('rect',{x:x+1.5,y:bot,width:bw-3,height:0,fill:hit?GREEN:GRAY});svg.appendChild(r);bars.push([r,b[1],Y]);
    var lab=i==0?D.lo:(i==n-1?D.hi:String(b[0]));T(svg,x+bw/2,bot+16,lab,{a:'middle',s:narrow?10.5:11.5,w:'bold',f:BLACK});
-   if(hit){var t=T(svg,x+bw/2,Y(b[1])+18,String(b[1]),{a:'middle',s:narrow?13:14,w:'bold',f:'#fff'});t.setAttribute('opacity',0);bars.push([t]);}});
+});
   svg.appendChild(el('line',{x1:L,x2:ox+pw,y1:bot,y2:bot,stroke:BLACK,'stroke-width':2}));
   var pl=T(svg,0,0,'PEOPLE',{a:'middle',s:10.5,w:'bold',f:BLACK});pl.setAttribute('transform','translate('+(ox+6)+','+Y(25)+') rotate(-90)');
-  var mid=D.bins.findIndex(function(b){return b[0]==D.said;});
-  T(svg,L+(mid-0.5)*bw-4,top+6,D.less+' lighter',{a:'end',s:narrow?12:13,f:MUTED});
-  T(svg,L+(mid+1.5)*bw+4,top+6,D.more+' heavier',{a:'start',s:narrow?12:13,f:MUTED});});
+  var mid=D.bins.findIndex(function(b){return b[0]==D.said;}),sx=L+(mid+0.5)*bw,ax=sx+(D.avg-D.said)/5*bw,ly=Y(54);
+  T(svg,L+6,Y(30),D.less+' lighter',{s:narrow?12:13,f:MUTED});
+  T(svg,ox+pw-2,Y(30),D.more+' heavier',{a:'end',s:narrow?12:13,f:MUTED});
+  var mk=[el('line',{x1:sx,x2:sx,y1:ly+6,y2:bot,stroke:BLACK,'stroke-width':1.6})];
+  if(Math.abs(ax-sx)>8){mk.push(el('line',{x1:ax,x2:ax,y1:ly+6,y2:bot,stroke:BLACK,'stroke-width':1.6,'stroke-dasharray':'4 3'}));
+   mk.push(T(svg,sx-4,ly,'Said '+D.said,{a:'end',s:narrow?12:13,w:'bold',f:BLACK}));mk.push(T(svg,ax+4,ly,'Scale average '+D.avg.toFixed(1),{a:'start',s:narrow?12:13,w:'bold',f:BLACK}));}
+  else mk.push(T(svg,sx,ly,'Said '+D.said+', scale average '+D.avg.toFixed(1),{a:'middle',s:narrow?12:13,w:'bold',f:BLACK}));
+  mk.forEach(function(m){svg.appendChild(m);m.setAttribute('opacity',0);bars.push([m]);});});
  function go(){bars.forEach(function(b,i){setTimeout(function(){if(b.length==1){b[0].style.transition='opacity .4s';b[0].setAttribute('opacity',1);return;}var Y=b[2];b[0].style.transition='all .6s ease';b[0].setAttribute('y',Y(b[1]));b[0].setAttribute('height',Y(0)-Y(b[1]));},i*35);});}
  if(compact)go();else seen(svg,go);
  if(!compact)src(box,SRC);
