@@ -5,6 +5,8 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['holidays','Culture',"Two In Three Americans Have Mixed Feelings About The Holidays",'two-in-three-americans-have-mixed-feelings-about-the-holidays'],
+['techtrust','AI & Tech',"Americans Trust Tech Leaders About As Little As Elected Officials",'americans-trust-tech-leaders-about-as-little-as-elected-officials'],
 ['manners','Culture',"74% Say Public Manners Got Worse; 14% Say Their Own Did",'74-say-public-manners-got-worse-14-say-their-own-did'],
 ['weight','Science',"Women Underreport Their Weight More Than Men",'women-who-say-they-weigh-150-pounds-actually-average-155'],
 ['eggs','Science',"13.8 Billion Chickens Killed For Eggs",'eggs-kill-55-times-as-many-animals-as-beef-pork-and-lamb-combined'],

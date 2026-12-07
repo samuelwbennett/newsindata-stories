@@ -1,0 +1,42 @@
+chart,group,category,value,unit
+feelings,U.S. adults,Joyful,89,percent
+feelings,U.S. adults,Peaceful,70,percent
+feelings,U.S. adults,Holy,65,percent
+feelings,U.S. adults,Stressful,59,percent
+feelings,U.S. adults,Wasteful,41,percent
+feelings,U.S. adults,Sad,25,percent
+feelings,U.S. adults,At least one positive,94,percent
+feelings,U.S. adults,At least one negative,72,percent
+feelings,U.S. adults,Both positive and negative,67,percent
+faith,Christian,Joyful,92,percent
+faith,Jewish,Joyful,87,percent
+faith,Religiously unaffiliated,Joyful,84,percent
+faith,Christian,Peaceful,75,percent
+faith,Jewish,Peaceful,65,percent
+faith,Religiously unaffiliated,Peaceful,62,percent
+faith,Christian,Holy,83,percent
+faith,Jewish,Holy,40,percent
+faith,Religiously unaffiliated,Holy,32,percent
+faith,Christian,Stressful,57,percent
+faith,Jewish,Stressful,46,percent
+faith,Religiously unaffiliated,Stressful,66,percent
+faith,Christian,Wasteful,36,percent
+faith,Jewish,Wasteful,43,percent
+faith,Religiously unaffiliated,Wasteful,51,percent
+faith,Christian,Sad,22,percent
+faith,Jewish,Sad,16,percent
+faith,Religiously unaffiliated,Sad,32,percent
+christmas,U.S. adults,Religious / both / cultural / does not celebrate,23 / 39 / 28 / 10,percent
+christmas,Christians,Religious / both / cultural / does not celebrate,34 / 50 / 12 / 4,percent
+christmas,White evangelicals,Religious / both / cultural / does not celebrate,56 / 39 / 4 / 2,percent
+christmas,Catholics,Religious / both / cultural / does not celebrate,29 / 55 / 13 / 2,percent
+christmas,Religiously unaffiliated,Religious / both / cultural / does not celebrate,3 / 22 / 60 / 14,percent
+christmas,Jewish Americans,Religious / both / cultural / does not celebrate,1 / 5 / 27 / 66,percent
+other,U.S. adults,Celebrate Christmas,90,percent
+other,U.S. adults,Celebrate Hanukkah,5,percent
+other,U.S. adults,Celebrate Kwanzaa,3,percent
+other,U.S. adults,Plan to attend Christmas services,42,percent
+other,Christians,Plan to attend Christmas services,61,percent
+other,U.S. adults,Religious aspects emphasized less than before,68,percent
+other,U.S. adults,Prefer Merry Christmas,34,percent
+other,U.S. adults,Prefer a general greeting,15,percent

@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "two-in-three-americans-have-mixed-feelings-about-the-holidays",
+   "title": "Two In Three Americans Have Mixed Feelings About The Holidays",
+   "section": "Culture",
+   "image": "https://stories.thenewsindata.com/holidays/holidays-lead.png"
+  },
+  {
+   "slug": "americans-trust-tech-leaders-about-as-little-as-elected-officials",
+   "title": "Americans Trust Tech Leaders About As Little As Elected Officials",
+   "section": "AI & Tech",
+   "image": "https://stories.thenewsindata.com/techtrust/techtrust-lead.png"
+  },
   {
    "slug": "74-say-public-manners-got-worse-14-say-their-own-did",
    "title": "74% Say Public Manners Got Worse; 14% Say Their Own Did",
