@@ -5,6 +5,8 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['worldfood','Culture',"81% Of Americans Rate Italian Food Positively, 1% Negatively",'81-of-americans-rate-italian-food-positively-1-negatively'],
+['worldpol','Trending',"Americans Give Russia’s Political System A Net Rating Of −66",'americans-give-russias-political-system-a-net-rating-of-66'],
 ['holidays','Culture',"Two In Three Americans Have Mixed Feelings About The Holidays",'two-in-three-americans-have-mixed-feelings-about-the-holidays'],
 ['techtrust','AI & Tech',"Americans Trust Tech Leaders About As Little As Elected Officials",'americans-trust-tech-leaders-about-as-little-as-elected-officials'],
 ['manners','Culture',"74% Say Public Manners Got Worse; 14% Say Their Own Did",'74-say-public-manners-got-worse-14-say-their-own-did'],

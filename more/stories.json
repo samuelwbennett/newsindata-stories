@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "81-of-americans-rate-italian-food-positively-1-negatively",
+   "title": "81% Of Americans Rate Italian Food Positively, 1% Negatively",
+   "section": "Culture",
+   "image": "https://stories.thenewsindata.com/worldfood/worldfood-lead.png"
+  },
+  {
+   "slug": "americans-give-russias-political-system-a-net-rating-of-66",
+   "title": "Americans Give Russia’s Political System A Net Rating Of −66",
+   "section": "Trending",
+   "image": "https://stories.thenewsindata.com/worldpol/worldpol-lead.png"
+  },
   {
    "slug": "two-in-three-americans-have-mixed-feelings-about-the-holidays",
    "title": "Two In Three Americans Have Mixed Feelings About The Holidays",

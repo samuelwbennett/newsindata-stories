@@ -1,0 +1,99 @@
+country,trait,positive,negative,net
+Italy,food,81,1,80
+Italy,athletes,29,2,27
+Italy,music,29,1,28
+Italy,quality_of_life,52,4,48
+Italy,political_system,19,8,11
+Mexico,food,77,3,74
+Mexico,athletes,31,4,27
+Mexico,music,41,9,32
+Mexico,quality_of_life,12,42,-30
+Mexico,political_system,11,40,-29
+Japan,food,63,3,60
+Japan,athletes,40,1,39
+Japan,music,26,6,20
+Japan,quality_of_life,58,6,52
+Japan,political_system,33,8,25
+China,food,61,6,55
+China,athletes,21,11,10
+China,music,12,11,1
+China,quality_of_life,14,40,-26
+China,political_system,5,58,-53
+France,food,49,3,46
+France,athletes,30,3,27
+France,music,25,2,23
+France,quality_of_life,46,8,38
+France,political_system,23,15,8
+South Korea,food,39,6,33
+South Korea,athletes,22,4,18
+South Korea,music,22,7,15
+South Korea,quality_of_life,33,14,19
+South Korea,political_system,21,17,4
+Germany,food,39,7,32
+Germany,athletes,31,3,28
+Germany,music,21,4,17
+Germany,quality_of_life,45,6,39
+Germany,political_system,23,13,10
+India,food,39,16,23
+India,athletes,11,8,3
+India,music,20,12,8
+India,quality_of_life,6,47,-41
+India,political_system,5,25,-20
+Brazil,food,36,2,34
+Brazil,athletes,35,2,33
+Brazil,music,29,3,26
+Brazil,quality_of_life,14,17,-3
+Brazil,political_system,6,17,-11
+Canada,food,33,4,29
+Canada,athletes,42,3,39
+Canada,music,38,3,35
+Canada,quality_of_life,59,8,51
+Canada,political_system,41,15,26
+Argentina,food,24,4,20
+Argentina,athletes,22,7,15
+Argentina,music,16,4,12
+Argentina,quality_of_life,11,17,-6
+Argentina,political_system,5,23,-18
+Turkey,food,23,7,16
+Turkey,athletes,11,4,7
+Turkey,music,9,5,4
+Turkey,quality_of_life,10,20,-10
+Turkey,political_system,4,27,-23
+U.K.,food,23,20,3
+U.K.,athletes,34,3,31
+U.K.,music,42,4,38
+U.K.,quality_of_life,45,13,32
+U.K.,political_system,25,22,3
+Indonesia,food,22,5,17
+Indonesia,athletes,10,3,7
+Indonesia,music,8,4,4
+Indonesia,quality_of_life,8,21,-13
+Indonesia,political_system,3,13,-10
+Australia,food,18,3,15
+Australia,athletes,32,2,30
+Australia,music,21,2,19
+Australia,quality_of_life,52,3,49
+Australia,political_system,28,9,19
+South Africa,food,12,5,7
+South Africa,athletes,24,4,20
+South Africa,music,13,4,9
+South Africa,quality_of_life,6,32,-26
+South Africa,political_system,4,29,-25
+Saudi Arabia,food,12,8,4
+Saudi Arabia,athletes,7,8,-1
+Saudi Arabia,music,5,10,-5
+Saudi Arabia,quality_of_life,9,38,-29
+Saudi Arabia,political_system,3,48,-45
+Russia,food,11,11,0
+Russia,athletes,18,18,0
+Russia,music,12,10,2
+Russia,quality_of_life,4,55,-51
+Russia,political_system,3,69,-66
+
+party,trait,democrats,republicans
+Canada political system positive,64,20
+U.K. political system positive,35,16
+U.K. political system negative,12,35
+Mexico political system negative,27,55
+China political system negative,48,75
+Russia political system negative,73,68
