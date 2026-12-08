@@ -26,6 +26,43 @@
     if(document.body)put();else document.addEventListener('DOMContentLoaded',put);
   }catch(e){}
 })();
+/* Daily top story (added Dec. 8, 2026). The home page hero changes on its own:
+   - a story published in the last 24 hours that has a <folder>/home-lead.html becomes the hero;
+   - otherwise the hero rotates once a day (Mountain time) through the 7 newest stories that have one.
+   Stories are matched to repo folders through more/stories.json (the folder in each story's image URL).
+   The hand-built lead in the home page Code Block is the fallback if anything fails.
+   EDIT HERE: SKIP (folders never to rotate in, e.g. live stories that went stale) and POOL. */
+(function(){
+if(location.pathname!=='/'&&location.pathname!=='')return;
+var BASE='https://stories.thenewsindata.com/',POOL=7,SKIP=['storm','groundstop','outages'];
+var lead=document.querySelector('.nid .lead')||document.querySelector('.lead');
+if(!lead){window.__nidHero=Promise.resolve();return;}
+var st=document.createElement('style');st.textContent='.nid .lead,.lead{transition:opacity .35s ease}';document.head.appendChild(st);
+lead.style.opacity='0';var shown=false;function show(el){if(shown)return;shown=true;(el||lead).style.opacity='1';}
+setTimeout(function(){show(document.querySelector('.nid .lead')||lead);},2500);
+function dayKey(){try{var f=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Denver',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());return Math.floor(Date.parse(f+'T00:00:00Z')/864e5);}catch(e){return Math.floor(Date.now()/864e5);}}
+function getJSON(u,o){return fetch(u,o).then(function(r){if(!r.ok)throw 0;return r.json();});}
+window.__nidHero=Promise.all([getJSON('/stories?format=json',{credentials:'same-origin'}),getJSON(BASE+'more/stories.json?d='+dayKey(),{cache:'no-store'})]).then(function(a){
+  var items=a[0].items||[],map={};
+  (a[1].stories||[]).forEach(function(x){var m=(x.image||'').match(/stories\.thenewsindata\.com\/([^\/]+)\//);if(m)map[x.slug]=m[1];});
+  var cands=items.filter(function(i){return map[i.urlId]&&SKIP.indexOf(map[i.urlId])<0;}).slice(0,POOL+3);
+  if(!cands.length)throw 0;
+  var pick=(Date.now()-cands[0].publishOn<864e5)?0:(dayKey()%Math.min(POOL,cands.length));
+  function tryAt(k,n){if(n>=cands.length)throw 0;var c=cands[k%cands.length];
+    return fetch(BASE+map[c.urlId]+'/home-lead.html?d='+dayKey(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(h){
+      if(h.indexOf(c.urlId)<0)throw 0;return h;}).catch(function(){return tryAt(k+1,n+1);});}
+  return tryAt(pick,0);
+}).then(function(h){
+  var cur=lead.querySelector('a[href*="/stories/"]'),wrap=document.createElement('div');wrap.innerHTML=h;
+  var nl=wrap.querySelector('.lead');if(!nl)throw 0;
+  var nh=(nl.querySelector('a[href*="/stories/"]')||{}).getAttribute&&nl.querySelector('a[href*="/stories/"]').getAttribute('href');
+  if(cur&&nh&&cur.getAttribute('href')===nh){show();return;}
+  nl.style.opacity='0';lead.parentNode.replaceChild(nl,lead);
+  [].forEach.call(wrap.querySelectorAll('script[src]'),function(s){var n=document.createElement('script');n.src=s.src;document.body.appendChild(n);});
+  /* drop the old hero's script tag so it doesn't mount into nothing */
+  requestAnimationFrame(function(){show(nl);});
+}).catch(function(){show();});
+})();
 /* Home page "Latest" grid: fills the cards with the newest published stories,
    so every new story lands on the home page automatically. The hand-built cards
    in the home page Code Block stay as the fallback if the feed can't load.
@@ -54,7 +91,8 @@ function run(){
     }).join('');
   }).catch(function(){});
 }
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+function go(){(window.__nidHero||Promise.resolve()).then(run,run);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
 /* Hero spacing guard: when the top story stacks (button above the chart),
    keep a clear gap between "Read the story" and the chart card. */
