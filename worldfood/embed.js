@@ -41,7 +41,7 @@ function diverge(box,k,title,dek,compact,note){
 }
 
 function grid(box){
- var narrow=box.clientWidth<520;frame(box,'Food Wins, Politics Loses Across Almost Every Country','Net rating from U.S. adults (positive minus negative), by country and trait');
+ var narrow=box.clientWidth<520;frame(box,'Americans Love Other Countries’ Food, Not Their Politics','Net rating from U.S. adults (positive minus negative), by country and trait');
  var avg=function(c){var s=0;for(var k=0;k<5;k++)s+=net(c,k);return s/5;};
  var C=Object.keys(D).sort(function(a,b){return avg(b)-avg(a);});
  var W=narrow?400:760,L=narrow?84:120,top=narrow?46:40,row=narrow?24:25,cw=(W-L-4)/5,H=top+C.length*row+4;
