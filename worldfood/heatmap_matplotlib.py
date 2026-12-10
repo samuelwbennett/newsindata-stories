@@ -23,7 +23,7 @@ def fmt(v): return ("+%d"%v if v>0 else ("−%d"%-v if v<0 else "0"))
 def draw(W,H,out,dpi=100,compact=False):
     fig=plt.figure(figsize=(W/dpi,H/dpi),dpi=dpi,facecolor="white")
     if compact: L,R,T,B=0.20,0.98,0.80,0.03; ts,ss,cs,ls,vs=30,18,17,17,17
-    else: L,R,T,B=0.23,0.97,0.785,0.02; ts,ss,cs,ls,vs=40,24,24,24,25
+    else: L,R,T,B=0.23,0.97,0.785,0.02; ts,ss,cs,ls,vs=38,24,24,24,25
     ax=fig.add_axes([L,B,R-L,T-B]); n=len(rows)
     for i,k in enumerate(rows):
         for j,v in enumerate(N[k]):
@@ -38,7 +38,7 @@ def draw(W,H,out,dpi=100,compact=False):
         ax.text(j+0.5,-0.18,c,ha="center",va="bottom",fontsize=cs,fontweight="bold",color=INK,linespacing=0.95)
     ax.set_xlim(0,5); ax.set_ylim(n,0); ax.axis("off")
     x0=0.035
-    fig.text(x0,0.975,"Americans Love Other Countries' Food,\nNot Their Politics" if not compact else "Americans Love Other Countries' Food, Not Their Politics",
+    fig.text(x0,0.975,"Americans Rate 16 Of 18 Countries' Food\nAbove Their Politics" if not compact else "Americans Rate 16 Of 18 Countries' Food Above Their Politics",
              ha="left",va="top",fontsize=ts,fontweight="bold",color=INK,linespacing=1.05)
     fig.text(x0,0.875 if not compact else 0.905,"Net rating from U.S. adults (% positive minus % negative)",ha="left",va="top",fontsize=ss,color="#444")
     fig.savefig(out,dpi=dpi,facecolor="white"); plt.close(fig)
