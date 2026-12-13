@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-13",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "43-of-lower-income-moms-stay-home-vs-10-of-upper-income-moms",
+   "title": "43% Of Lower-Income Moms Stay Home, Vs. 10% Of Upper-Income Moms",
+   "section": "Culture",
+   "image": "https://stories.thenewsindata.com/sahm/sahm-lead.png"
+  },
+  {
+   "slug": "latter-day-saints-average-31-children-more-than-twice-atheists-12",
+   "title": "Latter-day Saints Average 3.1 Children, More Than Twice Atheists’ 1.2",
+   "section": "Culture",
+   "image": "https://stories.thenewsindata.com/ldskids/ldskids-lead.png"
+  },
+  {
+   "slug": "us-income-per-person-has-grown-about-17-a-year-for-150-years",
+   "title": "U.S. Income Per Person Has Grown About 1.7% A Year For 150 Years",
+   "section": "Business",
+   "image": "https://stories.thenewsindata.com/gdp150/gdp150-lead.png"
+  },
+  {
+   "slug": "rich-countries-have-60-times-as-many-mental-health-workers-per-person",
+   "title": "Rich Countries Have 60 Times As Many Mental Health Workers Per Person",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/mhworkers/mhworkers-lead.png"
+  },
   {
    "slug": "81-of-americans-rate-italian-food-positively-1-negatively",
    "title": "Americans Rate 16 Of 18 Countries’ Food Above Their Politics",

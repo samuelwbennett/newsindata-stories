@@ -1,0 +1,61 @@
+table,group,year,pct_stay_at_home,pct_full_time,pct_part_time
+"work status, all partnered mothers",All,1990,24,48,25
+"work status, all partnered mothers",All,1991,23,48,24
+"work status, all partnered mothers",All,1992,22,49,25
+"work status, all partnered mothers",All,1993,23,49,24
+"work status, all partnered mothers",All,1994,21,48,25
+"work status, all partnered mothers",All,1995,21,49,25
+"work status, all partnered mothers",All,1996,21,50,25
+"work status, all partnered mothers",All,1997,21,51,23
+"work status, all partnered mothers",All,1998,21,52,23
+"work status, all partnered mothers",All,1999,22,52,23
+"work status, all partnered mothers",All,2000,21,52,23
+"work status, all partnered mothers",All,2001,22,52,22
+"work status, all partnered mothers",All,2002,23,51,22
+"work status, all partnered mothers",All,2003,23,50,22
+"work status, all partnered mothers",All,2004,24,49,22
+"work status, all partnered mothers",All,2005,24,49,22
+"work status, all partnered mothers",All,2006,25,50,21
+"work status, all partnered mothers",All,2007,23,52,21
+"work status, all partnered mothers",All,2008,23,52,20
+"work status, all partnered mothers",All,2009,22,52,20
+"work status, all partnered mothers",All,2010,22,51,20
+"work status, all partnered mothers",All,2011,23,50,20
+"work status, all partnered mothers",All,2012,23,50,20
+"work status, all partnered mothers",All,2013,23,50,19
+"work status, all partnered mothers",All,2014,24,51,19
+"work status, all partnered mothers",All,2015,24,52,19
+"work status, all partnered mothers",All,2016,23,53,18
+"work status, all partnered mothers",All,2017,23,53,18
+"work status, all partnered mothers",All,2018,24,54,17
+"work status, all partnered mothers",All,2019,23,55,17
+"work status, all partnered mothers",All,2020,22,56,17
+"work status, all partnered mothers",All,2021,22,57,16
+"work status, all partnered mothers",All,2022,22,57,15
+"work status, all partnered mothers",All,2023,21,58,16
+"work status, all partnered mothers",All,2024,22,57,17
+"work status, all partnered mothers",All,2025,22,58,17
+"work status, all partnered mothers",All,2026,22,58,16
+stay-at-home share by group,Lower income,1990,35,,
+stay-at-home share by group,Lower income,2026,43,,
+stay-at-home share by group,Upper income,1990,19,,
+stay-at-home share by group,Upper income,2026,10,,
+stay-at-home share by group,High school or less,1990,26,,
+stay-at-home share by group,High school or less,2026,34,,
+stay-at-home share by group,Bachelor's or more,1990,19,,
+stay-at-home share by group,Bachelor's or more,2026,15,,
+stay-at-home share by group,Middle income,2026,17,,
+stay-at-home share by group,Some college,2026,20,,
+stay-at-home share by group,One child,2026,18,,
+stay-at-home share by group,Two children,2026,21,,
+stay-at-home share by group,Three children,2026,27,,
+stay-at-home share by group,Four or more children,2026,39,,
+stay-at-home share by group,Youngest 0-5,2026,27,,
+stay-at-home share by group,Youngest 6-12,2026,19,,
+stay-at-home share by group,Youngest 13-17,2026,15,,
+stay-at-home share by group,White,2026,19,,
+stay-at-home share by group,Hispanic,2026,29,,
+stay-at-home share by group,Black,2026,16,,
+stay-at-home share by group,Asian,2026,26,,
+stay-at-home share by group,U.S.-born,2026,18,,
+stay-at-home share by group,Foreign-born,2026,31,,

@@ -5,6 +5,10 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['sahm','Culture',"Lower-Income Moms Stay Home At Four Times The Upper-Income Rate",'43-of-lower-income-moms-stay-home-vs-10-of-upper-income-moms'],
+['ldskids','Culture',"Latter-day Saints Average 3.1 Children; Atheists, 1.2",'latter-day-saints-average-31-children-more-than-twice-atheists-12'],
+['gdp150','Business',"U.S. Income Per Person: 1.7% A Year For 150 Years",'us-income-per-person-has-grown-about-17-a-year-for-150-years'],
+['mhworkers','Science',"Rich Countries Have 60x The Mental Health Workers",'rich-countries-have-60-times-as-many-mental-health-workers-per-person'],
 ['worldfood','Culture',"Americans Rate 16 Of 18 Countries’ Food Above Their Politics",'81-of-americans-rate-italian-food-positively-1-negatively'],
 ['worldpol','Trending',"Americans Give Russia’s Political System A Net Rating Of −66",'americans-give-russias-political-system-a-net-rating-of-66'],
 ['holidays','Culture',"Two In Three Americans Have Mixed Feelings About The Holidays",'two-in-three-americans-have-mixed-feelings-about-the-holidays'],

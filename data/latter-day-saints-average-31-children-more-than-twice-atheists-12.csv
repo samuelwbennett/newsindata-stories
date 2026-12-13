@@ -1,0 +1,14 @@
+group,avg_children_ever_born,pct_none,pct_one,pct_two,pct_three,pct_four_plus
+All U.S. adults,2.0,21,16,30,18,13
+Latter-day Saint,3.1,14,10,16,24,35
+Historically Black Protestant,2.3,17,18,25,20,19
+Muslim,2.6,27,11,20,24,17
+Evangelical Protestant,2.2,14,15,32,21,16
+Catholic,2.2,16,14,31,21,15
+Nothing in particular,1.8,27,17,28,15,11
+Mainline Protestant,1.9,18,16,36,17,10
+Jewish,1.7,28,17,30,14,8
+Buddhist,1.6,29,18,31,14,6
+Atheist,1.2,41,17,26,9,4
+Agnostic,1.2,41,17,27,9,3
+Hindu,1.5,16,30,45,5,2
