@@ -5,6 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['yearend','Trending',"74% Say The Country Is On The Wrong Track, Up From 64%",'74-say-the-country-is-on-the-wrong-track-up-10-points-in-a-year'],
 ['sahm','Culture',"Lower-Income Moms Stay Home At Four Times The Upper-Income Rate",'43-of-lower-income-moms-stay-home-vs-10-of-upper-income-moms'],
 ['ldskids','Culture',"Latter-day Saints Average 3.1 Children; Atheists, 1.2",'latter-day-saints-average-31-children-more-than-twice-atheists-12'],
 ['gdp150','Business',"U.S. Income Per Person: 1.7% A Year For 150 Years",'us-income-per-person-has-grown-about-17-a-year-for-150-years'],

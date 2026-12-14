@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "74-say-the-country-is-on-the-wrong-track-up-10-points-in-a-year",
+   "title": "74% Say The Country Is On The Wrong Track, Up 10 Points In A Year",
+   "section": "Trending",
+   "image": "https://stories.thenewsindata.com/yearend/yearend-lead.png"
+  },
   {
    "slug": "43-of-lower-income-moms-stay-home-vs-10-of-upper-income-moms",
    "title": "43% Of Lower-Income Moms Stay Home, Vs. 10% Of Upper-Income Moms",
