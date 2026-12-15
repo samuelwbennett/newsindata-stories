@@ -20,7 +20,7 @@ var SRC='Source: WHO Mortality Database, via <a href="https://ourworldindata.org
 var LAB={'United States':1,'South Korea':1,'Japan':1,'Uruguay':1,'Guyana':1,'Moldova':1,'Mongolia':1};
 function scatter(box,compact){
  var narrow=box.clientWidth<520;
- frame(box,'Men’s Suicide Rates Are Higher Than Women’s In All 99 Countries',compact?null:'Suicide deaths per 100,000 people, men vs. women, latest year since 2015. Each dot is a country.');
+ frame(box,'Men’s Suicide Rates Are Higher Than Women’s In All 99 Countries Measured',compact?null:'Suicide deaths per 100,000 people, men vs. women, latest year since 2015. Each dot is a country.');
  var W=narrow?400:760,H=narrow?420:520,L=narrow?40:56,B=narrow?40:46,T0=10,R=narrow?16:24;
  var svg=el('svg',{viewBox:'0 0 '+W+' '+H});box.appendChild(svg);
  var X=function(v){return L+v/14*(W-L-R);},Y=function(v){return H-B-v/42*(H-B-T0);};
@@ -29,15 +29,36 @@ function scatter(box,compact){
  svg.appendChild(el('line',{x1:L,x2:L,y1:T0,y2:H-B,stroke:BLACK,'stroke-width':2}));svg.appendChild(el('line',{x1:L,x2:W-R,y1:H-B,y2:H-B,stroke:BLACK,'stroke-width':2}));
  T(svg,(L+W-R)/2,H-4,'WOMEN, DEATHS PER 100,000',{a:'middle',s:12,w:'bold',f:BLACK});
  var yl=T(svg,14,(T0+H-B)/2,'MEN, DEATHS PER 100,000',{a:'middle',s:12,w:'bold',f:BLACK});yl.setAttribute('transform','rotate(-90 14 '+((T0+H-B)/2)+')');
- [[1,'Equal rates'],[2,'2×'],[4,'4×']].forEach(function(r){var x2=Math.min(14,42/r[0]);svg.appendChild(el('line',{x1:X(0),y1:Y(0),x2:X(x2),y2:Y(x2*r[0]),stroke:r[0]==1?INK:DGRAY,'stroke-width':r[0]==1?1.8:1.2,'stroke-dasharray':r[0]==1?'6 4':'2 4'}));
+ [[1,'Equal rates'],[2,narrow?'2×':'Men 2× women'],[4,narrow?'4×':'Men 4× women']].forEach(function(r){var x2=Math.min(14,42/r[0]);svg.appendChild(el('line',{x1:X(0),y1:Y(0),x2:X(x2),y2:Y(x2*r[0]),stroke:r[0]==1?INK:DGRAY,'stroke-width':r[0]==1?1.8:1.2,'stroke-dasharray':r[0]==1?'6 4':'2 4'}));
   var lx=r[0]==1?13.6:r[0]==2?13.6:7.6;T(svg,X(lx)-4,Y(lx*r[0])-6,r[1],{a:'end',s:12,w:'bold',f:r[0]==1?INK:MUTED});});
  var dots=[];
  D.forEach(function(d){var us=d[0]=='United States';var c=el('circle',{cx:X(d[3]),cy:Y(d[2]),r:us?7:5,fill:us?GREEN:LGREEN,stroke:us?'#fff':GREEN,'stroke-width':us?1.5:0.8,opacity:0});
   var tt=el('title',{},d[0]+' ('+d[1]+'): men '+d[2]+', women '+d[3]+' per 100,000 ('+(d[2]/d[3]).toFixed(1)+'×)');c.appendChild(tt);svg.appendChild(c);dots.push(c);
-  if(LAB[d[0]]&&!(narrow&&(d[0]=='Tajikistan'||d[0]=='Mongolia'))){var right=d[0]!='South Korea'&&d[0]!='Guyana';var t=T(svg,X(d[3])+(right?9:-9),Y(d[2])+4,d[0]+(us?' '+d[2].toFixed(1)+' vs. '+d[3].toFixed(1):''),{a:right?'start':'end',s:us?14:12.5,w:'bold',f:us?GREEN:INK});dots.push(t);t.setAttribute('opacity',0);}});
+  if(LAB[d[0]]&&!(narrow&&(d[0]=='Tajikistan'||d[0]=='Mongolia'))){var right=d[0]!='South Korea'&&d[0]!='Guyana';var t=T(svg,X(d[3])+(right?9:-9),Y(d[2])+4,d[0],{a:right?'start':'end',s:us?14:12.5,w:'bold',f:us?GREEN:INK});dots.push(t);t.setAttribute('opacity',0);}});
  function go(){dots.forEach(function(c,i){c.style.transition='opacity .3s ease '+(i*0.008)+'s';c.setAttribute('opacity',1);});}
  if(compact)go();else seen(svg,go);
- if(!compact)src(box,'Dots above the dashed line are countries where men’s rate is higher; all 99 are. Hover or tap a dot for values. '+SRC);
+ if(compact)return;
+ /* interactive: hover or tap anywhere near a dot, or search for a country */
+ var pts=[];[].forEach.call(svg.querySelectorAll('circle'),function(c){var t=c.querySelector('title');if(t){pts.push({c:c,name:t.textContent.split(' (')[0],x:+c.getAttribute('cx'),y:+c.getAttribute('cy'),r:+c.getAttribute('r')});t.remove();}});
+ D.forEach(function(d,i){pts[i].d=d;});
+ var ring=el('circle',{r:11,fill:'none',stroke:INK,'stroke-width':2.5,opacity:0,'pointer-events':'none'});svg.appendChild(ring);
+ var tip=document.createElement('div');tip.style.cssText='position:absolute;pointer-events:none;background:#fff;border:1.5px solid '+INK+';padding:7px 10px;font:15px '+SERIF+';line-height:1.35;color:'+INK+';box-shadow:0 2px 8px rgba(0,0,0,.12);opacity:0;transition:opacity .15s;white-space:nowrap;z-index:5';box.appendChild(tip);
+ var wrap=document.createElement('div');wrap.style.cssText='display:flex;justify-content:center;margin:0 0 .6em';
+ var inp=document.createElement('input');inp.type='search';inp.placeholder='Find a country';inp.setAttribute('list','nid-sui-list');inp.setAttribute('aria-label','Find a country');
+ inp.style.cssText='font:16px '+SERIF+';padding:7px 12px;border:1.5px solid '+GRAY+';border-radius:20px;width:min(280px,90%);outline:none';
+ var dl=document.createElement('datalist');dl.id='nid-sui-list';D.slice().sort(function(a,b){return a[0]<b[0]?-1:1;}).forEach(function(d){var o=document.createElement('option');o.value=d[0];dl.appendChild(o);});
+ wrap.appendChild(inp);wrap.appendChild(dl);box.insertBefore(wrap,svg);
+ function show(p){if(!p){ring.setAttribute('opacity',0);tip.style.opacity=0;return;}var d=p.d;
+  ring.setAttribute('cx',p.x);ring.setAttribute('cy',p.y);ring.setAttribute('opacity',1);
+  tip.innerHTML='<b>'+d[0]+'</b> ('+d[1]+')<br>Men: <b>'+d[2].toFixed(1)+'</b> per 100,000<br>Women: <b>'+d[3].toFixed(1)+'</b> per 100,000<br>Men’s rate is <b style="color:'+GREEN+'">'+(d[2]/d[3]).toFixed(1)+'×</b> women’s';
+  var sb=svg.getBoundingClientRect(),bb=box.getBoundingClientRect(),k=sb.width/W;var px=sb.left-bb.left+p.x*k,py=sb.top-bb.top+p.y*k;
+  tip.style.opacity=1;var tw=tip.offsetWidth,th=tip.offsetHeight;var lx=px+14;if(lx+tw>bb.width)lx=px-14-tw;var ty=py-th-12;if(ty<0)ty=py+14;tip.style.left=Math.max(0,lx)+'px';tip.style.top=ty+'px';}
+ function near(ev){var e=ev.touches?ev.touches[0]:ev;var pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;var q=pt.matrixTransform(svg.getScreenCTM().inverse());var best=null,bd=22*22;
+  pts.forEach(function(p){var dx=p.x-q.x,dy=p.y-q.y,dd=dx*dx+dy*dy;if(dd<bd){bd=dd;best=p;}});return best;}
+ svg.addEventListener('mousemove',function(e){show(near(e));});var touched=false;svg.addEventListener('touchstart',function(){touched=true;},{passive:true});svg.addEventListener('mouseleave',function(){if(!inp.value&&!touched)show(null);});
+ svg.addEventListener('click',function(e){show(near(e));});
+ inp.addEventListener('input',function(){var v=inp.value.trim().toLowerCase();if(!v){show(null);return;}var m=pts.filter(function(p){return p.name.toLowerCase()===v;})[0]||pts.filter(function(p){return p.name.toLowerCase().indexOf(v)===0;})[0];show(m||null);});
+ src(box,'Dots above the dashed line are countries where men’s rate is higher; all 99 are. Hover, tap or search to see any country. '+SRC);
 }
 function trend(box){
  var narrow=box.clientWidth<520;
