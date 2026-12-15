@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "mens-suicide-rate-is-nearly-four-times-womens-in-the-us",
+   "title": "In The U.S., Men’s Suicide Rate Is Nearly Four Times Women’s",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/suicide/suicide-lead.png"
+  },
   {
    "slug": "74-say-the-country-is-on-the-wrong-track-up-10-points-in-a-year",
    "title": "74% Say The Country Is On The Wrong Track, Up 10 Points In A Year",
@@ -626,5 +632,9 @@
    "section": "Sports",
    "image": "https://images.squarespace-cdn.com/content/v1/6aca5c2deb6b5d250c28f6f6/1791648963697-RPBWS34PUSABUZNAPWYU/image.png"
   }
- ]
+ ],
+ "pin": {
+  "slug": "mens-suicide-rate-is-nearly-four-times-womens-in-the-us",
+  "until": "2026-12-18T00:00:00-07:00"
+ }
 }

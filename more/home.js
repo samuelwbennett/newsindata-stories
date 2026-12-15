@@ -31,6 +31,7 @@
    - otherwise the hero rotates once a day (Mountain time) through the 7 newest stories that have one.
    Stories are matched to repo folders through more/stories.json (the folder in each story's image URL).
    The hand-built lead in the home page Code Block is the fallback if anything fails.
+   To hold a story as the hero, set "pin" in more/stories.json (see PIN below).
    EDIT HERE: SKIP (folders never to rotate in, e.g. live stories that went stale) and POOL. */
 (function(){
 if(location.pathname!=='/'&&location.pathname!=='')return;
@@ -48,6 +49,11 @@ window.__nidHero=Promise.all([getJSON('/stories?format=json',{credentials:'same-
   var cands=items.filter(function(i){return map[i.urlId]&&SKIP.indexOf(map[i.urlId])<0;}).slice(0,POOL+3);
   if(!cands.length)throw 0;
   var pick=(Date.now()-cands[0].publishOn<864e5)?0:(dayKey()%Math.min(POOL,cands.length));
+  /* PIN: set "pin":{"slug":"...","until":"YYYY-MM-DDTHH:MM:SS-07:00"} in more/stories.json to hold a story as the hero */
+  var pin=a[1].pin;if(pin&&pin.slug&&map[pin.slug]&&(!pin.until||Date.now()<Date.parse(pin.until))){
+    var pi=-1;cands.forEach(function(c,k){if(c.urlId===pin.slug)pi=k;});
+    if(pi<0){var it=items.filter(function(i){return i.urlId===pin.slug;})[0];if(it){cands.unshift(it);pi=0;}}
+    if(pi>=0)pick=pi;}
   function tryAt(k,n){if(n>=cands.length)throw 0;var c=cands[k%cands.length];
     return fetch(BASE+map[c.urlId]+'/home-lead.html?d='+dayKey(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(h){
       if(h.indexOf(c.urlId)<0)throw 0;return h;}).catch(function(){return tryAt(k+1,n+1);});}
