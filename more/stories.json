@@ -3,6 +3,12 @@
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
   {
+   "slug": "worlds-suicide-rate-fell-35-from-2000-to-2021",
+   "title": "The World’s Suicide Rate Fell 35% From 2000 To 2021",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/suicidemap/suicidemap-lead.png"
+  },
+  {
    "slug": "days-above-95-could-nearly-double-across-the-lower-48-by-the-2050s",
    "title": "Days Above 95°F Could Nearly Double Across The Lower 48 By The 2050s",
    "section": "Science",
