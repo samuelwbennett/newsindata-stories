@@ -5,6 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['heat','Science',"Days Above 95°F Could Nearly Double By The 2050s",'days-above-95-could-nearly-double-across-the-lower-48-by-the-2050s'],
 ['suicide','Science',"Men’s Suicide Rates Are Higher Than Women’s In All 99 Countries",'mens-suicide-rate-is-nearly-four-times-womens-in-the-us'],
 ['yearend','Trending',"74% Say The Country Is On The Wrong Track, Up From 64%",'74-say-the-country-is-on-the-wrong-track-up-10-points-in-a-year'],
 ['sahm','Culture',"Lower-Income Moms Stay Home At Four Times The Upper-Income Rate",'43-of-lower-income-moms-stay-home-vs-10-of-upper-income-moms'],

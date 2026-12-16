@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "days-above-95-could-nearly-double-across-the-lower-48-by-the-2050s",
+   "title": "Days Above 95°F Could Nearly Double Across The Lower 48 By The 2050s",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/heat/heat-lead.png"
+  },
   {
    "slug": "mens-suicide-rate-is-nearly-four-times-womens-in-the-us",
    "title": "In The U.S., Men’s Suicide Rate Is Nearly Four Times Women’s",
