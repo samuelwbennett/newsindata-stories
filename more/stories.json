@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "31-of-americans-rate-their-mental-health-excellent-down-from-43",
+   "title": "31% Of Americans Rate Their Mental Health Excellent, Down From 43%",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/mhgallup/mhgallup-lead.png"
+  },
+  {
+   "slug": "69-of-black-democrats-pray-daily-vs-27-of-white-democrats",
+   "title": "69% Of Black Democrats Pray Daily, Vs. 27% Of White Democrats",
+   "section": "Culture",
+   "image": "https://stories.thenewsindata.com/relleft/relleft-lead.png"
+  },
   {
    "slug": "worlds-suicide-rate-fell-35-from-2000-to-2021",
    "title": "The World’s Suicide Rate Fell 35% From 2000 To 2021",
@@ -646,7 +658,7 @@
   }
  ],
  "pin": {
-  "slug": "mens-suicide-rate-is-nearly-four-times-womens-in-the-us",
-  "until": "2026-12-18T00:00:00-07:00"
+  "slug": "31-of-americans-rate-their-mental-health-excellent-down-from-43",
+  "until": "2026-12-19T00:00:00-07:00"
  }
 }

@@ -5,6 +5,8 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+['mhgallup','Science',"Fewer Americans Rate Their Mental Health Excellent Since 2020",'31-of-americans-rate-their-mental-health-excellent-down-from-43'],
+['relleft','Culture',"69% Of Black Democrats Pray Daily, Vs. 27% Of White Democrats",'69-of-black-democrats-pray-daily-vs-27-of-white-democrats'],
 ['suicidemap','Science',"The World’s Suicide Rate Fell 35% From 2000 To 2021",'worlds-suicide-rate-fell-35-from-2000-to-2021'],
 ['heat','Science',"Days Above 95°F Could Nearly Double By The 2050s",'days-above-95-could-nearly-double-across-the-lower-48-by-the-2050s'],
 ['suicide','Science',"Men’s Suicide Rates Are Higher Than Women’s In All 99 Countries",'mens-suicide-rate-is-nearly-four-times-womens-in-the-us'],
