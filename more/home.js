@@ -144,3 +144,19 @@ window.addEventListener('resize',function(){var l=document.querySelector('.nid .
   var s=document.createElement('script');s.src='https://stories.thenewsindata.com/more/mobile-nav.js?v=1';s.defer=true;
   (document.body||document.head).appendChild(s);
 })();
+
+/* Email signup links (all pages): "Get it by email" (vote widget) and "Get new charts by email" (phone menu)
+   point at /#get-in-touch, which didn't exist. Tag the footer newsletter block with that id and scroll to it
+   on the current page instead of jumping to the home page. */
+(function(){
+  if(window.top!==window.self)return;
+  function blk(){var f=document.querySelector('footer .newsletter-form')||document.querySelector('.newsletter-form');
+    if(!f)return null;var b=f.closest('.sqs-block')||f;if(!document.getElementById('get-in-touch'))b.id='get-in-touch';return b;}
+  function go(){var b=blk();if(!b)return false;b.scrollIntoView({behavior:'smooth',block:'center'});
+    var i=b.querySelector('input[type=email],input');if(i)setTimeout(function(){try{i.focus({preventScroll:true})}catch(e){}},600);return true;}
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$="#get-in-touch"]');
+    if(!a)return;if(go()){e.preventDefault();try{history.replaceState(null,'',location.pathname+location.search+'#get-in-touch')}catch(x){}
+      var m=document.querySelector('.nmn-open,.nmn.on');if(m)m.classList.remove('on','nmn-open');document.documentElement.classList.remove('nmn-lock');document.body.classList.remove('nmn-lock');}},true);
+  function boot(){blk();if(location.hash==='#get-in-touch'){var n=0;(function t(){if(go()||++n>20)return;setTimeout(t,300)})();}}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();
