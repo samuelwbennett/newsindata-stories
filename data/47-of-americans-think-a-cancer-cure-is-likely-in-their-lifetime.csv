@@ -1,0 +1,24 @@
+measure,group,percent
+cure likely in lifetime,"all adults, June 2019 (different wording)",55
+cure likely in lifetime,"all adults, March 2021",36
+cure likely in lifetime,"all adults, Dec 2026",47
+cure unlikely,"all adults, Dec 2026",40
+cure likely in lifetime,under 50,53
+cure unlikely,under 50,31
+cure likely in lifetime,50 and older,41
+cure unlikely,50 and older,50
+AI makes cure more likely,all adults,35
+AI makes no difference,all adults,34
+AI makes cure less likely,all adults,12
+AI makes cure more likely,men,42
+AI makes cure more likely,women,28
+AI makes cure more likely,college graduates,44
+AI makes cure more likely,no college degree,30
+would take screening blood test,all adults,77
+would not take test,all adults,11
+would take screening blood test,50 and older,81
+would take screening blood test,under 50,73
+insurers should be required to cover,all adults,77
+insurers should not be required,all adults,7
+insurers should be required to cover,50 and older,84
+insurers should be required to cover,under 50,69

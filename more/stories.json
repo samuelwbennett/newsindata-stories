@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "unemployment-rates-fell-in-24-states-and-dc-over-the-past-year",
+   "title": "Unemployment Rates Fell In 24 States And D.C. Over The Past Year",
+   "section": "Business",
+   "image": "https://stories.thenewsindata.com/laus/laus-lead.png"
+  },
+  {
+   "slug": "80-of-the-world-lives-on-less-than-30-a-day",
+   "title": "80% Of The World Lives On Less Than $30 A Day",
+   "section": "Business",
+   "image": "https://stories.thenewsindata.com/pov30/pov30-lead.png"
+  },
+  {
+   "slug": "47-of-americans-think-a-cancer-cure-is-likely-in-their-lifetime",
+   "title": "47% Of Americans Think A Cancer Cure Is Likely In Their Lifetime",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/cure/cure-lead.png"
+  },
+  {
+   "slug": "parents-plan-to-give-fewer-than-half-the-vr-headsets-kids-asked-for",
+   "title": "Parents Plan To Give Fewer Than Half The VR Headsets Kids Asked For",
+   "section": "AI & Tech",
+   "image": "https://stories.thenewsindata.com/kidtech/kidtech-lead.png"
+  },
   {
    "slug": "31-of-americans-rate-their-mental-health-excellent-down-from-43",
    "title": "31% Of Americans Rate Their Mental Health Excellent, Down From 43%",
@@ -658,7 +682,7 @@
   }
  ],
  "pin": {
-  "slug": "31-of-americans-rate-their-mental-health-excellent-down-from-43",
-  "until": "2026-12-19T00:00:00-07:00"
+  "slug": "unemployment-rates-fell-in-24-states-and-dc-over-the-past-year",
+  "until": "2026-12-21T00:00:00-07:00"
  }
 }

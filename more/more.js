@@ -5,6 +5,10 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+["laus","Business","Unemployment Fell In 24 States And D.C. Over The Past Year","unemployment-rates-fell-in-24-states-and-dc-over-the-past-year"],
+["pov30","Business","80% Of The World Lives On Less Than $30 A Day","80-of-the-world-lives-on-less-than-30-a-day"],
+["cure","Science","47% Think A Cancer Cure Is Likely In Their Lifetime","47-of-americans-think-a-cancer-cure-is-likely-in-their-lifetime"],
+["kidtech","AI & Tech","Kids Asked For VR Headsets More Than Twice As Often As Parents Will Give","parents-plan-to-give-fewer-than-half-the-vr-headsets-kids-asked-for"],
 ['mhgallup','Science',"Fewer Americans Rate Their Mental Health Excellent Since 2020",'31-of-americans-rate-their-mental-health-excellent-down-from-43'],
 ['relleft','Culture',"69% Of Black Democrats Pray Daily, Vs. 27% Of White Democrats",'69-of-black-democrats-pray-daily-vs-27-of-white-democrats'],
 ['suicidemap','Science',"The World’s Suicide Rate Fell 35% From 2000 To 2021",'worlds-suicide-rate-fell-35-from-2000-to-2021'],
