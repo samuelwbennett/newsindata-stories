@@ -5,6 +5,9 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+["opening","Culture","“Endgame” Still Has The Biggest Opening After Inflation","after-inflation-avengers-endgame-still-has-the-biggest-opening"],
+["cfphome","Sports","Home Teams Are 9-3 In First-Round Playoff Games","home-teams-are-9-3-in-first-round-college-football-playoff-games"],
+["mmr","Science","Fewer Than Half Know Kids Need Two MMR Doses","fewer-than-half-of-americans-know-kids-need-two-mmr-vaccine-doses"],
 ["laus","Business","Unemployment Fell In 24 States And D.C. Over The Past Year","unemployment-rates-fell-in-24-states-and-dc-over-the-past-year"],
 ["pov30","Business","80% Of The World Lives On Less Than $30 A Day","80-of-the-world-lives-on-less-than-30-a-day"],
 ["cure","Science","47% Think A Cancer Cure Is Likely In Their Lifetime","47-of-americans-think-a-cancer-cure-is-likely-in-their-lifetime"],

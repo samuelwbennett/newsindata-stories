@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "after-inflation-avengers-endgame-still-has-the-biggest-opening",
+   "title": "After Inflation, “Avengers: Endgame” Still Has The Biggest Opening",
+   "section": "Culture",
+   "image": "https://stories.thenewsindata.com/opening/opening-lead.png"
+  },
+  {
+   "slug": "home-teams-are-9-3-in-first-round-college-football-playoff-games",
+   "title": "Home Teams Are 9-3 In First-Round College Football Playoff Games",
+   "section": "Sports",
+   "image": "https://stories.thenewsindata.com/cfphome/cfphome-lead.png"
+  },
+  {
+   "slug": "fewer-than-half-of-americans-know-kids-need-two-mmr-vaccine-doses",
+   "title": "Fewer Than Half Of Americans Know Kids Need Two MMR Vaccine Doses",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/mmr/mmr-lead.png"
+  },
   {
    "slug": "unemployment-rates-fell-in-24-states-and-dc-over-the-past-year",
    "title": "Unemployment Rates Fell In 24 States And D.C. Over The Past Year",
@@ -682,7 +700,7 @@
   }
  ],
  "pin": {
-  "slug": "unemployment-rates-fell-in-24-states-and-dc-over-the-past-year",
-  "until": "2026-12-21T00:00:00-07:00"
+  "slug": "after-inflation-avengers-endgame-still-has-the-biggest-opening",
+  "until": "2026-12-22T00:00:00-07:00"
  }
 }
