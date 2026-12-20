@@ -18,32 +18,63 @@ def style(ax):
 def new():
     return plt.figure(figsize=(10.8, 13.5), dpi=100, facecolor="white")
 
-# ---------- 1. state tile map
+# ---------- 1. state map, real boundaries (us-atlas Albers, same geometry as the embed)
+from matplotlib.path import Path
+from matplotlib.patches import PathPatch
+import numpy as np
 js = open("laus/embed.js").read()
 D = json.loads(re.search(r"var D=(\[\[.*?\]\]);", js).group(1).replace("'", '"'))
-POS = {k: v for k, v in re.findall(r"(\w\w):\[(\d+,\d+)\]", re.search(r"var POS=\{(.*?)\};", js).group(1))}
-def col(d):
+BY = {d[0]: d for d in D}
+G = json.load(open("laus/src/usgeo.json"))
+def topath(dstr):
+    v, c = [], []
+    for cmd, xs in re.findall(r"([MLZ])([^MLZ]*)", dstr):
+        if cmd == "Z": v.append((0, 0)); c.append(Path.CLOSEPOLY); continue
+        nums = list(map(float, re.findall(r"-?\d+\.?\d*", xs)))
+        for k in range(0, len(nums), 2):
+            v.append((nums[k], nums[k + 1])); c.append(Path.MOVETO if (cmd == "M" and k == 0) else Path.LINETO)
+    return Path(v, c)
+def mix(a, b, t):
+    a = [int(a[k:k + 2], 16) for k in (1, 3, 5)]; b = [int(b[k:k + 2], 16) for k in (1, 3, 5)]
+    return "#%02x%02x%02x" % tuple(round(a[i] + (b[i] - a[i]) * t) for i in range(3))
+NEU = "#e7e4dd"
+def fill(d):
     c = round(d[3] - d[2], 1)
-    if not d[4]: return "#e4e8e6"
-    if c > 0: return RUST if c >= 0.7 else "#d98a66"
-    return GREEN if c <= -0.9 else "#3d9a77" if c <= -0.5 else "#8cc4ad"
+    if not d[4]: return NEU
+    if c < 0: return mix("#cde6da", "#00513a", min(1, (-c - 0.2) / 1.3))
+    return mix("#f5cdb8", "#9a3a18", min(1, (c - 0.4) / 0.5))
+def sg(c): return ("+" if c > 0 else "−" if c < 0 else "") + f"{abs(c):.1f}"
 fig = new()
 title(fig, "Unemployment Fell In 24 States And D.C.\nOver The Past Year And Rose In 7")
 sub(fig, "Change in the unemployment rate, November 2025 to November 2026,\npercentage points. U.S. rate: 4.0%, down 0.5 point", 0.855)
-ax = fig.add_axes([0.03, 0.20, 0.94, 0.58]); ax.set_xlim(0, 12); ax.set_ylim(8, 0); ax.axis("off"); ax.set_aspect("equal")
-for d in D:
-    x, y = map(int, POS[d[0]].split(","))
-    c = round(d[3] - d[2], 1); f = col(d); dark = d[4] and abs(c) >= 0.5
-    ax.add_patch(Rectangle((x + 0.04, y + 0.04), 0.92, 0.92, color=f, lw=0))
-    tc = "white" if dark else INK
-    ax.text(x + 0.5, y + 0.38, d[0], ha="center", va="center", fontsize=19, fontweight="bold", color=tc)
-    ax.text(x + 0.5, y + 0.72, ("+" if c > 0 else "−" if c < 0 else "") + f"{abs(c):.1f}", ha="center", va="center", fontsize=17, fontweight="bold", color=tc)
-L = [(GREEN, "Fell 0.9+ pts"), ("#3d9a77", "Fell 0.5–0.8"), ("#8cc4ad", "Fell 0.2–0.4"), ("#e4e8e6", "Little changed*"), ("#d98a66", "Rose 0.4–0.6"), (RUST, "Rose 0.7+")]
-for i, (c, t) in enumerate(L):
-    x0 = 0.08 + (i % 3) * 0.31; y0 = 0.165 - (i // 3) * 0.04
-    fig.patches.append(Rectangle((x0, y0 - 0.012), 0.025, 0.02, color=c, transform=fig.transFigure, figure=fig, ec="#999", lw=0.5))
-    fig.text(x0 + 0.035, y0, t, va="center", fontsize=21, fontweight="bold", color=INK)
-fig.text(0.5, 0.075, "*Change not statistically significant. November 2026 rates are preliminary.", ha="center", fontsize=18, color=MUTED)
+ax = fig.add_axes([0.01, 0.19, 0.98, 0.62]); ax.set_xlim(-5, 1075); ax.set_ylim(615, 0); ax.set_aspect("equal"); ax.axis("off")
+SMALL = ["VT", "NH", "MA", "RI", "CT", "NJ", "DE", "MD", "DC"]
+NUDGE = {"FL": (14, 8), "LA": (-10, 0), "MI": (12, 22), "CA": (-8, 8), "ID": (0, 14), "KY": (4, 2), "NY": (6, 4), "VA": (6, 4), "WV": (-2, 4), "MN": (-6, 8), "OK": (10, 0), "TX": (6, 0), "HI": (44, 4)}
+for a, dstr, cen in G["f"]:
+    ax.add_patch(PathPatch(topath(dstr), facecolor=fill(BY[a]), edgecolor="white", lw=0.9, joinstyle="round"))
+ax.add_patch(PathPatch(topath(G["nation"]), facecolor="none", edgecolor="#9aa39e", lw=0.7))
+for a, dstr, cen in G["f"]:
+    d = BY[a]; c = round(d[3] - d[2], 1); dk = d[4] and abs(c) >= 0.6
+    if a in SMALL or a in ("WV",): continue
+    n = NUDGE.get(a, (0, 0)); x, y = cen[0] + n[0], cen[1] + n[1]
+    ax.text(x, y + 4, sg(c), ha="center", va="center", fontsize=15, fontweight="bold", color="white" if dk else INK)
+CEN = {a: cen for a, _, cen in G["f"]}
+sm = SMALL + ["WV"]
+for i, a in enumerate(sorted(sm, key=lambda k: CEN[k][1])):
+    d = BY[a]; c = round(d[3] - d[2], 1); y = 130 + i * 38; x0 = 990
+    ax.plot([CEN[a][0], x0 - 10], [CEN[a][1], y], color="#9aa39e", lw=0.8)
+    ax.scatter([CEN[a][0]], [CEN[a][1]], s=6, color=INK, zorder=5)
+    ax.text(x0 - 4, y, a, va="center", fontsize=15, fontweight="bold", color=MUTED, clip_on=False)
+    ax.text(x0 + 40, y, sg(c), va="center", fontsize=16, fontweight="bold", color=(RUST if c > 0 else GREEN) if d[4] else INK, clip_on=False)
+# legend
+import matplotlib.colors as mc
+lx = fig.add_axes([0.13, 0.215, 0.22, 0.022]); lx.imshow(np.linspace(0, 1, 200)[None, :], aspect="auto", cmap=mc.LinearSegmentedColormap.from_list("g", ["#00513a", "#cde6da"])); lx.axis("off")
+fig.text(0.12, 0.226, "Fell 1.5", ha="right", va="center", fontsize=19, fontweight="bold", color=INK); fig.text(0.36, 0.226, "0.2", va="center", fontsize=19, fontweight="bold", color=INK)
+fig.patches.append(Rectangle((0.43, 0.215), 0.022, 0.022, color=NEU, transform=fig.transFigure, figure=fig, ec="#cfcac0"))
+fig.text(0.46, 0.226, "Little changed*", va="center", fontsize=19, fontweight="bold", color=INK)
+rx = fig.add_axes([0.80, 0.215, 0.12, 0.022]); rx.imshow(np.linspace(0, 1, 200)[None, :], aspect="auto", cmap=mc.LinearSegmentedColormap.from_list("r", ["#f5cdb8", "#9a3a18"])); rx.axis("off")
+fig.text(0.79, 0.226, "Rose 0.4", ha="right", va="center", fontsize=19, fontweight="bold", color=INK); fig.text(0.93, 0.226, "0.9", va="center", fontsize=19, fontweight="bold", color=INK)
+fig.text(0.5, 0.16, "*Change not statistically significant. November 2026 rates are preliminary.", ha="center", fontsize=18, color=MUTED)
 fig.savefig("laus/laus-reddit.png", dpi=100, facecolor="white"); plt.close(fig)
 
 # ---------- 2. cancer cure
