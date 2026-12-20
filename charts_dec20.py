@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, FancyBboxPatch
 plt.rcParams["font.family"] = "Liberation Serif"
 plt.rcParams["hatch.linewidth"] = 1.2
-GREEN, INK, MUTED, DGRAY, GRAY, FAINT, LGREEN, RUST, LRUST = "#007a55", "#13241b", "#5f7268", "#8a9690", "#c5cec9", "#eef1ef", "#9fcdb9", "#b5522b", "#ecc3ad"
+GREEN, INK, MUTED, DGRAY, GRAY, FAINT, LGREEN, RUST, LRUST = "#007a55", "#13241b", "#5f7268", "#8a9690", "#c5cec9", "#eef1ef", "#9fcdb9", "#2f3b35", "#9aa39e"
 DPI = 150; W = 7.2  # 1080 px
 
 def fig_(h):
@@ -121,8 +121,8 @@ DOSE_KEY = [(GREEN, "Two (correct)", None), (DGRAY, "One", None), ("#6e7b74", "E
 YRS = [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]; CASES = [381, 1274, 13, 49, 121, 59, 285, 2289, 9210]
 def cases_ax(ax, big=True):
     for xx, v in zip(YRS, CASES):
-        ax.bar(xx, v, 0.72, color=RUST if xx == 2026 else (LRUST if xx == 2025 else GRAY))
-        ax.text(xx, v + 170, f"{v:,}", ha="center", fontsize=12 if v >= 2000 else 10, fontweight="bold", color=RUST if xx == 2026 else INK)
+        ax.bar(xx, v, 0.72, color=GREEN if xx == 2026 else (LGREEN if xx == 2025 else GRAY))
+        ax.text(xx, v + 170, f"{v:,}", ha="center", fontsize=12 if v >= 2000 else 10, fontweight="bold", color=GREEN if xx == 2026 else INK)
     ax.set_xticks(YRS); ax.set_xticklabels(["2018", "’19", "’20", "’21", "’22", "’23", "’24", "’25", "2026"]); ax.set_ylim(0, 10300)
     ax.set_yticks([0, 2500, 5000, 7500, 10000] if big else [0, 5000, 10000]); ax.set_yticklabels(["0", "2,500", "5,000", "7,500", "10,000"] if big else ["0", "5,000", "10,000"])
     ax.grid(axis="y", color=FAINT, lw=1); ax.set_axisbelow(True); ticks(ax, 11)

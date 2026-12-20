@@ -5,7 +5,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 plt.rcParams["font.family"] = "Liberation Serif"
-GREEN, INK, MUTED, DGRAY, GRAY, FAINT, LGREEN, RUST = "#007a55", "#13241b", "#5f7268", "#8a9690", "#c5cec9", "#eef1ef", "#9fcdb9", "#b5522b"
+GREEN, INK, MUTED, DGRAY, GRAY, FAINT, LGREEN, RUST = "#007a55", "#13241b", "#5f7268", "#8a9690", "#c5cec9", "#eef1ef", "#9fcdb9", "#2f3b35"
 
 def title(fig, t, y=0.965, s=36):
     fig.text(0.5, y, t, ha="center", va="top", fontsize=s, fontweight="bold", color=INK, linespacing=1.1)
@@ -42,7 +42,7 @@ def fill(d):
     c = round(d[3] - d[2], 1)
     if not d[4]: return NEU
     if c < 0: return mix("#cde6da", "#00513a", min(1, (-c - 0.2) / 1.3))
-    return mix("#f5cdb8", "#9a3a18", min(1, (c - 0.4) / 0.5))
+    return mix("#b3bbb6", "#2a332e", min(1, (c - 0.4) / 0.5))
 def sg(c): return ("+" if c > 0 else "−" if c < 0 else "") + f"{abs(c):.1f}"
 fig = new()
 title(fig, "Unemployment Fell In 24 States And D.C.\nOver The Past Year And Rose In 7")
@@ -72,7 +72,7 @@ lx = fig.add_axes([0.13, 0.215, 0.22, 0.022]); lx.imshow(np.linspace(0, 1, 200)[
 fig.text(0.12, 0.226, "Fell 1.5", ha="right", va="center", fontsize=19, fontweight="bold", color=INK); fig.text(0.36, 0.226, "0.2", va="center", fontsize=19, fontweight="bold", color=INK)
 fig.patches.append(Rectangle((0.43, 0.215), 0.022, 0.022, color=NEU, transform=fig.transFigure, figure=fig, ec="#cfcac0"))
 fig.text(0.46, 0.226, "Little changed*", va="center", fontsize=19, fontweight="bold", color=INK)
-rx = fig.add_axes([0.80, 0.215, 0.12, 0.022]); rx.imshow(np.linspace(0, 1, 200)[None, :], aspect="auto", cmap=mc.LinearSegmentedColormap.from_list("r", ["#f5cdb8", "#9a3a18"])); rx.axis("off")
+rx = fig.add_axes([0.80, 0.215, 0.12, 0.022]); rx.imshow(np.linspace(0, 1, 200)[None, :], aspect="auto", cmap=mc.LinearSegmentedColormap.from_list("r", ["#b3bbb6", "#2a332e"])); rx.axis("off")
 fig.text(0.79, 0.226, "Rose 0.4", ha="right", va="center", fontsize=19, fontweight="bold", color=INK); fig.text(0.93, 0.226, "0.9", va="center", fontsize=19, fontweight="bold", color=INK)
 fig.text(0.5, 0.16, "*Change not statistically significant. November 2026 rates are preliminary.", ha="center", fontsize=18, color=MUTED)
 fig.savefig("laus/laus-reddit.png", dpi=100, facecolor="white"); plt.close(fig)
