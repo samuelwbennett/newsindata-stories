@@ -1,0 +1,20 @@
+measure,response,nov2026_pct,aug2025_pct
+MMR doses needed,One dose,7,8
+MMR doses needed,Two doses (correct),46,42
+MMR doses needed,A dose every year,2,1
+MMR doses needed,Not sure,44,48
+Child measles death risk,"About 1 in 1,000 (correct)",10,9
+Child measles death risk,Underestimate,27,
+Child measles death risk,Overestimate,7,
+Child measles death risk,Not sure,56,58
+
+year,confirmed_us_measles_cases
+2018,381
+2019,1274
+2020,13
+2021,49
+2022,121
+2023,59
+2024,285
+2025,2289
+2026 (through Dec. 17),9210
