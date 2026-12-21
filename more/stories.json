@@ -3,8 +3,8 @@
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
   {
-   "slug": "only-a-quarter-of-the-lower-48-has-even-odds-of-a-white-christmas",
-   "title": "Only A Quarter Of The Lower 48 Has Even Odds Of A White Christmas",
+   "slug": "your-odds-of-a-white-christmas",
+   "title": "A White Christmas Is Less Likely Than Not In 70% Of The Lower 48",
    "section": "Science",
    "image": "https://stories.thenewsindata.com/xmas/xmas-lead.png"
   },
@@ -706,7 +706,7 @@
   }
  ],
  "pin": {
-  "slug": "only-a-quarter-of-the-lower-48-has-even-odds-of-a-white-christmas",
-  "until": "2026-12-26T00:00-07:00"
+  "slug": "your-odds-of-a-white-christmas",
+  "until": "2026-12-26T00:00:00-07:00"
  }
 }

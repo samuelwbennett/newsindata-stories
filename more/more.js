@@ -5,7 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
-["xmas","Science","Your Odds Of A White Christmas, Mapped","only-a-quarter-of-the-lower-48-has-even-odds-of-a-white-christmas"],
+["xmas","Science","A White Christmas Is Unlikely In 70% Of The Lower 48","your-odds-of-a-white-christmas"],
 ["opening","Culture","“Endgame” Still Has The Biggest Opening After Inflation","after-inflation-avengers-endgame-still-has-the-biggest-opening"],
 ["cfphome","Sports","Home Teams Are 9-3 In First-Round Playoff Games","home-teams-are-9-3-in-first-round-college-football-playoff-games"],
 ["mmr","Science","Fewer Than Half Know Kids Need Two MMR Doses","fewer-than-half-of-americans-know-kids-need-two-mmr-vaccine-doses"],
