@@ -224,7 +224,7 @@ def terrain(t):
         q=round(u,2); hs=(1-q)*H+q*np.load(D+'hs.npy'); ls=np.load(D+'lit_now.npy'); l=(1-q)*l1+q*ls
         def mk():
             cov=np.clip(np.load(D+'cov.npy'),0,1)[...,None]; nowc=hx('0b3d2c')*(1-cov)+hx('ffffff')*cov; return tex(ramp(H/100)*(1-q)+nowc*q)
-        use('n%.2f'%q,mk); return frame(c,ht=hs,ltz=l.astype(np.float32))
+        use('n%.2f'%q,mk); return frame(c,ht=hs,ltz=l.astype(np.float32),sheet=sheet_at(t))
     use('odds',base_tex); 
     if m.min()>=.9999 and m.max()<=1.0001: return frame(c,sheet=sheet_at(t))
     k=np.clip(m,0,1)[None,:,None]; return frame(c,ht=H*m[None,:],ltz=(FLAT*(1-k)+l1*k).astype(np.float32),sheet=sheet_at(t))
