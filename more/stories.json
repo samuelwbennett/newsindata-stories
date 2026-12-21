@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "only-a-quarter-of-the-lower-48-has-even-odds-of-a-white-christmas",
+   "title": "Only A Quarter Of The Lower 48 Has Even Odds Of A White Christmas",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/xmas/xmas-lead.png"
+  },
   {
    "slug": "after-inflation-avengers-endgame-still-has-the-biggest-opening",
    "title": "After Inflation, “Avengers: Endgame” Still Has The Biggest Opening",
@@ -700,7 +706,7 @@
   }
  ],
  "pin": {
-  "slug": "after-inflation-avengers-endgame-still-has-the-biggest-opening",
-  "until": "2026-12-22T00:00:00-07:00"
+  "slug": "only-a-quarter-of-the-lower-48-has-even-odds-of-a-white-christmas",
+  "until": "2026-12-26T00:00-07:00"
  }
 }
