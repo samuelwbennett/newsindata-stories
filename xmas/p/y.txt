@@ -1,0 +1,119 @@
+Youngstown|OH|41.10|-80.66
+York|PA|39.96|-76.71
+Young America|MN|44.81|-93.77
+Yakima|WA|46.60|-120.57
+Yonkers|NY|40.94|-73.88
+Yuma|AZ|32.70|-114.62
+Yorktown|VA|37.20|-76.50
+Yorba Linda|CA|33.89|-117.79
+Yuba City|CA|39.11|-121.62
+Ypsilanti|MI|42.24|-83.61
+Yucca Valley|CA|34.17|-116.39
+Yukon|OK|35.49|-97.74
+Yulee|FL|30.62|-81.59
+Yachats|OR|44.33|-124.09
+Yacolt|WA|45.86|-122.43
+Yadkinville|NC|36.13|-80.65
+Yakutat|AK|59.81|-139.55
+Yalaha|FL|28.74|-81.83
+Yale|IA|41.78|-94.35
+Yale|IL|39.13|-88.01
+Yale|MI|43.13|-82.83
+Yale|OK|36.11|-96.70
+Yale|SD|44.52|-98.04
+Yale|VA|36.84|-77.29
+Yamhill|OR|45.34|-123.20
+Yampa|CO|40.13|-106.91
+Yancey|TX|29.14|-99.14
+Yanceyville|NC|36.39|-79.35
+Yankeetown|FL|29.03|-82.72
+Yankton|SD|42.88|-97.40
+Yantic|CT|41.56|-72.12
+Yantis|TX|32.93|-95.53
+Yaphank|NY|40.84|-72.92
+Yarmouth|IA|40.98|-91.30
+Yarmouth|ME|43.80|-70.17
+Yarmouth Port|MA|41.71|-70.23
+Yarnell|AZ|34.25|-112.76
+Yatahey|NM|35.48|-108.18
+Yates Center|KS|37.88|-95.73
+Yates City|IL|40.79|-90.03
+Yatesboro|PA|40.80|-79.33
+Yatesville|GA|32.92|-84.16
+Yawkey|WV|38.22|-81.96
+Yazoo City|MS|32.86|-90.40
+Yeaddiss|KY|37.06|-83.24
+Yeagertown|PA|40.64|-77.58
+Yellow Jacket|CO|37.53|-108.72
+Yellow Pine|ID|44.97|-115.50
+Yellow Spring|WV|39.18|-78.51
+Yellow Springs|OH|39.80|-83.89
+Yellowstone National Park|WY|44.80|-110.61
+Yellville|AR|36.23|-92.72
+Yelm|WA|46.92|-122.59
+Yemassee|SC|32.64|-80.81
+Yeoman|IN|40.67|-86.72
+Yerington|NV|38.99|-119.16
+Yerkes|KY|37.28|-83.32
+Yermo|CA|34.91|-116.82
+Yeso|NM|34.45|-104.75
+Yettem|CA|36.47|-119.26
+Yoakum|TX|29.28|-97.13
+Yoder|CO|38.78|-104.22
+Yoder|IN|40.94|-85.20
+Yoder|KS|37.94|-97.87
+Yoder|WY|41.91|-104.35
+Yokuts|CA|36.71|-119.18
+Yolo|CA|38.73|-121.81
+Yolyn|WV|37.78|-81.89
+Yoncalla|OR|43.60|-123.29
+York|AL|32.47|-88.27
+York|ME|43.15|-70.66
+York|ND|48.26|-99.60
+York|NE|40.87|-97.58
+York|NY|42.88|-77.88
+York|SC|34.99|-81.22
+York Beach|ME|43.17|-70.61
+York Harbor|ME|43.14|-70.65
+York Haven|PA|40.12|-76.77
+York New Salem|PA|39.90|-76.79
+York Springs|PA|40.01|-77.11
+Yorklyn|DE|39.81|-75.68
+Yorkshire|NY|42.52|-78.48
+Yorkshire|OH|40.33|-84.48
+Yorktown|AR|33.98|-91.70
+Yorktown|IA|40.74|-95.16
+Yorktown|IN|40.18|-85.50
+Yorktown|TX|28.99|-97.51
+Yorktown Heights|NY|41.30|-73.79
+Yorkville|CA|38.92|-123.30
+Yorkville|IL|41.64|-88.44
+Yorkville|NY|43.11|-75.28
+Yorkville|OH|40.16|-80.71
+Yorkville|TN|36.14|-89.11
+Yosemite|KY|37.31|-84.81
+Yosemite National Park|CA|37.73|-119.65
+Young|AZ|34.10|-110.96
+Young America|IN|40.57|-86.35
+Young Harris|GA|34.96|-83.87
+Youngstown|FL|30.33|-85.52
+Youngstown|NY|43.25|-79.02
+Youngstown|PA|40.28|-79.37
+Youngsville|LA|30.10|-92.01
+Youngsville|NC|36.02|-78.47
+Youngsville|NM|36.19|-106.56
+Youngsville|NY|41.80|-74.89
+Youngsville|PA|41.85|-79.32
+Youngtown|AZ|33.59|-112.30
+Youngwood|PA|40.24|-79.58
+Yountville|CA|38.40|-122.36
+Ypsilanti|ND|46.77|-98.49
+Yreka|CA|41.72|-122.64
+Yucaipa|CA|34.03|-117.05
+Yucca|AZ|34.87|-114.15
+Yukon|MO|37.23|-91.82
+Yukon|PA|40.22|-79.68
+Yulan|NY|41.52|-74.93
+Yuma|CO|40.13|-102.71
+Yuma|TN|35.87|-88.38
+Yutan|NE|41.23|-96.39

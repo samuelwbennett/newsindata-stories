@@ -1,0 +1,930 @@
+Tampa|FL|27.94|-82.44
+Tucson|AZ|32.22|-110.93
+Tulsa|OK|36.14|-95.99
+Tacoma|WA|47.25|-122.44
+Toledo|OH|41.68|-83.53
+Topeka|KS|39.04|-95.69
+Trenton|NJ|40.28|-74.71
+Tallahassee|FL|30.46|-84.29
+Tyler|TX|32.37|-95.29
+Torrance|CA|33.80|-118.30
+Tuscaloosa|AL|33.21|-87.53
+Tempe|AZ|33.41|-111.93
+Terre Haute|IN|39.47|-87.40
+Texarkana|TX|33.43|-94.06
+Troy|MI|42.59|-83.18
+Temecula|CA|33.49|-117.15
+Temple|TX|31.07|-97.36
+Toms River|NJ|39.98|-74.22
+Towson|MD|39.40|-76.60
+Tracy|CA|37.73|-121.43
+Tennessee Colony|TX|31.84|-95.84
+Thomasville|GA|30.84|-83.97
+Titusville|FL|28.61|-80.81
+Traverse City|MI|44.79|-85.60
+Troy|NY|42.74|-73.67
+Tupelo|MS|34.24|-88.74
+Texas City|TX|29.39|-94.92
+The Lakes|NV|36.17|-114.97
+Thibodaux|LA|29.80|-90.82
+Thousand Oaks|CA|34.19|-118.84
+Tilton|NH|43.52|-71.45
+Troy|AL|31.79|-85.97
+Truckee|CA|39.33|-120.18
+Turlock|CA|37.50|-120.85
+Tustin|CA|33.74|-117.82
+Tahlequah|OK|35.90|-95.01
+Takoma Park|MD|38.98|-77.00
+Talladega|AL|33.43|-86.11
+Tallulah|LA|32.42|-91.13
+Tarpon Springs|FL|28.14|-82.71
+Tarzana|CA|34.17|-118.55
+Taunton|MA|41.83|-71.08
+Tawas City|MI|44.27|-83.53
+Tecate|CA|32.58|-116.62
+Tehachapi|CA|35.13|-118.45
+Temple Hills|MD|38.82|-76.95
+Terrell|TX|32.74|-96.24
+Teterboro|NJ|40.86|-74.06
+The Villages|FL|28.93|-81.98
+Theodore|AL|30.52|-88.22
+Thomasville|NC|35.88|-80.18
+Tifton|GA|31.46|-83.54
+Timbo|AR|35.90|-92.21
+Tinley Park|IL|41.57|-87.82
+Tomball|TX|30.07|-95.65
+Tonawanda|NY|43.01|-78.87
+Torrington|CT|41.78|-73.09
+Totowa|NJ|40.96|-74.26
+Trabuco Canyon|CA|33.66|-117.59
+Trona|CA|35.76|-117.38
+Troy|OH|40.04|-84.22
+Tucker|GA|33.86|-84.22
+Tujunga|CA|34.25|-118.29
+Tulare|CA|36.20|-119.34
+Tuskegee Institute|AL|32.41|-85.73
+Twentynine Palms|CA|34.19|-116.06
+Twin Falls|ID|42.56|-114.47
+Taberg|NY|43.34|-75.60
+Tabernash|CO|39.98|-105.86
+Tabiona|UT|40.38|-110.70
+Table Grove|IL|40.38|-90.42
+Table Rock|NE|40.19|-96.08
+Tabor|IA|40.90|-95.67
+Tabor|SD|42.94|-97.69
+Tabor City|NC|34.12|-78.82
+Tacna|AZ|32.69|-113.98
+Taconic|CT|42.03|-73.40
+Taconite|MN|47.32|-93.39
+Tad|WV|38.33|-81.49
+Taft|CA|35.15|-119.46
+Taft|OK|35.76|-95.55
+Taft|TN|35.05|-86.64
+Taft|TX|27.98|-97.40
+Tafton|PA|41.40|-75.18
+Taftsville|VT|43.63|-72.49
+Taftville|CT|41.57|-72.05
+Tahoe City|CA|39.18|-120.14
+Tahoe Vista|CA|39.24|-120.05
+Tahoka|TX|33.20|-101.82
+Taholah|WA|47.34|-124.28
+Tahoma|CA|39.06|-120.14
+Tahuya|WA|47.44|-123.02
+Taiban|NM|34.33|-104.02
+Takotna|AK|62.99|-156.06
+Talala|OK|36.54|-95.71
+Talbot|IN|40.51|-87.45
+Talbott|TN|36.16|-83.41
+Talbotton|GA|32.68|-84.55
+Talco|TX|33.33|-95.05
+Talcott|WV|37.65|-80.75
+Talent|OR|42.24|-122.79
+Talihina|OK|34.74|-95.00
+Talisheek|LA|30.53|-89.89
+Talkeetna|AK|62.26|-150.11
+Talking Rock|GA|34.54|-84.49
+Tall Timbers|MD|38.17|-76.54
+Tallapoosa|GA|33.76|-85.30
+Tallapoosa|MO|36.50|-89.82
+Tallassee|AL|32.55|-85.90
+Tallassee|TN|35.58|-83.99
+Tallevast|FL|27.41|-82.54
+Tallmadge|OH|41.10|-81.43
+Tallman|NY|41.11|-74.10
+Tallmansville|WV|38.86|-80.16
+Tallula|IL|39.94|-89.94
+Tallulah Falls|GA|34.74|-83.40
+Talmage|CA|39.13|-123.17
+Talmage|KS|39.03|-97.26
+Talmage|NE|40.56|-96.01
+Talmage|PA|40.12|-76.21
+Talmage|UT|40.32|-110.44
+Talmo|GA|34.20|-83.72
+Talmoon|MN|47.59|-93.77
+Taloga|OK|36.00|-98.98
+Talpa|TX|31.80|-99.67
+Tama|IA|41.96|-92.58
+Tamaqua|PA|40.80|-75.97
+Tamarack|MN|46.64|-93.13
+Tamaroa|IL|38.14|-89.22
+Tamassee|SC|34.90|-83.04
+Tamiment|PA|41.14|-75.03
+Tamms|IL|37.23|-89.28
+Tampa|KS|38.55|-97.18
+Tampico|IL|41.65|-89.79
+Tamworth|NH|43.86|-71.26
+Tanacross|AK|63.39|-143.35
+Tanana|AK|65.17|-152.08
+Taneytown|MD|39.67|-77.17
+Taneyville|MO|36.74|-93.03
+Tangent|OR|44.55|-123.11
+Tangerine|FL|28.77|-81.63
+Tangier|VA|37.82|-75.99
+Tangipahoa|LA|30.88|-90.51
+Tanner|AL|34.68|-86.96
+Tannersville|NY|42.20|-74.13
+Tannersville|PA|41.05|-75.32
+Tannersville|VA|36.98|-81.63
+Taopi|MN|43.55|-92.63
+Taos|NM|36.40|-105.58
+Taos Ski Valley|NM|36.60|-105.45
+Tappahannock|VA|37.91|-76.91
+Tappan|NY|41.03|-73.95
+Tappen|ND|46.83|-99.60
+Tar Heel|NC|34.75|-78.81
+Tarawa Terrace|NC|34.74|-77.38
+Tarboro|NC|35.90|-77.54
+Tarentum|PA|40.62|-79.79
+Tariffville|CT|41.91|-72.77
+Tarkio|MO|40.44|-95.38
+Tarlton|OH|39.55|-82.78
+Tarpley|TX|29.65|-99.25
+Tarrs|PA|40.17|-79.58
+Tarrytown|GA|32.32|-82.56
+Tarrytown|NY|41.09|-73.84
+Tarzan|TX|32.36|-101.96
+Tasley|VA|37.71|-75.70
+Taswell|IN|38.35|-86.54
+Tatamy|PA|40.74|-75.25
+Tate|GA|34.40|-84.38
+Tateville|KY|36.95|-84.58
+Tatitlek|AK|60.89|-146.67
+Tatum|NM|33.26|-103.31
+Tatum|SC|34.64|-79.59
+Tatum|TX|32.33|-94.60
+Tatums|OK|34.48|-97.46
+Taunton|MN|44.60|-96.05
+Tavares|FL|28.80|-81.73
+Tavernier|FL|25.01|-80.52
+Taylor|AR|33.11|-93.45
+Taylor|AZ|34.44|-110.09
+Taylor|LA|32.37|-93.10
+Taylor|MI|42.23|-83.27
+Taylor|MO|39.91|-91.53
+Taylor|MS|34.28|-89.63
+Taylor|ND|46.93|-102.38
+Taylor|NE|41.91|-99.45
+Taylor|PA|41.39|-75.72
+Taylor|TX|30.57|-97.41
+Taylor|WI|44.29|-91.11
+Taylor Ridge|IL|41.38|-90.73
+Taylor Springs|IL|39.13|-89.49
+Taylors|SC|34.92|-82.32
+Taylors Falls|MN|45.46|-92.73
+Taylors Island|MD|38.46|-76.30
+Taylorstown|PA|40.16|-80.38
+Taylorsville|CA|40.04|-120.74
+Taylorsville|GA|34.12|-84.97
+Taylorsville|IN|39.30|-85.95
+Taylorsville|KY|38.05|-85.38
+Taylorsville|MS|31.84|-89.40
+Taylorsville|NC|35.90|-81.21
+Taylorville|IL|39.55|-89.29
+Tazewell|TN|36.47|-83.56
+Tazewell|VA|37.11|-81.51
+Tchula|MS|33.16|-90.25
+Tea|SD|43.47|-96.82
+Teaberry|KY|37.42|-82.64
+Teachey|NC|34.77|-78.02
+Teague|TX|31.63|-96.28
+Teaneck|NJ|40.89|-74.01
+Teasdale|UT|38.29|-111.43
+Teays|WV|38.48|-81.88
+Tebbetts|MO|38.64|-91.97
+Techny|IL|42.12|-87.81
+Tecopa|CA|35.90|-116.15
+Tecumseh|KS|39.02|-95.54
+Tecumseh|MI|42.00|-83.96
+Tecumseh|MO|36.59|-92.26
+Tecumseh|NE|40.37|-96.20
+Tecumseh|OK|35.25|-96.97
+Teec Nos Pos|AZ|36.78|-109.36
+Teeds Grove|IA|42.00|-90.22
+Tefft|IN|41.19|-86.97
+Tehama|CA|40.03|-122.12
+Tehuacana|TX|31.75|-96.54
+Teigen|MT|47.04|-108.60
+Tekamah|NE|41.78|-96.23
+Tekoa|WA|47.23|-117.08
+Tekonsha|MI|42.09|-84.99
+Telegraph|TX|30.33|-99.91
+Telephone|TX|33.80|-96.04
+Telferner|TX|28.85|-96.89
+Telford|PA|40.32|-75.35
+Telford|TN|36.25|-82.54
+Tell|TX|34.38|-100.39
+Tell City|IN|37.97|-86.75
+Teller|AK|65.24|-166.38
+Tellico Plains|TN|35.36|-84.31
+Telluride|CO|37.94|-107.82
+Telogia|FL|30.35|-84.82
+Temperance|MI|41.77|-83.58
+Temperanceville|VA|37.90|-75.55
+Temple|GA|33.77|-85.01
+Temple|ME|44.70|-70.24
+Temple|NH|42.82|-71.85
+Temple|OK|34.26|-98.24
+Temple|PA|40.40|-75.90
+Temple Bar Marina|AZ|35.21|-114.18
+Temple City|CA|34.10|-118.05
+Templeton|CA|35.56|-120.71
+Templeton|IA|41.91|-94.93
+Templeton|IN|40.51|-87.21
+Templeton|MA|42.55|-72.06
+Templeton|PA|40.94|-79.45
+Templeville|MD|39.14|-75.77
+Ten Mile|TN|35.69|-84.65
+Ten Sleep|WY|44.00|-107.42
+Tenafly|NJ|40.92|-73.97
+Tenaha|TX|31.94|-94.25
+Tenakee Springs|AK|57.78|-135.22
+Tenants Harbor|ME|43.96|-69.23
+Tendoy|ID|44.97|-113.82
+Tenino|WA|46.86|-122.85
+Tenmile|OR|43.11|-123.53
+Tennent|NJ|40.28|-74.33
+Tennessee|IL|40.41|-90.86
+Tennessee Ridge|TN|36.33|-87.78
+Tennga|GA|34.98|-84.74
+Tennille|GA|32.91|-82.84
+Tennyson|IN|38.12|-87.14
+Tennyson|TX|31.74|-100.29
+Tensed|ID|47.17|-116.90
+Tenstrike|MN|47.66|-94.67
+Tererro|NM|35.77|-105.67
+Terlingua|TX|29.32|-103.56
+Terlton|OK|36.19|-96.49
+Termo|CA|40.95|-120.61
+Terra Alta|WV|39.45|-79.55
+Terra Bella|CA|35.96|-119.03
+Terra Ceia|FL|27.57|-82.58
+Terrace Park|OH|39.16|-84.31
+Terral|OK|33.94|-97.81
+Terre Hill|PA|40.16|-76.05
+Terrebonne|OR|44.39|-121.24
+Terrell|NC|35.58|-80.96
+Terreton|ID|43.86|-112.42
+Terril|IA|43.32|-94.97
+Terry|MS|32.11|-90.32
+Terry|MT|46.83|-105.37
+Terryville|CT|41.68|-73.01
+Tescott|KS|38.99|-97.83
+Tesuque|NM|35.79|-105.92
+Teton|ID|43.89|-111.65
+Teton Village|WY|43.59|-110.83
+Tetonia|ID|43.78|-111.21
+Teutopolis|IL|39.13|-88.48
+Tewksbury|MA|42.60|-71.22
+Texarkana|AR|33.43|-93.88
+Texhoma|OK|36.53|-101.84
+Texhoma|TX|36.51|-101.78
+Texico|IL|38.42|-88.87
+Texico|NM|34.40|-103.06
+Texline|TX|36.37|-102.98
+Texola|OK|35.22|-99.99
+Thackerville|OK|33.79|-97.14
+Thatcher|AZ|32.85|-109.75
+Thatcher|ID|42.38|-111.68
+Thawville|IL|40.68|-88.10
+Thaxton|MS|34.31|-89.15
+Thaxton|VA|37.36|-79.65
+Thayer|IA|41.00|-94.07
+Thayer|IL|39.54|-89.76
+Thayer|IN|41.17|-87.33
+Thayer|KS|37.45|-95.47
+Thayer|MO|36.53|-91.54
+Thayne|WY|42.93|-111.01
+The Colony|TX|33.09|-96.88
+The Dalles|OR|45.60|-121.19
+The Plains|OH|39.37|-82.13
+The Plains|VA|38.87|-77.76
+The Rock|GA|32.97|-84.24
+The Sea Ranch|CA|38.73|-123.47
+Thebes|IL|37.22|-89.46
+Thedford|NE|41.98|-100.56
+Thelma|KY|37.82|-82.75
+Thendara|NY|43.70|-75.00
+Theodosia|MO|36.58|-92.66
+Theresa|NY|44.21|-75.80
+Theresa|WI|43.50|-88.45
+Theriot|LA|29.45|-90.77
+Thermal|CA|33.56|-116.16
+Thermopolis|WY|43.78|-108.38
+Thetford|VT|44.00|-72.41
+Thetford Center|VT|43.81|-72.27
+Thicket|TX|30.38|-94.64
+Thida|AR|35.58|-91.45
+Thief River Falls|MN|48.12|-96.18
+Thiells|NY|41.21|-74.02
+Thomas|OK|35.74|-98.74
+Thomas|WV|39.15|-79.50
+Thomasboro|IL|40.24|-88.18
+Thomaston|AL|32.25|-87.60
+Thomaston|CT|41.68|-73.09
+Thomaston|GA|32.90|-84.33
+Thomaston|ME|44.08|-69.19
+Thomaston|TX|29.00|-97.15
+Thomastown|MS|32.86|-89.67
+Thomasville|AL|31.91|-87.76
+Thomasville|PA|39.93|-76.88
+Thompson|CT|41.98|-71.84
+Thompson|IA|43.39|-93.75
+Thompson|MO|39.21|-92.00
+Thompson|ND|47.78|-97.10
+Thompson|OH|41.68|-81.06
+Thompson|PA|41.83|-75.53
+Thompson|UT|38.97|-109.71
+Thompson Falls|MT|47.60|-115.36
+Thompson Ridge|NY|41.58|-74.32
+Thompsons|TX|29.47|-95.58
+Thompsons Station|TN|35.81|-86.89
+Thompsontown|PA|40.59|-77.21
+Thompsonville|IL|37.88|-88.77
+Thompsonville|MI|44.52|-85.95
+Thompsonville|NY|41.67|-74.63
+Thomson|GA|33.48|-82.49
+Thomson|IL|41.98|-90.08
+Thonotosassa|FL|28.06|-82.31
+Thor|IA|42.69|-94.04
+Thoreau|NM|35.40|-108.16
+Thorn Hill|TN|36.39|-83.37
+Thornburg|IA|41.45|-92.34
+Thornburg|VA|38.14|-77.52
+Thorndale|PA|40.00|-75.76
+Thorndale|TX|30.61|-97.18
+Thorndike|MA|42.19|-72.33
+Thorndike|ME|44.57|-69.25
+Thorne Bay|AK|55.66|-132.51
+Thornfield|MO|36.69|-92.65
+Thornton|AR|33.78|-92.49
+Thornton|CA|38.23|-121.42
+Thornton|CO|39.87|-104.97
+Thornton|IA|42.97|-93.41
+Thornton|IL|41.57|-87.61
+Thornton|KY|37.19|-82.79
+Thornton|NH|43.91|-71.65
+Thornton|PA|39.90|-75.53
+Thornton|TX|31.41|-96.50
+Thornton|WA|47.13|-117.39
+Thornton|WV|39.33|-79.91
+Thorntown|IN|40.11|-86.59
+Thornville|OH|39.90|-82.41
+Thornwood|NY|41.12|-73.77
+Thorofare|NJ|39.85|-75.19
+Thorp|WA|47.07|-120.67
+Thorp|WI|44.96|-90.80
+Thorpe|WV|37.37|-81.52
+Thorsby|AL|32.92|-86.72
+Thousand Island Park|NY|44.29|-76.03
+Thousand Palms|CA|33.81|-116.37
+Thousandsticks|KY|37.19|-83.43
+Thrall|TX|30.59|-97.29
+Three Bridges|NJ|40.52|-74.79
+Three Forks|MT|45.88|-111.54
+Three Lakes|WI|45.80|-89.13
+Three Mile Bay|NY|44.06|-76.27
+Three Oaks|MI|41.81|-86.62
+Three Rivers|CA|36.44|-118.89
+Three Rivers|MA|42.18|-72.36
+Three Rivers|MI|41.96|-85.64
+Three Rivers|TX|28.48|-98.18
+Three Springs|PA|40.18|-77.99
+Throckmorton|TX|33.18|-99.18
+Thurman|IA|40.84|-95.76
+Thurman|OH|38.87|-82.41
+Thurmond|NC|36.36|-80.93
+Thurmond|WV|37.96|-81.07
+Thurmont|MD|39.61|-77.40
+Thurston|NE|42.19|-96.69
+Thurston|OH|39.84|-82.55
+Tibbie|AL|31.41|-88.18
+Tichnor|AR|34.09|-91.24
+Tickfaw|LA|30.57|-90.48
+Ticonderoga|NY|43.85|-73.44
+Tidewater|OR|44.41|-123.91
+Tidioute|PA|41.70|-79.38
+Tie Plant|MS|33.79|-89.82
+Tie Siding|WY|41.05|-105.45
+Tierra Amarilla|NM|36.68|-106.56
+Tieton|WA|46.71|-120.75
+Tiff|MO|38.02|-90.65
+Tiff City|MO|36.67|-94.62
+Tiffin|IA|41.70|-91.68
+Tiffin|OH|41.12|-83.18
+Tiger|GA|34.82|-83.43
+Tigerton|WI|44.73|-89.06
+Tigerville|SC|35.05|-82.35
+Tignall|GA|33.88|-82.75
+Tigrett|TN|35.95|-89.24
+Tijeras|NM|35.04|-106.31
+Tilden|IL|38.21|-89.69
+Tilden|NE|42.05|-97.82
+Tilden|TX|28.42|-98.57
+Tilghman|MD|38.71|-76.34
+Tiline|KY|37.15|-88.28
+Tillamook|OR|45.45|-123.82
+Tillar|AR|33.70|-91.44
+Tillatoba|MS|33.99|-89.89
+Tilleda|WI|44.80|-88.90
+Tiller|OR|42.92|-122.91
+Tillery|NC|36.24|-77.50
+Tillman|SC|32.47|-81.17
+Tillson|NY|41.83|-74.06
+Tilly|AR|35.73|-92.84
+Tilton|IL|40.10|-87.64
+Tiltonsville|OH|40.17|-80.70
+Timber|OR|45.73|-123.31
+Timber Lake|SD|45.39|-101.04
+Timberlake|NC|36.29|-78.94
+Timberon|NM|32.63|-105.69
+Timberville|VA|38.65|-78.77
+Timblin|PA|40.97|-79.20
+Timewell|IL|40.01|-90.87
+Timmonsville|SC|34.10|-79.94
+Timnath|CO|40.53|-104.99
+Timpson|TX|31.88|-94.40
+Tina|MO|39.55|-93.46
+Tingley|IA|40.85|-94.19
+Tinnie|NM|33.37|-105.23
+Tinsley|MS|32.76|-90.36
+Tintah|MN|46.01|-96.36
+Tioga|LA|31.40|-92.60
+Tioga|ND|48.36|-102.96
+Tioga|PA|41.91|-77.14
+Tioga|TX|33.47|-96.91
+Tioga|WV|38.40|-80.67
+Tioga Center|NY|42.06|-76.35
+Tiona|PA|41.74|-79.05
+Tionesta|PA|41.51|-79.37
+Tiplersville|MS|34.90|-88.92
+Tipp City|OH|39.94|-84.17
+Tippecanoe|IN|41.22|-86.11
+Tippecanoe|OH|40.28|-81.29
+Tippo|MS|33.91|-90.18
+Tipton|CA|36.05|-119.31
+Tipton|IA|41.76|-91.14
+Tipton|IN|40.28|-86.04
+Tipton|KS|39.34|-98.46
+Tipton|MI|42.04|-84.08
+Tipton|MO|38.65|-92.78
+Tipton|OK|34.51|-99.13
+Tipton|PA|40.64|-78.30
+Tipton|TN|35.41|-89.82
+Tiptonville|TN|36.38|-89.46
+Tire Hill|PA|40.27|-78.92
+Tiro|OH|40.88|-82.80
+Tisch Mills|WI|44.33|-87.62
+Tishomingo|MS|34.65|-88.22
+Tishomingo|OK|34.26|-96.67
+Tiskilwa|IL|41.29|-89.51
+Titonka|IA|43.25|-94.04
+Titus|AL|32.69|-86.24
+Titusville|NJ|40.31|-74.87
+Titusville|PA|41.64|-79.69
+Tiverton|RI|41.63|-71.18
+Tivoli|NY|42.06|-73.90
+Tivoli|TX|28.46|-96.89
+Toano|VA|37.39|-76.83
+Toast|NC|36.50|-80.63
+Tobaccoville|NC|36.23|-80.39
+Tobias|NE|40.43|-97.32
+Tobyhanna|PA|41.18|-75.39
+Toccoa|GA|34.57|-83.31
+Toccoa Falls|GA|34.59|-83.36
+Toccopola|MS|34.23|-89.25
+Todd|NC|36.32|-81.59
+Todd|PA|40.27|-78.08
+Toddville|IA|42.10|-91.73
+Toddville|MD|38.27|-76.06
+Toeterville|IA|43.36|-92.79
+Tofte|MN|47.57|-90.84
+Togiak|AK|59.06|-160.38
+Tohatchi|NM|36.00|-108.62
+Toivola|MI|46.91|-88.85
+Tok|AK|63.34|-142.99
+Tokeland|WA|46.71|-123.98
+Tokio|ND|47.92|-98.82
+Tokio|TX|33.18|-102.58
+Toksook Bay|AK|60.53|-165.10
+Tolar|TX|32.38|-97.88
+Toledo|IA|42.01|-92.57
+Toledo|IL|39.28|-88.25
+Toledo|OR|44.63|-123.93
+Toledo|WA|46.44|-122.83
+Tolland|CT|41.87|-72.37
+Tollesboro|KY|38.57|-83.56
+Tolleson|AZ|33.43|-112.28
+Tolley|ND|48.80|-101.86
+Tollhouse|CA|36.99|-119.39
+Tolna|ND|47.85|-98.45
+Tolono|IL|39.98|-88.26
+Tolovana Park|OR|45.87|-123.96
+Tolstoy|SD|45.17|-99.62
+Toluca|IL|41.00|-89.13
+Toluca Lake|CA|33.79|-118.30
+Tom Bean|TX|33.52|-96.48
+Tomah|WI|43.98|-90.47
+Tomahawk|KY|37.87|-82.60
+Tomahawk|WI|45.50|-89.73
+Tomales|CA|38.24|-122.91
+Tombstone|AZ|31.72|-110.06
+Tome|NM|34.74|-106.73
+Tomkins Cove|NY|41.26|-73.99
+Tompkinsville|KY|36.72|-85.70
+Toms Brook|VA|38.95|-78.43
+Tonalea|AZ|36.71|-110.84
+Tonasket|WA|48.72|-119.39
+Toney|AL|34.91|-86.70
+Tonganoxie|KS|39.10|-95.11
+Tonica|IL|41.23|-89.09
+Tonkawa|OK|36.68|-97.31
+Tonopah|AZ|33.42|-112.95
+Tonopah|NV|38.07|-117.23
+Tontitown|AR|36.15|-94.24
+Tonto Basin|AZ|33.83|-111.29
+Tontogany|OH|41.42|-83.74
+Tony|WI|45.47|-90.99
+Tooele|UT|40.55|-112.30
+Toomsboro|GA|32.82|-83.08
+Toomsuba|MS|32.43|-88.49
+Toone|TN|35.36|-88.94
+Topanga|CA|34.11|-118.60
+Topawa|AZ|31.81|-111.83
+Topaz|CA|38.64|-119.51
+Topeka|IL|40.33|-89.93
+Topeka|IN|41.56|-85.53
+Topinabee|MI|45.48|-84.59
+Topmost|KY|37.35|-82.79
+Topock|AZ|34.78|-114.48
+Toponas|CO|40.06|-106.81
+Toppenish|WA|46.38|-120.33
+Topping|VA|37.60|-76.46
+Topsfield|MA|42.64|-70.95
+Topsfield|ME|45.43|-67.75
+Topsham|ME|43.98|-69.94
+Topsham|VT|43.80|-72.40
+Topton|NC|35.22|-83.65
+Topton|PA|40.50|-75.70
+Toquerville|UT|37.25|-113.28
+Tornado|WV|38.34|-81.85
+Tornillo|TX|31.44|-106.08
+Toronto|KS|37.80|-95.94
+Toronto|OH|40.47|-80.63
+Toronto|SD|44.58|-96.71
+Torrance|PA|40.40|-79.22
+Torreon|NM|34.69|-106.32
+Torrey|UT|38.30|-111.41
+Torrington|WY|42.06|-104.19
+Tortilla Flat|AZ|33.53|-111.39
+Toston|MT|46.17|-111.59
+Totz|KY|36.94|-83.12
+Touchet|WA|46.09|-118.66
+Tougaloo|MS|32.40|-90.15
+Toughkenamon|PA|39.83|-75.76
+Toulon|IL|41.10|-89.86
+Toutle|WA|46.30|-122.65
+Tovey|IL|39.59|-89.45
+Tow|TX|30.86|-98.46
+Towaco|NJ|40.93|-74.34
+Towanda|IL|40.55|-88.89
+Towanda|KS|37.80|-96.99
+Towanda|PA|41.76|-76.46
+Towaoc|CO|37.21|-108.72
+Tower|MI|45.36|-84.30
+Tower|MN|47.81|-92.29
+Tower City|ND|46.91|-97.66
+Tower City|PA|40.58|-76.55
+Tower Hill|IL|39.39|-88.96
+Town Creek|AL|34.65|-87.43
+Towner|ND|48.36|-100.49
+Townley|AL|33.85|-87.44
+Townsend|DE|39.38|-75.68
+Townsend|GA|31.57|-81.42
+Townsend|MA|42.65|-71.69
+Townsend|MT|46.33|-111.49
+Townsend|TN|35.68|-83.76
+Townsend|VA|37.19|-75.97
+Townsend|WI|45.31|-88.61
+Townshend|VT|43.06|-72.67
+Township Of Washington|NJ|40.99|-74.06
+Townsville|NC|36.49|-78.42
+Townville|PA|41.69|-79.88
+Townville|SC|34.52|-82.90
+Toxey|AL|31.92|-88.15
+Toyah|TX|31.28|-103.81
+Toyahvale|TX|30.94|-103.79
+Tracy|IA|41.28|-92.88
+Tracy|MN|44.23|-95.62
+Tracy City|TN|35.27|-85.74
+Tracys Landing|MD|38.77|-76.58
+Tracyton|WA|47.63|-122.65
+Trade|TN|36.37|-81.76
+Traer|IA|42.18|-92.48
+Trafalgar|IN|39.37|-86.18
+Trafford|AL|33.82|-86.74
+Trafford|PA|40.39|-79.72
+Trail|MN|47.75|-95.76
+Trail|OR|42.69|-122.82
+Trail City|SD|45.47|-100.73
+Tram|KY|37.57|-82.65
+Trampas|NM|36.13|-105.76
+Tranquility|NJ|40.96|-74.79
+Tranquillity|CA|36.66|-120.26
+Transfer|PA|41.32|-80.42
+Transylvania|LA|32.67|-91.23
+Traphill|NC|36.33|-81.02
+Trappe|MD|38.66|-76.05
+Trapper Creek|AK|62.32|-150.23
+Traskwood|AR|34.45|-92.65
+Travelers Rest|SC|35.00|-82.43
+Traver|CA|36.46|-119.48
+Travis Afb|CA|38.27|-121.95
+Treadwell|NY|42.36|-75.06
+Trebloc|MS|33.91|-88.96
+Treece|KS|37.00|-94.84
+Trego|MT|48.71|-114.87
+Trego|WI|45.95|-91.86
+Treichlers|PA|40.74|-75.54
+Treloar|MO|38.64|-91.19
+Trementina|NM|35.46|-104.68
+Tremont|IL|40.51|-89.48
+Tremont|MS|34.23|-88.24
+Tremont|PA|40.63|-76.39
+Tremont City|OH|40.01|-83.83
+Tremonton|UT|41.70|-112.18
+Trempealeau|WI|44.02|-91.43
+Trenary|MI|46.19|-86.95
+Trent|SD|43.89|-96.63
+Trent|TX|32.49|-100.12
+Trenton|AL|34.76|-86.23
+Trenton|FL|29.61|-82.82
+Trenton|GA|34.90|-85.52
+Trenton|IL|38.62|-89.64
+Trenton|KY|36.73|-87.26
+Trenton|MI|42.14|-83.22
+Trenton|MO|40.08|-93.61
+Trenton|NC|35.07|-77.46
+Trenton|ND|48.07|-103.84
+Trenton|NE|40.17|-101.02
+Trenton|OH|39.48|-84.46
+Trenton|SC|33.69|-81.85
+Trenton|TN|35.97|-88.95
+Trenton|TX|33.42|-96.34
+Trenton|UT|41.91|-111.93
+Tres Piedras|NM|36.65|-105.97
+Tres Pinos|CA|36.77|-121.30
+Tresckow|PA|40.92|-75.97
+Trevett|ME|43.88|-69.68
+Trevilians|VA|38.05|-78.07
+Trevor|WI|42.52|-88.14
+Trevorton|PA|40.78|-76.67
+Trexlertown|PA|40.55|-75.60
+Treynor|IA|41.23|-95.61
+Trezevant|TN|36.02|-88.61
+Triadelphia|WV|40.07|-80.60
+Triangle|VA|38.55|-77.32
+Tribes Hill|NY|42.96|-74.29
+Tribune|KS|38.50|-101.77
+Tridell|UT|40.44|-109.84
+Trilby|FL|28.46|-82.19
+Trilla|IL|39.39|-88.35
+Trimble|MO|39.49|-94.55
+Trimble|OH|39.48|-82.08
+Trimble|TN|36.20|-89.19
+Trimont|MN|43.78|-94.72
+Trinchera|CO|37.08|-104.12
+Trinidad|CA|41.06|-124.14
+Trinidad|CO|37.27|-104.50
+Trinidad|TX|32.14|-96.08
+Trinity|AL|34.59|-87.09
+Trinity|NC|35.84|-79.99
+Trinity|TX|30.94|-95.34
+Trinity Center|CA|41.06|-122.72
+Trinway|OH|40.14|-82.01
+Trion|GA|34.55|-85.31
+Tripler Army Medical Center|HI|21.41|-157.96
+Triplett|MO|39.50|-93.19
+Tripoli|IA|42.81|-92.27
+Tripoli|WI|45.58|-89.99
+Tripp|SD|43.24|-97.97
+Triumph|IL|41.50|-89.02
+Trivoli|IL|40.68|-89.91
+Tropic|UT|37.63|-112.08
+Trosper|KY|36.76|-83.82
+Troup|TX|32.11|-95.12
+Troupsburg|NY|42.05|-77.55
+Trout|LA|31.65|-92.20
+Trout Creek|MI|46.49|-89.03
+Trout Creek|MT|47.81|-115.56
+Trout Creek|NY|42.20|-75.28
+Trout Lake|MI|46.19|-85.02
+Trout Lake|WA|45.98|-121.52
+Trout Run|PA|41.41|-77.01
+Troutdale|OR|45.53|-122.37
+Troutdale|VA|36.86|-81.49
+Troutman|NC|35.69|-80.88
+Troutville|PA|41.03|-78.79
+Troutville|VA|37.40|-79.88
+Troxelville|PA|40.80|-77.21
+Troy|ID|46.74|-116.77
+Troy|IL|38.72|-89.87
+Troy|IN|38.03|-86.80
+Troy|KS|39.79|-95.14
+Troy|ME|44.68|-69.25
+Troy|MO|39.00|-90.96
+Troy|MT|48.48|-115.88
+Troy|NC|35.38|-79.91
+Troy|NH|42.83|-72.18
+Troy|PA|41.78|-76.77
+Troy|SC|33.99|-82.30
+Troy|TN|36.34|-89.16
+Troy|TX|31.18|-97.29
+Troy|VA|37.96|-78.25
+Troy|VT|44.90|-72.40
+Troy|WV|39.08|-80.75
+Troy Grove|IL|41.47|-89.08
+Troy Mills|IA|42.29|-91.68
+Truchas|NM|36.04|-105.81
+Truesdale|IA|42.73|-95.19
+Truesdale|MO|38.81|-91.13
+Trufant|MI|43.32|-85.37
+Truman|MN|43.82|-94.43
+Trumann|AR|35.59|-90.56
+Trumansburg|NY|42.52|-76.67
+Trumbauersville|PA|40.41|-75.38
+Trumbull|CT|41.26|-73.21
+Trumbull|NE|40.68|-98.27
+Truro|IA|41.21|-93.84
+Truro|MA|42.00|-70.06
+Trussville|AL|33.63|-86.60
+Truth Or Consequences|NM|33.16|-107.27
+Truxton|MO|38.97|-91.21
+Truxton|NY|42.71|-76.02
+Tryon|NC|35.22|-82.24
+Tryon|NE|41.57|-101.02
+Tryon|OK|35.88|-96.96
+Tsaile|AZ|36.31|-109.22
+Tualatin|OR|45.37|-122.76
+Tuba City|AZ|36.10|-111.27
+Tubac|AZ|31.61|-111.05
+Tuckahoe|NJ|39.29|-74.75
+Tuckahoe|NY|40.96|-73.82
+Tuckasegee|NC|35.26|-83.07
+Tucker|AR|34.44|-91.92
+Tuckerman|AR|35.73|-91.20
+Tuckerton|NJ|39.59|-74.36
+Tucumcari|NM|35.17|-103.72
+Tula|MS|34.36|-89.48
+Tulare|SD|44.73|-98.55
+Tularosa|NM|33.06|-106.01
+Tulelake|CA|41.93|-121.43
+Tuleta|TX|28.57|-97.80
+Tulia|TX|34.56|-101.80
+Tullahoma|TN|35.35|-86.22
+Tullos|LA|31.86|-92.37
+Tully|NY|42.81|-76.14
+Tuluksak|AK|61.11|-160.94
+Tumacacori|AZ|31.57|-111.05
+Tumbling Shoals|AR|35.55|-91.97
+Tumtum|WA|47.89|-117.75
+Tumwater|WA|46.96|-123.03
+Tunas|MO|37.84|-92.98
+Tunbridge|VT|43.92|-72.48
+Tunica|LA|30.96|-91.54
+Tunica|MS|34.69|-90.37
+Tunkhannock|PA|41.54|-75.95
+Tunnel|NY|42.21|-75.73
+Tunnel City|WI|44.00|-90.56
+Tunnel Hill|GA|34.85|-85.05
+Tunnelton|IN|38.77|-86.34
+Tunnelton|WV|39.36|-79.75
+Tuntutuliak|AK|60.34|-162.66
+Tununak|AK|60.59|-165.26
+Tuolumne|CA|37.97|-120.24
+Tupelo|AR|35.38|-91.22
+Tupelo|OK|34.56|-96.43
+Tupman|CA|35.30|-119.36
+Tupper Lake|NY|44.23|-74.49
+Tuppers Plains|OH|39.17|-81.84
+Turbeville|SC|33.89|-80.02
+Turbotville|PA|41.11|-76.74
+Turin|GA|33.33|-84.64
+Turin|NY|43.64|-75.41
+Turkey|NC|34.99|-78.21
+Turkey|TX|34.40|-100.84
+Turkey City|PA|41.19|-79.61
+Turkey Creek|LA|30.87|-92.40
+Turner|AR|34.48|-91.02
+Turner|ME|44.26|-70.25
+Turner|MI|44.11|-83.70
+Turner|MT|48.83|-108.40
+Turner|OR|44.85|-122.95
+Turners|MO|37.18|-93.16
+Turners Falls|MA|42.60|-72.56
+Turners Station|KY|38.55|-85.10
+Turnersburg|NC|35.91|-80.81
+Turnerville|GA|34.68|-83.44
+Turney|MO|39.63|-94.30
+Turon|KS|37.82|-98.36
+Turpin|OK|36.87|-100.88
+Turrell|AR|35.34|-90.30
+Turtle Creek|PA|40.41|-79.82
+Turtle Creek|WV|38.03|-81.87
+Turtle Lake|ND|47.54|-100.88
+Turtle Lake|WI|45.42|-92.18
+Turtlepoint|PA|41.88|-78.33
+Turtletown|TN|35.11|-84.35
+Turton|SD|45.04|-98.10
+Tuscarawas|OH|40.40|-81.41
+Tuscarora|MD|39.27|-77.51
+Tuscarora|NV|41.31|-116.22
+Tuscarora|PA|40.78|-76.01
+Tuscola|IL|39.80|-88.28
+Tuscola|TX|32.23|-99.82
+Tuscumbia|AL|34.69|-87.68
+Tuscumbia|MO|38.22|-92.45
+Tuskahoma|OK|34.66|-95.24
+Tuskegee|AL|32.43|-85.69
+Tussy|OK|34.49|-97.54
+Tustin|MI|44.11|-85.49
+Tuthill|SD|43.12|-101.47
+Tutor Key|KY|37.85|-82.76
+Tuttle|ND|47.16|-99.99
+Tuttle|OK|35.27|-97.74
+Tutwiler|MS|34.01|-90.43
+Tuxedo|NC|35.22|-82.42
+Tuxedo Park|NY|41.19|-74.22
+Twain|CA|40.05|-121.13
+Twain Harte|CA|38.05|-120.22
+Twelve Mile|IN|40.85|-86.21
+Twig|MN|46.89|-92.36
+Twilight|WV|37.93|-81.61
+Twin Bridges|CA|38.81|-120.12
+Twin Bridges|MT|45.53|-112.35
+Twin Brooks|SD|45.23|-96.82
+Twin City|GA|32.61|-82.20
+Twin Lake|MI|43.34|-86.16
+Twin Lakes|CO|39.10|-106.44
+Twin Lakes|MN|43.56|-93.42
+Twin Lakes|WI|42.52|-88.26
+Twin Mountain|NH|44.27|-71.55
+Twin Oaks|OK|36.21|-94.85
+Twin Peaks|CA|34.24|-117.23
+Twin Rocks|PA|40.50|-78.87
+Twin Valley|MN|47.25|-96.25
+Twining|MI|44.13|-83.85
+Twinsburg|OH|41.33|-81.46
+Twisp|WA|48.36|-120.14
+Two Buttes|CO|37.52|-102.43
+Two Dot|MT|46.42|-110.07
+Two Harbors|MN|47.04|-91.68
+Two Rivers|AK|64.87|-146.90
+Two Rivers|WI|44.17|-87.59
+Ty Ty|GA|31.47|-83.65
+Tyaskin|MD|38.28|-75.85
+Tybee Island|GA|32.01|-80.85
+Tye|TX|32.45|-99.87
+Tygh Valley|OR|45.22|-121.29
+Tyler|AL|32.32|-86.86
+Tyler|MN|44.28|-96.13
+Tyler Hill|PA|41.70|-75.14
+Tylersburg|PA|41.38|-79.32
+Tylersport|PA|40.35|-75.38
+Tylerton|MD|37.97|-76.02
+Tylertown|MS|31.15|-90.12
+Tynan|TX|28.17|-97.75
+Tyndall|SD|42.99|-97.86
+Tyner|IN|41.41|-86.40
+Tyner|KY|37.37|-83.86
+Tyner|NC|36.25|-76.64
+Tyngsboro|MA|42.67|-71.42
+Tyonek|AK|61.07|-151.14
+Tyringham|MA|42.22|-73.20
+Tyro|KS|37.04|-95.82
+Tyro|VA|37.84|-79.07
+Tyrone|GA|33.47|-84.59
+Tyrone|NM|32.71|-108.30
+Tyrone|NY|42.40|-77.03
+Tyrone|OK|36.96|-101.06
+Tyrone|PA|40.66|-78.24
+Tyronza|AR|35.49|-90.35

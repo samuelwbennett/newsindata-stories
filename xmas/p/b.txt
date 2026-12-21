@@ -1,0 +1,2337 @@
+Birmingham|AL|33.52|-86.83
+Brooklyn|NY|40.65|-73.95
+Buffalo|NY|42.89|-78.87
+Baltimore|MD|39.29|-76.62
+Baton Rouge|LA|30.50|-91.08
+Boston|MA|42.36|-71.06
+Boise|ID|43.55|-116.24
+Bronx|NY|40.85|-73.88
+Bakersfield|CA|35.32|-118.98
+Boca Raton|FL|26.36|-80.10
+Bradenton|FL|27.45|-82.47
+Billings|MT|45.78|-108.50
+Beaumont|TX|30.09|-94.13
+Burbank|CA|34.18|-118.31
+Berkeley|CA|37.87|-122.27
+Bethesda|MD|39.00|-77.12
+Boulder|CO|40.03|-105.28
+Beaverton|OR|45.49|-122.80
+Bridgeport|CT|41.18|-73.20
+Boynton Beach|FL|26.53|-80.08
+Bloomington|IL|40.48|-88.95
+Bloomington|IN|39.17|-86.51
+Bellevue|WA|47.61|-122.17
+Bismarck|ND|46.81|-100.78
+Bowie|MD|38.92|-76.79
+Brooksville|FL|28.55|-82.42
+Bryan|TX|30.67|-96.37
+Battle Creek|MI|42.30|-85.15
+Beaufort|SC|32.43|-80.67
+Bend|OR|44.06|-121.32
+Bethlehem|PA|40.64|-75.39
+Biloxi|MS|30.41|-88.94
+Bozeman|MT|45.65|-111.05
+Belleville|IL|38.54|-89.98
+Bellingham|WA|48.76|-122.49
+Beverly Hills|CA|34.07|-118.40
+Binghamton|NY|42.12|-75.89
+Bossier City|LA|32.54|-93.68
+Bremerton|WA|47.58|-122.64
+Bristol|VA|36.60|-82.19
+Brockton|MA|42.08|-71.02
+Brownsville|TX|25.93|-97.50
+Brunswick|GA|31.22|-81.49
+Burlington|VT|44.44|-73.08
+Butte|MT|46.00|-112.64
+Ballwin|MO|38.60|-90.55
+Bartlesville|OK|36.74|-95.95
+Baytown|TX|29.76|-94.97
+Benton|AR|34.58|-92.61
+Bessemer|AL|33.44|-86.96
+Blacksburg|VA|37.23|-80.41
+Bloomfield Hills|MI|42.58|-83.26
+Bonita Springs|FL|26.35|-81.78
+Bothell|WA|47.78|-122.21
+Bowling Green|KY|36.95|-86.42
+Boyers|PA|41.01|-79.92
+Brandon|FL|27.93|-82.29
+Brattleboro|VT|42.85|-72.56
+Broken Arrow|OK|36.05|-95.80
+Broomfield|CO|39.92|-105.07
+Buena Park|CA|33.85|-118.00
+Bullhead City|AZ|35.15|-114.56
+Bainbridge|GA|30.90|-84.57
+Bay City|MI|43.61|-83.93
+Bayside|NY|40.78|-73.78
+Bedford|TX|32.84|-97.14
+Bellevue|NE|41.15|-95.94
+Bentonville|AR|36.36|-94.22
+Blue Springs|MO|39.02|-94.28
+Boone|IA|42.06|-93.88
+Brandon|MS|32.30|-89.96
+Brea|CA|33.92|-117.88
+Brighton|CO|39.95|-104.79
+Bristol|TN|36.57|-82.19
+Brookfield|WI|43.06|-88.11
+Brookhaven|MS|31.59|-90.45
+Buford|GA|34.08|-84.00
+Burlington|NC|36.05|-79.48
+Burton|MI|42.99|-83.61
+Butler|PA|40.86|-79.90
+Baker|LA|30.55|-91.11
+Bangor|ME|44.81|-68.78
+Barrington|IL|42.24|-87.87
+Barstow|CA|34.89|-117.03
+Barton|VT|44.74|-72.17
+Bartow|FL|27.90|-81.83
+Bastrop|LA|32.77|-91.89
+Batavia|NY|43.00|-78.19
+Batesville|AR|35.76|-91.58
+Baxley|GA|31.78|-82.35
+Bay City|TX|28.92|-95.94
+Bay Saint Louis|MS|30.35|-89.48
+Beaver Springs|PA|40.75|-77.22
+Beckley|WV|37.77|-81.22
+Beeville|TX|28.41|-97.77
+Bel Air|MD|39.53|-76.34
+Bella Vista|AR|36.47|-94.27
+Bellaire|TX|29.77|-95.45
+Belle Chasse|LA|29.84|-90.00
+Belleview|FL|29.15|-82.06
+Belleville|MI|42.20|-83.49
+Bellflower|CA|33.88|-118.12
+Bellmawr|NJ|39.87|-75.09
+Belmar|NJ|40.17|-74.05
+Beloit|WI|42.54|-89.06
+Beltsville|MD|39.04|-76.92
+Bemidji|MN|47.52|-94.84
+Bensenville|IL|41.95|-87.94
+Benton Harbor|MI|42.11|-86.44
+Berea|KY|37.57|-84.29
+Berrien Springs|MI|41.95|-86.35
+Beverly Hills|FL|28.92|-82.47
+Biddeford|ME|43.48|-70.50
+Big Sandy|TX|32.60|-95.11
+Big Spring|TX|32.28|-101.42
+Billerica|MA|42.56|-71.26
+Birmingham|MI|42.55|-83.21
+Bishop|CA|37.43|-118.40
+Blaine|WA|48.98|-122.74
+Blair|NE|41.54|-96.17
+Blairsville|GA|34.88|-83.98
+Bloomingdale|IL|41.89|-88.08
+Blue Bell|PA|40.15|-75.27
+Blythe|CA|33.60|-114.62
+Blytheville|AR|35.93|-89.92
+Boaz|AL|34.17|-86.17
+Boerne|TX|29.81|-98.68
+Bogalusa|LA|30.78|-89.86
+Bolingbrook|IL|41.69|-88.11
+Bonita|CA|32.66|-117.03
+Boone|NC|36.22|-81.67
+Borger|TX|35.67|-101.40
+Boron|CA|35.00|-117.66
+Boulder City|NV|35.95|-114.90
+Bountiful|UT|40.88|-111.88
+Bowling Green|OH|41.38|-83.64
+Bowling Green|VA|38.03|-77.26
+Braggs|OK|35.67|-95.19
+Braintree|MA|42.19|-71.04
+Branchville|NJ|41.16|-74.75
+Branson|MO|36.66|-93.24
+Brenham|TX|30.17|-96.40
+Brentwood|TN|36.02|-86.79
+Brewton|AL|31.12|-87.08
+Brick|NJ|40.06|-74.11
+Bridgewater|MA|41.98|-70.97
+Brighton|MI|42.55|-83.76
+Bristol|CT|41.68|-72.94
+Brookings|SD|44.34|-96.79
+Brookline|MA|42.33|-71.13
+Brownwood|TX|31.77|-99.04
+Bryant|AR|34.60|-92.49
+Buckeye|AZ|33.42|-112.53
+Burke|VA|38.81|-77.29
+Burleson|TX|32.54|-97.31
+Burlingame|CA|37.58|-122.37
+Burlington|MA|42.51|-71.20
+Burnsville|MN|44.75|-93.28
+Buzzards Bay|MA|41.70|-70.57
+Babb|MT|48.88|-113.37
+Babbitt|MN|47.71|-91.96
+Babcock|WI|44.30|-90.10
+Babson Park|FL|27.82|-81.51
+Babson Park|MA|42.30|-71.26
+Babylon|NY|40.70|-73.33
+Backus|MN|46.87|-94.40
+Bacliff|TX|29.51|-94.99
+Baconton|GA|31.39|-84.11
+Bacova|VA|38.05|-79.84
+Bad Axe|MI|43.81|-83.01
+Baden|PA|40.64|-80.20
+Badger|CA|36.63|-119.01
+Badger|IA|42.61|-94.15
+Badger|MN|48.79|-96.10
+Badger|SD|44.49|-97.22
+Badin|NC|35.41|-80.12
+Bagdad|AZ|34.58|-113.18
+Bagdad|FL|30.60|-87.03
+Bagdad|KY|38.26|-85.07
+Baggs|WY|41.03|-107.67
+Bagley|IA|41.83|-94.44
+Bagley|MN|47.49|-95.41
+Bagley|WI|42.92|-91.07
+Bagwell|TX|33.84|-95.15
+Bahama|NC|36.16|-78.89
+Bailey|CO|39.45|-105.47
+Bailey|MI|43.28|-85.83
+Bailey|MS|32.47|-88.72
+Bailey|NC|35.81|-78.09
+Bailey|TX|33.43|-96.17
+Bailey Island|ME|43.73|-70.00
+Baileys Harbor|WI|45.06|-87.17
+Baileyton|AL|34.27|-86.62
+Baileyville|IL|42.19|-89.59
+Baileyville|KS|39.88|-96.18
+Baileyville|ME|45.10|-67.47
+Bainbridge|IN|39.76|-86.81
+Bainbridge|NY|42.31|-75.49
+Bainbridge|OH|39.21|-83.28
+Bainbridge|PA|40.11|-76.67
+Bainbridge Island|WA|47.65|-122.54
+Bainville|MT|48.16|-104.20
+Baird|TX|32.39|-99.38
+Bairdford|PA|40.63|-79.88
+Bairoil|WY|42.23|-107.56
+Baisden|WV|37.58|-81.91
+Baker|CA|35.36|-116.06
+Baker|FL|30.83|-86.68
+Baker|MT|46.36|-104.27
+Baker|NV|38.96|-114.24
+Baker|WV|39.07|-78.77
+Baker City|OR|44.77|-117.83
+Bakers Mills|NY|43.61|-74.02
+Bakersfield|MO|36.53|-92.15
+Bakersfield|VT|44.79|-72.77
+Bakerstown|PA|40.65|-79.93
+Bakersville|NC|36.03|-82.17
+Bakersville|OH|40.36|-81.64
+Bakerton|WV|39.32|-77.88
+Bakewell|TN|35.35|-85.14
+Bala Cynwyd|PA|40.01|-75.23
+Balaton|MN|44.23|-95.88
+Balch Springs|TX|32.73|-96.62
+Bald Knob|AR|35.31|-91.55
+Baldwin|GA|34.46|-83.48
+Baldwin|IA|42.07|-90.82
+Baldwin|IL|38.18|-89.84
+Baldwin|LA|29.85|-91.55
+Baldwin|MD|39.52|-76.49
+Baldwin|MI|43.89|-85.88
+Baldwin|ND|46.95|-100.76
+Baldwin|NY|40.65|-73.61
+Baldwin|WI|44.97|-92.37
+Baldwin City|KS|38.80|-95.23
+Baldwin Park|CA|34.10|-117.97
+Baldwin Place|NY|41.34|-73.75
+Baldwinsville|NY|43.16|-76.32
+Baldwinville|MA|42.59|-72.06
+Baldwyn|MS|34.53|-88.64
+Balfour|ND|47.97|-100.52
+Balko|OK|36.60|-100.71
+Ball|LA|31.42|-92.39
+Ball Ground|GA|34.34|-84.38
+Ballantine|MT|45.95|-108.12
+Ballard|WV|37.50|-80.76
+Ballentine|SC|34.13|-81.23
+Ballico|CA|37.45|-120.69
+Ballinger|TX|31.75|-99.96
+Ballouville|CT|41.88|-71.86
+Ballston Lake|NY|42.92|-73.86
+Ballston Spa|NY|43.01|-73.85
+Bally|PA|40.41|-75.58
+Balm|FL|27.76|-82.27
+Balmorhea|TX|30.98|-103.74
+Balsam|NC|35.43|-83.09
+Balsam Grove|NC|35.23|-82.88
+Balsam Lake|WI|45.46|-92.42
+Balta|ND|48.17|-100.04
+Baltic|CT|41.63|-72.08
+Baltic|OH|40.45|-81.68
+Baltic|SD|43.73|-96.76
+Baltimore|OH|39.86|-82.62
+Bamberg|SC|33.28|-81.02
+Banco|VA|38.45|-78.28
+Bancroft|IA|43.29|-94.21
+Bancroft|ID|42.72|-111.84
+Bancroft|MI|42.88|-84.12
+Bancroft|NE|42.03|-96.62
+Bancroft|WI|44.31|-89.53
+Bancroft|WV|38.51|-81.84
+Bandana|KY|37.15|-88.95
+Bandera|TX|29.73|-99.05
+Bandon|OR|43.10|-124.40
+Bandy|VA|37.17|-81.65
+Bangall|NY|41.88|-73.69
+Bangor|CA|39.39|-121.41
+Bangor|MI|42.33|-86.13
+Bangor|PA|40.85|-75.17
+Bangor|WI|43.87|-90.98
+Bangs|TX|31.75|-99.16
+Banks|AL|31.84|-85.80
+Banks|AR|33.55|-92.26
+Banks|ID|44.08|-116.12
+Banks|OR|45.65|-123.12
+Bankston|AL|33.70|-87.69
+Banner|KY|37.57|-82.68
+Banner|MS|34.09|-89.42
+Banner|WY|44.60|-106.80
+Banner Elk|NC|36.17|-81.84
+Banning|CA|33.93|-116.89
+Bannister|MI|43.16|-84.36
+Bannock|OH|40.10|-80.98
+Banquete|TX|27.81|-97.79
+Bantam|CT|41.72|-73.25
+Bantry|ND|48.54|-100.60
+Bapchule|AZ|33.14|-111.91
+Baptistown|NJ|40.52|-75.01
+Bar Harbor|ME|44.37|-68.24
+Bar Mills|ME|43.61|-70.55
+Baraboo|WI|43.48|-89.75
+Baraga|MI|46.80|-88.58
+Barataria|LA|29.70|-90.11
+Barbeau|MI|46.28|-84.22
+Barberton|OH|41.02|-81.62
+Barberville|FL|29.20|-81.41
+Barboursville|VA|38.21|-78.31
+Barboursville|WV|38.39|-82.30
+Barbourville|KY|36.87|-83.89
+Barclay|MD|39.13|-75.86
+Barco|NC|36.36|-75.98
+Bard|CA|32.78|-114.56
+Bard|NM|35.13|-103.16
+Bardolph|IL|40.49|-90.56
+Bardstown|KY|37.81|-85.46
+Bardwell|KY|36.86|-89.02
+Bardwell|TX|32.27|-96.70
+Bargersville|IN|39.50|-86.18
+Barhamsville|VA|37.46|-76.83
+Baring|MO|40.25|-92.23
+Baring|WA|47.77|-121.48
+Barium Springs|NC|35.72|-80.90
+Bark River|MI|45.70|-87.21
+Barker|NY|43.34|-78.54
+Barker|TX|29.78|-95.68
+Barkhamsted|CT|41.93|-72.91
+Barksdale|TX|29.83|-100.11
+Barksdale Afb|LA|32.51|-93.64
+Barling|AR|35.33|-94.31
+Barlow|KY|37.05|-89.04
+Barlow|OH|39.40|-81.66
+Barnard|KS|39.18|-98.07
+Barnard|MO|40.19|-94.81
+Barnard|SD|45.73|-98.50
+Barnard|VT|43.73|-72.62
+Barnardsville|NC|35.77|-82.46
+Barnegat|NJ|39.76|-74.25
+Barnegat Light|NJ|39.75|-74.11
+Barnes|KS|39.68|-96.87
+Barnes City|IA|41.49|-92.47
+Barneston|NE|40.05|-96.58
+Barnesville|GA|33.05|-84.15
+Barnesville|MD|39.22|-77.38
+Barnesville|MN|46.65|-96.42
+Barnesville|NC|34.41|-79.05
+Barnesville|OH|39.99|-81.14
+Barnesville|PA|40.81|-76.06
+Barnet|VT|44.32|-72.08
+Barnett|MO|38.40|-92.67
+Barneveld|NY|43.22|-75.16
+Barneveld|WI|43.02|-89.90
+Barney|GA|31.01|-83.52
+Barney|ND|46.25|-96.97
+Barnhart|MO|38.34|-90.41
+Barnhart|TX|31.16|-101.19
+Barnhill|IL|38.28|-88.36
+Barnsdall|OK|36.54|-96.13
+Barnstable|MA|41.70|-70.30
+Barnstead|NH|43.33|-71.29
+Barnum|IA|42.52|-94.37
+Barnum|MN|46.52|-92.63
+Barnwell|SC|33.23|-81.35
+Baroda|MI|41.95|-86.49
+Barrackville|WV|39.51|-80.17
+Barre|MA|42.41|-72.11
+Barre|VT|44.19|-72.49
+Barren Springs|VA|36.91|-80.81
+Barrett|MN|45.90|-95.88
+Barrington|NH|43.20|-71.04
+Barrington|NJ|39.87|-75.06
+Barrington|RI|41.74|-71.32
+Barron|WI|45.40|-91.85
+Barronett|WI|45.62|-92.02
+Barrow|AK|71.23|-156.82
+Barry|IL|39.70|-91.03
+Barry|MN|45.56|-96.56
+Barry|TX|32.10|-96.63
+Barryton|MI|43.75|-85.15
+Barrytown|NY|42.00|-73.92
+Barryville|NY|41.49|-74.92
+Barstow|IL|41.51|-90.36
+Barstow|MD|38.53|-76.62
+Barstow|TX|31.46|-103.40
+Bart|PA|40.02|-76.30
+Bartelso|IL|38.54|-89.46
+Bartlett|IL|41.98|-88.21
+Bartlett|KS|37.06|-95.21
+Bartlett|NE|41.87|-98.56
+Bartlett|NH|44.08|-71.29
+Bartlett|OH|39.42|-81.82
+Bartlett|TX|30.80|-97.43
+Bartley|NE|40.26|-100.29
+Bartley|WV|37.34|-81.74
+Barto|PA|40.38|-75.57
+Barton|AR|34.55|-90.77
+Barton|MD|39.53|-79.03
+Barton|NY|42.07|-76.40
+Barton|OH|40.11|-80.84
+Barton City|MI|44.70|-83.60
+Bartonsville|PA|41.01|-75.30
+Bartow|GA|32.86|-82.47
+Bartow|WV|38.55|-79.80
+Barwick|GA|30.89|-83.74
+Basalt|CO|39.35|-107.00
+Basalt|ID|43.32|-112.16
+Basco|IL|40.33|-91.20
+Bascom|FL|30.95|-85.10
+Bascom|OH|41.13|-83.29
+Basehor|KS|39.13|-94.96
+Basile|LA|30.50|-92.57
+Basin|MT|46.33|-112.20
+Basin|WY|44.38|-108.04
+Baskerville|VA|36.72|-78.28
+Baskett|KY|37.87|-87.46
+Baskin|LA|32.29|-91.71
+Basking Ridge|NJ|40.68|-74.56
+Basom|NY|43.08|-78.40
+Bass Harbor|ME|44.24|-68.34
+Bass Lake|CA|37.32|-119.56
+Bassett|AR|35.54|-90.13
+Bassett|NE|42.58|-99.54
+Bassett|VA|36.75|-80.01
+Bassett|WI|42.54|-88.23
+Bassfield|MS|31.50|-89.70
+Bastian|VA|37.16|-81.20
+Bastrop|TX|30.14|-97.29
+Basye|VA|38.81|-78.78
+Bat Cave|NC|35.45|-82.29
+Batavia|IA|40.99|-92.14
+Batavia|IL|41.85|-88.31
+Batavia|OH|39.10|-84.15
+Batchelor|LA|30.83|-91.69
+Batchtown|IL|39.07|-90.66
+Bates|OR|44.71|-118.65
+Bates City|MO|39.02|-94.08
+Batesburg|SC|33.87|-81.55
+Batesland|SD|43.11|-102.20
+Batesville|IN|39.30|-85.22
+Batesville|MS|34.31|-89.94
+Batesville|TX|28.93|-99.61
+Batesville|VA|38.00|-78.73
+Bath|IL|40.15|-90.17
+Bath|IN|39.50|-84.84
+Bath|ME|43.91|-69.83
+Bath|MI|42.82|-84.45
+Bath|NC|35.47|-76.77
+Bath|NH|44.18|-71.98
+Bath|NY|42.36|-77.30
+Bath|OH|41.19|-81.64
+Bath|PA|40.76|-75.41
+Bath|SC|33.50|-81.87
+Bath|SD|45.46|-98.36
+Bath Springs|TN|35.45|-88.13
+Bathgate|ND|48.87|-97.48
+Batson|TX|30.23|-94.61
+Battery Park|VA|37.00|-76.57
+Battiest|OK|34.39|-94.92
+Battle Creek|IA|42.33|-95.60
+Battle Creek|NE|41.99|-97.60
+Battle Ground|IN|40.52|-86.82
+Battle Ground|WA|45.79|-122.53
+Battle Lake|MN|46.31|-95.71
+Battle Mountain|NV|40.62|-116.96
+Battleboro|NC|36.01|-77.71
+Battlement Mesa|CO|39.43|-108.02
+Battletown|KY|38.04|-86.30
+Baudette|MN|48.69|-94.60
+Bausman|PA|40.02|-76.33
+Bauxite|AR|34.51|-92.48
+Baxter|IA|41.82|-93.16
+Baxter|KY|36.87|-83.31
+Baxter|MN|46.34|-94.28
+Baxter|TN|36.12|-85.64
+Baxter|WV|39.54|-80.14
+Baxter Springs|KS|37.03|-94.74
+Bay|AR|35.75|-90.55
+Bay Center|WA|46.63|-123.95
+Bay City|OR|45.52|-123.88
+Bay City|WI|44.62|-92.45
+Bay Minette|AL|30.86|-87.76
+Bay Pines|FL|27.81|-82.78
+Bay Port|MI|43.84|-83.35
+Bay Shore|MI|45.36|-85.10
+Bay Shore|NY|40.71|-73.24
+Bay Springs|MS|31.94|-89.23
+Bay Village|OH|41.48|-81.93
+Bayard|IA|41.85|-94.56
+Bayard|NE|41.76|-103.30
+Bayard|NM|32.76|-108.13
+Bayard|WV|39.27|-79.36
+Bayboro|NC|35.15|-76.75
+Bayfield|CO|37.26|-107.61
+Bayfield|WI|46.84|-90.82
+Baylis|IL|39.76|-90.88
+Bayonne|NJ|40.67|-74.12
+Bayou La Batre|AL|30.41|-88.25
+Bayport|MN|45.02|-92.78
+Bayport|NY|40.74|-73.05
+Bays|KY|37.64|-83.24
+Bayside|CA|40.83|-124.06
+Bayside|TX|28.10|-97.21
+Bayview|ID|47.98|-116.55
+Bayville|NJ|39.91|-74.15
+Bayville|NY|40.91|-73.56
+Bazine|KS|38.46|-99.70
+Beach|ND|46.93|-103.98
+Beach City|OH|40.66|-81.59
+Beach Haven|NJ|39.64|-74.19
+Beach Haven|PA|41.07|-76.18
+Beach Lake|PA|41.60|-75.12
+Beachwood|NJ|39.93|-74.20
+Beachwood|OH|41.47|-81.52
+Beacon|IA|41.27|-92.68
+Beacon|NY|41.51|-73.96
+Beacon Falls|CT|41.44|-73.06
+Beale Afb|CA|39.11|-121.36
+Bealeton|VA|38.55|-77.76
+Beallsville|MD|39.18|-77.41
+Beallsville|OH|39.85|-81.04
+Beallsville|PA|40.07|-80.02
+Beals|ME|44.51|-67.61
+Beaman|IA|42.24|-92.82
+Bean Station|TN|36.32|-83.31
+Bear|DE|39.61|-75.67
+Bear Branch|KY|37.19|-83.50
+Bear Creek|AL|34.16|-87.74
+Bear Creek|NC|35.61|-79.37
+Bear Creek|PA|41.19|-75.72
+Bear Creek|WI|44.53|-88.74
+Bear Lake|MI|44.43|-86.14
+Bear Lake|PA|41.97|-79.46
+Bear Mountain|NY|41.16|-74.06
+Bear River City|UT|41.61|-112.12
+Bearcreek|MT|45.16|-109.16
+Bearden|AR|33.73|-92.62
+Beardsley|MN|45.55|-96.71
+Beardstown|IL|40.00|-90.42
+Bearsville|NY|42.04|-74.16
+Beasley|TX|29.48|-95.97
+Beason|IL|40.14|-89.19
+Beatrice|AL|31.73|-87.17
+Beatrice|NE|40.27|-96.74
+Beattie|KS|39.90|-96.43
+Beatty|NV|36.82|-116.61
+Beatty|OR|42.44|-121.22
+Beattyville|KY|37.60|-83.71
+Beaufort|MO|38.43|-91.17
+Beaufort|NC|34.76|-76.62
+Beaumont|CA|33.95|-116.97
+Beaumont|KS|37.66|-96.53
+Beaumont|KY|36.87|-85.64
+Beaumont|MS|31.17|-88.92
+Beaumont|VA|37.73|-77.89
+Beauty|KY|37.84|-82.44
+Beaver|AK|66.36|-147.40
+Beaver|AR|36.43|-93.70
+Beaver|IA|42.04|-94.14
+Beaver|KY|37.38|-82.69
+Beaver|OH|39.03|-82.85
+Beaver|OK|36.83|-100.52
+Beaver|OR|45.28|-123.82
+Beaver|PA|40.70|-80.34
+Beaver|UT|38.28|-112.63
+Beaver|WA|48.07|-124.31
+Beaver|WV|37.75|-81.07
+Beaver Bay|MN|47.26|-91.36
+Beaver City|NE|40.13|-99.81
+Beaver Creek|MN|43.62|-96.37
+Beaver Crossing|NE|40.79|-97.29
+Beaver Dam|KY|37.39|-86.87
+Beaver Dam|WI|43.46|-88.84
+Beaver Dams|NY|42.28|-76.97
+Beaver Falls|NY|43.89|-75.43
+Beaver Falls|PA|40.77|-80.36
+Beaver Island|MI|45.67|-85.55
+Beaver Meadows|PA|40.93|-75.91
+Beavercreek|OR|45.26|-122.48
+Beaverdale|PA|40.32|-78.70
+Beaverdam|OH|40.83|-83.98
+Beaverdam|VA|37.90|-77.63
+Beaverton|AL|33.94|-88.02
+Beaverton|MI|43.89|-84.42
+Beavertown|PA|40.78|-77.17
+Beaverville|IL|40.97|-87.62
+Beccaria|PA|40.77|-78.45
+Bechtelsville|PA|40.38|-75.63
+Beckemeyer|IL|38.61|-89.43
+Becker|MN|45.44|-93.84
+Becker|MS|33.87|-88.46
+Becket|MA|42.36|-73.12
+Beckville|TX|32.25|-94.46
+Beckwourth|CA|39.77|-120.41
+Bedford|IA|40.67|-94.73
+Bedford|IN|38.87|-86.49
+Bedford|KY|38.59|-85.31
+Bedford|MA|42.48|-71.28
+Bedford|MI|42.40|-85.23
+Bedford|NH|42.94|-71.52
+Bedford|NY|41.19|-73.64
+Bedford|OH|41.39|-81.52
+Bedford|PA|39.99|-78.53
+Bedford|VA|37.32|-79.53
+Bedford|WY|42.87|-110.94
+Bedford Hills|NY|41.23|-73.69
+Bedford Park|IL|41.81|-87.69
+Bedias|TX|30.71|-95.95
+Bedminster|NJ|40.66|-74.64
+Bedminster|PA|40.43|-75.18
+Bedrock|CO|38.25|-108.98
+Bee|NE|41.00|-97.07
+Bee|VA|37.10|-82.19
+Bee Branch|AR|35.47|-92.38
+Bee Spring|KY|37.30|-86.28
+Beebe|AR|35.09|-91.91
+Beebe Plain|VT|45.01|-72.14
+Beech Bluff|TN|35.59|-88.64
+Beech Bottom|WV|40.23|-80.65
+Beech Creek|KY|37.17|-87.06
+Beech Creek|PA|41.08|-77.59
+Beech Grove|AR|36.13|-90.69
+Beech Grove|IN|39.72|-86.09
+Beech Grove|KY|37.62|-87.40
+Beech Island|SC|33.47|-81.86
+Beecher|IL|41.34|-87.61
+Beecher City|IL|39.18|-88.80
+Beecher Falls|VT|45.01|-71.49
+Beechgrove|TN|35.64|-86.20
+Beechmont|KY|37.17|-87.03
+Beedeville|AR|35.43|-91.11
+Beeler|KS|38.44|-100.19
+Beemer|NE|41.94|-96.81
+Beersheba Springs|TN|35.47|-85.69
+Beeson|WV|37.49|-81.21
+Beetown|WI|42.80|-90.89
+Beggs|OK|35.79|-96.03
+Beirne|AR|33.89|-93.20
+Bejou|MN|47.45|-95.95
+Bel Alton|MD|38.47|-76.98
+Belcamp|MD|39.48|-76.24
+Belcher|KY|37.35|-82.34
+Belcher|LA|32.75|-93.85
+Belchertown|MA|42.28|-72.41
+Belcourt|ND|48.84|-99.77
+Belden|CA|40.01|-121.25
+Belden|MS|34.31|-88.85
+Belden|NE|42.40|-97.20
+Beldenville|WI|44.77|-92.44
+Belding|MI|43.09|-85.23
+Belen|MS|34.24|-90.29
+Belen|NM|34.65|-106.70
+Belews Creek|NC|36.23|-80.09
+Belfair|WA|47.43|-122.93
+Belfast|ME|44.44|-69.01
+Belfast|NY|42.32|-78.09
+Belfast|TN|35.41|-86.71
+Belfield|ND|46.82|-103.13
+Belford|NJ|40.42|-74.09
+Belfry|KY|37.64|-82.26
+Belfry|MT|45.05|-109.08
+Belgium|WI|43.50|-87.85
+Belgrade|ME|44.47|-69.86
+Belgrade|MN|45.49|-94.97
+Belgrade|MO|37.79|-90.86
+Belgrade|MT|45.78|-111.14
+Belgrade|NE|41.46|-98.09
+Belgrade Lakes|ME|44.53|-69.89
+Belhaven|NC|35.45|-76.64
+Belington|WV|39.02|-79.95
+Belk|AL|33.65|-87.93
+Belknap|IL|37.33|-88.95
+Bell|CA|33.98|-118.19
+Bell|FL|29.78|-82.87
+Bell Buckle|TN|35.64|-86.39
+Bell City|LA|30.11|-93.04
+Bell City|MO|37.01|-89.80
+Bell Gardens|CA|33.97|-118.15
+Bella Vista|CA|40.74|-122.07
+Bellaire|MI|44.98|-85.23
+Bellaire|OH|40.02|-80.76
+Bellamy|AL|32.45|-88.13
+Bellarthur|NC|35.58|-77.51
+Bellbrook|OH|39.64|-84.08
+Belle|MO|38.27|-91.73
+Belle|WV|38.23|-81.50
+Belle Center|OH|40.50|-83.77
+Belle Fourche|SD|44.67|-103.84
+Belle Glade|FL|26.68|-80.67
+Belle Haven|VA|37.56|-75.87
+Belle Mead|NJ|40.45|-74.66
+Belle Mina|AL|34.66|-86.88
+Belle Plaine|IA|41.90|-92.26
+Belle Plaine|KS|37.41|-97.29
+Belle Plaine|MN|44.61|-93.76
+Belle Rive|IL|38.22|-88.76
+Belle Rose|LA|30.03|-91.04
+Belle Valley|OH|39.79|-81.56
+Belle Vernon|PA|40.16|-79.81
+Belleair Beach|FL|27.92|-82.84
+Bellefontaine|MS|33.65|-89.31
+Bellefontaine|OH|40.36|-83.76
+Bellefonte|PA|40.90|-77.77
+Bellemont|AZ|35.24|-111.83
+Bellerose|NY|40.73|-73.72
+Belleview|MO|37.68|-90.80
+Belleville|AR|35.10|-93.45
+Belleville|KS|39.82|-97.63
+Belleville|NJ|40.79|-74.16
+Belleville|NY|43.78|-76.13
+Belleville|PA|40.60|-77.74
+Belleville|WI|42.87|-89.54
+Belleville|WV|39.13|-81.69
+Bellevue|IA|42.26|-90.44
+Bellevue|ID|43.44|-114.25
+Bellevue|KY|39.10|-84.48
+Bellevue|MI|42.45|-85.05
+Bellevue|OH|41.27|-82.86
+Bellevue|TX|33.59|-98.16
+Bellflower|IL|40.34|-88.52
+Bellflower|MO|39.00|-91.35
+Bellingham|MA|42.07|-71.48
+Bellingham|MN|45.16|-96.32
+Bellmont|IL|38.38|-87.91
+Bellmore|IN|39.78|-87.22
+Bellmore|NY|40.67|-73.54
+Bellona|NY|42.76|-77.02
+Bellows Falls|VT|43.15|-72.47
+Bellport|NY|40.77|-72.95
+Bells|TN|35.72|-89.07
+Bells|TX|33.62|-96.42
+Bellvale|NY|41.25|-74.31
+Bellville|GA|32.15|-81.97
+Bellville|OH|40.61|-82.52
+Bellville|TX|29.97|-96.25
+Bellvue|CO|40.63|-105.26
+Bellwood|AL|31.17|-85.79
+Bellwood|IL|41.88|-87.88
+Bellwood|NE|41.35|-97.27
+Bellwood|PA|40.60|-78.34
+Belmond|IA|42.85|-93.62
+Belmont|CA|37.52|-122.29
+Belmont|LA|31.71|-93.50
+Belmont|MA|42.40|-71.18
+Belmont|MI|43.08|-85.56
+Belmont|MS|34.51|-88.23
+Belmont|NC|35.24|-81.04
+Belmont|NH|43.45|-71.49
+Belmont|NY|42.23|-78.01
+Belmont|OH|40.03|-81.01
+Belmont|TX|29.52|-97.68
+Belmont|VT|43.43|-72.83
+Belmont|WA|47.08|-117.18
+Belmont|WI|42.73|-90.34
+Belmont|WV|39.38|-81.26
+Belmore|OH|41.15|-83.94
+Beloit|KS|39.44|-98.12
+Beloit|OH|40.90|-80.99
+Belpre|KS|37.93|-99.09
+Belpre|OH|39.29|-81.60
+Belsano|PA|40.52|-78.88
+Belspring|VA|37.20|-80.62
+Belt|MT|47.38|-110.91
+Belton|KY|37.15|-86.98
+Belton|MO|38.82|-94.53
+Belton|SC|34.51|-82.51
+Belton|TX|31.07|-97.47
+Beltrami|MN|47.57|-96.45
+Belva|WV|38.25|-81.16
+Belvedere Tiburon|CA|37.88|-122.46
+Belvidere|IL|42.26|-88.85
+Belvidere|NC|36.31|-76.54
+Belvidere|NE|40.25|-97.56
+Belvidere|NJ|40.83|-75.05
+Belvidere|SD|43.89|-101.24
+Belvidere|TN|35.14|-86.17
+Belvidere Center|VT|44.72|-72.70
+Belview|MN|44.61|-95.32
+Belvue|KS|39.23|-96.19
+Belzoni|MS|33.18|-90.49
+Bement|IL|39.92|-88.57
+Bemus Point|NY|42.15|-79.36
+Ben Bolt|TX|27.65|-98.08
+Ben Franklin|TX|33.48|-95.77
+Ben Hur|VA|36.74|-83.22
+Ben Lomond|AR|33.81|-94.13
+Ben Lomond|CA|37.09|-122.09
+Ben Wheeler|TX|32.41|-95.64
+Bena|MN|47.35|-94.25
+Bena|VA|37.27|-76.46
+Benavides|TX|27.59|-98.41
+Bend|TX|31.11|-98.48
+Bendena|KS|39.72|-95.18
+Bendersville|PA|39.98|-77.25
+Benedict|KS|37.61|-95.70
+Benedict|MD|38.51|-76.68
+Benedict|MN|47.16|-94.69
+Benedict|ND|47.79|-101.06
+Benedict|NE|41.00|-97.60
+Benedicta|ME|45.81|-68.41
+Benet Lake|WI|42.50|-88.08
+Benezett|PA|41.33|-78.36
+Benge|WA|46.86|-118.16
+Benham|KY|36.96|-82.95
+Benicia|CA|38.07|-122.16
+Benjamin|TX|33.58|-99.79
+Benkelman|NE|40.10|-101.53
+Benld|IL|39.09|-89.80
+Bennet|NE|40.68|-96.51
+Bennett|CO|39.76|-104.43
+Bennett|IA|41.74|-90.97
+Bennett|NC|35.57|-79.52
+Bennettsville|SC|34.63|-79.69
+Bennington|IN|38.88|-85.07
+Bennington|KS|39.02|-97.60
+Bennington|NE|41.36|-96.16
+Bennington|NH|43.01|-71.92
+Bennington|OK|33.98|-96.02
+Bennington|VT|42.88|-73.19
+Benoit|MS|33.64|-91.03
+Benoit|WI|46.50|-91.08
+Bensalem|PA|40.11|-74.94
+Benson|AZ|31.99|-110.29
+Benson|IL|40.83|-89.12
+Benson|MD|39.51|-76.39
+Benson|MN|45.31|-95.58
+Benson|NC|35.40|-78.54
+Benson|VT|43.69|-73.29
+Bent|NM|33.15|-105.86
+Bent Mountain|VA|37.15|-80.12
+Bentley|KS|37.89|-97.52
+Bentley|LA|31.52|-92.49
+Bentley|MI|43.93|-84.11
+Bentleyville|PA|40.12|-80.01
+Benton|CA|37.89|-118.56
+Benton|IA|40.71|-94.37
+Benton|IL|38.00|-88.92
+Benton|KS|37.79|-97.10
+Benton|KY|36.88|-88.35
+Benton|LA|32.70|-93.69
+Benton|MO|37.07|-89.57
+Benton|MS|32.82|-90.28
+Benton|PA|41.22|-76.34
+Benton|TN|35.17|-84.65
+Benton|WI|42.55|-90.35
+Benton City|MO|39.12|-91.77
+Benton City|WA|46.28|-119.49
+Benton Ridge|OH|41.00|-83.79
+Bentonia|MS|32.70|-90.37
+Bentonville|IN|39.66|-85.17
+Bentonville|OH|38.75|-83.61
+Bentonville|VA|38.82|-78.28
+Benwood|WV|40.02|-80.73
+Benzonia|MI|44.60|-86.10
+Berclair|TX|28.53|-97.59
+Berea|OH|41.37|-81.86
+Berea|WV|39.14|-80.93
+Beresford|SD|43.09|-96.78
+Bergen|NY|43.09|-77.96
+Bergenfield|NJ|40.92|-74.00
+Berger|MO|38.64|-91.34
+Bergheim|TX|29.83|-98.58
+Bergholz|OH|40.52|-80.88
+Bergland|MI|46.59|-89.60
+Bergman|AR|36.31|-93.03
+Bergoo|WV|38.49|-80.30
+Bergton|VA|38.79|-78.97
+Berino|NM|32.07|-106.63
+Berkeley|IL|41.89|-87.91
+Berkeley Heights|NJ|40.68|-74.43
+Berkeley Springs|WV|39.55|-78.19
+Berkey|OH|41.70|-83.83
+Berkley|MA|41.84|-71.08
+Berkley|MI|42.50|-83.19
+Berkshire|MA|42.51|-73.19
+Berkshire|NY|42.31|-76.19
+Berlin|CT|41.62|-72.75
+Berlin|GA|31.07|-83.62
+Berlin|MA|42.38|-71.64
+Berlin|MD|38.35|-75.19
+Berlin|ND|46.38|-98.49
+Berlin|NH|44.48|-71.19
+Berlin|NJ|39.78|-74.93
+Berlin|NY|42.69|-73.37
+Berlin|OH|40.56|-81.79
+Berlin|PA|39.92|-78.96
+Berlin|WI|43.98|-88.95
+Berlin Center|OH|41.02|-80.93
+Berlin Heights|OH|41.32|-82.48
+Bern|ID|42.32|-111.39
+Bern|KS|39.96|-95.96
+Bernalillo|NM|35.33|-106.53
+Bernard|IA|42.33|-90.86
+Bernard|ME|44.24|-68.36
+Bernardston|MA|42.70|-72.58
+Bernardsville|NJ|40.72|-74.58
+Berne|IN|40.67|-84.93
+Berne|NY|42.61|-74.15
+Bernhards Bay|NY|43.27|-75.94
+Bernice|LA|32.82|-92.66
+Bernie|MO|36.67|-89.99
+Bernville|PA|40.46|-76.12
+Berrien Center|MI|41.95|-86.28
+Berry|AL|33.69|-87.62
+Berry|KY|38.52|-84.36
+Berry Creek|CA|39.68|-121.37
+Berrysburg|PA|40.60|-76.81
+Berryton|KS|38.94|-95.58
+Berryville|AR|36.35|-93.56
+Berryville|VA|39.15|-77.97
+Bertha|MN|46.25|-95.04
+Berthold|ND|48.31|-101.69
+Berthoud|CO|40.30|-105.11
+Bertram|TX|30.74|-98.05
+Bertrand|MO|36.89|-89.45
+Bertrand|NE|40.56|-99.58
+Berwick|IA|41.67|-93.54
+Berwick|IL|40.78|-90.51
+Berwick|LA|29.69|-91.25
+Berwick|ME|43.29|-70.86
+Berwick|PA|41.07|-76.24
+Berwind|WV|37.27|-81.67
+Berwyn|IL|41.83|-87.79
+Berwyn|PA|40.04|-75.45
+Beryl|UT|37.90|-113.66
+Bessemer|MI|46.48|-90.05
+Bessemer|PA|40.98|-80.49
+Bessemer City|NC|35.28|-81.29
+Bessie|OK|35.39|-98.99
+Bethalto|IL|38.91|-90.03
+Bethania|NC|36.18|-80.34
+Bethany|CT|41.43|-73.00
+Bethany|IL|39.63|-88.75
+Bethany|LA|32.37|-94.00
+Bethany|MO|40.26|-94.02
+Bethany|OK|35.50|-97.64
+Bethany|WV|40.21|-80.55
+Bethany Beach|DE|38.53|-75.07
+Bethel|AK|60.79|-161.76
+Bethel|CT|41.38|-73.40
+Bethel|DE|38.57|-75.62
+Bethel|ME|44.42|-70.80
+Bethel|MN|45.39|-93.23
+Bethel|MO|39.89|-92.03
+Bethel|NC|35.79|-77.37
+Bethel|NY|41.67|-74.89
+Bethel|OH|38.94|-84.09
+Bethel|OK|34.36|-94.84
+Bethel|PA|40.48|-76.27
+Bethel|VT|43.82|-72.65
+Bethel Island|CA|38.03|-121.64
+Bethel Park|PA|40.32|-80.04
+Bethel Springs|TN|35.23|-88.64
+Bethelridge|KY|37.23|-84.76
+Bethesda|OH|40.02|-81.08
+Bethlehem|CT|41.64|-73.21
+Bethlehem|GA|33.93|-83.73
+Bethlehem|IN|38.54|-85.42
+Bethlehem|KY|38.45|-85.02
+Bethlehem|MD|38.74|-75.96
+Bethlehem|NH|44.28|-71.68
+Bethpage|NY|40.74|-73.49
+Bethpage|TN|36.52|-86.31
+Bethune|CO|39.34|-102.43
+Bethune|SC|34.42|-80.37
+Betsy Layne|KY|37.56|-82.63
+Bettendorf|IA|41.55|-90.49
+Betterton|MD|39.37|-76.06
+Bettles Field|AK|65.23|-151.03
+Bettsville|OH|41.25|-83.24
+Beulah|CO|38.08|-104.97
+Beulah|MI|44.63|-86.00
+Beulah|MO|37.62|-91.91
+Beulah|MS|33.79|-90.98
+Beulah|ND|47.27|-101.81
+Beulah|WY|44.54|-104.07
+Beulaville|NC|34.93|-77.77
+Beverly|KS|38.98|-97.98
+Beverly|KY|36.94|-83.56
+Beverly|MA|42.56|-70.88
+Beverly|NJ|40.06|-74.91
+Beverly|OH|39.57|-81.63
+Beverly|WA|46.85|-119.91
+Beverly|WV|38.83|-79.87
+Beverly Shores|IN|41.69|-86.98
+Bevier|MO|39.75|-92.56
+Bevington|IA|41.36|-93.79
+Bevinsville|KY|37.35|-82.74
+Bexar|AR|36.29|-92.06
+Beyer|PA|40.79|-79.20
+Bible School Park|NY|42.08|-76.10
+Bickleton|WA|45.96|-120.10
+Bickmore|WV|38.37|-81.09
+Bicknell|IN|38.77|-87.31
+Bicknell|UT|38.33|-111.53
+Biddeford Pool|ME|43.44|-70.34
+Biddle|MT|45.10|-105.34
+Bidwell|OH|38.93|-82.27
+Bieber|CA|41.13|-121.13
+Bienville|LA|32.25|-92.91
+Big Arm|MT|47.80|-114.30
+Big Bar|CA|40.75|-123.23
+Big Bay|MI|46.82|-87.73
+Big Bear City|CA|34.26|-116.81
+Big Bear Lake|CA|34.23|-116.91
+Big Bend|CA|40.97|-121.83
+Big Bend|WI|42.89|-88.21
+Big Bend|WV|38.97|-81.14
+Big Bend National Park|TX|29.29|-103.30
+Big Cabin|OK|36.53|-95.22
+Big Clifty|KY|37.53|-86.14
+Big Cove Tannery|PA|39.81|-78.06
+Big Creek|CA|37.20|-119.25
+Big Creek|KY|37.16|-83.57
+Big Creek|MS|33.85|-89.44
+Big Creek|WV|38.00|-82.04
+Big Falls|MN|48.16|-93.73
+Big Falls|WI|44.62|-89.02
+Big Flat|AR|36.01|-92.39
+Big Flats|NY|42.15|-76.95
+Big Horn|WY|44.65|-107.02
+Big Indian|NY|42.07|-74.45
+Big Island|VA|37.53|-79.38
+Big Lake|AK|61.52|-149.95
+Big Lake|MN|45.35|-93.74
+Big Lake|TX|31.42|-101.54
+Big Laurel|KY|36.98|-83.22
+Big Oak Flat|CA|37.82|-120.26
+Big Pine|CA|37.17|-118.29
+Big Pine Key|FL|24.68|-81.36
+Big Piney|WY|42.65|-110.12
+Big Pool|MD|39.65|-78.01
+Big Prairie|OH|40.62|-82.07
+Big Rapids|MI|43.69|-85.48
+Big Rock|IL|41.76|-88.54
+Big Rock|TN|36.57|-87.74
+Big Rock|VA|37.35|-82.20
+Big Run|PA|40.97|-78.88
+Big Run|WV|39.58|-80.58
+Big Sandy|MT|48.15|-110.08
+Big Sandy|TN|36.23|-88.06
+Big Sandy|WV|37.46|-81.70
+Big Sky|MT|45.28|-111.37
+Big Springs|NE|41.07|-102.09
+Big Springs|WV|38.99|-81.07
+Big Stone City|SD|45.28|-96.56
+Big Stone Gap|VA|36.86|-82.76
+Big Sur|CA|36.25|-121.70
+Big Timber|MT|45.83|-109.96
+Big Wells|TX|28.57|-99.58
+Bigelow|AR|34.98|-92.63
+Bigelow|MN|43.53|-95.65
+Bigfoot|TX|29.05|-98.86
+Bigfork|MN|47.75|-93.67
+Bigfork|MT|48.06|-114.07
+Biggers|AR|36.28|-90.85
+Biggs|CA|39.42|-121.72
+Biggsville|IL|40.85|-90.86
+Bighill|KY|37.55|-84.21
+Bighorn|MT|46.00|-107.31
+Bigler|PA|40.98|-78.31
+Biglerville|PA|39.93|-77.29
+Billings|MO|37.06|-93.55
+Billings|NY|41.67|-73.76
+Billings|OK|36.52|-97.42
+Billingsley|AL|32.66|-86.72
+Bim|WV|37.92|-81.69
+Bimble|KY|36.89|-83.83
+Binford|ND|47.57|-98.35
+Bingen|WA|45.78|-121.63
+Binger|OK|35.31|-98.31
+Bingham|IL|39.11|-89.21
+Bingham|ME|45.07|-69.89
+Bingham|NE|42.02|-102.09
+Bingham Canyon|UT|40.56|-112.10
+Bingham Lake|MN|43.89|-95.05
+Biola|CA|36.80|-120.02
+Bippus|IN|40.94|-85.62
+Birch Harbor|ME|44.38|-68.03
+Birch River|WV|38.49|-80.75
+Birch Run|MI|43.26|-83.79
+Birch Tree|MO|36.95|-91.50
+Birchdale|MN|48.62|-94.17
+Birchleaf|VA|37.14|-82.24
+Birchrunville|PA|39.98|-75.75
+Birchwood|TN|35.35|-84.96
+Birchwood|WI|45.64|-91.58
+Bird City|KS|39.76|-101.53
+Bird In Hand|PA|40.06|-76.18
+Bird Island|MN|44.75|-94.87
+Birds Landing|CA|38.15|-121.84
+Birdsboro|PA|40.26|-75.83
+Birdseye|IN|38.30|-86.71
+Birdsnest|VA|37.44|-75.88
+Birmingham|IA|40.86|-91.95
+Birmingham|NJ|39.98|-74.71
+Birmingham|OH|41.33|-82.36
+Birnamwood|WI|44.93|-89.21
+Birney|MT|45.29|-106.51
+Bisbee|AZ|31.41|-109.91
+Bisbee|ND|48.63|-99.38
+Biscoe|AR|34.87|-91.39
+Biscoe|NC|35.36|-79.78
+Bishop|GA|33.81|-83.48
+Bishop|TX|27.59|-97.78
+Bishop|VA|37.20|-81.56
+Bishop Hill|IL|41.20|-90.12
+Bishopville|MD|38.43|-75.19
+Bishopville|SC|34.22|-80.28
+Bismarck|AR|34.31|-93.19
+Bismarck|IL|40.26|-87.61
+Bismarck|MO|37.75|-90.60
+Bison|KS|38.52|-99.20
+Bison|OK|36.20|-97.88
+Bison|SD|45.52|-102.48
+Bitely|MI|43.73|-85.88
+Bittinger|MD|39.60|-79.22
+Bivalve|MD|38.30|-75.89
+Bivins|TX|32.97|-94.14
+Biwabik|MN|47.53|-92.34
+Bixby|MO|37.66|-91.12
+Bixby|OK|35.94|-95.88
+Blachly|OR|44.20|-123.53
+Black|AL|31.01|-85.75
+Black|MO|37.55|-90.99
+Black Canyon City|AZ|34.08|-112.13
+Black Creek|NC|35.64|-77.93
+Black Creek|NY|42.29|-78.23
+Black Creek|WI|44.47|-88.45
+Black Diamond|WA|47.31|-122.01
+Black Eagle|MT|47.53|-111.28
+Black Earth|WI|43.13|-89.74
+Black Hawk|CO|39.82|-105.48
+Black Hawk|SD|44.15|-103.35
+Black Lick|PA|40.47|-79.19
+Black Mountain|NC|35.60|-82.29
+Black Oak|AR|35.84|-90.40
+Black River|MI|44.81|-83.34
+Black River|NY|44.00|-75.80
+Black River Falls|WI|44.30|-90.83
+Black Rock|AR|36.11|-91.12
+Blackburn|MO|39.10|-93.43
+Blackduck|MN|47.74|-94.50
+Blackey|KY|37.16|-83.00
+Blackfoot|ID|43.19|-112.36
+Blacklick|OH|40.02|-82.81
+Blacksburg|SC|35.11|-81.49
+Blackshear|GA|31.29|-82.26
+Blackstock|SC|34.58|-81.12
+Blackstone|IL|41.07|-88.65
+Blackstone|MA|42.03|-71.53
+Blackstone|VA|37.09|-77.99
+Blacksville|WV|39.71|-80.23
+Blackville|SC|33.36|-81.27
+Blackwater|MO|38.97|-92.97
+Blackwater|VA|36.64|-82.99
+Blackwell|MO|38.05|-90.63
+Blackwell|OK|36.80|-97.29
+Blackwell|TX|32.08|-100.31
+Blackwood|NJ|39.79|-75.04
+Bladen|NE|40.30|-98.60
+Bladenboro|NC|34.57|-78.78
+Bladensburg|MD|38.94|-76.93
+Bladensburg|OH|40.28|-82.28
+Blain|PA|40.33|-77.51
+Blaine|KY|38.03|-82.85
+Blaine|ME|46.50|-67.87
+Blaine|OH|40.07|-80.82
+Blaine|TN|36.16|-83.68
+Blair|OK|34.78|-99.33
+Blair|SC|34.50|-81.35
+Blair|WI|44.30|-91.22
+Blair|WV|37.88|-81.83
+Blairs|VA|36.68|-79.37
+Blairs Mills|PA|40.25|-77.77
+Blairsburg|IA|42.49|-93.66
+Blairsden Graeagle|CA|40.19|-120.17
+Blairstown|IA|41.91|-92.08
+Blairstown|MO|38.53|-93.92
+Blairstown|NJ|40.97|-74.97
+Blairsville|PA|40.44|-79.25
+Blakely|GA|31.38|-84.94
+Blakely Island|WA|48.56|-122.81
+Blakesburg|IA|40.96|-92.62
+Blakeslee|OH|41.52|-84.73
+Blakeslee|PA|41.05|-75.53
+Blanca|CO|37.43|-105.52
+Blanch|NC|36.47|-79.28
+Blanchard|IA|40.61|-95.21
+Blanchard|ID|48.02|-116.99
+Blanchard|LA|32.57|-93.89
+Blanchard|MI|43.52|-85.06
+Blanchard|ND|47.33|-97.25
+Blanchard|OK|35.12|-97.64
+Blanchard|PA|41.06|-77.60
+Blanchardville|WI|42.81|-89.86
+Blanchester|OH|39.30|-83.97
+Blanco|NM|36.72|-107.83
+Blanco|OK|34.73|-95.73
+Blanco|TX|30.09|-98.41
+Bland|MO|38.31|-91.63
+Bland|VA|37.14|-81.02
+Blandburg|PA|40.68|-78.41
+Blandford|MA|42.18|-72.94
+Blanding|UT|37.59|-109.49
+Blandinsville|IL|40.55|-90.86
+Blandon|PA|40.44|-75.88
+Blanford|IN|39.66|-87.52
+Blanket|TX|31.79|-98.83
+Blauvelt|NY|41.06|-73.96
+Blawenburg|NJ|40.41|-74.70
+Bledsoe|KY|36.93|-83.32
+Bledsoe|TX|33.60|-103.02
+Bleiblerville|TX|30.03|-96.44
+Blencoe|IA|41.92|-96.08
+Blenheim|SC|34.52|-79.64
+Blenker|WI|44.62|-89.92
+Blessing|TX|28.86|-96.22
+Blevins|AR|33.87|-93.58
+Bliss|ID|42.94|-114.91
+Bliss|NY|42.58|-78.26
+Blissfield|MI|41.83|-83.88
+Blissfield|OH|40.40|-81.97
+Block Island|RI|41.17|-71.57
+Blocker|OK|35.06|-95.57
+Blocksburg|CA|40.30|-123.66
+Blockton|IA|40.62|-94.50
+Blodgett|MO|37.00|-89.53
+Blodgett|OR|44.63|-123.61
+Blodgett Mills|NY|42.57|-76.12
+Blomkest|MN|44.95|-95.06
+Bloomburg|TX|33.13|-94.06
+Bloomdale|OH|41.18|-83.57
+Bloomer|WI|45.10|-91.49
+Bloomery|WV|39.36|-78.39
+Bloomfield|CT|41.83|-72.72
+Bloomfield|IA|40.73|-92.40
+Bloomfield|IN|39.03|-86.87
+Bloomfield|KY|37.91|-85.29
+Bloomfield|MO|36.90|-89.95
+Bloomfield|MT|47.41|-104.96
+Bloomfield|NE|42.60|-97.65
+Bloomfield|NJ|40.80|-74.19
+Bloomfield|NM|36.70|-107.98
+Bloomfield|NY|42.89|-77.46
+Blooming Glen|PA|40.37|-75.25
+Blooming Grove|NY|41.41|-74.20
+Blooming Grove|TX|32.08|-96.70
+Blooming Prairie|MN|43.90|-93.06
+Bloomingburg|NY|41.56|-74.43
+Bloomingburg|OH|39.63|-83.41
+Bloomingdale|GA|32.12|-81.31
+Bloomingdale|IN|39.83|-87.26
+Bloomingdale|MI|42.38|-85.96
+Bloomingdale|NJ|41.01|-74.33
+Bloomingdale|NY|44.40|-74.08
+Bloomingdale|OH|40.37|-80.81
+Bloomingrose|WV|38.14|-81.64
+Bloomington|CA|34.07|-117.40
+Bloomington|ID|42.18|-111.41
+Bloomington|MD|39.49|-79.08
+Bloomington|NE|40.14|-99.01
+Bloomington|NY|41.88|-74.04
+Bloomington|TX|28.65|-96.89
+Bloomington|WI|42.87|-90.91
+Bloomington Springs|TN|36.23|-85.66
+Bloomsburg|PA|41.01|-76.44
+Bloomsbury|NJ|40.64|-75.10
+Bloomsdale|MO|38.05|-90.28
+Bloomville|NY|42.35|-74.81
+Bloomville|OH|41.02|-82.99
+Blossburg|PA|41.67|-77.08
+Blossom|TX|33.69|-95.38
+Blossvale|NY|43.23|-75.69
+Blount|WV|38.31|-81.41
+Blounts Creek|NC|35.38|-76.92
+Blountstown|FL|30.44|-85.06
+Blountsville|AL|34.09|-86.57
+Blountville|TN|36.54|-82.37
+Blowing Rock|NC|36.14|-81.70
+Bloxom|VA|37.83|-75.62
+Blue|AZ|33.65|-109.07
+Blue Ball|PA|40.12|-76.05
+Blue Creek|OH|38.78|-83.33
+Blue Creek|WV|38.49|-81.39
+Blue Diamond|NV|36.05|-115.40
+Blue Earth|MN|43.64|-94.09
+Blue Eye|MO|36.55|-93.34
+Blue Gap|AZ|36.17|-109.95
+Blue Grass|IA|41.51|-90.74
+Blue Grass|VA|38.52|-79.56
+Blue Hill|ME|44.43|-68.59
+Blue Hill|NE|40.31|-98.43
+Blue Island|IL|41.66|-87.68
+Blue Jay|CA|34.21|-117.08
+Blue Lake|CA|40.94|-123.89
+Blue Mound|IL|39.70|-89.11
+Blue Mound|KS|38.09|-95.01
+Blue Mounds|WI|43.01|-89.83
+Blue Mountain|AR|35.13|-93.71
+Blue Mountain|MS|34.67|-89.01
+Blue Mountain Lake|NY|43.86|-74.44
+Blue Point|NY|40.75|-73.04
+Blue Rapids|KS|39.67|-96.64
+Blue Ridge|GA|34.86|-84.33
+Blue Ridge|TX|33.31|-96.39
+Blue Ridge|VA|37.39|-79.82
+Blue Ridge Summit|PA|39.74|-77.47
+Blue River|KY|37.63|-82.84
+Blue River|OR|44.18|-122.12
+Blue River|WI|43.24|-90.59
+Blue Rock|OH|39.80|-81.89
+Blue Springs|MS|34.43|-88.86
+Blue Springs|NE|40.14|-96.66
+Bluebell|UT|40.36|-110.22
+Bluefield|VA|37.25|-81.27
+Bluefield|WV|37.27|-81.22
+Bluegrove|TX|33.67|-98.23
+Bluejacket|OK|36.80|-95.10
+Bluemont|VA|39.08|-77.85
+Bluewater|NM|35.26|-107.99
+Bluff|UT|37.28|-109.55
+Bluff City|AR|33.70|-93.16
+Bluff City|KS|37.08|-97.88
+Bluff City|TN|36.48|-82.24
+Bluff Dale|TX|32.29|-98.05
+Bluff Springs|IL|39.98|-90.35
+Bluffs|IL|39.73|-90.53
+Bluffton|AR|34.90|-93.59
+Bluffton|GA|31.52|-84.87
+Bluffton|IN|40.74|-85.16
+Bluffton|MN|46.49|-95.22
+Bluffton|OH|40.88|-83.89
+Bluffton|SC|32.25|-80.87
+Bluffton|TX|30.83|-98.52
+Bluford|IL|38.35|-88.76
+Blum|TX|32.11|-97.37
+Blunt|SD|44.50|-99.95
+Bly|OR|42.40|-121.08
+Blythe|GA|33.29|-82.20
+Blythedale|MO|40.50|-93.90
+Blythewood|SC|34.19|-80.98
+Boalsburg|PA|40.78|-77.78
+Board Camp|AR|34.54|-94.10
+Boardman|OR|45.83|-119.72
+Boaz|KY|36.93|-88.62
+Bob White|WV|37.95|-81.72
+Bobtown|PA|39.76|-79.98
+Boca Grande|FL|26.75|-82.26
+Bock|MN|45.78|-93.55
+Bode|IA|42.87|-94.28
+Bodega|CA|38.35|-122.97
+Bodega Bay|CA|38.33|-123.04
+Bodfish|CA|35.59|-118.48
+Boelus|NE|41.10|-98.70
+Bogard|MO|39.50|-93.54
+Bogart|GA|33.93|-83.51
+Bogata|TX|33.47|-95.19
+Boggstown|IN|39.57|-85.91
+Bogota|NJ|40.87|-74.03
+Bogota|TN|36.16|-89.44
+Bogue|KS|39.38|-99.68
+Bogue Chitto|MS|31.46|-90.47
+Bohannon|VA|37.39|-76.36
+Bohemia|NY|40.77|-73.12
+Boiceville|NY|42.00|-74.27
+Boiling Springs|NC|35.25|-81.67
+Boiling Springs|PA|40.14|-77.12
+Boiling Springs|SC|35.05|-81.98
+Bois D Arc|MO|37.22|-93.54
+Boise City|OK|36.73|-102.54
+Boissevain|VA|37.28|-81.38
+Bokchito|OK|33.99|-96.16
+Bokeelia|FL|26.66|-82.14
+Bokoshe|OK|35.19|-94.79
+Bolckow|MO|40.10|-94.88
+Boles|AR|34.77|-94.06
+Boles|IL|37.45|-88.88
+Boley|OK|35.49|-96.47
+Boligee|AL|32.77|-88.03
+Bolinas|CA|37.91|-122.69
+Boling|TX|29.25|-95.97
+Bolingbroke|GA|32.95|-83.80
+Bolivar|MO|37.61|-93.41
+Bolivar|NY|42.07|-78.14
+Bolivar|OH|40.63|-81.45
+Bolivar|PA|40.37|-79.16
+Bolivar|TN|35.25|-89.00
+Bolivia|NC|34.03|-78.17
+Bolt|WV|37.77|-81.42
+Bolton|CT|41.77|-72.44
+Bolton|MA|42.44|-71.61
+Bolton|MS|32.38|-90.45
+Bolton|NC|34.31|-78.34
+Bolton Landing|NY|43.58|-73.67
+Bombay|NY|44.95|-74.59
+Bomont|WV|38.45|-81.23
+Bomoseen|VT|43.64|-73.21
+Bon Air|AL|33.26|-86.34
+Bon Aqua|TN|35.95|-87.30
+Bon Secour|AL|30.31|-87.74
+Bon Wier|TX|30.69|-93.77
+Bonaire|GA|32.55|-83.60
+Bonanza|OR|42.25|-121.33
+Bonanza|UT|40.02|-109.18
+Bonaparte|IA|40.71|-91.79
+Boncarbo|CO|37.21|-104.72
+Bond|CO|39.87|-106.68
+Bondsville|MA|42.21|-72.34
+Bonduel|WI|44.70|-88.45
+Bondurant|IA|41.70|-93.45
+Bondurant|WY|43.22|-110.34
+Bondville|IL|40.11|-88.37
+Bondville|VT|43.16|-72.91
+Bone Gap|IL|38.45|-88.00
+Bonesteel|SD|43.07|-98.99
+Boneville|GA|33.53|-82.51
+Bonfield|IL|41.16|-88.06
+Bonham|TX|33.58|-96.18
+Bonifay|FL|30.85|-85.69
+Bonita|LA|32.91|-91.68
+Bonlee|NC|35.65|-79.41
+Bonne Terre|MO|37.92|-90.56
+Bonneau|SC|33.27|-79.87
+Bonner|MT|46.87|-113.86
+Bonner Springs|KS|39.07|-94.92
+Bonnerdale|AR|34.38|-93.38
+Bonners Ferry|ID|48.73|-116.33
+Bonney Lake|WA|47.14|-122.16
+Bonnie|IL|38.20|-88.92
+Bonnieville|KY|37.37|-85.90
+Bonnots Mill|MO|38.55|-91.93
+Bonnyman|KY|37.30|-83.25
+Bono|AR|35.91|-90.78
+Bonsall|CA|33.29|-117.19
+Boody|IL|39.76|-89.05
+Booker|TX|36.44|-100.52
+Boomer|NC|36.06|-81.31
+Boomer|WV|38.15|-81.27
+Boon|MI|44.29|-85.61
+Boone|CO|38.26|-104.26
+Boone Grove|IN|41.35|-87.13
+Boones Mill|VA|37.13|-79.96
+Booneville|AR|35.14|-93.93
+Booneville|IA|41.52|-93.88
+Booneville|KY|37.50|-83.66
+Booneville|MS|34.67|-88.54
+Boons Camp|KY|37.82|-82.67
+Boonsboro|MD|39.55|-77.70
+Boonton|NJ|40.91|-74.41
+Boonville|CA|39.02|-123.39
+Boonville|IN|38.05|-87.26
+Boonville|MO|38.95|-92.75
+Boonville|NC|36.23|-80.64
+Boonville|NY|43.48|-75.34
+Booth|AL|32.50|-86.57
+Boothbay|ME|43.89|-69.63
+Boothbay Harbor|ME|43.85|-69.63
+Boothville|LA|29.31|-89.38
+Bordelonville|LA|31.11|-91.91
+Borden|IN|38.44|-85.92
+Bordentown|NJ|40.14|-74.70
+Borderland|WV|37.72|-82.31
+Boring|MD|39.52|-76.80
+Boring|OR|45.43|-122.38
+Borrego Springs|CA|33.24|-116.35
+Borup|MN|47.19|-96.55
+Boscobel|WI|43.14|-90.71
+Bosler|WY|41.57|-105.61
+Bosque|NM|34.50|-106.80
+Bosque Farms|NM|34.88|-106.70
+Boss|MO|37.64|-91.21
+Bostic|NC|35.45|-81.81
+Boston|GA|30.79|-83.80
+Boston|IN|39.74|-84.85
+Boston|KY|37.74|-85.59
+Boston|NY|42.63|-78.74
+Boston|VA|38.54|-78.14
+Bostwick|FL|29.80|-81.63
+Bostwick|GA|33.74|-83.51
+Boswell|IN|40.52|-87.38
+Boswell|OK|34.02|-95.84
+Boswell|PA|40.19|-79.04
+Bosworth|MO|39.48|-93.33
+Botkins|OH|40.47|-84.18
+Botsford|CT|41.37|-73.26
+Bottineau|ND|48.85|-100.43
+Bouckville|NY|42.89|-75.57
+Boulder|MT|46.23|-112.11
+Boulder|UT|37.92|-111.43
+Boulder|WY|42.69|-109.54
+Boulder Creek|CA|37.15|-122.14
+Boulder Junction|WI|46.11|-89.63
+Boulevard|CA|32.67|-116.32
+Bound Brook|NJ|40.57|-74.54
+Bourbon|IN|41.31|-86.12
+Bourbon|MO|38.17|-91.22
+Bourbonnais|IL|41.17|-87.88
+Bourg|LA|29.55|-90.61
+Bourneville|OH|39.28|-83.16
+Bouse|AZ|33.96|-114.00
+Bouton|IA|41.83|-94.00
+Boutte|LA|29.90|-90.39
+Bovard|PA|40.32|-79.50
+Bovey|MN|47.29|-93.37
+Bovill|ID|46.86|-116.39
+Bovina|TX|34.51|-102.88
+Bovina Center|NY|42.27|-74.77
+Bow|NH|43.14|-71.54
+Bow|WA|48.56|-122.41
+Bowbells|ND|48.84|-102.28
+Bowden|WV|38.91|-79.71
+Bowdle|SD|45.45|-99.65
+Bowdoin|ME|44.06|-69.97
+Bowdoinham|ME|44.01|-69.90
+Bowdon|GA|33.54|-85.25
+Bowdon|ND|47.43|-99.70
+Bowdon Junction|GA|33.65|-85.14
+Bowen|IL|40.23|-91.07
+Bowers|PA|40.48|-75.74
+Bowerston|OH|40.44|-81.19
+Bowersville|GA|34.40|-83.05
+Bowersville|OH|39.58|-83.72
+Bowie|AZ|32.33|-109.49
+Bowie|TX|33.56|-97.84
+Bowlegs|OK|35.15|-96.67
+Bowler|WI|44.93|-88.98
+Bowling Green|FL|27.60|-81.85
+Bowling Green|IN|39.38|-87.01
+Bowling Green|MO|39.33|-91.20
+Bowling Green|SC|35.15|-81.21
+Bowlus|MN|45.81|-94.42
+Bowman|GA|34.19|-83.03
+Bowman|ND|46.17|-103.40
+Bowman|SC|33.35|-80.67
+Bowmanstown|PA|40.80|-75.66
+Bowmansville|NY|42.94|-78.69
+Bowmansville|PA|40.20|-76.02
+Bowstring|MN|47.54|-93.80
+Box Elder|MT|48.28|-109.82
+Box Elder|SD|44.12|-103.07
+Box Springs|GA|32.52|-84.59
+Boxborough|MA|42.49|-71.52
+Boxford|MA|42.68|-71.01
+Boxholm|IA|42.17|-94.11
+Boyce|LA|31.32|-92.69
+Boyce|VA|39.07|-78.02
+Boyceville|WI|45.06|-92.02
+Boyd|MN|44.85|-95.94
+Boyd|MT|45.46|-109.07
+Boyd|TX|33.06|-97.59
+Boyd|WI|44.94|-91.03
+Boyden|IA|43.20|-95.98
+Boyds|MD|39.21|-77.32
+Boyds|WA|48.84|-118.18
+Boydton|VA|36.65|-78.38
+Boyertown|PA|40.33|-75.66
+Boyes|MT|45.27|-105.03
+Boyes Hot Springs|CA|38.31|-122.48
+Boykin|AL|32.08|-87.28
+Boykins|VA|36.60|-77.20
+Boyle|MS|33.69|-90.78
+Boylston|MA|42.34|-71.73
+Boyne City|MI|45.21|-85.02
+Boyne Falls|MI|45.21|-84.89
+Boynton|OK|35.66|-95.66
+Boynton|PA|39.77|-79.06
+Boys Ranch|TX|35.53|-102.25
+Boys Town|NE|41.26|-96.13
+Bozman|MD|38.75|-76.28
+Bozrah|CT|41.55|-72.17
+Braceville|IL|41.23|-88.27
+Bracey|VA|36.58|-78.11
+Brackenridge|PA|40.61|-79.74
+Brackettville|TX|29.31|-100.42
+Brackney|PA|41.97|-75.94
+Braddock|ND|46.56|-100.11
+Braddock|PA|40.40|-79.86
+Braddock Heights|MD|39.42|-77.51
+Braddyville|IA|40.60|-95.00
+Braden|TN|35.29|-89.49
+Bradenton Beach|FL|27.49|-82.71
+Bradenville|PA|40.32|-79.34
+Bradford|AR|35.43|-91.52
+Bradford|IA|42.63|-93.24
+Bradford|IL|41.15|-89.65
+Bradford|IN|38.37|-86.06
+Bradford|ME|45.09|-68.92
+Bradford|NH|43.25|-71.96
+Bradford|NY|42.38|-77.09
+Bradford|OH|40.13|-84.43
+Bradford|PA|41.95|-78.65
+Bradford|RI|41.41|-71.75
+Bradford|TN|36.06|-88.80
+Bradford|VT|44.00|-72.14
+Bradfordsville|KY|37.47|-85.14
+Bradfordwoods|PA|40.64|-80.08
+Bradgate|IA|42.78|-94.40
+Bradley|AR|33.11|-93.63
+Bradley|CA|35.81|-120.97
+Bradley|FL|27.70|-81.95
+Bradley|IL|41.15|-87.86
+Bradley|ME|44.90|-68.63
+Bradley|MI|42.63|-85.64
+Bradley|OK|34.87|-97.71
+Bradley|SC|34.03|-82.20
+Bradley|SD|45.08|-97.64
+Bradley|WV|37.87|-81.19
+Bradley Beach|NJ|40.20|-74.01
+Bradleyville|MO|36.77|-92.92
+Bradner|OH|41.33|-83.45
+Bradshaw|NE|40.92|-97.76
+Bradshaw|WV|37.35|-81.80
+Brady|MT|48.03|-111.75
+Brady|NE|41.05|-100.37
+Brady|TX|31.15|-99.34
+Brady Lake|OH|41.17|-81.31
+Bradyville|TN|35.71|-86.09
+Bragg City|MO|36.27|-89.87
+Braggadocio|MO|36.18|-89.83
+Braham|MN|45.72|-93.20
+Braidwood|IL|41.27|-88.22
+Brainard|NE|41.18|-96.99
+Brainard|NY|42.49|-73.51
+Brainardsville|NY|44.86|-74.03
+Brainerd|MN|46.35|-94.10
+Braithwaite|LA|29.74|-89.92
+Braman|OK|36.93|-97.31
+Bramwell|WV|37.33|-81.33
+Branch|AR|35.30|-93.95
+Branch|LA|30.34|-92.35
+Branch|MI|43.93|-86.03
+Branchdale|PA|40.66|-76.33
+Branchland|WV|38.27|-82.27
+Branchport|NY|42.61|-77.21
+Branchton|PA|41.07|-79.99
+Branchville|IN|38.16|-86.59
+Branchville|SC|33.26|-80.81
+Branchville|VA|36.58|-77.27
+Brandamore|PA|40.05|-75.84
+Brandeis|CA|34.26|-118.71
+Brandenburg|KY|37.97|-86.11
+Brandon|IA|42.33|-92.01
+Brandon|MN|45.97|-95.60
+Brandon|SD|43.59|-96.59
+Brandon|TX|32.05|-96.96
+Brandon|VT|43.81|-73.09
+Brandon|WI|43.73|-88.78
+Brandsville|MO|36.65|-91.70
+Brandt|SD|44.67|-96.64
+Brandy Camp|PA|41.32|-78.69
+Brandy Station|VA|38.51|-77.90
+Brandywine|MD|38.69|-76.83
+Brandywine|WV|38.64|-79.21
+Branford|CT|41.28|-72.81
+Branford|FL|29.94|-82.90
+Branscomb|CA|39.69|-123.55
+Branson|CO|37.05|-103.87
+Brant|MI|43.25|-84.30
+Brant|NY|42.57|-79.03
+Brant Lake|NY|43.70|-73.72
+Brant Rock|MA|42.08|-70.64
+Brantingham|NY|43.69|-75.29
+Brantley|AL|31.57|-86.27
+Brantwood|WI|45.55|-90.12
+Braselton|GA|34.14|-83.78
+Brashear|MO|40.20|-92.43
+Brashear|TX|33.12|-95.73
+Brasher Falls|NY|44.85|-74.75
+Brasstown|NC|35.03|-83.96
+Brave|PA|39.72|-80.25
+Brawley|CA|32.98|-115.53
+Braxton|MS|32.00|-89.97
+Braymer|MO|39.59|-93.79
+Brayton|IA|41.55|-94.97
+Brazeau|MO|37.66|-89.65
+Brazil|IN|39.52|-87.13
+Brazoria|TX|29.02|-95.59
+Breaks|VA|37.30|-82.28
+Breaux Bridge|LA|30.29|-91.83
+Breckenridge|CO|39.48|-106.02
+Breckenridge|MI|43.39|-84.50
+Breckenridge|MN|46.28|-96.56
+Breckenridge|MO|39.76|-93.81
+Breckenridge|TX|32.75|-98.91
+Brecksville|OH|41.32|-81.63
+Breda|IA|42.18|-95.00
+Breeden|WV|37.92|-82.25
+Breeding|KY|36.96|-85.40
+Breedsville|MI|42.35|-86.07
+Breese|IL|38.62|-89.53
+Breesport|NY|42.19|-76.74
+Breezewood|PA|39.99|-78.25
+Breezy Point|NY|40.56|-73.91
+Breinigsville|PA|40.55|-75.66
+Bremen|AL|33.97|-87.00
+Bremen|GA|33.73|-85.13
+Bremen|IN|41.45|-86.19
+Bremen|KS|39.88|-96.75
+Bremen|KY|37.34|-87.23
+Bremen|ME|44.01|-69.44
+Bremen|OH|39.69|-82.41
+Bremo Bluff|VA|37.75|-78.27
+Bremond|TX|31.16|-96.67
+Brent|AL|32.94|-87.21
+Brentford|SD|45.16|-98.32
+Brenton|WV|37.60|-81.63
+Brentwood|CA|37.93|-121.69
+Brentwood|MD|38.94|-76.95
+Brentwood|NY|40.78|-73.25
+Brethren|MI|44.30|-86.00
+Bretton Woods|NH|44.26|-71.44
+Bretz|WV|39.54|-79.80
+Brevard|NC|35.22|-82.74
+Brevig Mission|AK|65.33|-166.48
+Brewer|ME|44.79|-68.75
+Brewerton|NY|43.23|-76.14
+Brewster|KS|39.37|-101.37
+Brewster|MA|41.75|-70.07
+Brewster|MN|43.70|-95.48
+Brewster|NE|41.95|-99.83
+Brewster|NY|41.41|-73.60
+Brewster|OH|40.71|-81.60
+Brewster|WA|48.12|-119.77
+Brian Head|UT|37.70|-112.84
+Briar|MO|36.66|-90.85
+Briarcliff Manor|NY|41.14|-73.83
+Brice|OH|39.92|-82.83
+Bricelyn|MN|43.57|-93.82
+Briceville|TN|36.16|-84.30
+Brickeys|AR|34.85|-90.54
+Bridal Veil|OR|45.58|-122.10
+Bridge City|TX|30.02|-93.83
+Bridgehampton|NY|40.93|-72.31
+Bridgeport|AL|34.94|-85.73
+Bridgeport|CA|38.26|-119.21
+Bridgeport|IL|38.71|-87.77
+Bridgeport|MI|43.36|-83.85
+Bridgeport|NE|41.68|-103.07
+Bridgeport|NJ|39.80|-75.35
+Bridgeport|NY|43.16|-75.97
+Bridgeport|OH|40.08|-80.77
+Bridgeport|OR|44.49|-117.77
+Bridgeport|PA|40.10|-75.34
+Bridgeport|TX|33.19|-97.78
+Bridgeport|WA|48.01|-119.67
+Bridgeport|WV|39.30|-80.24
+Bridger|MT|45.29|-108.91
+Bridgeton|IN|39.65|-87.18
+Bridgeton|MO|38.75|-90.42
+Bridgeton|NC|35.12|-77.02
+Bridgeton|NJ|39.38|-75.16
+Bridgeview|IL|41.74|-87.81
+Bridgeville|CA|40.47|-123.80
+Bridgeville|DE|38.74|-75.61
+Bridgeville|PA|40.35|-80.12
+Bridgewater|CT|41.53|-73.36
+Bridgewater|IA|41.26|-94.67
+Bridgewater|ME|46.42|-67.84
+Bridgewater|MI|42.16|-83.91
+Bridgewater|NJ|40.59|-74.63
+Bridgewater|NY|42.88|-75.27
+Bridgewater|SD|43.55|-97.47
+Bridgewater|VA|38.39|-78.99
+Bridgewater|VT|43.58|-72.65
+Bridgewater Corners|VT|43.60|-72.68
+Bridgman|MI|41.94|-86.55
+Bridgton|ME|44.05|-70.72
+Bridport|VT|43.95|-73.35
+Brielle|NJ|40.11|-74.06
+Brier Hill|NY|44.55|-75.67
+Brier Hill|PA|39.98|-79.85
+Brierfield|AL|33.04|-86.95
+Brigantine|NJ|39.41|-74.36
+Briggs|TX|30.93|-97.97
+Briggsdale|CO|40.64|-104.29
+Briggsville|AR|34.92|-93.52
+Briggsville|WI|43.68|-89.58
+Brigham City|UT|41.51|-112.02
+Brighton|IA|41.15|-91.83
+Brighton|IL|39.04|-90.14
+Brighton|MA|42.35|-71.16
+Brighton|MO|37.47|-93.36
+Brighton|TN|35.48|-89.73
+Brightwaters|NY|40.73|-73.26
+Brightwood|OR|45.37|-122.00
+Brightwood|VA|38.41|-78.17
+Brill|WI|45.60|-91.67
+Brilliant|AL|34.04|-87.76
+Brilliant|OH|40.27|-80.63
+Brillion|WI|44.18|-88.08
+Brimfield|IL|40.84|-89.90
+Brimfield|MA|42.12|-72.19
+Brimhall|NM|35.80|-108.58
+Brimley|MI|46.39|-84.70
+Brimson|MN|47.31|-91.86
+Bringhurst|IN|40.52|-86.52
+Brinkhaven|OH|40.46|-82.16
+Brinkley|AR|34.88|-91.19
+Brinklow|MD|39.18|-77.02
+Brinktown|MO|38.15|-92.10
+Brinnon|WA|47.68|-122.94
+Brinson|GA|30.98|-84.74
+Brisbane|CA|37.68|-122.40
+Brisbin|PA|40.84|-78.35
+Briscoe|TX|35.59|-100.17
+Bristol|FL|30.42|-84.95
+Bristol|GA|31.48|-82.22
+Bristol|IL|41.70|-88.44
+Bristol|IN|41.72|-85.83
+Bristol|ME|43.95|-69.50
+Bristol|NH|43.61|-71.75
+Bristol|PA|40.12|-74.85
+Bristol|RI|41.68|-71.27
+Bristol|SD|45.29|-97.81
+Bristol|VT|44.15|-73.07
+Bristol|WI|42.53|-88.05
+Bristolville|OH|41.38|-80.86
+Bristow|IA|42.77|-92.89
+Bristow|IN|38.20|-86.68
+Bristow|NE|42.95|-98.57
+Bristow|OK|35.82|-96.38
+Bristow|VA|38.73|-77.55
+Britt|IA|43.10|-93.78
+Britt|MN|47.66|-92.63
+Brittany|LA|30.20|-90.87
+Britton|MI|41.99|-83.84
+Britton|SD|45.80|-97.74
+Brixey|MO|36.76|-92.40
+Broad Brook|CT|41.90|-72.54
+Broad Run|VA|38.82|-77.71
+Broad Top|PA|40.20|-78.14
+Broadalbin|NY|43.07|-74.17
+Broadbent|OR|42.98|-124.12
+Broaddus|TX|31.30|-94.22
+Broadford|VA|36.95|-81.67
+Broadlands|IL|39.91|-87.99
+Broadus|MT|45.26|-105.26
+Broadview|IL|41.86|-87.86
+Broadview|MT|46.08|-108.81
+Broadview|NM|34.80|-103.13
+Broadview Heights|OH|41.31|-81.67
+Broadwater|NE|41.58|-102.82
+Broadway|NC|35.42|-79.04
+Broadway|NJ|40.73|-75.05
+Broadway|OH|40.34|-83.42
+Broadway|VA|38.61|-78.79
+Brock|NE|40.48|-95.98
+Brocket|ND|48.23|-98.36
+Brockport|NY|43.21|-77.94
+Brockport|PA|41.28|-78.71
+Brockton|MT|48.21|-104.85
+Brockton|PA|40.75|-76.06
+Brockway|MT|47.25|-105.78
+Brockway|PA|41.24|-78.81
+Brockwell|AR|36.14|-91.95
+Brocton|IL|39.69|-87.93
+Brocton|NY|42.39|-79.43
+Brodhead|KY|37.38|-84.43
+Brodhead|WI|42.61|-89.37
+Brodheadsville|PA|40.93|-75.41
+Brodnax|VA|36.73|-77.99
+Brogan|OR|44.20|-117.59
+Brogue|PA|39.86|-76.47
+Brohard|WV|39.03|-81.18
+Brohman|MI|43.69|-85.82
+Brokaw|WI|45.03|-89.65
+Broken Bow|NE|41.41|-99.64
+Broken Bow|OK|34.03|-94.76
+Bromide|OK|34.42|-96.49
+Bronaugh|MO|37.69|-94.49
+Bronson|FL|29.46|-82.64
+Bronson|IA|42.43|-96.20
+Bronson|KS|37.92|-95.03
+Bronson|MI|41.86|-85.18
+Bronson|TX|31.34|-94.00
+Bronston|KY|36.95|-84.63
+Bronte|TX|31.88|-100.30
+Bronwood|GA|31.83|-84.36
+Bronxville|NY|40.94|-73.84
+Brook|IN|40.87|-87.35
+Brook Park|MN|45.95|-93.07
+Brookdale|CA|37.11|-122.11
+Brooke|VA|38.39|-77.37
+Brookeland|TX|31.09|-93.97
+Brooker|FL|29.92|-82.30
+Brookesmith|TX|31.52|-99.13
+Brookeville|MD|39.19|-77.06
+Brookfield|CT|41.47|-73.40
+Brookfield|GA|31.44|-83.50
+Brookfield|IL|41.82|-87.85
+Brookfield|MA|42.20|-72.10
+Brookfield|MO|39.78|-93.07
+Brookfield|NY|42.81|-75.32
+Brookfield|OH|41.25|-80.58
+Brookfield|VT|44.03|-72.60
+Brookhaven|NY|40.78|-72.89
+Brookhaven|PA|39.87|-75.39
+Brookings|OR|42.05|-124.28
+Brookland|AR|35.92|-90.58
+Brooklandville|MD|39.40|-76.67
+Brooklet|GA|32.29|-81.63
+Brooklin|ME|44.25|-68.56
+Brookline|MO|37.16|-93.42
+Brookline|NH|42.74|-71.67
+Brookline Village|MA|42.33|-71.12
+Brooklyn|AL|31.26|-86.77
+Brooklyn|CT|41.78|-71.95
+Brooklyn|IA|41.73|-92.43
+Brooklyn|IN|39.54|-86.37
+Brooklyn|MD|39.23|-76.62
+Brooklyn|MI|42.10|-84.24
+Brooklyn|MS|31.06|-89.08
+Brooklyn|PA|41.75|-75.81
+Brooklyn|WI|42.84|-89.38
+Brookneal|VA|37.08|-78.92
+Brookpark|OH|41.40|-81.81
+Brookport|IL|37.15|-88.53
+Brooks|CA|38.81|-122.20
+Brooks|GA|33.30|-84.48
+Brooks|KY|38.05|-85.77
+Brooks|ME|44.57|-69.14
+Brooks|MN|47.81|-96.01
+Brookshire|TX|29.81|-95.98
+Brookside|AL|33.64|-86.92
+Brookside|NJ|40.80|-74.57
+Brookston|IN|40.60|-86.88
+Brookston|MN|46.84|-92.64
+Brookston|TX|33.62|-95.69
+Brooksville|KY|38.66|-84.08
+Brooksville|ME|44.38|-68.73
+Brooksville|MS|33.23|-88.58
+Brookton|ME|45.55|-67.74
+Brooktondale|NY|42.38|-76.37
+Brookville|IN|39.42|-85.00
+Brookville|KS|38.79|-97.86
+Brookville|OH|39.84|-84.42
+Brookville|PA|41.16|-79.08
+Brookwood|AL|33.28|-87.31
+Broomall|PA|39.97|-75.36
+Broomes Island|MD|38.42|-76.55
+Brooten|MN|45.50|-95.12
+Broseley|MO|36.69|-90.25
+Brothers|OR|43.78|-120.48
+Broughton|IL|37.95|-88.47
+Broussard|LA|30.12|-91.95
+Browder|KY|37.20|-87.00
+Browerville|MN|46.09|-94.83
+Brown City|MI|43.22|-83.00
+Brownell|KS|38.62|-99.73
+Brownfield|ME|43.94|-70.91
+Brownfield|PA|39.86|-79.71
+Brownfield|TX|33.17|-102.28
+Browning|IL|40.13|-90.37
+Browning|MO|40.03|-93.16
+Browning|MT|48.56|-113.01
+Browns|IL|38.38|-87.99
+Browns Mills|NJ|39.96|-74.57
+Browns Summit|NC|36.20|-79.71
+Browns Valley|CA|39.29|-121.33
+Browns Valley|MN|45.61|-96.81
+Brownsboro|AL|34.72|-86.47
+Brownsboro|TX|32.30|-95.60
+Brownsburg|IN|39.85|-86.39
+Brownsburg|VA|37.93|-79.32
+Brownsdale|MN|43.72|-92.87
+Brownstown|IL|38.99|-88.95
+Brownstown|IN|38.88|-86.05
+Brownstown|PA|40.12|-76.22
+Brownstown|WA|46.40|-120.61
+Brownsville|CA|39.45|-121.26
+Brownsville|IN|39.68|-84.99
+Brownsville|KY|37.22|-86.29
+Brownsville|MD|39.39|-77.66
+Brownsville|MN|43.67|-91.30
+Brownsville|OH|39.95|-82.26
+Brownsville|OR|44.38|-122.95
+Brownsville|PA|40.02|-79.88
+Brownsville|TN|35.61|-89.26
+Brownsville|VT|43.46|-72.49
+Brownsville|WI|43.60|-88.52
+Brownton|MN|44.73|-94.33
+Browntown|WI|42.56|-89.78
+Brownville|ME|45.34|-69.04
+Brownville|NE|40.40|-95.69
+Brownville|NY|44.01|-75.98
+Brownville Junction|ME|45.35|-69.06
+Brownwood|MO|37.08|-89.95
+Broxton|GA|31.65|-82.91
+Bruce|MS|34.01|-89.35
+Bruce|SD|44.47|-96.91
+Bruce|WI|45.45|-91.29
+Bruce Crossing|MI|46.53|-89.17
+Bruceton|TN|36.03|-88.25
+Bruceton Mills|WV|39.65|-79.62
+Brucetown|VA|39.25|-78.07
+Bruceville|IN|38.76|-87.43
+Bruceville|TX|31.33|-97.23
+Bruin|PA|41.06|-79.73
+Bruington|VA|37.78|-76.94
+Brule|NE|41.10|-101.91
+Brule|WI|46.58|-91.55
+Brumley|MO|38.07|-92.47
+Brundidge|AL|31.70|-85.82
+Bruneau|ID|42.61|-115.84
+Bruner|MO|37.00|-92.97
+Bruni|TX|27.43|-98.84
+Bruning|NE|40.33|-97.56
+Bruno|MN|46.28|-92.62
+Bruno|NE|41.27|-96.96
+Bruno|WV|37.69|-81.87
+Brunson|SC|32.94|-81.18
+Brunsville|IA|42.81|-96.26
+Brunswick|MD|39.32|-77.62
+Brunswick|ME|43.90|-69.98
+Brunswick|MO|39.44|-93.12
+Brunswick|NC|34.29|-78.70
+Brunswick|NE|42.35|-98.01
+Brunswick|OH|41.25|-81.83
+Brunswick|TN|35.27|-89.77
+Brusett|MT|47.43|-107.27
+Brush|CO|40.26|-103.63
+Brush Creek|TN|36.11|-86.02
+Brush Prairie|WA|45.73|-122.48
+Brush Valley|PA|40.53|-79.08
+Brushton|NY|44.83|-74.52
+Brusly|LA|30.39|-91.25
+Brussels|IL|38.95|-90.59
+Brussels|WI|44.75|-87.62
+Brutus|MI|45.51|-84.75
+Bryan|OH|41.47|-84.56
+Bryans Road|MD|38.64|-77.08
+Bryant|AL|34.95|-85.63
+Bryant|IA|41.96|-90.34
+Bryant|IL|40.47|-90.09
+Bryant|IN|40.54|-84.91
+Bryant|SD|44.60|-97.45
+Bryant|WI|45.20|-89.00
+Bryant Pond|ME|44.40|-70.64
+Bryantown|MD|38.54|-76.85
+Bryants Store|KY|36.77|-83.90
+Bryantsville|KY|37.71|-84.65
+Bryantville|MA|42.04|-70.83
+Bryce|UT|37.62|-112.17
+Bryceville|FL|30.42|-81.97
+Bryn Athyn|PA|40.13|-75.06
+Bryn Mawr|CA|34.05|-117.23
+Bryn Mawr|PA|40.02|-75.33
+Bryson|TX|33.16|-98.39
+Bryson City|NC|35.42|-83.44
+Buchanan|GA|33.83|-85.15
+Buchanan|MI|41.83|-86.37
+Buchanan|ND|47.01|-98.90
+Buchanan|NY|41.26|-73.94
+Buchanan|TN|36.41|-88.15
+Buchanan|VA|37.55|-79.71
+Buchanan Dam|TX|30.75|-98.43
+Buchtel|OH|39.46|-82.18
+Buck Creek|IN|40.49|-86.76
+Buck Hill Falls|PA|41.19|-75.27
+Buckatunna|MS|31.54|-88.53
+Buckeye|IA|42.42|-93.38
+Buckeye|WV|38.19|-80.13
+Buckeye Lake|OH|39.93|-82.47
+Buckeystown|MD|39.33|-77.43
+Buckfield|ME|44.29|-70.37
+Buckhannon|WV|38.98|-80.24
+Buckhead|GA|33.54|-83.34
+Buckholts|TX|30.89|-97.12
+Buckhorn|KY|37.30|-83.49
+Buckhorn|NM|33.06|-108.70
+Buckingham|IA|42.26|-92.41
+Buckingham|IL|41.04|-88.18
+Buckingham|PA|40.32|-75.06
+Buckingham|VA|37.58|-78.60
+Buckland|AK|65.98|-161.13
+Buckland|MA|42.57|-72.82
+Buckland|OH|40.62|-84.26
+Buckley|IL|40.60|-88.04
+Buckley|MI|44.52|-85.69
+Buckley|WA|47.15|-122.06
+Bucklin|KS|37.55|-99.63
+Bucklin|MO|39.80|-92.89
+Buckman|MN|45.90|-94.09
+Buckner|AR|33.38|-93.45
+Buckner|IL|37.98|-89.02
+Buckner|KY|38.37|-85.45
+Buckner|MO|39.13|-94.21
+Bucks|AL|31.01|-88.02
+Buckskin|IN|38.23|-87.41
+Bucksport|ME|44.60|-68.78
+Bucoda|WA|46.80|-122.87
+Bucyrus|KS|38.73|-94.69
+Bucyrus|MO|37.40|-92.05
+Bucyrus|OH|40.81|-82.97
+Bud|WV|37.54|-81.38
+Buda|IL|41.31|-89.68
+Buda|TX|30.09|-97.85
+Budd Lake|NJ|40.87|-74.74
+Bude|MS|31.46|-90.85
+Buellton|CA|34.62|-120.19
+Buena|NJ|39.54|-74.89
+Buena|WA|46.43|-120.31
+Buena Vista|CO|38.84|-106.15
+Buena Vista|GA|32.25|-84.49
+Buena Vista|NM|35.91|-105.25
+Buena Vista|PA|40.28|-79.80
+Buena Vista|TN|35.94|-88.29
+Buena Vista|VA|37.74|-79.35
+Buffalo|IA|41.46|-90.72
+Buffalo|IL|39.85|-89.39
+Buffalo|IN|40.88|-86.75
+Buffalo|KS|37.70|-95.70
+Buffalo|KY|37.51|-85.70
+Buffalo|MN|45.18|-93.86
+Buffalo|MO|37.64|-93.09
+Buffalo|MT|46.82|-109.83
+Buffalo|ND|46.93|-97.54
+Buffalo|OH|39.92|-81.52
+Buffalo|OK|36.85|-99.55
+Buffalo|SC|34.72|-81.68
+Buffalo|SD|45.57|-103.58
+Buffalo|TX|31.41|-95.99
+Buffalo|WV|38.61|-81.95
+Buffalo|WY|44.35|-106.71
+Buffalo Center|IA|43.37|-93.94
+Buffalo Creek|CO|39.39|-105.27
+Buffalo Gap|SD|43.50|-103.32
+Buffalo Gap|TX|32.29|-99.81
+Buffalo Grove|IL|42.16|-87.96
+Buffalo Junction|VA|36.62|-78.61
+Buffalo Lake|MN|44.77|-94.59
+Buffalo Mills|PA|39.92|-78.70
+Buffalo Prairie|IL|41.34|-90.85
+Buffalo Valley|TN|36.18|-85.76
+Buford|WY|41.12|-105.30
+Buhl|AL|33.23|-87.75
+Buhl|ID|42.60|-114.78
+Buhl|MN|47.49|-92.76
+Buhler|KS|38.13|-97.77
+Buies Creek|NC|35.41|-78.74
+Bulan|KY|37.31|-83.16
+Bulger|PA|40.41|-80.36
+Bull Shoals|AR|36.37|-92.59
+Bullard|TX|32.11|-95.33
+Bullhead|SD|45.77|-101.08
+Bullock|NC|36.51|-78.56
+Bulls Gap|TN|36.28|-83.04
+Bullville|NY|41.54|-74.36
+Bulpitt|IL|39.59|-89.42
+Bulverde|TX|29.78|-98.46
+Bumpass|VA|37.90|-77.80
+Bumpus Mills|TN|36.62|-87.86
+Buna|TX|30.41|-93.99
+Bunceton|MO|38.79|-92.80
+Bunch|OK|35.68|-94.76
+Buncombe|IL|37.46|-88.98
+Bunker|MO|37.48|-91.19
+Bunker Hill|IL|39.04|-89.96
+Bunker Hill|IN|40.64|-86.10
+Bunker Hill|KS|38.88|-98.70
+Bunker Hill|WV|39.33|-78.05
+Bunkerville|NV|36.77|-114.13
+Bunkie|LA|30.86|-92.15
+Bunn|NC|35.96|-78.25
+Bunnell|FL|29.46|-81.32
+Bunnlevel|NC|35.31|-78.84
+Bunola|PA|40.24|-79.95
+Buras|LA|29.35|-89.52
+Burbank|IL|41.74|-87.77
+Burbank|OH|40.96|-82.00
+Burbank|OK|36.70|-96.79
+Burbank|SD|42.76|-96.85
+Burbank|WA|46.20|-118.90
+Burchard|NE|40.15|-96.35
+Burden|KS|37.32|-96.76
+Burdett|KS|38.21|-99.53
+Burdett|NY|42.44|-76.83
+Burdette|AR|35.82|-89.94
+Burdick|KS|38.57|-96.84
+Burdine|KY|37.19|-82.60
+Bureau|IL|41.29|-89.37
+Burfordville|MO|37.36|-89.82
+Burgaw|NC|34.55|-77.94
+Burgess|VA|37.87|-76.35
+Burgettstown|PA|40.38|-80.40
+Burghill|OH|41.33|-80.54
+Burgin|KY|37.75|-84.77
+Burgoon|OH|41.27|-83.25
+Burkburnett|TX|34.09|-98.57
+Burke|NY|44.92|-74.17
+Burke|SD|43.18|-99.29
+Burkes Garden|VA|37.10|-81.34
+Burkesville|KY|36.81|-85.40
+Burket|IN|41.15|-85.97
+Burkett|TX|32.00|-99.26
+Burkettsville|OH|40.35|-84.64
+Burkeville|TX|31.01|-93.66
+Burkeville|VA|37.20|-78.20
+Burkittsville|MD|39.39|-77.63
+Burley|ID|42.52|-113.79
+Burley|WA|47.42|-122.63
+Burlingame|KS|38.76|-95.84
+Burlingham|NY|41.59|-74.38
+Burlington|CO|39.31|-102.26
+Burlington|CT|41.76|-72.94
+Burlington|IA|40.81|-91.12
+Burlington|IL|42.05|-88.54
+Burlington|IN|40.48|-86.39
+Burlington|KS|38.24|-95.73
+Burlington|KY|39.02|-84.77
+Burlington|ME|45.23|-68.38
+Burlington|MI|42.12|-85.11
+Burlington|ND|48.27|-101.43
+Burlington|NJ|40.07|-74.85
+Burlington|OK|36.90|-98.42
+Burlington|PA|41.78|-76.61
+Burlington|TX|30.97|-96.96
+Burlington|WA|48.48|-122.33
+Burlington|WI|42.67|-88.27
+Burlington|WV|39.34|-78.92
+Burlington|WY|44.44|-108.43
+Burlington Flats|NY|42.75|-75.17
+Burlington Junction|MO|40.45|-95.06
+Burlison|TN|35.54|-89.82
+Burna|KY|37.24|-88.34
+Burnet|TX|30.78|-98.26
+Burnett|WI|43.51|-88.72
+Burnettsville|IN|40.76|-86.59
+Burney|CA|40.89|-121.66
+Burneyville|OK|33.95|-97.32
+Burnham|ME|44.68|-69.38
+Burnham|PA|40.64|-77.56
+Burnips|MI|42.73|-85.84
+Burns|CO|39.87|-106.89
+Burns|KS|38.12|-96.86
+Burns|OR|43.51|-119.05
+Burns|TN|36.05|-87.31
+Burns|WY|41.20|-104.32
+Burns Flat|OK|35.35|-99.19
+Burnside|IA|42.34|-94.11
+Burnside|KY|36.94|-84.54
+Burnside|LA|30.14|-90.92
+Burnside|PA|40.81|-78.79
+Burnsville|MS|34.86|-88.31
+Burnsville|NC|35.90|-82.29
+Burnsville|WV|38.78|-80.66
+Burnt Cabins|PA|40.08|-77.90
+Burnt Hills|NY|42.93|-73.90
+Burnt Prairie|IL|38.21|-88.21
+Burnt Ranch|CA|40.79|-123.41
+Burnwell|AL|33.71|-87.09
+Burr|NE|40.56|-96.24
+Burr Hill|VA|38.34|-77.87
+Burr Oak|KS|39.89|-98.35
+Burr Oak|MI|41.85|-85.33
+Burrel|CA|36.59|-119.90
+Burrows|IN|40.68|-86.51
+Burrton|KS|38.03|-97.67
+Burson|CA|38.18|-120.89
+Burt|IA|43.21|-94.21
+Burt|MI|43.24|-83.95
+Burt|NY|43.32|-78.71
+Burt Lake|MI|45.44|-84.71
+Burton|OH|41.45|-81.15
+Burton|TX|30.18|-96.59
+Burton|WA|47.39|-122.46
+Burton|WV|39.65|-80.42
+Burtonsville|MD|39.09|-76.93
+Burtrum|MN|45.89|-94.70
+Burwell|NE|41.81|-99.10
+Busby|MT|45.55|-106.87
+Bush|KY|37.09|-83.87
+Bush|LA|30.61|-89.96
+Bushkill|PA|41.13|-75.01
+Bushland|TX|35.27|-102.10
+Bushnell|FL|28.66|-82.16
+Bushnell|IL|40.55|-90.51
+Bushnell|NE|41.21|-103.91
+Bushton|KS|38.50|-98.40
+Bushwood|MD|38.28|-76.79
+Buskirk|NY|42.96|-73.45
+Bussey|IA|41.21|-92.90
+Bustins Island|ME|43.80|-70.07
+Busy|KY|37.26|-83.30
+Butler|AL|32.08|-88.21
+Butler|GA|32.57|-84.23
+Butler|IL|39.21|-89.53
+Butler|IN|41.43|-84.88
+Butler|KY|38.80|-84.34
+Butler|MD|39.53|-76.74
+Butler|MO|38.27|-94.31
+Butler|NJ|41.00|-74.43
+Butler|OH|40.54|-82.40
+Butler|OK|35.63|-99.24
+Butler|TN|36.33|-81.99
+Butler|WI|43.11|-88.07
+Butlerville|IN|39.05|-85.48
+Butner|NC|36.14|-78.76
+Butte|ND|47.81|-100.66
+Butte|NE|42.91|-98.85
+Butte City|CA|39.46|-121.95
+Butte Des Morts|WI|44.10|-88.65
+Butte Falls|OR|42.55|-122.56
+Butterfield|MN|43.97|-94.80
+Butterfield|MO|36.75|-93.91
+Butternut|WI|46.02|-90.48
+Buttonwillow|CA|35.40|-119.47
+Buttzville|NJ|40.84|-74.99
+Buxton|ME|43.64|-70.52
+Buxton|NC|35.27|-75.54
+Buxton|ND|47.62|-97.09
+Buxton|OR|45.74|-123.21
+Byars|OK|34.89|-97.10
+Bybee|TN|36.05|-83.18
+Byers|CO|39.70|-104.20
+Byers|KS|37.78|-98.90
+Byers|TX|34.07|-98.18
+Byesville|OH|39.96|-81.55
+Byfield|MA|42.76|-70.94
+Byhalia|MS|34.89|-89.68
+Bylas|AZ|33.13|-110.12
+Bynum|AL|33.76|-85.84
+Bynum|MT|47.99|-112.28
+Bynum|NC|35.78|-79.13
+Bynum|TX|31.99|-96.98
+Bypro|KY|37.35|-82.72
+Byram|MS|32.19|-90.26
+Byrdstown|TN|36.57|-85.15
+Byrnedale|PA|41.29|-78.51
+Byromville|GA|32.19|-83.93
+Byron|CA|37.83|-121.62
+Byron|GA|32.62|-83.79
+Byron|IL|42.13|-89.27
+Byron|MI|42.81|-83.97
+Byron|MN|44.04|-92.63
+Byron|NE|40.03|-97.76
+Byron|NY|43.07|-78.06
+Byron|WY|44.78|-108.54
+Byron Center|MI|42.80|-85.71

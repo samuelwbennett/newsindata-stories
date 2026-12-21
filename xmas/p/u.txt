@@ -1,0 +1,183 @@
+Utica|NY|43.10|-75.23
+Upper Marlboro|MD|38.83|-76.80
+Utica|MI|42.66|-83.04
+Uniondale|NY|40.70|-73.59
+Upland|CA|34.11|-117.66
+Urbana|IL|40.11|-88.20
+Urbandale|IA|41.63|-93.72
+Union City|TN|36.43|-89.06
+Unionville|CT|41.75|-72.89
+Upperville|VA|38.98|-77.88
+Usaf Academy|CO|39.09|-103.82
+Uvalde|TX|29.22|-99.79
+Ubly|MI|43.69|-82.96
+Ucon|ID|43.59|-111.96
+Udall|KS|37.39|-97.11
+Udall|MO|36.54|-92.26
+Udell|IA|40.78|-92.74
+Uehling|NE|41.74|-96.50
+Uhrichsville|OH|40.39|-81.34
+Ukiah|CA|39.16|-123.20
+Ukiah|OR|45.08|-118.89
+Uledi|PA|39.89|-79.79
+Ulen|MN|47.09|-96.28
+Ullin|IL|37.28|-89.18
+Ulm|AR|34.58|-91.46
+Ulm|MT|47.35|-111.60
+Ulman|MO|38.15|-92.43
+Ulmer|SC|33.10|-81.21
+Ulster|PA|41.84|-76.49
+Ulster Park|NY|41.87|-73.99
+Ulysses|KS|37.58|-101.35
+Ulysses|KY|37.94|-82.67
+Ulysses|NE|41.08|-97.20
+Ulysses|PA|41.85|-77.71
+Umatilla|FL|28.93|-81.68
+Umatilla|OR|45.90|-119.36
+Umbarger|TX|34.90|-102.08
+Umpire|AR|34.29|-94.03
+Umpqua|OR|43.37|-123.54
+Una|SC|34.97|-81.97
+Unadilla|GA|32.26|-83.74
+Unadilla|NE|40.69|-96.28
+Unadilla|NY|42.33|-75.34
+Unalakleet|AK|63.88|-160.79
+Unalaska|AK|53.89|-166.52
+Uncasville|CT|41.46|-72.11
+Uncle Sam|LA|30.03|-90.80
+Underhill|VT|44.54|-72.93
+Underhill Center|VT|44.50|-72.89
+Underwood|IA|41.36|-95.63
+Underwood|IN|38.60|-85.77
+Underwood|MN|46.33|-95.84
+Underwood|ND|47.46|-101.19
+Underwood|WA|45.74|-121.60
+Uneeda|WV|38.04|-81.78
+Unicoi|TN|36.21|-82.32
+Union|IA|42.25|-93.06
+Union|IL|42.21|-88.53
+Union|KY|38.94|-84.73
+Union|ME|44.26|-69.28
+Union|MI|41.78|-85.85
+Union|MO|38.45|-91.02
+Union|MS|32.64|-89.11
+Union|NE|40.82|-95.90
+Union|NH|43.49|-71.06
+Union|NJ|40.70|-74.27
+Union|OR|45.20|-117.85
+Union|SC|34.73|-81.62
+Union|WA|47.34|-123.08
+Union|WV|37.58|-80.52
+Union Bridge|MD|39.58|-77.13
+Union Center|SD|44.65|-102.73
+Union Center|WI|43.69|-90.27
+Union Church|MS|31.71|-90.83
+Union City|CA|37.59|-122.05
+Union City|GA|33.58|-84.55
+Union City|IN|40.20|-84.83
+Union City|MI|42.06|-85.14
+Union City|NJ|40.77|-74.03
+Union City|OH|40.20|-84.78
+Union City|OK|35.39|-97.94
+Union City|PA|41.89|-79.85
+Union Dale|PA|41.71|-75.55
+Union Furnace|OH|39.46|-82.36
+Union Grove|AL|34.41|-86.46
+Union Grove|NC|36.04|-80.90
+Union Grove|WI|42.69|-88.04
+Union Hall|VA|37.01|-79.69
+Union Hill|IL|41.11|-88.15
+Union Hill|NY|43.22|-77.37
+Union Lake|MI|42.61|-83.45
+Union Mills|IN|41.46|-86.84
+Union Mills|NC|35.47|-81.97
+Union Pier|MI|41.83|-86.69
+Union Point|GA|33.63|-83.09
+Union Springs|AL|32.14|-85.71
+Union Springs|NY|42.83|-76.67
+Union Star|KY|37.96|-86.46
+Union Star|MO|39.98|-94.58
+Uniondale|IN|40.84|-85.24
+Uniontown|AL|32.45|-87.49
+Uniontown|AR|35.57|-94.43
+Uniontown|KS|37.85|-94.98
+Uniontown|KY|37.77|-87.93
+Uniontown|MO|37.61|-89.68
+Uniontown|OH|40.96|-81.42
+Uniontown|PA|39.89|-79.73
+Uniontown|WA|46.53|-117.09
+Unionville|IA|40.84|-92.69
+Unionville|IN|39.25|-86.42
+Unionville|MD|39.47|-77.19
+Unionville|MI|43.65|-83.47
+Unionville|MO|40.48|-93.00
+Unionville|NY|41.30|-74.56
+Unionville|OH|41.78|-81.00
+Unionville|PA|39.90|-75.73
+Unionville|TN|35.62|-86.56
+Unionville|VA|38.24|-77.92
+Unionville Center|OH|40.14|-83.34
+Uniopolis|OH|40.60|-84.09
+United|PA|40.22|-79.49
+Unity|IL|37.15|-89.33
+Unity|ME|44.60|-69.33
+Unity|OR|44.44|-118.19
+Unity|WI|44.82|-90.32
+Unityville|PA|41.24|-76.52
+Universal|IN|39.62|-87.45
+Universal City|CA|34.14|-118.35
+Universal City|TX|29.55|-98.30
+University|MS|34.37|-89.53
+University Center|MI|43.56|-83.99
+University Park|IA|41.29|-92.62
+University Park|IL|41.44|-87.71
+University Park|PA|40.80|-77.86
+University Place|WA|47.20|-122.57
+Upatoi|GA|32.56|-84.74
+Upham|ND|48.58|-100.73
+Upland|IN|40.45|-85.50
+Upland|NE|40.32|-98.90
+Upper Black Eddy|PA|40.54|-75.13
+Upper Darby|PA|39.96|-75.27
+Upper Fairmount|MD|38.10|-75.79
+Upper Falls|MD|39.44|-76.40
+Upper Jay|NY|44.34|-73.78
+Upper Lake|CA|39.18|-122.91
+Upper Sandusky|OH|40.82|-83.30
+Upper Tract|WV|38.80|-79.26
+Upperco|MD|39.57|-76.80
+Upperglade|WV|38.42|-80.50
+Upperstrasburg|PA|40.06|-77.74
+Upsala|MN|45.81|-94.58
+Upson|WI|46.38|-90.41
+Upton|KY|37.46|-85.91
+Upton|MA|42.18|-71.60
+Upton|NY|40.87|-72.88
+Upton|WY|44.09|-104.64
+Urania|LA|31.86|-92.29
+Urbana|IA|42.24|-91.89
+Urbana|IN|40.90|-85.75
+Urbana|MO|37.85|-93.15
+Urbana|OH|40.11|-83.77
+Urbanna|VA|37.64|-76.59
+Uriah|AL|31.31|-87.57
+Urich|MO|38.44|-93.98
+Ursa|IL|40.08|-91.37
+Ursina|PA|39.82|-79.33
+Usk|WA|48.30|-117.32
+Ute|IA|42.06|-95.71
+Ute Park|NM|36.56|-105.11
+Utica|IL|41.36|-89.00
+Utica|KS|38.64|-100.14
+Utica|KY|37.62|-87.06
+Utica|MN|43.96|-91.94
+Utica|MO|39.74|-93.63
+Utica|MS|32.12|-90.60
+Utica|NE|40.92|-97.33
+Utica|OH|40.24|-82.41
+Utica|PA|41.48|-79.94
+Utica|SD|43.02|-97.37
+Utopia|TX|29.60|-99.56
+Uvalda|GA|32.05|-82.51
+Uwchland|PA|40.10|-75.69
+Uxbridge|MA|42.07|-71.63

@@ -1,0 +1,730 @@
+Oklahoma City|OK|35.51|-97.50
+Orlando|FL|28.54|-81.33
+Omaha|NE|41.26|-95.96
+Oakland|CA|37.80|-122.25
+Ocala|FL|29.17|-82.13
+Ogden|UT|41.26|-111.96
+Overland Park|KS|38.90|-94.71
+Olympia|WA|47.04|-122.90
+Orange|CA|33.80|-117.84
+Odessa|TX|31.85|-102.37
+Oceanside|CA|33.20|-117.38
+Oxnard|CA|34.18|-119.17
+Oshkosh|WI|44.03|-88.61
+Oak Park|IL|41.89|-87.79
+Olathe|KS|38.89|-94.83
+Ontario|CA|34.06|-117.64
+Opelika|AL|32.61|-85.36
+Orangeburg|SC|33.50|-80.86
+Orem|UT|40.29|-111.68
+Ormond Beach|FL|29.29|-81.06
+Owensboro|KY|37.75|-87.11
+Okeechobee|FL|27.24|-80.84
+Orange|TX|30.09|-93.84
+Orange Park|FL|30.16|-81.73
+Oviedo|FL|28.66|-81.21
+O Fallon|MO|38.79|-90.74
+Oak Hall|VA|37.92|-75.55
+Oak Harbor|WA|48.33|-122.65
+Oak Lawn|IL|41.76|-87.72
+Oak Ridge|TN|36.06|-84.23
+Ocean City|MD|38.34|-75.08
+Ocean Springs|MS|30.43|-88.80
+Oceano|CA|35.10|-120.61
+Ocklawaha|FL|29.06|-81.90
+Oden|AR|34.62|-93.80
+Ojai|CA|34.45|-119.25
+Okemos|MI|42.65|-84.40
+Olney|MD|39.15|-77.07
+Olyphant|PA|41.47|-75.60
+Opa Locka|FL|25.93|-80.26
+Opelousas|LA|30.52|-92.09
+Orange|NJ|40.78|-74.24
+Orange City|FL|28.95|-81.30
+Orland Park|IL|41.61|-87.87
+Orono|ME|44.94|-68.68
+Oroville|CA|39.55|-121.52
+Oshkosh|NE|41.41|-102.34
+Osseo|MN|45.12|-93.43
+Oxford|MI|42.82|-83.24
+Oxon Hill|MD|38.81|-76.99
+Ozark|AL|31.45|-85.64
+Ozone Park|NY|40.68|-73.85
+O Brien|FL|30.04|-82.93
+O Brien|OR|42.09|-123.69
+O Brien|TX|33.37|-99.85
+O Fallon|IL|38.57|-89.90
+O Kean|AR|36.18|-90.82
+O Neals|CA|37.16|-119.67
+Oacoma|SD|43.80|-99.39
+Oak|NE|40.24|-97.90
+Oak Bluffs|MA|41.45|-70.56
+Oak Brook|IL|41.84|-87.96
+Oak City|NC|35.96|-77.30
+Oak City|UT|39.37|-112.33
+Oak Creek|CO|40.26|-106.93
+Oak Creek|WI|42.89|-87.90
+Oak Forest|IL|41.61|-87.75
+Oak Grove|AR|36.46|-93.43
+Oak Grove|KY|36.67|-87.43
+Oak Grove|LA|32.87|-91.43
+Oak Grove|MO|39.00|-94.14
+Oak Harbor|OH|41.52|-83.13
+Oak Hill|AL|31.95|-87.07
+Oak Hill|FL|28.87|-80.86
+Oak Hill|NY|42.41|-74.15
+Oak Hill|OH|38.89|-82.59
+Oak Hill|WV|37.97|-81.15
+Oak Island|MN|49.31|-94.85
+Oak Island|NC|33.92|-78.13
+Oak Park|CA|34.19|-118.77
+Oak Park|MI|42.47|-83.18
+Oak Park|MN|45.70|-93.82
+Oak Ridge|LA|32.62|-91.76
+Oak Ridge|MO|37.53|-89.75
+Oak Ridge|NC|36.17|-79.98
+Oak Ridge|NJ|41.03|-74.52
+Oak Ridge|PA|41.01|-79.30
+Oak Run|CA|40.69|-122.04
+Oak Vale|MS|31.44|-89.98
+Oak View|CA|34.40|-119.30
+Oakboro|NC|35.25|-80.34
+Oakdale|CA|37.77|-120.84
+Oakdale|CT|41.47|-72.19
+Oakdale|IL|38.26|-89.60
+Oakdale|LA|30.82|-92.66
+Oakdale|NE|42.07|-97.97
+Oakdale|NY|40.74|-73.13
+Oakdale|PA|40.40|-80.18
+Oakdale|TN|36.01|-84.58
+Oakdale|WI|43.97|-90.36
+Oakes|ND|46.11|-98.23
+Oakesdale|WA|47.13|-117.24
+Oakfield|GA|31.78|-83.97
+Oakfield|ME|46.11|-68.13
+Oakfield|NY|43.07|-78.27
+Oakfield|TN|35.72|-88.78
+Oakfield|WI|43.69|-88.56
+Oakford|IL|40.10|-89.96
+Oakford|IN|40.41|-86.10
+Oakham|MA|42.35|-72.05
+Oakhurst|CA|37.35|-119.64
+Oakhurst|NJ|40.26|-74.02
+Oakhurst|OK|36.07|-96.06
+Oakhurst|TX|30.71|-95.31
+Oakland|AR|36.44|-92.58
+Oakland|FL|28.55|-81.63
+Oakland|IA|41.31|-95.38
+Oakland|IL|39.65|-88.03
+Oakland|KY|37.00|-86.25
+Oakland|MD|39.43|-79.32
+Oakland|ME|44.52|-69.74
+Oakland|MI|42.77|-83.17
+Oakland|MS|34.08|-89.89
+Oakland|NE|41.84|-96.47
+Oakland|NJ|41.03|-74.23
+Oakland|OR|43.45|-123.36
+Oakland|RI|41.96|-71.65
+Oakland|TN|35.23|-89.52
+Oakland|TX|29.60|-96.83
+Oakland City|IN|38.34|-87.35
+Oakland Gardens|NY|40.74|-73.76
+Oakland Mills|PA|40.61|-77.32
+Oakley|CA|37.99|-121.70
+Oakley|ID|42.19|-113.87
+Oakley|KS|39.11|-100.86
+Oakley|MI|43.15|-84.21
+Oakley|UT|40.72|-111.25
+Oaklyn|NJ|39.91|-75.08
+Oakman|AL|33.70|-87.37
+Oakman|GA|34.57|-84.71
+Oakmont|PA|40.52|-79.84
+Oakpark|VA|38.37|-78.16
+Oakridge|OR|43.74|-122.44
+Oaks|OK|36.17|-94.85
+Oaks|PA|40.13|-75.46
+Oaks Corners|NY|42.93|-77.01
+Oakton|VA|38.89|-77.32
+Oaktown|IN|38.86|-87.39
+Oakville|CA|38.44|-122.40
+Oakville|CT|41.59|-73.09
+Oakville|IA|41.10|-91.04
+Oakville|IN|40.08|-85.39
+Oakville|TX|28.45|-98.10
+Oakville|WA|46.84|-123.25
+Oakwood|GA|34.24|-83.89
+Oakwood|IL|40.12|-87.78
+Oakwood|OH|41.09|-84.40
+Oakwood|OK|35.93|-98.71
+Oakwood|TX|31.58|-95.85
+Oakwood|VA|37.21|-81.99
+Oark|AR|35.71|-93.56
+Oatman|AZ|35.03|-114.38
+Oberlin|KS|39.83|-100.53
+Oberlin|LA|30.62|-92.75
+Oberlin|OH|41.29|-82.22
+Obernburg|NY|41.84|-75.01
+Oberon|ND|47.95|-99.14
+Obion|TN|36.27|-89.28
+Oblong|IL|39.00|-87.89
+Obrien|CA|40.74|-122.19
+Ocate|NM|36.10|-105.07
+Occidental|CA|38.41|-123.00
+Occoquan|VA|38.68|-77.26
+Ocean Beach|NY|40.64|-73.16
+Ocean Bluff|MA|42.10|-70.65
+Ocean City|NJ|39.27|-74.59
+Ocean Gate|NJ|39.93|-74.14
+Ocean Grove|NJ|40.21|-74.01
+Ocean Isle Beach|NC|33.89|-78.43
+Ocean Park|ME|43.50|-70.39
+Ocean Park|WA|46.50|-124.04
+Ocean Shores|WA|46.97|-124.16
+Ocean View|DE|38.56|-75.10
+Ocean View|HI|19.10|-155.73
+Ocean View|NJ|39.22|-74.71
+Oceana|WV|37.74|-81.58
+Oceanport|NJ|40.32|-74.02
+Oceanside|NY|40.64|-73.64
+Oceanside|OR|45.45|-123.97
+Oceanville|NJ|39.47|-74.46
+Oceola|OH|40.84|-83.10
+Ochelata|OK|36.59|-95.97
+Ocheyedan|IA|43.39|-95.52
+Ochlocknee|GA|30.97|-84.06
+Ochopee|FL|25.87|-81.16
+Ocilla|GA|31.59|-83.26
+Ocoee|FL|28.58|-81.53
+Ocoee|TN|35.10|-84.71
+Oconee|GA|32.86|-82.95
+Oconee|IL|39.29|-89.08
+Oconomowoc|WI|43.11|-88.49
+Oconto|NE|41.14|-99.76
+Oconto|WI|44.89|-87.89
+Oconto Falls|WI|44.88|-88.16
+Ocotillo|CA|32.74|-115.99
+Ocracoke|NC|35.14|-75.89
+Odanah|WI|46.56|-90.62
+Odd|WV|37.59|-81.19
+Odebolt|IA|42.31|-95.25
+Odell|IL|41.02|-88.52
+Odell|NE|40.05|-96.80
+Odell|OR|45.64|-121.54
+Odell|TX|34.35|-99.42
+Odem|TX|27.94|-97.58
+Oden|MI|45.42|-84.83
+Odenton|MD|39.08|-76.70
+Odenville|AL|33.68|-86.41
+Odessa|DE|39.46|-75.65
+Odessa|FL|28.14|-82.59
+Odessa|MN|45.26|-96.33
+Odessa|MO|38.98|-93.98
+Odessa|NE|40.70|-99.26
+Odessa|NY|42.36|-76.77
+Odessa|WA|47.34|-118.70
+Odin|IL|38.61|-89.06
+Odin|MN|43.88|-94.77
+Odon|IN|38.82|-86.98
+Odonnell|TX|32.98|-101.83
+Odum|GA|31.70|-81.99
+Oelrichs|SD|43.16|-103.22
+Oelwein|IA|42.68|-91.91
+Offerle|KS|37.88|-99.55
+Offerman|GA|31.41|-82.12
+Offutt Afb|NE|41.26|-95.94
+Ogallah|KS|38.99|-99.73
+Ogallala|NE|41.13|-101.71
+Ogden|AR|33.58|-94.04
+Ogden|IA|42.04|-94.01
+Ogden|IL|40.14|-87.97
+Ogden|KS|39.12|-96.71
+Ogdensburg|NJ|41.08|-74.60
+Ogdensburg|NY|44.69|-75.48
+Ogdensburg|WI|44.43|-88.99
+Ogema|MN|47.10|-95.92
+Ogema|WI|45.44|-90.26
+Ogilvie|MN|45.85|-93.44
+Oglala|SD|43.19|-102.74
+Oglesby|IL|41.29|-89.06
+Oglesby|TX|31.44|-97.55
+Oglethorpe|GA|32.28|-84.08
+Ogunquit|ME|43.25|-70.61
+Ohatchee|AL|33.78|-86.03
+Ohio|IL|41.54|-89.46
+Ohio City|CO|38.59|-106.60
+Ohio City|OH|40.79|-84.67
+Ohiopyle|PA|39.85|-79.52
+Ohiowa|NE|40.41|-97.44
+Ohkay Owingeh|NM|36.05|-106.07
+Ohlman|IL|39.34|-89.22
+Oil City|LA|32.75|-93.98
+Oil City|PA|41.43|-79.69
+Oil Springs|KY|37.81|-82.94
+Oil Trough|AR|35.61|-91.47
+Oilmont|MT|48.74|-111.84
+Oilton|OK|36.07|-96.60
+Oilton|TX|27.47|-98.96
+Oilville|VA|37.70|-77.79
+Ojibwa|WI|45.79|-91.11
+Ojo Caliente|NM|36.33|-106.00
+Ojo Feliz|NM|36.06|-105.12
+Okabena|MN|43.72|-95.34
+Okahumpka|FL|28.75|-81.92
+Okanogan|WA|48.35|-119.60
+Okarche|OK|35.75|-97.93
+Okatie|SC|32.33|-80.84
+Okaton|SD|43.89|-100.89
+Okauchee|WI|43.11|-88.43
+Okawville|IL|38.43|-89.52
+Okay|OK|35.85|-95.32
+Okeana|OH|39.35|-84.78
+Okeene|OK|36.12|-98.33
+Okemah|OK|35.46|-96.33
+Oketo|KS|39.96|-96.62
+Oklaunion|TX|34.13|-99.14
+Oklee|MN|47.83|-95.86
+Okmulgee|OK|35.63|-95.97
+Okoboji|IA|43.39|-95.14
+Okolona|AR|34.06|-93.29
+Okolona|MS|33.97|-88.76
+Okolona|OH|41.33|-84.11
+Okreek|SD|43.36|-100.38
+Oktaha|OK|35.62|-95.49
+Ola|AR|35.03|-93.21
+Ola|ID|44.24|-116.27
+Olalla|WA|47.42|-122.57
+Olancha|CA|36.23|-117.96
+Olanta|PA|40.91|-78.50
+Olanta|SC|33.93|-79.92
+Olar|SC|33.18|-81.16
+Olathe|CO|38.60|-107.99
+Olaton|KY|37.53|-86.69
+Olcott|NY|43.34|-78.71
+Old Appleton|MO|37.60|-89.70
+Old Bethpage|NY|40.77|-73.46
+Old Bridge|NJ|40.40|-74.32
+Old Chatham|NY|42.44|-73.55
+Old Fields|WV|39.15|-78.95
+Old Forge|NY|43.74|-74.89
+Old Forge|PA|41.37|-75.74
+Old Fort|NC|35.62|-82.17
+Old Fort|OH|41.24|-83.15
+Old Fort|TN|35.28|-85.26
+Old Glory|TX|33.13|-100.06
+Old Greenwich|CT|41.04|-73.57
+Old Harbor|AK|57.20|-153.30
+Old Hickory|TN|36.24|-86.61
+Old Lyme|CT|41.33|-72.31
+Old Mission|MI|44.96|-85.49
+Old Monroe|MO|38.93|-90.78
+Old Mystic|CT|41.39|-71.95
+Old Ocean|TX|29.08|-95.75
+Old Orchard Beach|ME|43.53|-70.39
+Old Saybrook|CT|41.29|-72.39
+Old Station|CA|40.63|-121.46
+Old Town|FL|29.67|-83.00
+Old Town|ME|44.94|-68.67
+Old Washington|OH|40.04|-81.45
+Old Westbury|NY|40.79|-73.59
+Old Zionsville|PA|40.49|-75.52
+Olden|TX|32.44|-98.73
+Oldenburg|IN|39.39|-85.24
+Oldfield|MO|36.94|-92.95
+Oldham|SD|44.25|-97.27
+Oldhams|VA|38.02|-76.69
+Olds|IA|41.13|-91.54
+Oldsmar|FL|28.05|-82.68
+Oldtown|ID|48.16|-116.98
+Oldtown|MD|39.58|-78.60
+Oldwick|NJ|40.67|-74.75
+Olean|MO|38.41|-92.53
+Olean|NY|42.08|-78.43
+Olema|CA|38.05|-122.77
+Oley|PA|40.38|-75.77
+Olga|WA|48.62|-122.84
+Olin|IA|42.00|-91.14
+Olin|NC|35.96|-80.85
+Olive|MT|45.55|-105.53
+Olive Branch|IL|37.17|-89.35
+Olive Branch|MS|34.94|-89.85
+Olive Hill|KY|38.30|-83.17
+Olivebridge|NY|41.88|-74.27
+Oliveburg|PA|40.99|-79.03
+Olivehill|TN|35.27|-88.04
+Olivehurst|CA|39.09|-121.55
+Oliver|GA|32.53|-81.53
+Oliver|PA|39.92|-79.72
+Oliver Springs|TN|36.04|-84.35
+Olivet|MI|42.45|-84.90
+Olivet|SD|43.29|-97.72
+Olivia|MN|44.77|-94.97
+Olivia|NC|35.36|-79.11
+Olla|LA|31.87|-92.22
+Ollie|IA|41.20|-92.14
+Olmito|TX|26.04|-97.55
+Olmitz|KS|38.52|-98.94
+Olmstead|KY|36.76|-86.98
+Olmsted|IL|37.19|-89.09
+Olmsted Falls|OH|41.37|-81.92
+Olmstedville|NY|43.78|-73.93
+Olney|IL|38.73|-88.08
+Olney|MO|39.08|-91.24
+Olney|MT|48.55|-114.59
+Olney|TX|33.36|-98.74
+Olney Springs|CO|38.20|-103.94
+Olpe|KS|38.26|-96.19
+Olsburg|KS|39.41|-96.60
+Olton|TX|34.18|-102.14
+Olustee|FL|30.20|-82.43
+Olustee|OK|34.55|-99.43
+Olympia|KY|38.08|-83.70
+Olympia Fields|IL|41.51|-87.67
+Olympic Valley|CA|39.18|-120.20
+Omaha|AR|36.46|-93.19
+Omaha|GA|32.12|-84.97
+Omaha|IL|37.89|-88.29
+Omaha|TX|33.18|-94.76
+Omak|WA|48.41|-119.53
+Omar|WV|37.76|-82.00
+Omega|GA|31.33|-83.60
+Omega|OK|35.85|-98.19
+Omena|MI|45.06|-85.59
+Omer|MI|44.05|-83.84
+Omro|WI|44.04|-88.75
+Ona|FL|27.41|-81.93
+Ona|WV|38.45|-82.22
+Onaga|KS|39.49|-96.17
+Onaka|SD|45.20|-99.46
+Onalaska|TX|30.82|-95.11
+Onalaska|WA|46.57|-122.71
+Onalaska|WI|43.90|-91.23
+Onamia|MN|46.09|-93.69
+Onancock|VA|37.71|-75.75
+Onarga|IL|40.71|-88.00
+Onawa|IA|42.04|-96.11
+Onaway|MI|45.34|-84.21
+Oneco|CT|41.69|-71.81
+Oneco|FL|27.45|-82.55
+Onego|WV|38.80|-79.45
+Oneida|AR|34.45|-90.77
+Oneida|IL|41.08|-90.24
+Oneida|KS|39.86|-95.94
+Oneida|KY|37.27|-83.65
+Oneida|NY|43.09|-75.65
+Oneida|PA|40.91|-76.12
+Oneida|TN|36.51|-84.53
+Oneida|WI|44.52|-88.19
+Oneill|NE|42.49|-98.65
+Onekama|MI|44.36|-86.21
+Onemo|VA|37.40|-76.29
+Oneonta|AL|33.93|-86.47
+Oneonta|NY|42.46|-75.05
+Ong|NE|40.40|-97.86
+Onia|AR|35.94|-92.35
+Onida|SD|44.71|-100.10
+Onley|VA|37.67|-75.70
+Only|TN|35.87|-87.67
+Ono|PA|40.40|-76.53
+Onondaga|MI|42.45|-84.55
+Onset|MA|41.75|-70.66
+Onslow|IA|42.11|-91.02
+Onsted|MI|42.03|-84.18
+Ontario|NY|43.23|-77.31
+Ontario|OH|40.77|-82.53
+Ontario|OR|44.04|-116.98
+Ontario|WI|43.72|-90.62
+Ontario Center|NY|43.23|-77.31
+Ontonagon|MI|46.83|-89.35
+Onward|IN|40.69|-86.20
+Onyx|CA|35.68|-118.10
+Ookala|HI|20.01|-155.27
+Oolitic|IN|38.89|-86.52
+Oologah|OK|36.45|-95.70
+Ooltewah|TN|35.08|-85.06
+Oostburg|WI|43.62|-87.80
+Opal|WY|41.78|-110.28
+Opdyke|IL|38.27|-88.78
+Opheim|MT|48.87|-106.37
+Ophelia|VA|37.91|-76.29
+Ophiem|IL|41.25|-90.39
+Ophir|CO|37.86|-107.83
+Ophir|OR|42.56|-124.38
+Opolis|KS|37.34|-94.62
+Opp|AL|31.28|-86.26
+Oquawka|IL|40.94|-90.93
+Oquossoc|ME|44.97|-70.77
+Ora|IN|41.18|-86.55
+Oracle|AZ|32.60|-110.80
+Oradell|NJ|40.95|-74.03
+Oral|SD|43.39|-103.18
+Oran|IA|42.70|-92.08
+Oran|MO|37.09|-89.67
+Orange|CT|41.28|-73.03
+Orange|MA|42.61|-72.29
+Orange|VA|38.22|-78.05
+Orange Beach|AL|30.28|-87.58
+Orange City|IA|43.02|-96.06
+Orange Cove|CA|36.63|-119.32
+Orange Grove|TX|27.95|-97.98
+Orange Lake|FL|29.42|-82.22
+Orange Springs|FL|29.49|-81.96
+Orangeburg|NY|41.04|-73.96
+Orangefield|TX|30.06|-93.86
+Orangevale|CA|38.68|-121.23
+Orangeville|IL|42.47|-89.64
+Orangeville|OH|41.33|-80.53
+Orangeville|PA|41.10|-76.38
+Orangeville|UT|39.23|-111.05
+Oraville|IL|37.87|-89.38
+Orbisonia|PA|40.24|-77.91
+Orcas|WA|48.60|-122.94
+Orchard|CO|40.36|-104.10
+Orchard|IA|43.24|-92.72
+Orchard|NE|42.34|-98.24
+Orchard|TX|29.59|-95.97
+Orchard Hill|GA|33.27|-84.30
+Orchard Park|NY|42.76|-78.75
+Ord|NE|41.60|-98.94
+Orderville|UT|37.27|-112.64
+Ordinary|VA|37.31|-76.52
+Ordway|CO|38.21|-103.80
+Ore City|TX|32.79|-94.75
+Oreana|IL|39.94|-88.85
+Orefield|PA|40.62|-75.60
+Oregon|IL|42.01|-89.34
+Oregon|MO|39.98|-95.12
+Oregon|OH|41.64|-83.47
+Oregon|WI|42.93|-89.39
+Oregon City|OR|45.34|-122.57
+Oregon House|CA|39.35|-121.27
+Oregonia|OH|39.41|-84.05
+Oreland|PA|40.11|-75.19
+Orestes|IN|40.27|-85.73
+Orford|NH|43.89|-72.10
+Orfordville|WI|42.63|-89.25
+Organ|NM|32.43|-106.61
+Orgas|WV|38.05|-81.57
+Orick|CA|41.36|-124.03
+Orient|IA|41.22|-94.37
+Orient|IL|37.92|-88.98
+Orient|ME|45.89|-67.85
+Orient|NY|41.14|-72.29
+Orient|OH|39.80|-83.15
+Orient|SD|44.83|-99.11
+Orient|WA|48.87|-118.20
+Oriental|NC|35.04|-76.70
+Orinda|CA|37.88|-122.17
+Orion|IL|41.36|-90.38
+Oriska|ND|46.94|-97.79
+Oriskany|NY|43.15|-75.34
+Oriskany|VA|37.62|-79.98
+Oriskany Falls|NY|42.96|-75.48
+Orkney Springs|VA|38.79|-78.81
+Orla|TX|31.86|-103.93
+Orland|CA|39.73|-122.25
+Orland|IN|41.73|-85.15
+Orland|ME|44.55|-68.73
+Orlando|KY|37.37|-84.25
+Orlando|OK|36.14|-97.40
+Orlando|WV|38.87|-80.59
+Orlean|VA|38.74|-77.98
+Orleans|CA|41.31|-123.54
+Orleans|IN|38.65|-86.45
+Orleans|MA|41.78|-69.98
+Orleans|MI|43.09|-85.12
+Orleans|NE|40.15|-99.46
+Orleans|VT|44.82|-72.10
+Orlinda|TN|36.61|-86.70
+Orma|WV|38.75|-81.10
+Ormsby|MN|43.86|-94.69
+Oro Grande|CA|34.62|-117.33
+Orofino|ID|46.50|-116.24
+Orogrande|NM|32.37|-106.08
+Orondo|WA|47.70|-120.17
+Oronoco|MN|44.15|-92.48
+Oronogo|MO|37.27|-94.49
+Orosi|CA|36.55|-119.28
+Orovada|NV|41.67|-117.91
+Oroville|WA|48.94|-119.40
+Orr|MN|48.14|-92.86
+Orrick|MO|39.21|-94.12
+Orrington|ME|44.73|-68.79
+Orrs Island|ME|43.77|-69.97
+Orrstown|PA|40.07|-77.64
+Orrtanna|PA|39.88|-77.38
+Orrum|NC|34.45|-79.03
+Orrville|AL|32.29|-87.22
+Orrville|OH|40.85|-81.77
+Orson|PA|41.81|-75.45
+Orting|WA|47.08|-122.19
+Ortley|SD|45.27|-97.19
+Ortonville|MI|42.84|-83.43
+Ortonville|MN|45.33|-96.46
+Orviston|PA|40.97|-77.76
+Orwell|NY|43.56|-76.00
+Orwell|OH|41.53|-80.82
+Orwell|VT|43.78|-73.29
+Orwigsburg|PA|40.64|-76.08
+Osage|IA|43.29|-92.81
+Osage|MN|46.93|-95.24
+Osage|OK|36.28|-96.38
+Osage|WV|39.66|-80.01
+Osage|WY|44.00|-104.42
+Osage Beach|MO|38.14|-92.67
+Osage City|KS|38.63|-95.83
+Osakis|MN|45.88|-95.13
+Osawatomie|KS|38.49|-94.96
+Osborn|MO|39.79|-94.40
+Osborne|KS|39.42|-98.70
+Osburn|ID|47.52|-116.02
+Oscar|LA|30.60|-91.46
+Oscar|OK|34.03|-97.65
+Osceola|AR|35.70|-89.98
+Osceola|IA|41.03|-93.77
+Osceola|IN|41.67|-86.09
+Osceola|MO|38.03|-93.75
+Osceola|NE|41.20|-97.56
+Osceola|PA|41.98|-77.35
+Osceola|WI|45.32|-92.70
+Osceola Mills|PA|40.87|-78.28
+Osco|IL|41.36|-90.27
+Oscoda|MI|44.45|-83.36
+Osgood|IN|39.16|-85.29
+Osgood|OH|40.34|-84.50
+Oshtemo|MI|42.26|-85.68
+Oskaloosa|IA|41.29|-92.64
+Oskaloosa|KS|39.22|-95.31
+Oslo|MN|48.21|-97.12
+Osmond|NE|42.35|-97.58
+Osnabrock|ND|48.67|-98.15
+Osprey|FL|27.18|-82.49
+Osseo|MI|41.84|-84.60
+Osseo|WI|44.56|-91.22
+Ossian|IA|43.14|-91.77
+Ossian|IN|40.88|-85.16
+Ossineke|MI|44.91|-83.46
+Ossining|NY|41.17|-73.85
+Ossipee|NH|43.69|-71.11
+Osteen|FL|28.84|-81.16
+Osterburg|PA|40.17|-78.52
+Osterville|MA|41.63|-70.38
+Ostrander|MN|43.60|-92.42
+Ostrander|OH|40.27|-83.20
+Oswegatchie|NY|44.19|-75.07
+Oswego|IL|41.68|-88.35
+Oswego|KS|37.18|-95.13
+Oswego|NY|43.44|-76.46
+Osyka|MS|31.02|-90.48
+Otego|NY|42.41|-75.21
+Othello|WA|46.85|-118.99
+Otho|IA|42.40|-94.14
+Otis|CO|40.20|-102.94
+Otis|KS|38.54|-99.05
+Otis|LA|31.21|-92.74
+Otis|MA|42.19|-73.09
+Otis|OR|45.01|-123.93
+Otis Orchards|WA|47.70|-117.11
+Otisco|IN|38.54|-85.66
+Otisville|MI|43.17|-83.52
+Otisville|NY|41.48|-74.53
+Otley|IA|41.45|-93.03
+Oto|IA|42.26|-95.86
+Otoe|NE|40.74|-96.13
+Otsego|MI|42.47|-85.70
+Ottawa|IL|41.35|-88.84
+Ottawa|KS|38.61|-95.27
+Ottawa|OH|41.02|-84.05
+Ottawa|WV|37.96|-81.82
+Ottawa Lake|MI|41.77|-83.69
+Otter|MT|45.09|-106.15
+Otter Creek|FL|29.31|-82.79
+Otter Lake|MI|43.22|-83.42
+Otter Rock|OR|44.76|-124.06
+Otterbein|IN|40.52|-87.12
+Ottertail|MN|46.42|-95.54
+Otterville|MO|38.72|-93.01
+Ottine|TX|29.60|-97.59
+Otto|NC|35.05|-83.39
+Otto|NY|42.36|-78.81
+Otto|WY|44.41|-108.30
+Ottosen|IA|42.88|-94.38
+Ottoville|OH|40.93|-84.34
+Ottsville|PA|40.46|-75.16
+Ottumwa|IA|41.03|-92.41
+Otway|OH|38.85|-83.22
+Otwell|IN|38.47|-87.10
+Ouaquaga|NY|42.13|-75.65
+Ouray|CO|38.03|-107.67
+Outing|MN|46.84|-93.94
+Outlook|MT|48.88|-104.74
+Outlook|WA|46.35|-120.10
+Ouzinkie|AK|57.92|-152.50
+Ovalo|TX|32.16|-99.82
+Ovando|MT|47.01|-113.09
+Overbrook|KS|38.79|-95.56
+Overbrook|OK|34.05|-97.13
+Overgaard|AZ|34.41|-110.56
+Overpeck|OH|39.45|-84.52
+Overton|NE|40.75|-99.53
+Overton|NV|36.57|-114.47
+Overton|TX|32.27|-94.95
+Ovett|MS|31.47|-89.04
+Ovid|CO|40.95|-102.39
+Ovid|MI|43.00|-84.36
+Ovid|NY|42.69|-76.79
+Owaneco|IL|39.48|-89.20
+Owanka|SD|44.06|-102.56
+Owasso|OK|36.29|-95.82
+Owatonna|MN|44.08|-93.22
+Owego|NY|42.11|-76.25
+Owen|WI|44.96|-90.55
+Owendale|MI|43.72|-83.23
+Owens Cross Roads|AL|34.62|-86.46
+Owensburg|IN|38.93|-86.77
+Owensville|IN|38.27|-87.71
+Owensville|MO|38.35|-91.49
+Owensville|OH|39.12|-84.14
+Owenton|KY|38.50|-84.81
+Owings|MD|38.70|-76.61
+Owings Mills|MD|39.43|-76.78
+Owingsville|KY|38.15|-83.76
+Owls Head|ME|44.07|-69.09
+Owls Head|NY|44.73|-74.13
+Owosso|MI|42.99|-84.16
+Owyhee|NV|41.95|-116.10
+Oxbow|ME|46.40|-68.52
+Oxbow|NY|44.29|-75.62
+Oxbow|OR|44.97|-116.86
+Oxford|AL|33.58|-85.83
+Oxford|AR|36.21|-91.93
+Oxford|CT|41.42|-73.13
+Oxford|FL|28.91|-82.06
+Oxford|GA|33.67|-83.87
+Oxford|IA|41.65|-91.77
+Oxford|IN|40.52|-87.25
+Oxford|KS|37.27|-97.18
+Oxford|MA|42.11|-71.87
+Oxford|MD|38.69|-76.15
+Oxford|ME|44.11|-70.51
+Oxford|MS|34.33|-89.48
+Oxford|NC|36.33|-78.61
+Oxford|NE|40.26|-99.63
+Oxford|NJ|40.81|-75.00
+Oxford|NY|42.44|-75.57
+Oxford|OH|39.51|-84.75
+Oxford|PA|39.78|-75.98
+Oxford|WI|43.78|-89.56
+Oxford Junction|IA|41.99|-90.95
+Oxly|MO|36.59|-90.69
+Oyens|IA|42.82|-96.06
+Oyster|VA|37.31|-75.93
+Oyster Bay|NY|40.87|-73.53
+Oysterville|WA|46.55|-124.03
+Ozan|AR|33.90|-93.77
+Ozark|AR|35.52|-93.84
+Ozark|IL|37.54|-88.77
+Ozark|MO|37.02|-93.20
+Ozawkie|KS|39.21|-95.44
+Ozona|FL|28.07|-82.78
+Ozona|TX|30.72|-101.24
+Ozone|AR|35.66|-93.43

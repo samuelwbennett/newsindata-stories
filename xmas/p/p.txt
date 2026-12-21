@@ -1,0 +1,1684 @@
+Philadelphia|PA|40.00|-75.15
+Phoenix|AZ|33.45|-112.07
+Pittsburgh|PA|40.43|-80.02
+Portland|OR|45.52|-122.68
+Peoria|IL|40.73|-89.63
+Pasadena|CA|34.15|-118.14
+Pensacola|FL|30.42|-87.22
+Pompano Beach|FL|26.25|-80.17
+Paterson|NJ|40.92|-74.17
+Providence|RI|41.82|-71.42
+Pueblo|CO|38.24|-104.60
+Panama City|FL|30.19|-85.69
+Plano|TX|33.03|-96.73
+Portland|ME|43.66|-70.26
+Pasadena|TX|29.67|-95.17
+Port Saint Lucie|FL|27.29|-80.36
+Portsmouth|VA|36.84|-76.35
+Palatine|IL|42.11|-88.03
+Palm Bay|FL|28.03|-80.65
+Palmdale|CA|34.58|-118.10
+Palo Alto|CA|37.44|-122.14
+Peoria|AZ|33.59|-112.24
+Petaluma|CA|38.24|-122.64
+Pocatello|ID|42.86|-112.44
+Port Charlotte|FL|26.99|-82.13
+Port Washington|NY|40.75|-73.60
+Prescott|AZ|34.59|-112.46
+Provo|UT|40.23|-111.65
+Punta Gorda|FL|26.95|-82.00
+Palm Coast|FL|29.49|-81.22
+Parkersburg|WV|39.24|-81.50
+Pascagoula|MS|30.37|-88.56
+Plant City|FL|28.01|-82.13
+Princeton|NJ|40.35|-74.66
+Puyallup|WA|47.14|-122.32
+Pahrump|NV|36.19|-115.99
+Palestine|TX|31.76|-95.64
+Palm Desert|CA|33.72|-116.38
+Palm Harbor|FL|28.08|-82.74
+Perris|CA|33.78|-117.23
+Phenix City|AL|32.47|-85.05
+Pine Bluff|AR|34.20|-92.02
+Plainfield|NJ|40.62|-74.41
+Pomona|CA|34.06|-117.75
+Pontiac|MI|42.64|-83.29
+Port Arthur|TX|29.90|-93.95
+Port Orange|FL|29.14|-81.00
+Portsmouth|NH|43.07|-70.76
+Poughkeepsie|NY|41.73|-73.80
+Pacoima|CA|34.26|-118.43
+Paducah|KY|37.06|-88.66
+Palm Springs|CA|33.80|-116.53
+Paris|TX|33.66|-95.54
+Park City|UT|40.67|-111.51
+Pawtucket|RI|41.87|-71.37
+Peachtree City|GA|33.40|-84.59
+Pearland|TX|29.54|-95.27
+Pekin|IL|40.57|-89.64
+Petersburg|VA|37.20|-77.39
+Pico Rivera|CA|33.98|-118.10
+Pinellas Park|FL|27.87|-82.72
+Pineville|LA|31.32|-92.42
+Pittsfield|MA|42.39|-73.23
+Pittston|PA|41.34|-75.79
+Plainfield|IL|41.60|-88.22
+Plymouth|MA|41.96|-70.67
+Ponca City|OK|36.70|-97.08
+Portage|MI|42.19|-85.62
+Prattville|AL|32.47|-86.46
+Prescott Valley|AZ|34.67|-112.31
+Pagosa Springs|CO|37.26|-107.02
+Palatka|FL|29.65|-81.65
+Palm Beach Gardens|FL|26.82|-80.14
+Palm City|FL|27.17|-80.28
+Palmetto|FL|27.53|-82.57
+Pampa|TX|35.54|-100.96
+Panama City Beach|FL|30.26|-85.86
+Panorama City|CA|34.23|-118.45
+Papillion|NE|41.15|-96.03
+Paradise|CA|39.74|-121.63
+Paragould|AR|36.06|-90.51
+Paramus|NJ|40.95|-74.08
+Paris|KY|38.21|-84.25
+Parker|CO|39.50|-104.78
+Pasadena|MD|39.05|-76.54
+Pasco|WA|46.24|-119.10
+Paso Robles|CA|35.70|-120.70
+Payson|AZ|34.24|-111.29
+Peabody|MA|42.58|-70.92
+Pearl|MS|32.27|-90.11
+Pell City|AL|33.59|-86.34
+Pembroke Pines|FL|26.01|-80.28
+Perry|FL|30.07|-83.64
+Perrysburg|OH|41.55|-83.61
+Perth Amboy|NJ|40.47|-74.35
+Pflugerville|TX|30.44|-97.62
+Phelan|CA|34.44|-117.55
+Pigeon Forge|TN|35.84|-83.56
+Pikesville|MD|39.38|-76.73
+Pikeville|KY|37.50|-82.52
+Pinehurst|NC|35.20|-79.46
+Piney Flats|TN|36.43|-82.32
+Piscataway|NJ|40.49|-74.44
+Pismo Beach|CA|35.15|-120.65
+Placentia|CA|33.88|-117.85
+Plainview|TX|34.13|-101.78
+Plaquemine|LA|30.28|-91.24
+Plattsburgh|NY|44.69|-73.46
+Playa Del Rey|CA|33.87|-118.37
+Pleasanton|CA|37.68|-121.89
+Ponte Vedra Beach|FL|30.18|-81.37
+Poplar Bluff|MO|36.74|-90.41
+Port Angeles|WA|48.08|-123.68
+Port Hueneme|CA|34.16|-119.20
+Port Huron|MI|42.98|-82.44
+Port Orchard|WA|47.51|-122.62
+Port Richey|FL|28.29|-82.71
+Port Saint Joe|FL|29.81|-85.30
+Porterville|CA|36.05|-119.02
+Post Falls|ID|47.72|-116.94
+Potomac|MD|39.09|-77.20
+Potsdam|NY|44.66|-74.97
+Pottstown|PA|40.23|-75.64
+Poway|CA|32.97|-117.04
+Princeton|WV|37.37|-81.11
+Pryor|OK|36.29|-95.27
+Pullman|WA|46.73|-117.18
+Purcellville|VA|39.15|-77.72
+Paauilo|HI|20.03|-155.37
+Pablo|MT|47.60|-114.12
+Pace|MS|33.79|-90.86
+Pachuta|MS|32.02|-88.89
+Pacific|MO|38.49|-90.75
+Pacific|WA|47.27|-122.24
+Pacific Beach|WA|47.22|-124.19
+Pacific City|OR|45.20|-123.96
+Pacific Grove|CA|36.62|-121.92
+Pacific Junction|IA|41.03|-95.80
+Pacific Palisades|CA|34.05|-118.53
+Pacifica|CA|37.62|-122.48
+Packwaukee|WI|43.76|-89.46
+Packwood|IA|41.12|-92.07
+Packwood|WA|46.65|-121.66
+Pacolet|SC|34.90|-81.76
+Pacolet Mills|SC|34.92|-81.74
+Paden|OK|35.52|-96.57
+Paden City|WV|39.60|-80.93
+Padroni|CO|40.88|-103.37
+Paducah|TX|34.02|-100.30
+Paeonian Springs|VA|39.16|-77.61
+Page|AZ|36.91|-111.46
+Page|ND|47.15|-97.60
+Page|NE|42.41|-98.40
+Page|WV|38.05|-81.27
+Pageland|SC|34.77|-80.40
+Pageton|WV|37.35|-81.47
+Paguate|NM|35.14|-107.38
+Pahala|HI|19.21|-155.48
+Pahoa|HI|19.51|-154.92
+Pahokee|FL|26.81|-80.66
+Paia|HI|20.92|-156.38
+Paicines|CA|36.50|-120.97
+Paige|TX|30.19|-97.12
+Paincourtville|LA|29.99|-91.06
+Painesdale|MI|47.04|-88.67
+Painesville|OH|41.71|-81.20
+Paint Bank|VA|37.57|-80.25
+Paint Lick|KY|37.61|-84.43
+Paint Rock|AL|34.70|-86.31
+Paint Rock|TX|31.50|-99.91
+Painted Post|NY|42.17|-77.12
+Painter|VA|37.58|-75.81
+Paintsville|KY|37.82|-82.79
+Paisley|FL|29.00|-81.50
+Paisley|OR|42.70|-120.55
+Pala|CA|33.38|-117.07
+Palacios|TX|28.71|-96.22
+Palatine Bridge|NY|42.92|-74.57
+Palco|KS|39.25|-99.56
+Palenville|NY|42.17|-74.02
+Palermo|CA|39.44|-121.55
+Palermo|ME|44.38|-69.43
+Palermo|ND|48.34|-102.24
+Palestine|AR|34.97|-90.90
+Palestine|IL|39.00|-87.62
+Palestine|OH|40.05|-84.75
+Palestine|WV|38.97|-81.43
+Palisade|CO|39.10|-108.37
+Palisade|MN|46.69|-93.56
+Palisade|NE|40.34|-101.13
+Palisades|NY|41.01|-73.92
+Palisades|WA|47.42|-119.91
+Palisades Park|NJ|40.85|-74.00
+Pall Mall|TN|36.58|-85.04
+Palm|PA|40.43|-75.53
+Palm Beach|FL|26.72|-80.04
+Palmdale|FL|26.95|-81.31
+Palmer|AK|61.63|-148.99
+Palmer|IA|42.64|-94.54
+Palmer|IL|39.47|-89.37
+Palmer|KS|39.62|-97.11
+Palmer|MA|42.18|-72.33
+Palmer|MI|46.44|-87.58
+Palmer|NE|41.18|-98.24
+Palmer|TN|35.37|-85.56
+Palmer|TX|32.44|-96.68
+Palmer Lake|CO|39.12|-104.91
+Palmerdale|AL|33.74|-86.65
+Palmersville|TN|36.39|-88.61
+Palmerton|PA|40.82|-75.60
+Palmetto|GA|33.52|-84.68
+Palmetto|LA|30.71|-91.91
+Palms|MI|43.63|-82.70
+Palmyra|IL|39.42|-90.03
+Palmyra|IN|38.41|-86.09
+Palmyra|ME|44.86|-69.38
+Palmyra|MI|41.87|-83.93
+Palmyra|MO|39.79|-91.54
+Palmyra|NE|40.70|-96.40
+Palmyra|NJ|40.00|-75.03
+Palmyra|NY|43.06|-77.22
+Palmyra|PA|40.30|-76.59
+Palmyra|TN|36.42|-87.49
+Palmyra|VA|37.89|-78.34
+Palmyra|WI|42.88|-88.59
+Palo|IA|42.04|-91.79
+Palo|MI|43.11|-84.99
+Palo Cedro|CA|40.58|-122.24
+Palo Pinto|TX|32.77|-98.30
+Palo Verde|AZ|33.35|-112.68
+Palo Verde|CA|33.37|-114.74
+Paloma|IL|40.04|-91.21
+Palomar Mountain|CA|33.32|-116.88
+Palos Heights|IL|41.66|-87.79
+Palos Hills|IL|41.70|-87.83
+Palos Park|IL|41.66|-87.85
+Palos Verdes Peninsula|CA|33.77|-118.38
+Palouse|WA|46.91|-117.09
+Paluxy|TX|32.27|-97.91
+Pamplico|SC|33.99|-79.59
+Pamplin|VA|37.27|-78.65
+Pana|IL|39.40|-89.10
+Panaca|NV|37.79|-114.39
+Panacea|FL|30.02|-84.39
+Panama|IA|41.73|-95.49
+Panama|IL|39.03|-89.52
+Panama|NE|40.60|-96.51
+Panama|NY|42.06|-79.48
+Panama|OK|35.15|-94.67
+Pandora|OH|40.95|-83.95
+Pandora|TX|29.25|-97.83
+Pangburn|AR|35.42|-91.80
+Panguitch|UT|37.81|-112.44
+Panhandle|TX|35.38|-101.43
+Panna Maria|TX|28.96|-97.90
+Panola|AL|32.87|-88.24
+Panola|OK|34.93|-95.21
+Panola|TX|32.36|-94.09
+Panora|IA|41.70|-94.36
+Pansey|AL|31.14|-85.16
+Pantego|NC|35.62|-76.70
+Panther|WV|37.48|-81.90
+Panther Burn|MS|33.07|-90.87
+Paola|KS|38.57|-94.89
+Paoli|CO|40.61|-102.47
+Paoli|IN|38.55|-86.45
+Paoli|OK|34.83|-97.26
+Paoli|PA|40.04|-75.48
+Paonia|CO|38.87|-107.60
+Papaaloa|HI|19.98|-155.22
+Papaikou|HI|19.79|-155.10
+Papineau|IL|40.97|-87.72
+Parachute|CO|39.45|-108.05
+Paradis|LA|29.88|-90.44
+Paradise|KS|39.08|-98.92
+Paradise|MI|46.60|-85.10
+Paradise|MT|47.39|-114.80
+Paradise|PA|39.99|-76.11
+Paradise|TX|33.08|-97.70
+Paradise|UT|41.56|-111.83
+Paradise Inn|WA|47.07|-122.11
+Paradise Valley|AZ|33.55|-111.96
+Paradise Valley|NV|41.51|-117.57
+Paradox|CO|38.37|-108.97
+Paradox|NY|43.89|-73.64
+Paragon|IN|39.40|-86.58
+Paragonah|UT|37.89|-112.77
+Paramount|CA|33.90|-118.16
+Parchman|MS|33.92|-90.50
+Pardeeville|WI|43.53|-89.33
+Paris|AR|35.29|-93.73
+Paris|ID|42.22|-111.42
+Paris|IL|39.61|-87.70
+Paris|ME|44.26|-70.50
+Paris|MI|43.77|-85.52
+Paris|MO|39.49|-92.01
+Paris|MS|34.18|-89.46
+Paris|OH|40.80|-81.15
+Paris|TN|36.30|-88.31
+Paris|VA|39.00|-77.95
+Paris Crossing|IN|38.86|-85.75
+Parish|NY|43.42|-76.10
+Parishville|NY|44.59|-74.79
+Park|KS|39.08|-100.35
+Park City|KY|37.09|-86.05
+Park City|MT|45.63|-108.93
+Park Falls|WI|45.94|-90.42
+Park Forest|IL|41.48|-87.68
+Park Hall|MD|38.22|-76.44
+Park Hill|OK|35.80|-94.98
+Park Hills|MO|37.85|-90.49
+Park Rapids|MN|46.94|-95.04
+Park Ridge|IL|42.01|-87.84
+Park Ridge|NJ|41.03|-74.04
+Park River|ND|48.40|-97.74
+Park Valley|UT|41.86|-113.35
+Parkdale|AR|33.12|-91.54
+Parker|AZ|34.15|-114.29
+Parker|ID|43.96|-111.76
+Parker|KS|38.33|-94.99
+Parker|PA|41.10|-79.69
+Parker|SD|43.40|-97.13
+Parker|WA|46.50|-120.47
+Parker City|IN|40.19|-85.20
+Parker Dam|CA|34.29|-114.14
+Parker Ford|PA|40.20|-75.58
+Parkers Lake|KY|36.83|-84.44
+Parkers Prairie|MN|46.15|-95.33
+Parkersburg|IA|42.57|-92.77
+Parkersburg|IL|38.59|-88.06
+Parkesburg|PA|39.97|-75.93
+Parkhill|PA|40.36|-78.87
+Parkin|AR|35.26|-90.56
+Parkman|OH|41.37|-81.07
+Parkman|WY|44.97|-107.33
+Parks|AR|34.80|-93.95
+Parks|AZ|35.26|-111.95
+Parks|NE|40.14|-101.74
+Parksley|VA|37.77|-75.64
+Parkston|SD|43.40|-97.97
+Parksville|KY|37.58|-84.93
+Parksville|NY|41.85|-74.74
+Parksville|SC|33.79|-82.21
+Parkton|MD|39.64|-76.67
+Parkton|NC|34.90|-79.00
+Parkville|MD|39.39|-76.54
+Parlier|CA|36.61|-119.54
+Parlin|CO|38.54|-106.64
+Parlin|NJ|40.46|-74.31
+Parma|ID|43.79|-116.94
+Parma|MI|42.27|-84.60
+Parma|MO|36.59|-89.82
+Parmele|NC|35.82|-77.31
+Parmelee|SD|43.31|-101.01
+Parnell|IA|41.57|-92.01
+Parnell|MO|40.44|-94.62
+Paron|AR|34.79|-92.75
+Parowan|UT|37.84|-112.83
+Parris Island|SC|32.33|-80.69
+Parrish|AL|33.72|-87.27
+Parrish|FL|27.56|-82.40
+Parrott|GA|31.89|-84.51
+Parrott|VA|37.20|-80.62
+Parrottsville|TN|36.00|-83.07
+Parryville|PA|40.82|-75.67
+Parshall|CO|39.95|-106.09
+Parshall|ND|47.96|-102.14
+Parsippany|NJ|40.86|-74.41
+Parsons|KS|37.34|-95.27
+Parsons|TN|35.67|-88.12
+Parsons|WV|39.10|-79.68
+Parsonsburg|MD|38.39|-75.47
+Parsonsfield|ME|43.74|-70.91
+Parthenon|AR|35.95|-93.27
+Partlow|VA|38.06|-77.66
+Partridge|KS|37.97|-98.08
+Partridge|KY|37.01|-82.88
+Pascoag|RI|41.96|-71.71
+Paskenta|CA|39.88|-122.58
+Pass Christian|MS|30.40|-89.28
+Passadumkeag|ME|45.18|-68.59
+Passaic|NJ|40.86|-74.13
+Passumpsic|VT|44.38|-72.03
+Patagonia|AZ|31.54|-110.70
+Pataskala|OH|40.00|-82.67
+Patch Grove|WI|42.94|-90.96
+Patchogue|NY|40.76|-72.99
+Pateros|WA|48.03|-119.98
+Paterson|WA|45.99|-119.76
+Pathfork|KY|36.75|-83.46
+Patoka|IL|38.75|-89.09
+Patoka|IN|38.41|-87.60
+Paton|IA|42.17|-94.27
+Patrick|SC|34.56|-80.06
+Patrick Afb|FL|28.17|-80.58
+Patrick Springs|VA|36.67|-80.14
+Patricksburg|IN|39.32|-86.96
+Patriot|IN|38.85|-84.85
+Patriot|OH|38.78|-82.43
+Patten|ME|46.01|-68.46
+Patterson|AR|35.26|-91.24
+Patterson|CA|37.48|-121.16
+Patterson|GA|31.39|-82.13
+Patterson|IA|41.35|-93.88
+Patterson|IL|39.48|-90.48
+Patterson|LA|29.70|-91.28
+Patterson|MO|37.19|-90.55
+Patterson|NC|36.00|-81.56
+Patterson|NY|41.49|-73.58
+Pattersonville|NY|42.85|-74.12
+Pattison|MS|31.85|-90.83
+Pattison|TX|29.82|-96.01
+Patton|CA|34.14|-117.22
+Patton|MO|37.47|-90.05
+Patton|PA|40.62|-78.64
+Pattonsburg|MO|40.04|-94.13
+Pattonville|TX|33.57|-95.39
+Patuxent River|MD|38.28|-76.44
+Paul|ID|42.62|-113.80
+Paul Smiths|NY|44.45|-74.27
+Paulden|AZ|35.03|-112.54
+Paulding|MS|32.02|-89.06
+Paulding|OH|41.14|-84.57
+Paulina|LA|30.04|-90.74
+Paulina|OR|44.21|-119.78
+Pauline|SC|34.79|-81.85
+Paullina|IA|42.97|-95.71
+Pauls Valley|OK|34.74|-97.22
+Paulsboro|NJ|39.83|-75.22
+Pauma Valley|CA|33.31|-116.96
+Paupack|PA|41.40|-75.20
+Pavilion|NY|42.91|-78.03
+Pavillion|WY|43.36|-108.70
+Pavo|GA|30.94|-83.74
+Paw Creek|NC|35.26|-80.80
+Paw Paw|IL|41.69|-88.97
+Paw Paw|MI|42.23|-85.90
+Paw Paw|WV|39.49|-78.46
+Pawcatuck|CT|41.37|-71.85
+Pawhuska|OK|36.69|-96.31
+Pawlet|VT|43.36|-73.14
+Pawleys Island|SC|33.45|-79.13
+Pawling|NY|41.57|-73.59
+Pawnee|IL|39.61|-89.57
+Pawnee|OK|36.34|-96.79
+Pawnee|TX|28.65|-97.99
+Pawnee City|NE|40.11|-96.15
+Pawnee Rock|KS|38.28|-98.98
+Pax|WV|37.91|-81.26
+Paxico|KS|39.08|-96.18
+Paxinos|PA|40.84|-76.64
+Paxton|FL|30.97|-86.31
+Paxton|IL|40.46|-88.10
+Paxton|IN|39.02|-87.39
+Paxton|MA|42.31|-71.92
+Paxton|NE|41.13|-101.36
+Paxtonville|PA|40.77|-77.08
+Payette|ID|44.08|-116.92
+Payne|OH|41.08|-84.73
+Paynes Creek|CA|40.35|-121.77
+Paynesville|MN|45.40|-94.72
+Paynesville|WV|37.33|-81.89
+Payneville|KY|38.03|-86.41
+Payson|IL|39.82|-91.26
+Payson|UT|40.04|-111.73
+Pe Ell|WA|46.58|-123.31
+Pea Ridge|AR|36.45|-94.12
+Peabody|KS|38.17|-97.12
+Peace Dale|RI|41.45|-71.50
+Peace Valley|MO|36.81|-91.69
+Peach Bottom|PA|39.77|-76.18
+Peach Creek|WV|37.88|-81.98
+Peach Glen|PA|39.89|-77.21
+Peach Orchard|AR|36.28|-90.67
+Peach Springs|AZ|35.54|-113.42
+Peacham|VT|44.33|-72.17
+Peachland|NC|35.01|-80.28
+Peachtree Corners|GA|33.97|-84.22
+Peak|SC|34.24|-81.33
+Peaks Island|ME|43.66|-70.19
+Peapack|NJ|40.71|-74.65
+Pearblossom|CA|34.42|-117.91
+Pearce|AZ|31.89|-109.61
+Pearcy|AR|34.44|-93.24
+Pearisburg|VA|37.30|-80.73
+Pearl|IL|39.44|-90.64
+Pearl City|HI|21.41|-157.97
+Pearl City|IL|42.26|-89.84
+Pearl River|LA|30.39|-89.77
+Pearl River|NY|41.06|-74.02
+Pearlington|MS|30.25|-89.60
+Pearsall|TX|28.89|-99.09
+Pearson|GA|31.31|-82.86
+Pearson|WI|45.36|-89.02
+Pease|MN|45.70|-93.65
+Peaster|TX|32.87|-97.87
+Pebble Beach|CA|36.59|-121.94
+Pecan Gap|TX|33.42|-95.83
+Pecatonica|IL|42.31|-89.35
+Peck|ID|46.48|-116.41
+Peck|KS|37.51|-97.34
+Peck|MI|43.27|-82.82
+Pecks Mill|WV|37.93|-81.97
+Peckville|PA|41.48|-75.59
+Peconic|NY|41.04|-72.47
+Pecos|NM|35.57|-105.67
+Pecos|TX|31.45|-103.58
+Peculiar|MO|38.72|-94.44
+Pedricktown|NJ|39.74|-75.41
+Pedro|OH|38.65|-82.65
+Pedro Bay|AK|59.87|-154.08
+Peebles|OH|38.99|-83.37
+Peekskill|NY|41.29|-73.92
+Peel|AR|36.44|-92.76
+Peerless|MT|48.78|-105.80
+Peetz|CO|40.95|-103.12
+Peever|SD|45.52|-97.00
+Peggs|OK|36.12|-95.12
+Peggy|TX|28.74|-98.18
+Pegram|TN|36.11|-87.03
+Pekin|IN|38.49|-86.02
+Pekin|ND|47.77|-98.33
+Pelahatchie|MS|32.32|-89.79
+Pelham|AL|33.29|-86.77
+Pelham|GA|31.13|-84.16
+Pelham|NC|36.49|-79.47
+Pelham|NH|42.73|-71.30
+Pelham|NY|40.90|-73.81
+Pelham|TN|35.31|-85.84
+Pelican|AK|57.96|-136.23
+Pelican|LA|31.90|-93.56
+Pelican Lake|WI|45.50|-89.18
+Pelican Rapids|MN|46.60|-96.07
+Pelion|SC|33.78|-81.25
+Pelkie|MI|46.79|-88.63
+Pell Lake|WI|42.54|-88.36
+Pella|IA|41.41|-92.92
+Pellston|MI|45.57|-84.84
+Pellville|KY|37.75|-86.81
+Pelsor|AR|35.79|-93.08
+Pelzer|SC|34.65|-82.47
+Pemaquid|ME|43.89|-69.53
+Pemberton|MN|44.01|-93.78
+Pemberton|NJ|39.97|-74.67
+Pemberton|OH|40.30|-84.03
+Pemberville|OH|41.40|-83.47
+Pembina|ND|48.86|-97.29
+Pembine|WI|45.61|-87.97
+Pembroke|GA|32.18|-81.67
+Pembroke|KY|36.78|-87.36
+Pembroke|MA|42.06|-70.80
+Pembroke|ME|44.97|-67.20
+Pembroke|NC|34.69|-79.18
+Pembroke|VA|37.33|-80.60
+Pembroke Township|IL|41.06|-87.59
+Pen Argyl|PA|40.85|-75.27
+Pena Blanca|NM|35.57|-106.34
+Penasco|NM|36.18|-105.71
+Pence Springs|WV|37.66|-80.72
+Pencil Bluff|AR|34.64|-93.74
+Pender|NE|42.12|-96.72
+Pendergrass|GA|34.18|-83.66
+Pendleton|IN|40.00|-85.75
+Pendleton|KY|38.48|-85.32
+Pendleton|NC|36.49|-77.19
+Pendleton|OR|45.66|-118.78
+Pendleton|SC|34.64|-82.74
+Pendleton|TX|31.20|-97.35
+Pendroy|MT|48.09|-112.33
+Penelope|TX|31.86|-96.94
+Penfield|IL|40.31|-87.96
+Penfield|NY|43.14|-77.46
+Penfield|PA|41.21|-78.58
+Pengilly|MN|47.32|-93.19
+Penhook|VA|36.92|-79.66
+Peninsula|OH|41.23|-81.54
+Penitas|TX|26.28|-98.45
+Penland|NC|35.92|-82.11
+Penn|ND|48.23|-99.07
+Penn|PA|40.33|-79.64
+Penn Laird|VA|38.38|-78.78
+Penn Run|PA|40.62|-78.99
+Penn Valley|CA|39.20|-121.20
+Penn Yan|NY|42.66|-77.06
+Pennellville|NY|43.26|-76.24
+Penney Farms|FL|29.98|-81.80
+Penngrove|CA|38.32|-122.65
+Pennington|AL|32.21|-88.05
+Pennington|MN|47.47|-94.48
+Pennington|NJ|40.33|-74.79
+Pennington|TX|31.20|-95.25
+Pennington Gap|VA|36.75|-83.02
+Pennock|MN|45.13|-95.18
+Penns Creek|PA|40.86|-77.06
+Penns Grove|NJ|39.70|-75.45
+Penns Park|PA|40.27|-75.01
+Pennsauken|NJ|39.97|-75.06
+Pennsboro|WV|39.28|-81.00
+Pennsburg|PA|40.39|-75.49
+Pennsville|NJ|39.65|-75.52
+Pennsylvania Furnace|PA|40.71|-78.00
+Pennville|IN|40.51|-85.15
+Penobscot|ME|44.46|-68.71
+Penokee|KS|39.35|-99.97
+Penrose|CO|38.43|-105.01
+Penrose|NC|35.25|-82.62
+Penryn|CA|38.86|-121.18
+Penryn|PA|40.02|-76.30
+Pentress|WV|39.58|-80.09
+Pentwater|MI|43.82|-86.39
+Penwell|TX|31.73|-102.59
+Peoa|UT|40.72|-111.34
+Peoria Heights|IL|40.75|-89.57
+Peosta|IA|42.44|-90.81
+Peotone|IL|41.34|-87.79
+Pep|NM|33.84|-103.34
+Pep|TX|33.81|-102.57
+Pepeekeo|HI|19.84|-155.11
+Pepin|WI|44.46|-92.14
+Pepperell|MA|42.67|-71.59
+Pequabuck|CT|41.67|-72.99
+Pequannock|NJ|40.95|-74.30
+Pequea|PA|39.91|-76.32
+Pequot Lakes|MN|46.63|-94.27
+Peralta|NM|34.83|-106.69
+Percival|IA|40.74|-95.81
+Percy|IL|38.01|-89.62
+Perdido|AL|31.04|-87.67
+Perdue Hill|AL|31.51|-87.49
+Perham|ME|46.88|-68.24
+Perham|MN|46.60|-95.58
+Peridot|AZ|33.31|-110.46
+Perkasie|PA|40.38|-75.26
+Perkins|GA|32.91|-81.85
+Perkins|MI|45.99|-87.08
+Perkins|MO|37.09|-89.78
+Perkins|OK|35.98|-97.04
+Perkinston|MS|30.77|-89.14
+Perkinsville|NY|42.54|-77.63
+Perkinsville|VT|43.39|-72.50
+Perkiomenville|PA|40.32|-75.50
+Perks|IL|37.31|-89.08
+Perley|MN|47.18|-96.78
+Perote|AL|32.09|-85.70
+Perrin|TX|33.03|-98.07
+Perrinton|MI|43.16|-84.67
+Perronville|MI|45.84|-87.48
+Perry|AR|35.04|-92.80
+Perry|GA|32.46|-83.73
+Perry|IA|41.84|-94.10
+Perry|IL|39.78|-90.75
+Perry|KS|39.09|-95.37
+Perry|LA|29.95|-92.16
+Perry|ME|44.99|-67.09
+Perry|MI|42.82|-84.23
+Perry|MO|39.42|-91.66
+Perry|NY|42.72|-78.01
+Perry|OH|41.77|-81.14
+Perry|OK|36.29|-97.28
+Perry Hall|MD|39.40|-76.45
+Perry Park|KY|38.52|-85.01
+Perry Point|MD|39.55|-76.07
+Perryman|MD|39.47|-76.21
+Perryopolis|PA|40.06|-79.78
+Perrysburg|NY|42.47|-79.00
+Perrysville|IN|40.07|-87.46
+Perrysville|OH|40.66|-82.32
+Perryton|TX|36.37|-100.82
+Perryville|AK|55.95|-159.26
+Perryville|AR|34.97|-92.85
+Perryville|KY|37.64|-84.97
+Perryville|MD|39.56|-76.06
+Perryville|MO|37.72|-89.87
+Pershing|IN|39.86|-85.15
+Persia|IA|41.56|-95.57
+Perth|ND|48.75|-99.44
+Peru|IA|41.21|-93.94
+Peru|IL|41.33|-89.13
+Peru|IN|40.75|-86.07
+Peru|KS|37.06|-96.14
+Peru|ME|44.49|-70.44
+Peru|NE|40.48|-95.73
+Peru|NY|44.59|-73.53
+Peru|VT|43.26|-72.89
+Pescadero|CA|37.21|-122.36
+Peshastin|WA|47.55|-120.60
+Peshtigo|WI|45.05|-87.81
+Pesotum|IL|39.92|-88.27
+Petaca|NM|36.51|-106.01
+Petal|MS|31.35|-89.22
+Peterboro|NY|42.97|-75.68
+Peterborough|NH|42.89|-71.95
+Peterman|AL|31.59|-87.26
+Petersburg|AK|56.83|-133.16
+Petersburg|IL|40.01|-89.85
+Petersburg|IN|38.48|-87.29
+Petersburg|KY|39.04|-84.84
+Petersburg|MI|41.88|-83.69
+Petersburg|ND|48.00|-97.98
+Petersburg|NE|41.86|-98.08
+Petersburg|NY|42.75|-73.34
+Petersburg|OH|40.90|-80.54
+Petersburg|PA|40.60|-78.00
+Petersburg|TN|35.29|-86.64
+Petersburg|TX|33.88|-101.60
+Petersburg|WV|38.99|-79.13
+Petersham|MA|42.49|-72.19
+Peterson|AL|33.31|-87.45
+Peterson|IA|42.93|-95.34
+Peterson|MN|43.78|-91.84
+Peterstown|WV|37.41|-80.77
+Petoskey|MI|45.36|-84.91
+Petrey|AL|31.85|-86.21
+Petrified Forest Natl Pk|AZ|35.24|-109.52
+Petroleum|IN|40.61|-85.15
+Petroleum|WV|39.17|-81.24
+Petrolia|CA|40.29|-124.23
+Petrolia|PA|41.04|-79.77
+Petrolia|TX|34.01|-98.23
+Petros|TN|36.10|-84.44
+Pettibone|ND|47.12|-99.53
+Pettigrew|AR|35.83|-93.62
+Pettisville|OH|41.53|-84.23
+Pettus|TX|28.62|-97.81
+Petty|TX|33.61|-95.79
+Pevely|MO|38.28|-90.41
+Pewamo|MI|43.00|-84.85
+Pewaukee|WI|43.08|-88.27
+Pewee Valley|KY|38.30|-85.48
+Peyton|CO|38.95|-104.55
+Peytona|WV|38.12|-81.70
+Pfafftown|NC|36.17|-80.38
+Pfeifer|KS|38.72|-99.17
+Pharr|TX|26.18|-98.19
+Pheba|MS|33.60|-88.95
+Phelps|KY|37.50|-82.16
+Phelps|NY|42.96|-77.05
+Phelps|WI|46.06|-89.08
+Phenix|VA|37.09|-78.79
+Phil Campbell|AL|34.35|-87.72
+Philadelphia|MO|39.84|-91.75
+Philadelphia|MS|32.76|-89.12
+Philadelphia|NY|44.16|-75.71
+Philadelphia|TN|35.68|-84.43
+Philip|SD|44.05|-101.69
+Philipp|MS|33.76|-90.21
+Philippi|WV|39.16|-80.05
+Philipsburg|MT|46.32|-113.31
+Philipsburg|PA|40.89|-78.22
+Phillips|ME|44.84|-70.36
+Phillips|NE|40.90|-98.21
+Phillips|WI|45.70|-90.40
+Phillipsburg|KS|39.76|-99.33
+Phillipsburg|MO|37.58|-92.74
+Phillipsburg|NJ|40.71|-75.15
+Phillipsburg|OH|39.91|-84.40
+Phillipsport|NY|41.65|-74.44
+Phillipsville|CA|40.20|-123.77
+Philmont|NY|42.25|-73.65
+Philo|CA|39.07|-123.44
+Philo|IL|40.01|-88.16
+Philo|OH|39.85|-81.92
+Philomath|OR|44.55|-123.39
+Philomont|VA|39.06|-77.74
+Philpot|KY|37.72|-86.94
+Phippsburg|CO|40.19|-106.97
+Phippsburg|ME|43.77|-69.81
+Phlox|WI|45.05|-89.01
+Phoenicia|NY|42.08|-74.32
+Phoenix|MD|39.48|-76.58
+Phoenix|NY|43.25|-76.31
+Phoenix|OR|42.28|-122.82
+Phoenixville|PA|40.13|-75.53
+Phyllis|KY|37.45|-82.30
+Piasa|IL|39.12|-90.12
+Picabo|ID|43.31|-114.09
+Picacho|AZ|32.67|-111.45
+Picacho|NM|33.35|-105.14
+Picatinny Arsenal|NJ|40.87|-74.58
+Picayune|MS|30.54|-89.69
+Picher|OK|36.98|-94.82
+Pickens|AR|33.84|-91.50
+Pickens|MS|32.89|-89.97
+Pickens|OK|34.40|-95.01
+Pickens|SC|34.90|-82.71
+Pickens|WV|38.66|-80.21
+Pickerel|WI|45.36|-88.91
+Pickering|MO|40.46|-94.84
+Pickerington|OH|39.91|-82.76
+Pickett|WI|43.90|-88.71
+Pickford|MI|46.16|-84.37
+Pickrell|NE|40.38|-96.73
+Pickstown|SD|43.07|-98.52
+Pickton|TX|33.05|-95.39
+Pickwick Dam|TN|35.04|-88.23
+Picture Rocks|PA|41.28|-76.71
+Pie Town|NM|34.32|-108.37
+Piedmont|AL|33.84|-85.65
+Piedmont|CA|37.82|-122.23
+Piedmont|KS|37.64|-96.37
+Piedmont|MO|37.16|-90.70
+Piedmont|OH|40.15|-81.21
+Piedmont|OK|35.67|-97.74
+Piedmont|SC|34.72|-82.47
+Piedmont|SD|44.23|-103.37
+Piedmont|WV|39.48|-79.05
+Piedra|CA|36.84|-119.35
+Pierce|CO|40.64|-104.76
+Pierce|ID|46.49|-115.81
+Pierce|NE|42.19|-97.53
+Pierce|TX|29.21|-96.14
+Pierce City|MO|36.97|-94.00
+Piercefield|NY|44.23|-74.56
+Pierceton|IN|41.21|-85.71
+Pierceville|IN|39.11|-85.26
+Pierceville|KS|37.91|-100.75
+Piercy|CA|39.95|-123.76
+Piermont|NH|43.99|-72.08
+Piermont|NY|41.04|-73.92
+Pierpont|OH|41.77|-80.57
+Pierpont|SD|45.50|-97.81
+Pierre|SD|44.37|-100.32
+Pierre Part|LA|29.95|-91.19
+Pierrepont Manor|NY|43.73|-76.05
+Pierron|IL|38.78|-89.60
+Pierson|FL|29.22|-81.44
+Pierson|IA|42.53|-95.89
+Pierson|MI|43.34|-85.51
+Pierz|MN|46.01|-94.09
+Piffard|NY|42.84|-77.90
+Pigeon|MI|43.82|-83.28
+Pigeon Falls|WI|44.42|-91.21
+Piggott|AR|36.39|-90.19
+Pike|NH|44.03|-72.01
+Pike|NY|42.56|-78.15
+Pike Road|AL|32.34|-86.10
+Piketon|OH|39.04|-83.12
+Pikeville|NC|35.49|-77.96
+Pikeville|TN|35.64|-85.21
+Pilger|NE|41.98|-97.08
+Pilgrim|KY|37.74|-82.45
+Pilgrims Knob|VA|37.27|-81.90
+Pillager|MN|46.36|-94.49
+Pillow|PA|40.64|-76.80
+Pillsbury|ND|47.19|-97.76
+Pilot|VA|37.06|-80.32
+Pilot Grove|IA|40.76|-91.54
+Pilot Grove|MO|38.87|-92.93
+Pilot Hill|CA|38.81|-121.03
+Pilot Knob|MO|37.62|-90.65
+Pilot Mound|IA|42.16|-94.01
+Pilot Mountain|NC|36.41|-80.49
+Pilot Point|AK|57.56|-157.58
+Pilot Point|TX|33.37|-96.94
+Pilot Rock|OR|45.42|-118.85
+Pilot Station|AK|61.95|-162.87
+Pilottown|LA|29.18|-89.26
+Pima|AZ|32.91|-109.86
+Pimento|IN|39.29|-87.34
+Pinch|WV|38.40|-81.46
+Pinckard|AL|31.31|-85.53
+Pinckney|MI|42.46|-83.91
+Pinckneyville|IL|38.09|-89.39
+Pinconning|MI|43.85|-84.01
+Pindall|AR|36.07|-92.89
+Pine|AZ|34.34|-111.54
+Pine|CO|39.47|-105.37
+Pine Apple|AL|31.93|-87.00
+Pine Beach|NJ|39.93|-74.17
+Pine Bluffs|WY|41.18|-104.07
+Pine Brook|NJ|40.87|-74.35
+Pine Bush|NY|41.62|-74.33
+Pine City|MN|45.84|-92.90
+Pine City|NY|42.04|-76.88
+Pine Forge|PA|40.28|-75.69
+Pine Grove|CA|38.40|-120.65
+Pine Grove|LA|30.70|-90.77
+Pine Grove|PA|40.57|-76.33
+Pine Grove|WV|39.58|-80.67
+Pine Grove Mills|PA|40.73|-77.89
+Pine Hall|NC|36.35|-80.05
+Pine Hill|AL|31.97|-87.58
+Pine Hill|NY|42.13|-74.48
+Pine Island|MN|44.21|-92.66
+Pine Island|NY|41.29|-74.49
+Pine Knot|KY|36.68|-84.40
+Pine Lake|GA|33.79|-84.21
+Pine Level|AL|32.07|-86.06
+Pine Level|NC|35.51|-78.24
+Pine Meadow|CT|41.88|-72.97
+Pine Mountain|GA|32.87|-84.90
+Pine Mountain Club|CA|34.85|-119.16
+Pine Mountain Valley|GA|32.82|-84.82
+Pine Plains|NY|41.99|-73.66
+Pine Prairie|LA|30.78|-92.42
+Pine Ridge|KY|37.77|-83.63
+Pine Ridge|SD|43.11|-102.60
+Pine River|MN|46.69|-94.45
+Pine River|WI|44.16|-89.04
+Pine Top|KY|37.29|-82.87
+Pine Valley|CA|32.84|-116.51
+Pine Valley|NY|42.23|-76.87
+Pine Valley|UT|37.39|-113.52
+Pine Village|IN|40.43|-87.23
+Pinebluff|NC|35.10|-79.47
+Pinecliffe|CO|39.93|-105.43
+Pinecrest|CA|38.19|-119.99
+Pinedale|AZ|34.30|-110.25
+Pinedale|WY|42.85|-109.86
+Pinehill|NM|35.00|-108.41
+Pinehurst|GA|32.20|-83.72
+Pinehurst|ID|47.50|-116.26
+Pinehurst|MA|42.53|-71.23
+Pinehurst|TX|30.16|-95.68
+Pineland|FL|26.66|-82.14
+Pineland|SC|32.59|-81.11
+Pineland|TX|31.24|-93.98
+Pineola|NC|36.03|-81.89
+Pinesdale|MT|46.33|-114.22
+Pinetop|AZ|34.12|-109.92
+Pinetops|NC|35.79|-77.64
+Pinetown|NC|35.58|-76.81
+Pinetta|FL|30.60|-83.34
+Pineview|GA|32.09|-83.52
+Pineville|AR|36.17|-92.11
+Pineville|KY|36.72|-83.77
+Pineville|MO|36.57|-94.38
+Pineville|NC|35.07|-80.89
+Pineville|PA|40.30|-75.01
+Pineville|SC|33.42|-80.09
+Pineville|WV|37.58|-81.53
+Pinewood|SC|33.76|-80.50
+Piney Creek|NC|36.53|-81.30
+Piney Fork|OH|40.26|-80.84
+Piney Point|MD|38.14|-76.50
+Piney River|VA|37.71|-79.02
+Piney View|WV|37.84|-81.13
+Piney Woods|MS|32.06|-89.99
+Pingree|ID|43.13|-112.63
+Pingree|ND|47.20|-99.01
+Pink Hill|NC|35.06|-77.69
+Pinnacle|NC|36.33|-80.44
+Pinola|MS|31.83|-90.01
+Pinole|CA|38.00|-122.29
+Pinon|AZ|36.10|-110.22
+Pinon|NM|32.64|-105.42
+Pinon Hills|CA|34.44|-117.64
+Pinopolis|SC|33.22|-80.04
+Pinos Altos|NM|32.86|-108.22
+Pinson|AL|33.73|-86.65
+Pinson|TN|35.48|-88.73
+Pinsonfork|KY|37.55|-82.26
+Pinto|MD|39.57|-78.84
+Pioche|NV|37.90|-114.40
+Pioneer|CA|38.43|-120.57
+Pioneer|LA|32.72|-91.46
+Pioneer|OH|41.67|-84.54
+Pioneer|TN|36.47|-84.29
+Pioneertown|CA|34.19|-116.50
+Pipe Creek|TX|29.68|-98.95
+Piper City|IL|40.76|-88.19
+Pipersville|PA|40.43|-75.11
+Pipestem|WV|37.53|-80.95
+Pipestone|MN|43.99|-96.27
+Pippa Passes|KY|37.35|-82.87
+Piqua|KS|37.92|-95.54
+Piqua|OH|40.15|-84.25
+Pirtleville|AZ|31.36|-109.56
+Piru|CA|34.44|-118.79
+Piseco|NY|43.45|-74.53
+Pisek|ND|48.30|-97.70
+Pisgah|AL|34.68|-85.85
+Pisgah|IA|41.82|-95.92
+Pisgah Forest|NC|35.26|-82.67
+Pitcairn|PA|40.40|-79.78
+Pitcher|NY|42.60|-75.85
+Pitkin|CO|38.62|-106.51
+Pitkin|LA|30.93|-92.95
+Pitman|NJ|39.73|-75.13
+Pitman|PA|40.70|-76.52
+Pitsburg|OH|39.99|-84.49
+Pitts|GA|31.94|-83.56
+Pittsboro|IN|39.86|-86.46
+Pittsboro|MS|33.94|-89.34
+Pittsboro|NC|35.77|-79.18
+Pittsburg|CA|38.00|-121.92
+Pittsburg|IL|37.80|-88.81
+Pittsburg|KS|37.40|-94.71
+Pittsburg|KY|37.17|-84.12
+Pittsburg|MO|37.84|-93.34
+Pittsburg|NH|45.09|-71.36
+Pittsburg|OK|34.70|-95.84
+Pittsburg|TX|32.96|-94.96
+Pittsfield|IL|39.60|-90.81
+Pittsfield|ME|44.79|-69.40
+Pittsfield|NH|43.29|-71.33
+Pittsfield|PA|41.84|-79.42
+Pittsfield|VT|43.77|-72.81
+Pittsford|MI|41.90|-84.44
+Pittsford|NY|43.07|-77.51
+Pittsford|VT|43.72|-73.01
+Pittstown|NJ|40.60|-74.96
+Pittsview|AL|32.17|-85.13
+Pittsville|MD|38.38|-75.41
+Pittsville|VA|36.97|-79.48
+Pittsville|WI|44.44|-90.19
+Pixley|CA|35.96|-119.26
+Placedo|TX|28.69|-96.83
+Placerville|CA|38.72|-120.80
+Placerville|CO|38.02|-108.05
+Placerville|ID|43.96|-115.98
+Placida|FL|26.83|-82.26
+Placitas|NM|35.31|-106.53
+Plain|WI|43.29|-90.06
+Plain City|OH|40.10|-83.27
+Plain Dealing|LA|32.91|-93.69
+Plainfield|CT|41.68|-71.92
+Plainfield|IA|42.85|-92.51
+Plainfield|IN|39.69|-86.39
+Plainfield|MA|42.51|-72.92
+Plainfield|NH|43.55|-72.27
+Plainfield|OH|40.21|-81.72
+Plainfield|PA|40.20|-77.28
+Plainfield|VT|44.26|-72.42
+Plainfield|WI|44.21|-89.46
+Plains|GA|32.03|-84.36
+Plains|KS|37.27|-100.57
+Plains|MT|47.47|-114.89
+Plains|TX|33.19|-102.83
+Plainsboro|NJ|40.33|-74.57
+Plainview|AR|34.97|-93.31
+Plainview|MN|44.16|-92.16
+Plainview|NE|42.35|-97.78
+Plainview|NY|40.78|-73.48
+Plainville|CT|41.67|-72.86
+Plainville|GA|34.41|-85.03
+Plainville|IL|39.80|-91.14
+Plainville|IN|38.81|-87.15
+Plainville|KS|39.23|-99.30
+Plainville|MA|42.01|-71.33
+Plainville|NY|43.16|-76.45
+Plainwell|MI|42.45|-85.60
+Plaistow|NH|42.84|-71.09
+Planada|CA|37.29|-120.32
+Plankinton|SD|43.74|-98.47
+Plano|IA|40.78|-93.04
+Plano|IL|41.67|-88.54
+Plantation|FL|26.13|-80.23
+Plantersville|AL|32.62|-86.95
+Plantersville|MS|34.20|-88.63
+Plantersville|TX|30.30|-95.85
+Plantsville|CT|41.58|-72.90
+Platina|CA|40.38|-122.94
+Platinum|AK|59.01|-161.82
+Plato|MN|44.77|-94.05
+Plato|MO|37.51|-92.17
+Platte|SD|43.43|-98.95
+Platte Center|NE|41.54|-97.49
+Platte City|MO|39.36|-94.79
+Plattekill|NY|41.64|-74.08
+Plattenville|LA|30.00|-91.02
+Platter|OK|33.91|-96.53
+Platteville|CO|40.21|-104.80
+Platteville|WI|42.74|-90.49
+Plattsburg|MO|39.57|-94.43
+Plattsmouth|NE|41.00|-95.91
+Plaucheville|LA|30.94|-91.98
+Playa Vista|CA|33.97|-118.43
+Playas|NM|32.05|-108.63
+Plaza|ND|48.02|-101.96
+Pleasant City|OH|39.91|-81.56
+Pleasant Dale|NE|40.81|-96.95
+Pleasant Garden|NC|35.95|-79.75
+Pleasant Grove|AL|33.49|-86.98
+Pleasant Grove|AR|35.83|-91.90
+Pleasant Grove|CA|38.81|-121.50
+Pleasant Grove|UT|40.37|-111.73
+Pleasant Hall|PA|40.05|-77.65
+Pleasant Hill|CA|37.95|-122.07
+Pleasant Hill|IA|41.58|-93.52
+Pleasant Hill|IL|39.45|-90.88
+Pleasant Hill|LA|31.81|-93.51
+Pleasant Hill|MO|38.79|-94.24
+Pleasant Hill|NC|36.52|-77.52
+Pleasant Hill|OH|40.05|-84.34
+Pleasant Hill|OR|43.95|-122.93
+Pleasant Hill|TN|35.98|-85.20
+Pleasant Hope|MO|37.46|-93.26
+Pleasant Lake|IN|41.58|-85.02
+Pleasant Lake|MI|42.39|-84.34
+Pleasant Mills|IN|40.78|-84.84
+Pleasant Mount|PA|41.73|-75.40
+Pleasant Plain|OH|39.29|-84.10
+Pleasant Plains|AR|35.59|-91.63
+Pleasant Plains|IL|39.83|-89.87
+Pleasant Prairie|WI|42.53|-87.89
+Pleasant Ridge|MI|42.47|-83.14
+Pleasant Shade|TN|36.35|-85.92
+Pleasant Unity|PA|40.24|-79.45
+Pleasant Valley|IA|41.57|-90.42
+Pleasant Valley|NY|41.75|-73.81
+Pleasant Valley|VA|38.38|-78.89
+Pleasant View|CO|37.59|-108.81
+Pleasant View|TN|36.38|-87.04
+Pleasanton|KS|38.18|-94.71
+Pleasanton|NE|40.98|-99.13
+Pleasanton|TX|28.99|-98.48
+Pleasantville|IA|41.37|-93.27
+Pleasantville|NJ|39.39|-74.51
+Pleasantville|NY|41.13|-73.78
+Pleasantville|OH|39.82|-82.50
+Pleasantville|PA|41.59|-79.57
+Pleasureville|KY|38.36|-85.11
+Pledger|TX|29.18|-95.91
+Plentywood|MT|48.78|-104.56
+Plessis|NY|44.28|-75.85
+Plevna|KS|37.97|-98.30
+Plevna|MO|39.98|-92.09
+Plevna|MT|46.41|-104.57
+Plover|IA|42.88|-94.62
+Plover|WI|44.45|-89.54
+Pluckemin|NJ|40.64|-74.64
+Plum|TX|29.93|-96.97
+Plum Branch|SC|33.83|-82.25
+Plum City|WI|44.64|-92.18
+Plumerville|AR|35.16|-92.62
+Plummer|ID|47.33|-116.87
+Plummer|MN|47.91|-95.96
+Plummers Landing|KY|38.35|-83.72
+Plumsteadville|PA|40.39|-75.14
+Plumtree|NC|36.04|-82.00
+Plumville|PA|40.79|-79.18
+Plush|OR|42.50|-119.89
+Plymouth|CA|38.49|-120.88
+Plymouth|CT|41.66|-73.04
+Plymouth|FL|28.70|-81.57
+Plymouth|IA|43.25|-93.12
+Plymouth|IL|40.32|-90.97
+Plymouth|IN|41.35|-86.30
+Plymouth|ME|44.77|-69.23
+Plymouth|MI|42.37|-83.48
+Plymouth|NC|35.85|-76.74
+Plymouth|NE|40.30|-97.00
+Plymouth|NH|43.76|-71.69
+Plymouth|NY|42.63|-75.62
+Plymouth|OH|41.00|-82.66
+Plymouth|PA|41.25|-75.95
+Plymouth|UT|41.88|-112.14
+Plymouth|VT|43.50|-72.71
+Plymouth|WA|45.93|-119.40
+Plymouth|WI|43.75|-87.98
+Plymouth Meeting|PA|40.11|-75.28
+Plympton|MA|41.97|-70.80
+Poca|WV|38.48|-81.78
+Pocahontas|AR|36.28|-91.00
+Pocahontas|IA|42.73|-94.67
+Pocahontas|IL|38.78|-89.52
+Pocahontas|MO|37.50|-89.64
+Pocahontas|TN|35.03|-88.81
+Pocahontas|VA|37.31|-81.34
+Pocasset|MA|41.69|-70.61
+Pocasset|OK|35.15|-97.98
+Pocola|OK|35.24|-94.48
+Pocomoke City|MD|38.07|-75.56
+Pocono Lake|PA|41.12|-75.56
+Pocono Lake Preserve|PA|41.03|-75.31
+Pocono Manor|PA|41.10|-75.36
+Pocono Pines|PA|41.11|-75.48
+Pocono Summit|PA|41.14|-75.41
+Pocopson|PA|39.90|-75.63
+Poestenkill|NY|42.69|-73.56
+Point|TX|32.90|-95.89
+Point Arena|CA|38.92|-123.60
+Point Baker|AK|56.35|-133.62
+Point Clear|AL|30.47|-87.92
+Point Comfort|TX|28.67|-96.55
+Point Harbor|NC|36.08|-75.80
+Point Hope|AK|68.35|-166.73
+Point Lay|AK|69.74|-163.01
+Point Lookout|MO|36.62|-93.24
+Point Lookout|NY|40.59|-73.58
+Point Marion|PA|39.74|-79.90
+Point Mugu Nawc|CA|34.11|-119.11
+Point Of Rocks|MD|39.28|-77.53
+Point Of Rocks|WY|41.68|-108.79
+Point Pleasant|PA|40.42|-75.07
+Point Pleasant|WV|38.86|-82.11
+Point Pleasant Beach|NJ|40.08|-74.06
+Point Reyes Station|CA|38.07|-122.81
+Point Roberts|WA|48.99|-123.06
+Pointblank|TX|30.76|-95.23
+Pointe A La Hache|LA|29.54|-89.75
+Pointe Aux Pins|MI|45.75|-84.45
+Points|WV|39.44|-78.61
+Polacca|AZ|35.86|-110.39
+Poland|IN|39.45|-86.96
+Poland|ME|44.05|-70.39
+Poland|NY|43.21|-75.07
+Polaris|MT|45.37|-113.12
+Polebridge|MT|48.82|-114.38
+Polk|MO|37.73|-93.30
+Polk|NE|41.08|-97.78
+Polk|OH|40.93|-82.21
+Polk|PA|41.36|-79.93
+Polk City|FL|28.20|-81.81
+Polk City|IA|41.75|-93.69
+Polkton|NC|34.98|-80.15
+Polkville|NC|35.40|-81.63
+Pollard|AR|36.43|-90.28
+Pollock|ID|45.31|-116.35
+Pollock|LA|31.50|-92.40
+Pollock|MO|40.34|-93.11
+Pollock|SD|45.89|-100.29
+Pollock Pines|CA|38.77|-120.54
+Pollocksville|NC|35.02|-77.23
+Pollok|TX|31.43|-94.83
+Polo|IL|41.99|-89.60
+Polo|MO|39.56|-94.07
+Polson|MT|47.69|-114.14
+Polvadera|NM|34.21|-106.92
+Pomaria|SC|34.31|-81.45
+Pomerene|AZ|32.00|-110.29
+Pomeroy|IA|42.55|-94.68
+Pomeroy|OH|39.06|-82.03
+Pomeroy|PA|39.96|-75.89
+Pomeroy|WA|46.47|-117.60
+Pomfret|CT|41.89|-71.97
+Pomfret|MD|38.59|-77.01
+Pomfret Center|CT|41.87|-71.98
+Pomona|IL|37.65|-89.37
+Pomona|KS|38.62|-95.45
+Pomona|MO|36.84|-91.91
+Pomona|NJ|39.49|-74.55
+Pomona|NY|41.19|-74.04
+Pomona Park|FL|29.50|-81.59
+Pompeii|MI|43.19|-84.60
+Pompey|NY|42.90|-76.02
+Pompeys Pillar|MT|45.98|-107.92
+Pompton Lakes|NJ|41.00|-74.29
+Pompton Plains|NJ|40.97|-74.30
+Ponca|AR|36.02|-93.36
+Ponca|NE|42.57|-96.71
+Ponce De Leon|FL|30.70|-85.95
+Ponce De Leon|MO|36.88|-93.35
+Poncha Springs|CO|38.51|-106.08
+Ponchatoula|LA|30.44|-90.44
+Pond Creek|OK|36.66|-97.80
+Pond Eddy|NY|41.45|-74.84
+Pond Gap|WV|38.29|-81.29
+Ponder|TX|33.18|-97.28
+Ponderay|ID|48.31|-116.53
+Ponderosa|NM|35.66|-106.67
+Ponemah|MN|48.04|-94.92
+Poneto|IN|40.64|-85.26
+Ponsford|MN|47.01|-95.32
+Ponte Vedra|FL|30.12|-81.41
+Pontiac|IL|40.88|-88.63
+Pontiac|MO|36.52|-92.60
+Pontotoc|MS|34.22|-88.99
+Pontotoc|TX|30.89|-99.02
+Pony|MT|45.66|-111.89
+Pool|WV|38.16|-80.86
+Poole|KY|37.64|-87.64
+Pooler|GA|32.11|-81.25
+Poolesville|MD|39.14|-77.41
+Poolville|TX|32.97|-97.85
+Pope|MS|34.19|-90.00
+Pope Army Airfield|NC|35.06|-78.89
+Pope Valley|CA|38.62|-122.43
+Popejoy|IA|42.60|-93.43
+Poplar|MT|48.13|-105.19
+Poplar|WI|46.58|-91.83
+Poplar Branch|NC|36.27|-75.91
+Poplar Grove|AR|34.54|-90.88
+Poplar Grove|IL|42.36|-88.84
+Poplar Ridge|NY|42.74|-76.63
+Poplarville|MS|30.85|-89.56
+Poquonock|CT|41.90|-72.68
+Poquoson|VA|37.13|-76.38
+Porcupine|SD|43.24|-102.33
+Port Alexander|AK|56.25|-134.64
+Port Allegany|PA|41.82|-78.28
+Port Allen|LA|30.47|-91.25
+Port Alsworth|AK|60.20|-154.31
+Port Aransas|TX|27.77|-97.11
+Port Austin|MI|44.02|-83.00
+Port Barre|LA|30.55|-91.93
+Port Bolivar|TX|29.43|-94.69
+Port Byron|IL|41.60|-90.33
+Port Byron|NY|43.04|-76.64
+Port Carbon|PA|40.70|-76.17
+Port Chester|NY|41.02|-73.68
+Port Clinton|OH|41.51|-82.94
+Port Clinton|PA|40.58|-76.03
+Port Clyde|ME|43.93|-69.25
+Port Costa|CA|38.05|-122.19
+Port Crane|NY|42.20|-75.76
+Port Deposit|MD|39.62|-76.06
+Port Edwards|WI|44.35|-89.87
+Port Elizabeth|NJ|39.31|-74.98
+Port Ewen|NY|41.89|-73.98
+Port Gamble|WA|47.85|-122.58
+Port Gibson|MS|31.96|-90.98
+Port Gibson|NY|43.03|-77.16
+Port Hadlock|WA|48.03|-122.77
+Port Haywood|VA|37.39|-76.32
+Port Heiden|AK|56.96|-158.57
+Port Henry|NY|44.05|-73.47
+Port Hope|MI|43.93|-82.75
+Port Hueneme Cbc Base|CA|34.16|-119.21
+Port Isabel|TX|26.05|-97.31
+Port Jefferson|NY|40.95|-73.06
+Port Jefferson|OH|40.33|-84.09
+Port Jefferson Station|NY|40.91|-73.05
+Port Jervis|NY|41.38|-74.67
+Port Kent|NY|44.53|-73.41
+Port Lavaca|TX|28.60|-96.63
+Port Leyden|NY|43.58|-75.33
+Port Lions|AK|57.87|-152.88
+Port Ludlow|WA|47.92|-122.69
+Port Mansfield|TX|26.55|-97.42
+Port Matilda|PA|40.80|-78.08
+Port Monmouth|NJ|40.43|-74.11
+Port Murray|NJ|40.79|-74.92
+Port Neches|TX|29.98|-93.96
+Port Norris|NJ|39.26|-75.05
+Port O Connor|TX|28.45|-96.41
+Port Orford|OR|42.76|-124.49
+Port Penn|DE|39.51|-75.59
+Port Reading|NJ|40.57|-74.25
+Port Republic|MD|38.50|-76.53
+Port Republic|NJ|39.53|-74.49
+Port Republic|VA|38.32|-78.79
+Port Royal|KY|38.49|-85.12
+Port Royal|PA|40.51|-77.43
+Port Royal|SC|32.39|-80.68
+Port Royal|VA|38.16|-77.18
+Port Salerno|FL|27.14|-80.20
+Port Sanilac|MI|43.43|-82.55
+Port Sulphur|LA|29.47|-89.68
+Port Tobacco|MD|38.50|-77.04
+Port Townsend|WA|48.10|-122.79
+Port Trevorton|PA|40.70|-76.91
+Port Washington|OH|40.34|-81.52
+Port Washington|WI|43.40|-87.88
+Port Wentworth|GA|32.15|-81.16
+Port William|OH|39.55|-83.79
+Port Wing|WI|46.76|-91.39
+Portage|IN|41.57|-87.18
+Portage|ME|46.78|-68.49
+Portage|OH|41.31|-83.61
+Portage|PA|40.37|-78.63
+Portage|UT|41.98|-112.24
+Portage|WI|43.55|-89.47
+Portage Des Sioux|MO|38.93|-90.39
+Portageville|MO|36.43|-89.70
+Portageville|NY|42.56|-78.09
+Portal|GA|32.55|-81.91
+Portal|ND|48.98|-102.55
+Portales|NM|34.18|-103.34
+Porter|ME|43.83|-70.92
+Porter|MN|44.66|-96.16
+Porter|OK|35.86|-95.51
+Porter|TX|30.12|-95.27
+Porter Corners|NY|43.17|-73.88
+Porter Ranch|CA|34.26|-118.58
+Porterdale|GA|33.57|-83.90
+Porterfield|WI|45.19|-87.81
+Porters Falls|WV|39.58|-80.78
+Porters Sideling|PA|39.82|-76.90
+Portersville|PA|40.95|-80.14
+Porterville|MS|32.64|-88.50
+Porthill|ID|48.99|-116.48
+Portia|AR|36.09|-91.07
+Portis|KS|39.55|-98.69
+Portland|AR|33.23|-91.51
+Portland|CT|41.59|-72.61
+Portland|IN|40.43|-84.99
+Portland|MI|42.86|-84.91
+Portland|MO|38.71|-91.72
+Portland|ND|47.50|-97.38
+Portland|NY|42.39|-79.46
+Portland|OH|39.00|-81.81
+Portland|PA|40.92|-75.10
+Portland|TN|36.57|-86.51
+Portland|TX|27.89|-97.32
+Portlandville|NY|42.53|-74.97
+Portola|CA|39.81|-120.47
+Portola Valley|CA|37.37|-122.22
+Portsmouth|IA|41.65|-95.51
+Portsmouth|OH|38.79|-82.93
+Portsmouth|RI|41.59|-71.25
+Portville|NY|42.03|-78.33
+Porum|OK|35.36|-95.26
+Posen|IL|41.63|-87.69
+Posen|MI|45.22|-83.64
+Posey|CA|35.81|-118.66
+Poseyville|IN|38.17|-87.80
+Post|OR|44.08|-120.30
+Post|TX|33.20|-101.39
+Post Mills|VT|43.89|-72.27
+Poston|AZ|33.99|-114.40
+Postville|IA|43.00|-91.55
+Poteau|OK|35.06|-94.61
+Potecasi|NC|36.36|-77.24
+Poteet|TX|29.10|-98.62
+Poth|TX|29.06|-98.08
+Potlatch|ID|46.94|-116.91
+Potomac|IL|40.31|-87.82
+Potosi|MO|37.95|-90.84
+Potosi|WI|42.69|-90.70
+Potrero|CA|32.62|-116.60
+Potsdam|OH|39.96|-84.41
+Potter|NE|41.23|-103.31
+Potter|WI|44.12|-88.10
+Potter Valley|CA|39.39|-123.06
+Pottersdale|PA|41.19|-78.03
+Pottersville|MO|36.71|-92.04
+Pottersville|NJ|40.70|-74.73
+Pottersville|NY|43.73|-73.82
+Potterville|MI|42.64|-84.73
+Potts Camp|MS|34.60|-89.32
+Potts Grove|PA|40.99|-76.79
+Pottsboro|TX|33.81|-96.69
+Pottsville|AR|35.24|-93.06
+Pottsville|PA|40.68|-76.21
+Pottsville|TX|31.67|-98.33
+Potwin|KS|37.94|-97.02
+Poughkeepsie|AR|36.08|-91.48
+Poughquag|NY|41.62|-73.68
+Poulan|GA|31.54|-83.78
+Poulsbo|WA|47.74|-122.63
+Poultney|VT|43.53|-73.23
+Pound|VA|37.09|-82.60
+Pound|WI|45.13|-88.14
+Pound Ridge|NY|41.20|-73.57
+Pounding Mill|VA|37.06|-81.73
+Powder River|WY|43.03|-106.99
+Powder Springs|GA|33.91|-84.69
+Powder Springs|TN|36.24|-83.68
+Powderhorn|CO|38.28|-107.11
+Powderly|KY|37.24|-87.15
+Powderly|TX|33.78|-95.53
+Powderville|MT|45.76|-105.12
+Powell|MO|36.62|-94.18
+Powell|OH|40.18|-83.09
+Powell|TN|36.04|-84.04
+Powell|TX|32.12|-96.33
+Powell|WY|44.76|-108.78
+Powell Butte|OR|44.24|-121.01
+Powells Point|NC|36.12|-75.83
+Powellsville|NC|36.23|-76.93
+Powellton|WV|38.10|-81.32
+Powellville|MD|38.33|-75.38
+Power|MT|47.68|-111.72
+Powers|MI|45.68|-87.53
+Powers|OR|42.88|-124.07
+Powers Lake|ND|48.66|-102.68
+Powers Lake|WI|42.56|-88.30
+Powersite|MO|36.66|-93.12
+Powersville|MO|40.55|-93.30
+Powhatan|AR|36.08|-91.15
+Powhatan|LA|31.87|-93.20
+Powhatan|VA|37.54|-77.92
+Powhatan Point|OH|39.87|-80.82
+Powhattan|KS|39.72|-95.68
+Pownal|ME|43.89|-70.20
+Pownal|VT|42.79|-73.22
+Poy Sippi|WI|44.13|-88.98
+Poyen|AR|34.30|-92.61
+Poynette|WI|43.40|-89.42
+Poynor|TX|32.08|-95.59
+Poyntelle|PA|41.82|-75.42
+Prague|NE|41.30|-96.83
+Prague|OK|35.51|-96.70
+Prairie|MS|33.78|-88.66
+Prairie City|IA|41.59|-93.24
+Prairie City|IL|40.62|-90.47
+Prairie City|OR|44.46|-118.70
+Prairie City|SD|45.58|-102.81
+Prairie Creek|IN|39.27|-87.50
+Prairie Du Chien|WI|43.04|-91.12
+Prairie Du Rocher|IL|38.08|-90.10
+Prairie Du Sac|WI|43.30|-89.75
+Prairie Farm|WI|45.25|-91.97
+Prairie Grove|AR|35.99|-94.32
+Prairie Hill|TX|31.66|-96.81
+Prairie Home|MO|38.83|-92.60
+Prairie Lea|TX|29.72|-97.74
+Prairie View|KS|39.84|-99.57
+Prairie View|TX|30.08|-95.99
+Prairie Village|KS|38.99|-94.63
+Prairieburg|IA|42.24|-91.42
+Prairieton|IN|39.37|-87.48
+Prairieville|LA|30.31|-90.94
+Prather|CA|36.99|-119.53
+Pratt|KS|37.65|-98.73
+Pratt|WV|38.21|-81.39
+Pratts|VA|38.34|-78.26
+Prattsburgh|NY|42.52|-77.30
+Prattsville|AR|34.31|-92.51
+Prattsville|NY|42.30|-74.39
+Pray|MT|45.33|-110.71
+Preble|IN|40.83|-85.01
+Preble|NY|42.80|-76.21
+Preemption|IL|41.30|-90.59
+Premier|WV|37.42|-81.64
+Premium|KY|37.13|-82.90
+Premont|TX|27.35|-98.13
+Prentice|WI|45.55|-90.29
+Prentiss|MS|31.61|-89.87
+Prescott|AR|33.80|-93.37
+Prescott|IA|41.06|-94.59
+Prescott|KS|38.07|-94.70
+Prescott|MI|44.21|-84.02
+Prescott|WA|46.35|-118.41
+Prescott|WI|44.75|-92.75
+Presho|SD|43.90|-100.07
+Presidio|TX|29.56|-104.36
+Presque Isle|ME|46.68|-68.01
+Presque Isle|MI|45.30|-83.50
+Presque Isle|WI|46.20|-89.74
+Presto|PA|40.38|-80.12
+Preston|CT|41.52|-71.99
+Preston|GA|32.07|-84.55
+Preston|IA|42.05|-90.40
+Preston|ID|42.11|-111.86
+Preston|KY|38.09|-83.76
+Preston|MD|38.75|-75.92
+Preston|MN|43.66|-92.10
+Preston|MO|37.94|-93.17
+Preston|MS|32.88|-88.83
+Preston|OK|35.71|-95.99
+Preston|WA|47.54|-121.93
+Preston Hollow|NY|42.46|-74.24
+Preston Park|PA|41.89|-75.36
+Prestonsburg|KY|37.66|-82.76
+Pretty Prairie|KS|37.78|-97.99
+Prewitt|NM|35.35|-108.10
+Price|MD|39.03|-76.09
+Price|TX|32.15|-94.96
+Price|UT|39.60|-110.81
+Pricedale|PA|40.14|-79.86
+Prichard|WV|38.23|-82.58
+Priddy|TX|31.64|-98.53
+Pride|LA|30.61|-90.99
+Prides Crossing|MA|42.56|-70.83
+Priest River|ID|48.17|-116.91
+Prim|AR|35.67|-92.09
+Primghar|IA|43.08|-95.65
+Primm Springs|TN|35.81|-87.25
+Primrose|NE|41.64|-98.24
+Prince|WV|37.85|-81.08
+Prince Frederick|MD|38.53|-76.60
+Prince George|VA|37.23|-77.27
+Princess Anne|MD|38.19|-75.71
+Princeton|AL|34.87|-86.25
+Princeton|CA|39.42|-122.05
+Princeton|IA|41.69|-90.37
+Princeton|ID|46.90|-116.83
+Princeton|IL|41.36|-89.43
+Princeton|IN|38.35|-87.57
+Princeton|KS|38.48|-95.28
+Princeton|KY|37.12|-87.86
+Princeton|LA|32.58|-93.52
+Princeton|MA|42.45|-71.88
+Princeton|ME|45.21|-67.60
+Princeton|MN|45.59|-93.60
+Princeton|MO|40.39|-93.58
+Princeton|NC|35.46|-78.17
+Princeton|OR|43.02|-119.07
+Princeton|TX|33.16|-96.50
+Princeton|WI|43.84|-89.12
+Princeton Junction|NJ|40.27|-74.65
+Princeville|HI|22.22|-159.49
+Princeville|IL|40.91|-89.77
+Princewick|WV|37.67|-81.26
+Prineville|OR|44.30|-120.83
+Pringle|SD|43.61|-103.59
+Prinsburg|MN|44.94|-95.19
+Printer|KY|37.51|-82.71
+Prior Lake|MN|44.71|-93.41
+Pritchett|CO|37.27|-102.91
+Proberta|CA|40.08|-122.17
+Procious|WV|38.49|-81.20
+Proctor|AR|35.08|-90.25
+Proctor|MT|47.94|-114.38
+Proctor|OK|36.03|-94.76
+Proctor|TX|31.99|-98.43
+Proctor|VT|43.66|-73.03
+Proctor|WV|39.72|-80.76
+Proctorsville|VT|43.38|-72.64
+Proctorville|NC|34.47|-79.04
+Proctorville|OH|38.46|-82.35
+Progreso|TX|26.09|-97.95
+Prole|IA|41.38|-93.73
+Promise City|IA|40.76|-93.15
+Prompton|PA|41.58|-75.32
+Prophetstown|IL|41.63|-89.95
+Prospect|CT|41.50|-72.98
+Prospect|KY|38.36|-85.61
+Prospect|NY|43.31|-75.15
+Prospect|OH|40.47|-83.18
+Prospect|OR|42.75|-122.51
+Prospect|PA|40.90|-80.07
+Prospect|TN|35.07|-87.02
+Prospect|VA|37.31|-78.55
+Prospect Harbor|ME|44.41|-68.01
+Prospect Heights|IL|42.11|-87.94
+Prospect Hill|NC|36.29|-79.22
+Prospect Park|PA|39.89|-75.31
+Prosper|TX|33.24|-96.80
+Prosperity|PA|40.02|-80.26
+Prosperity|SC|34.18|-81.53
+Prosperity|WV|37.84|-81.20
+Prosser|WA|46.22|-119.77
+Protection|KS|37.20|-99.48
+Protem|MO|36.53|-92.85
+Protivin|IA|43.22|-92.09
+Provencal|LA|31.52|-93.15
+Providence|KY|37.41|-87.75
+Providence|NC|36.49|-79.40
+Providence|UT|41.70|-111.81
+Providence Forge|VA|37.44|-77.04
+Provincetown|MA|42.05|-70.19
+Pruden|TN|36.59|-83.90
+Prudence Island|RI|41.71|-71.29
+Prudenville|MI|44.30|-84.66
+Prudhoe Bay|AK|70.29|-148.67
+Prue|OK|36.25|-96.27
+Pryor|MT|45.43|-108.53
+Puckett|MS|32.11|-89.78
+Pueblo Of Acoma|NM|34.90|-107.58
+Pukalani|HI|20.86|-156.33
+Pukwana|SD|43.78|-99.18
+Pulaski|GA|32.39|-81.96
+Pulaski|IA|40.69|-92.26
+Pulaski|IL|37.21|-89.20
+Pulaski|MS|32.27|-89.56
+Pulaski|NY|43.56|-76.13
+Pulaski|PA|41.09|-80.47
+Pulaski|TN|35.21|-87.04
+Pulaski|VA|37.06|-80.77
+Pulaski|WI|44.66|-88.26
+Pullman|MI|42.47|-86.08
+Pullman|WV|39.19|-80.93
+Pulteney|NY|42.52|-77.17
+Pultneyville|NY|43.28|-77.14
+Pungoteague|VA|37.63|-75.81
+Punxsutawney|PA|40.95|-78.97
+Puposky|MN|47.74|-94.98
+Purcell|MO|37.24|-94.44
+Purcell|OK|35.01|-97.43
+Purchase|NY|41.04|-73.72
+Purdin|MO|39.95|-93.17
+Purdon|TX|31.95|-96.59
+Purdum|NE|42.06|-100.26
+Purdy|MO|36.81|-93.92
+Purdys|NY|41.33|-73.66
+Purgitsville|WV|39.27|-78.91
+Purlear|NC|36.20|-81.35
+Purling|NY|42.30|-74.08
+Purmela|TX|31.48|-97.99
+Pursglove|WV|39.67|-80.03
+Purvis|MS|31.15|-89.46
+Puryear|TN|36.45|-88.35
+Put In Bay|OH|41.65|-82.82
+Putnam|CT|41.92|-71.90
+Putnam|IL|41.19|-89.44
+Putnam|OK|35.85|-98.96
+Putnam|TX|32.37|-99.20
+Putnam Hall|FL|29.74|-81.96
+Putnam Station|NY|43.76|-73.41
+Putnam Valley|NY|41.37|-73.85
+Putnamville|IN|39.57|-86.87
+Putney|GA|31.54|-84.22
+Putney|KY|36.90|-83.24
+Putney|VT|43.04|-72.51
+Puunene|HI|20.87|-156.65
+Puxico|MO|36.94|-90.16
+Pyatt|AR|36.25|-92.84
+Pylesville|MD|39.70|-76.41
+Pyote|TX|31.54|-103.13
+Pyrites|NY|44.51|-75.19

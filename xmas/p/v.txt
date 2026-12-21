@@ -1,0 +1,398 @@
+Virginia Beach|VA|36.80|-76.02
+Vancouver|WA|45.64|-122.65
+Van Nuys|CA|34.19|-118.45
+Vero Beach|FL|27.64|-80.41
+Ventura|CA|34.28|-119.29
+Valdosta|GA|30.83|-83.25
+Valley Forge|PA|40.10|-75.47
+Visalia|CA|36.33|-119.29
+Victoria|TX|28.81|-97.00
+Vienna|VA|38.89|-77.29
+Vallejo|CA|38.10|-122.26
+Venice|FL|27.09|-82.38
+Vicksburg|MS|32.35|-90.86
+Victorville|CA|34.52|-117.32
+Vista|CA|33.20|-117.24
+Vacaville|CA|38.38|-121.99
+Valencia|CA|34.44|-118.55
+Valley Stream|NY|40.66|-73.71
+Valparaiso|IN|41.47|-87.08
+Valrico|FL|27.94|-82.24
+Vineland|NJ|39.48|-75.01
+Vail|CO|39.64|-106.41
+Valley|AL|32.69|-85.26
+Valley Village|CA|34.17|-118.40
+Van Buren|AR|35.45|-94.34
+Venice|CA|33.99|-118.46
+Vernal|UT|40.45|-109.54
+Vernon|TX|34.15|-99.28
+Versailles|KY|38.05|-84.73
+Vestal|NY|42.08|-76.03
+Vidalia|GA|32.19|-82.39
+Vidor|TX|30.14|-94.01
+Virginia|MN|47.53|-92.53
+Vacherie|LA|29.97|-90.71
+Vader|WA|46.40|-122.96
+Vadito|NM|36.13|-105.57
+Vado|NM|32.12|-106.65
+Vaiden|MS|33.33|-89.76
+Vail|AZ|32.00|-110.71
+Vail|IA|42.03|-95.18
+Vails Gate|NY|41.46|-74.06
+Valatie|NY|42.43|-73.67
+Valders|WI|44.04|-87.88
+Valdese|NC|35.74|-81.57
+Valdez|AK|61.10|-146.90
+Valdez|NM|36.57|-105.57
+Vale|NC|35.52|-81.46
+Vale|OR|44.00|-117.27
+Vale|SD|44.62|-103.38
+Valencia|PA|40.70|-79.92
+Valentine|AZ|35.38|-113.61
+Valentine|NE|42.81|-100.62
+Valentine|TX|30.62|-104.48
+Valentines|VA|36.56|-77.84
+Valera|TX|31.75|-99.55
+Valhalla|NY|41.09|-73.78
+Valhermoso Springs|AL|34.54|-86.69
+Valier|IL|38.02|-89.04
+Valier|MT|48.28|-112.30
+Valier|PA|40.92|-79.04
+Valle Crucis|NC|36.21|-81.78
+Vallecito|CA|38.10|-120.47
+Vallecitos|NM|36.53|-106.14
+Valles Mines|MO|38.00|-90.44
+Valley|NE|41.32|-96.35
+Valley|WA|48.14|-117.76
+Valley Bend|WV|38.77|-79.93
+Valley Center|CA|33.25|-117.01
+Valley Center|KS|37.86|-97.26
+Valley City|ND|46.93|-98.00
+Valley City|OH|41.24|-81.92
+Valley Cottage|NY|41.12|-73.94
+Valley Falls|KS|39.35|-95.47
+Valley Falls|NY|42.89|-73.54
+Valley Farms|AZ|32.98|-111.44
+Valley Ford|CA|38.32|-122.92
+Valley Grove|WV|40.09|-80.56
+Valley Head|AL|34.57|-85.63
+Valley Head|WV|38.53|-80.03
+Valley Lee|MD|38.19|-76.51
+Valley Mills|TX|31.66|-97.49
+Valley Park|MO|38.56|-90.49
+Valley Park|MS|32.63|-90.85
+Valley Spring|TX|30.87|-98.84
+Valley Springs|AR|36.14|-92.75
+Valley Springs|CA|38.16|-120.86
+Valley Springs|SD|43.58|-96.50
+Valley View|PA|40.64|-76.54
+Valley View|TX|33.50|-97.23
+Valleyford|WA|47.53|-117.27
+Valliant|OK|34.01|-95.07
+Vallonia|IN|38.82|-86.07
+Valmeyer|IL|38.28|-90.31
+Valmora|NM|35.82|-104.92
+Valmy|NV|40.79|-117.13
+Valparaiso|FL|30.51|-86.50
+Valparaiso|NE|41.08|-96.81
+Valyermo|CA|34.40|-117.76
+Van|TX|32.53|-95.65
+Van|WV|37.97|-81.70
+Van Alstyne|TX|33.43|-96.55
+Van Buren|IN|40.62|-85.51
+Van Buren|ME|47.16|-67.95
+Van Buren|MO|37.00|-91.00
+Van Buren|OH|41.13|-83.65
+Van Buren Point|NY|42.45|-79.42
+Van Dyne|WI|43.87|-88.51
+Van Etten|NY|42.21|-76.57
+Van Horn|TX|31.04|-104.82
+Van Horne|IA|42.02|-92.10
+Van Hornesville|NY|42.90|-74.83
+Van Lear|KY|37.75|-82.71
+Van Meter|IA|41.47|-93.92
+Van Orin|IL|41.55|-89.35
+Van Tassell|WY|42.70|-104.14
+Van Vleck|TX|29.02|-95.89
+Van Vleet|MS|33.99|-88.90
+Van Voorhis|PA|40.16|-79.97
+Van Wert|IA|40.86|-93.81
+Van Wert|OH|40.87|-84.59
+Van Wyck|SC|34.86|-80.85
+Vance|AL|33.17|-87.26
+Vance|MS|34.09|-90.38
+Vance|SC|33.41|-80.46
+Vanceboro|ME|45.56|-67.43
+Vanceboro|NC|35.31|-77.17
+Vanceburg|KY|38.47|-83.27
+Vancleave|MS|30.54|-88.69
+Vancleve|KY|37.65|-83.38
+Vancourt|TX|31.31|-100.13
+Vandalia|IL|38.94|-89.10
+Vandalia|MI|41.90|-85.88
+Vandalia|MO|39.29|-91.49
+Vandalia|MT|48.35|-106.91
+Vandalia|OH|39.89|-84.20
+Vandemere|NC|35.19|-76.66
+Vanderbilt|MI|45.15|-84.65
+Vanderbilt|PA|40.02|-79.70
+Vanderbilt|TX|28.81|-96.60
+Vandergrift|PA|40.64|-79.54
+Vanderpool|TX|29.75|-99.56
+Vandervoort|AR|34.39|-94.25
+Vanderwagen|NM|35.35|-108.70
+Vandiver|AL|33.48|-86.50
+Vanduser|MO|36.99|-89.69
+Vanleer|TN|36.22|-87.46
+Vanlue|OH|40.96|-83.50
+Vanndale|AR|35.32|-90.77
+Vansant|VA|37.17|-82.13
+Vantage|WA|46.87|-119.99
+Vanzant|MO|36.97|-92.30
+Vardaman|MS|33.92|-89.19
+Varina|IA|42.66|-94.90
+Varna|IL|41.03|-89.25
+Varnado|LA|30.89|-89.83
+Varnell|GA|34.90|-84.97
+Varney|KY|37.63|-82.44
+Varney|WV|37.67|-82.12
+Varnville|SC|32.83|-81.03
+Varysburg|NY|42.75|-78.32
+Vashon|WA|47.43|-122.46
+Vass|NC|35.22|-79.26
+Vassalboro|ME|44.44|-69.65
+Vassar|KS|38.64|-95.60
+Vassar|MI|43.37|-83.58
+Vaucluse|SC|33.61|-81.81
+Vaughan|MS|32.80|-90.10
+Vaughan|NC|36.43|-78.00
+Vaughn|MT|47.56|-111.58
+Vaughn|NM|34.62|-105.19
+Vaughn|WA|47.33|-122.77
+Vaughnsville|OH|40.88|-84.15
+Vauxhall|NJ|40.72|-74.28
+Veblen|SD|45.85|-97.31
+Veedersburg|IN|40.12|-87.26
+Vega|TX|35.22|-102.42
+Veguita|NM|34.48|-106.76
+Velarde|NM|36.16|-105.97
+Velma|OK|34.46|-97.67
+Velpen|IN|38.37|-87.10
+Velva|ND|48.07|-100.93
+Venango|NE|40.81|-101.98
+Venango|PA|41.76|-80.10
+Vendor|AR|35.95|-93.08
+Venedocia|OH|40.77|-84.46
+Veneta|OR|44.04|-123.35
+Venetia|PA|40.28|-80.06
+Venetie|AK|67.01|-146.41
+Venice|IL|38.67|-90.17
+Venice|LA|29.27|-89.38
+Ventnor City|NJ|39.35|-74.47
+Ventress|LA|30.68|-91.40
+Ventura|IA|43.13|-93.47
+Venus|FL|27.12|-81.39
+Venus|PA|41.38|-79.50
+Venus|TX|32.43|-97.11
+Vera|OK|36.45|-95.88
+Veradale|WA|47.64|-117.20
+Verbank|NY|41.72|-73.72
+Verbena|AL|32.75|-86.51
+Verden|OK|35.08|-98.08
+Verdi|NV|39.52|-119.98
+Verdigre|NE|42.61|-98.08
+Verdon|NE|40.14|-95.72
+Verdugo City|CA|34.21|-118.24
+Verdunville|WV|37.84|-82.06
+Vergas|MN|46.67|-95.79
+Vergennes|IL|37.91|-89.33
+Vergennes|VT|44.13|-73.28
+Veribest|TX|31.48|-100.26
+Vermilion|IL|39.58|-87.59
+Vermilion|OH|41.41|-82.36
+Vermillion|KS|39.69|-96.28
+Vermillion|MN|44.67|-92.97
+Vermillion|SD|42.80|-96.93
+Vermont|IL|40.31|-90.42
+Vermontville|MI|42.64|-85.01
+Vermontville|NY|44.46|-74.06
+Vernalis|CA|37.62|-121.26
+Verndale|MN|46.51|-94.97
+Verner|WV|37.66|-81.85
+Vernon|AL|33.76|-88.10
+Vernon|AZ|34.26|-109.69
+Vernon|CO|39.93|-102.32
+Vernon|FL|30.63|-85.76
+Vernon|IL|38.80|-89.08
+Vernon|IN|38.98|-85.61
+Vernon|MI|42.94|-84.03
+Vernon|NJ|41.19|-74.53
+Vernon|NY|43.09|-75.56
+Vernon|UT|40.08|-112.43
+Vernon|VT|42.76|-72.51
+Vernon Center|MN|43.97|-94.21
+Vernon Center|NY|43.04|-75.52
+Vernon Hill|VA|36.79|-79.11
+Vernon Hills|IL|42.23|-87.97
+Vernon Rockville|CT|41.85|-72.46
+Vernonia|OR|45.86|-123.20
+Verona|IL|41.25|-88.52
+Verona|KY|38.84|-84.69
+Verona|MO|36.94|-93.80
+Verona|MS|34.19|-88.72
+Verona|ND|46.37|-98.09
+Verona|NJ|40.83|-74.24
+Verona|NY|43.15|-75.57
+Verona|OH|39.90|-84.49
+Verona|PA|40.49|-79.83
+Verona|VA|38.20|-79.01
+Verona|WI|43.00|-89.55
+Verona Beach|NY|43.19|-75.71
+Verplanck|NY|41.25|-73.96
+Versailles|CT|41.60|-72.04
+Versailles|IL|39.89|-90.67
+Versailles|IN|39.05|-85.22
+Versailles|MO|38.44|-92.83
+Versailles|NY|42.52|-79.00
+Versailles|OH|40.23|-84.50
+Vershire|VT|43.96|-72.32
+Vesper|WI|44.47|-89.98
+Vest|KY|37.41|-83.02
+Vesta|MN|44.51|-95.41
+Vesta|VA|36.72|-80.36
+Vestaburg|MI|43.39|-84.91
+Vestaburg|PA|40.01|-79.99
+Vesuvius|VA|37.84|-79.21
+Veteran|WY|41.98|-104.37
+Vevay|IN|38.77|-85.09
+Veyo|UT|37.36|-113.67
+Vian|OK|35.54|-94.99
+Viborg|SD|43.18|-97.11
+Viburnum|MO|37.72|-91.13
+Vicco|KY|37.20|-83.07
+Vichy|MO|38.10|-91.78
+Vici|OK|36.14|-99.27
+Vickery|OH|41.39|-82.90
+Vicksburg|MI|42.12|-85.50
+Vicksburg|PA|40.94|-76.99
+Victor|CA|38.14|-121.20
+Victor|CO|38.71|-105.14
+Victor|IA|41.73|-92.28
+Victor|ID|43.61|-111.13
+Victor|MT|46.40|-114.17
+Victor|NY|42.99|-77.42
+Victor|WV|38.14|-81.03
+Victoria|IL|41.03|-90.09
+Victoria|KS|38.86|-99.14
+Victoria|MN|44.86|-93.66
+Victoria|MS|34.87|-89.64
+Victoria|VA|36.98|-78.24
+Victory Mills|NY|43.09|-73.59
+Vida|MT|47.83|-105.49
+Vida|OR|44.13|-122.50
+Vidal|CA|34.16|-114.57
+Vidalia|LA|31.58|-91.47
+Vienna|GA|32.09|-83.79
+Vienna|IL|37.42|-88.89
+Vienna|MD|38.48|-75.87
+Vienna|ME|44.55|-70.00
+Vienna|MO|38.19|-91.94
+Vienna|NJ|40.86|-74.90
+Vienna|OH|41.22|-80.66
+Vienna|SD|44.74|-97.53
+Vienna|WV|39.33|-81.54
+Viewtown|VA|38.65|-78.03
+Viking|MN|48.23|-96.47
+Vilas|CO|37.37|-102.44
+Vilas|NC|36.26|-81.77
+Villa Grande|CA|38.47|-123.02
+Villa Grove|CO|38.30|-106.11
+Villa Grove|IL|39.87|-88.16
+Villa Maria|PA|41.07|-80.51
+Villa Park|CA|33.82|-117.81
+Villa Park|IL|41.88|-87.98
+Villa Rica|GA|33.72|-84.93
+Villa Ridge|IL|37.16|-89.18
+Villa Ridge|MO|38.46|-90.88
+Village|VA|37.95|-76.62
+Village Mills|TX|30.52|-94.45
+Villamont|VA|37.31|-79.79
+Villanova|PA|40.04|-75.35
+Villanueva|NM|35.27|-105.36
+Villard|MN|45.71|-95.24
+Villas|NJ|39.02|-74.94
+Ville Platte|LA|30.69|-92.27
+Villisca|IA|40.94|-94.98
+Vilonia|AR|35.07|-92.18
+Vina|AL|34.37|-88.08
+Vina|CA|39.93|-122.03
+Vinalhaven|ME|44.04|-68.84
+Vincennes|IN|38.67|-87.51
+Vincent|AL|33.40|-86.40
+Vincent|IA|42.56|-94.03
+Vincent|KY|37.40|-83.70
+Vincent|OH|39.34|-81.67
+Vincentown|NJ|39.86|-74.67
+Vine Grove|KY|37.86|-86.01
+Vineburg|CA|38.27|-122.44
+Vinegar Bend|AL|31.26|-88.39
+Vinemont|AL|34.26|-86.91
+Vineyard Haven|MA|41.45|-70.59
+Vining|IA|41.99|-92.38
+Vining|MN|46.22|-95.51
+Vinita|OK|36.63|-95.14
+Vinson|OK|34.90|-99.86
+Vinton|CA|39.80|-120.18
+Vinton|IA|42.17|-91.99
+Vinton|LA|30.20|-93.57
+Vinton|OH|38.98|-82.36
+Vinton|VA|37.28|-79.88
+Vintondale|PA|40.49|-78.94
+Viola|AR|36.39|-91.99
+Viola|DE|39.04|-75.57
+Viola|ID|46.86|-116.97
+Viola|IL|41.20|-90.59
+Viola|KS|37.57|-97.63
+Viola|TN|35.54|-85.86
+Viola|WI|43.50|-90.66
+Violet|LA|29.90|-89.90
+Violet Hill|AR|36.16|-91.85
+Viper|KY|37.16|-83.14
+Virden|IL|39.51|-89.78
+Virgie|KY|37.32|-82.61
+Virgil|KS|37.90|-96.03
+Virgil|SD|44.29|-98.42
+Virgilina|VA|36.61|-78.76
+Virgin|UT|37.20|-113.19
+Virginia|IL|39.95|-90.21
+Virginia|NE|40.23|-96.51
+Virginia City|MT|45.29|-111.95
+Virginia City|NV|39.30|-119.66
+Virginia State University|VA|37.23|-77.39
+Virginville|PA|40.52|-75.87
+Viroqua|WI|43.54|-90.89
+Vivian|LA|32.84|-93.95
+Vivian|SD|43.95|-100.29
+Voca|TX|31.00|-99.17
+Volant|PA|41.09|-80.24
+Volborg|MT|45.84|-105.68
+Volcano|CA|38.48|-120.60
+Volcano|HI|19.48|-155.20
+Volga|IA|42.79|-91.54
+Volga|SD|44.32|-96.93
+Volga|WV|39.08|-80.14
+Volin|SD|42.96|-97.18
+Voltaire|ND|47.99|-100.80
+Voluntown|CT|41.58|-71.86
+Von Ormy|TX|29.27|-98.67
+Vona|CO|39.32|-102.74
+Vonore|TN|35.54|-84.18
+Voorhees|NJ|39.85|-74.96
+Voorheesville|NY|42.64|-73.94
+Voss|TX|31.59|-99.63
+Vossburg|MS|31.95|-88.97
+Votaw|TX|30.43|-94.68
+Vowinckel|PA|41.40|-79.23
+Vredenburgh|AL|31.81|-87.32
+Vulcan|MI|45.76|-87.82
+Vulcan|MO|37.31|-90.71

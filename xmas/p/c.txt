@@ -1,0 +1,2685 @@
+Chicago|IL|41.85|-87.69
+Charlotte|NC|35.23|-80.82
+Cincinnati|OH|39.17|-84.54
+Colorado Springs|CO|38.83|-104.82
+Charleston|WV|38.35|-81.63
+Columbus|OH|39.97|-83.01
+Cleveland|OH|41.50|-81.67
+Columbia|SC|34.01|-80.99
+Corpus Christi|TX|27.78|-97.44
+Chattanooga|TN|35.05|-85.31
+Canton|OH|40.81|-81.37
+Charleston|SC|32.81|-79.94
+Cedar Rapids|IA|42.06|-91.61
+Columbus|GA|32.49|-84.94
+Clearwater|FL|27.92|-82.72
+Charlottesville|VA|38.04|-78.49
+Carson City|NV|39.17|-119.78
+Columbia|MO|38.95|-92.33
+Chesapeake|VA|36.76|-76.27
+Cape Coral|FL|26.63|-81.96
+Chandler|AZ|33.31|-111.85
+Cheyenne|WY|41.14|-104.82
+Chula Vista|CA|32.64|-117.06
+Concord|CA|37.98|-122.03
+Conroe|TX|30.26|-95.41
+Corona|CA|33.88|-117.57
+Cambridge|MA|42.37|-71.10
+Carlsbad|CA|33.16|-117.31
+Carol Stream|IL|41.88|-88.11
+Champaign|IL|40.11|-88.26
+Chico|CA|39.74|-121.84
+College Station|TX|30.63|-96.33
+Columbus|MS|33.50|-88.42
+Camden|NJ|39.94|-75.11
+Capitol Heights|MD|38.83|-76.88
+Carrollton|GA|33.58|-85.08
+Carson|CA|33.84|-118.26
+Cary|NC|35.80|-78.79
+Casper|WY|42.85|-106.32
+Chapel Hill|NC|35.92|-79.06
+Chicopee|MA|42.17|-72.60
+Clarksville|TN|36.52|-87.35
+Clermont|FL|28.55|-81.77
+Cleveland|TN|35.17|-84.86
+Clifton|NJ|40.86|-74.16
+Cocoa|FL|28.39|-80.79
+Compton|CA|33.88|-118.24
+Cookeville|TN|36.16|-85.50
+Covington|KY|39.06|-84.52
+Crossville|TN|35.99|-85.01
+Cumberland|MD|39.60|-78.76
+Camp Hill|PA|40.24|-76.93
+Canoga Park|CA|34.20|-118.60
+Carrollton|TX|32.98|-96.88
+Casa Grande|AZ|32.87|-111.73
+Clemson|SC|34.68|-82.84
+Clinton|IA|41.84|-90.19
+Clovis|CA|36.83|-119.69
+Concord|NH|43.25|-71.59
+Conway|AR|35.09|-92.39
+Corvallis|OR|44.56|-123.28
+Cullman|AL|34.18|-86.84
+Culver City|CA|34.02|-118.40
+Caldwell|ID|43.66|-116.75
+Camarillo|CA|34.22|-119.04
+Campbell|CA|37.29|-121.95
+Canton|GA|34.23|-84.49
+Canyon Country|CA|34.42|-118.45
+Cape Girardeau|MO|37.32|-89.52
+Carbondale|IL|37.67|-89.22
+Carmel|IN|39.97|-86.08
+Casselberry|FL|28.66|-81.31
+Castle Rock|CO|39.37|-104.86
+Centreville|VA|38.83|-77.46
+Chantilly|VA|38.89|-77.45
+Cherry Hill|NJ|39.91|-75.00
+Cheshire|CT|41.50|-72.91
+Chesterfield|MO|38.65|-90.58
+Citrus Heights|CA|38.70|-121.28
+City Of Industry|CA|34.02|-117.96
+Claremore|OK|36.32|-95.60
+Clarksburg|WV|39.29|-80.34
+Clarkston|MI|42.72|-83.40
+Clayton|NC|35.66|-78.45
+Clearfield|UT|41.11|-112.05
+Clinton|MS|32.34|-90.32
+Clinton Township|MI|42.59|-82.92
+Coeur d'Alene|ID|47.69|-116.78
+Colchester|VT|44.54|-73.17
+College Park|MD|38.99|-76.93
+Columbia|MD|39.21|-76.85
+Columbus|IN|39.21|-85.92
+Commerce|GA|34.20|-83.45
+Concord|NC|35.37|-80.54
+Concordville|PA|39.89|-75.52
+Conway|SC|33.87|-79.06
+Conyers|GA|33.64|-84.00
+Cordova|TN|35.16|-89.78
+Corsicana|TX|32.06|-96.47
+Costa Mesa|CA|33.65|-117.92
+Council Bluffs|IA|41.26|-95.86
+Covina|CA|34.09|-117.88
+Covington|GA|33.53|-83.86
+Covington|LA|30.49|-90.10
+Cranston|RI|41.77|-71.47
+Crystal Lake|IL|42.27|-88.33
+Crystal River|FL|28.87|-82.60
+Cumming|GA|34.23|-84.16
+Cuyahoga Falls|OH|41.14|-81.48
+Cypress|TX|29.97|-95.70
+Cairo|GA|30.91|-84.21
+Calabasas|CA|34.15|-118.65
+Caldwell|NJ|40.85|-74.28
+Calexico|CA|32.68|-115.50
+Calhoun|GA|34.50|-84.94
+California City|CA|35.16|-117.93
+Camden|AR|33.59|-92.85
+Camden|SC|34.28|-80.60
+Camp Lejeune|NC|34.68|-77.41
+Campbellsville|KY|37.34|-85.34
+Canon City|CO|38.46|-105.35
+Canton|MI|42.31|-83.47
+Canyon|TX|34.98|-101.92
+Carlisle|PA|40.21|-77.21
+Carlsbad|NM|32.38|-104.27
+Carmel|CA|36.54|-121.91
+Carmichael|CA|38.63|-121.33
+Carpinteria|CA|34.40|-119.52
+Cartersville|GA|34.20|-84.79
+Castaic|CA|34.49|-118.62
+Castine|ME|44.41|-68.80
+Castro Valley|CA|37.71|-122.06
+Cathedral City|CA|33.79|-116.47
+Cave Creek|AZ|33.86|-111.94
+Cedar City|UT|37.68|-113.06
+Cedar Falls|IA|42.50|-92.38
+Cedar Hill|TX|32.59|-96.95
+Cedar Park|TX|30.51|-97.82
+Centerville|MA|41.65|-70.35
+Chagrin Falls|OH|41.42|-81.37
+Chalmette|LA|29.96|-89.96
+Chamberlain|SD|43.80|-99.32
+Chambersburg|PA|39.92|-77.65
+Chatsworth|CA|34.26|-118.60
+Cherokee Village|AR|36.31|-91.56
+Chester|PA|39.89|-75.39
+Chester|VA|37.35|-77.38
+Chesterfield|VA|37.36|-77.60
+Chestertown|MD|39.12|-76.09
+Chevy Chase|MD|38.99|-77.08
+Chicago Heights|IL|41.51|-87.61
+Chickasha|OK|35.04|-97.94
+Chiefland|FL|29.47|-82.87
+Chino|CA|33.98|-117.66
+Chippewa Falls|WI|44.94|-91.39
+Christiansburg|VA|37.15|-80.42
+Clanton|AL|32.88|-86.59
+Clarion|IA|42.73|-93.73
+Cleburne|TX|32.35|-97.37
+Cleveland|MS|33.68|-90.78
+Cleveland|TX|30.36|-95.11
+Clinton|NC|35.01|-78.32
+Clinton|TN|36.10|-84.18
+Clovis|NM|34.41|-103.21
+Cocoa Beach|FL|28.33|-80.61
+Collierville|TN|35.05|-89.67
+Columbia|TN|35.62|-87.04
+Columbus|NE|41.43|-97.37
+Commerce|TX|33.24|-95.91
+Commerce City|CO|39.82|-104.92
+Conshohocken|PA|40.08|-75.30
+Coppell|TX|32.96|-97.00
+Corbin|KY|36.94|-84.10
+Cordele|GA|31.94|-83.78
+Corinth|MS|34.90|-88.56
+Corning|NY|42.14|-77.05
+Coronado|CA|32.68|-117.18
+Corte Madera|CA|37.92|-122.52
+Craig|CO|40.52|-107.55
+Crawfordville|FL|30.19|-84.35
+Crescent City|CA|41.77|-124.17
+Cresson|PA|40.47|-78.64
+Crested Butte|CO|38.88|-106.96
+Crestview|FL|30.77|-86.54
+Croton On Hudson|NY|41.23|-73.91
+Crowley|CO|38.19|-103.86
+Crowley|LA|30.22|-92.34
+Crown Point|IN|41.42|-87.36
+Cupertino|CA|37.32|-122.05
+Caballo|NM|32.96|-107.41
+Cabazon|CA|33.91|-116.77
+Cabery|IL|40.98|-88.19
+Cabin Creek|WV|38.19|-81.50
+Cabin John|MD|38.97|-77.16
+Cabins|WV|38.95|-79.28
+Cable|OH|40.18|-83.65
+Cable|WI|46.22|-91.22
+Cabool|MO|37.13|-92.11
+Cabot|AR|34.95|-92.03
+Cabot|PA|40.79|-79.76
+Cabot|VT|44.40|-72.31
+Cache|OK|34.61|-98.62
+Cache Junction|UT|41.82|-112.00
+Cactus|TX|36.04|-102.00
+Caddo|OK|34.12|-96.26
+Caddo|TX|32.69|-98.66
+Caddo Gap|AR|34.39|-93.76
+Caddo Mills|TX|33.07|-96.24
+Cade|LA|30.08|-91.91
+Cades|SC|33.79|-79.85
+Cadet|MO|38.01|-90.74
+Cadillac|MI|44.25|-85.43
+Cadiz|KY|36.80|-87.83
+Cadiz|OH|40.26|-81.03
+Cadogan|PA|40.75|-79.58
+Cadott|WI|44.96|-91.17
+Cadwell|GA|32.32|-83.03
+Cadyville|NY|44.69|-73.67
+Cahone|CO|37.72|-108.79
+Cainsville|MO|40.46|-93.76
+Cairnbrook|PA|40.11|-78.79
+Cairo|IL|37.01|-89.18
+Cairo|MO|39.51|-92.44
+Cairo|NE|41.00|-98.62
+Cairo|NY|42.31|-74.01
+Cairo|OH|40.83|-84.09
+Cairo|WV|39.23|-81.16
+Cal Nev Ari|NV|35.25|-114.87
+Calabash|NC|33.90|-78.57
+Calais|ME|45.17|-67.26
+Calais|VT|44.39|-72.47
+Calamus|IA|41.81|-90.74
+Calcium|NY|44.03|-75.85
+Calder|ID|47.32|-116.07
+Caldwell|AR|35.06|-90.83
+Caldwell|KS|37.05|-97.62
+Caldwell|OH|39.75|-81.52
+Caldwell|TX|30.53|-96.71
+Caldwell|WV|37.78|-80.39
+Cale|AR|33.70|-93.29
+Caledonia|IL|42.38|-88.92
+Caledonia|MI|42.82|-85.52
+Caledonia|MN|43.62|-91.48
+Caledonia|MO|37.76|-90.74
+Caledonia|MS|33.69|-88.31
+Caledonia|ND|47.48|-96.88
+Caledonia|NY|42.96|-77.85
+Caledonia|OH|40.63|-82.99
+Caledonia|WI|42.83|-87.92
+Calera|AL|33.11|-86.76
+Calera|OK|33.93|-96.43
+Calhan|CO|38.96|-104.36
+Calhoun|IL|38.64|-88.00
+Calhoun|KY|37.58|-87.28
+Calhoun|LA|32.52|-92.33
+Calhoun|MO|38.49|-93.65
+Calhoun|TN|35.32|-84.74
+Calhoun City|MS|33.84|-89.32
+Calhoun Falls|SC|34.10|-82.58
+Calico Rock|AR|36.12|-92.19
+Caliente|CA|35.37|-118.46
+Caliente|NV|37.61|-114.51
+Califon|NJ|40.72|-74.82
+California|KY|38.91|-84.32
+California|MD|38.30|-76.53
+California|MO|38.62|-92.55
+California|PA|40.06|-79.90
+California Hot Springs|CA|35.88|-118.66
+Calimesa|CA|33.99|-117.04
+Calion|AR|33.33|-92.55
+Calipatria|CA|33.17|-115.51
+Calistoga|CA|38.58|-122.58
+Call|TX|30.57|-93.83
+Callahan|CA|41.38|-122.76
+Callahan|FL|30.55|-81.81
+Callands|VA|36.76|-79.63
+Callao|MO|39.74|-92.64
+Callao|VA|37.98|-76.57
+Callaway|MD|38.23|-76.52
+Callaway|MN|47.01|-95.94
+Callaway|NE|41.25|-99.99
+Callaway|VA|37.03|-80.05
+Callender|IA|42.35|-94.28
+Callensburg|PA|41.13|-79.56
+Callery|PA|40.74|-80.04
+Callicoon|NY|41.77|-75.06
+Callicoon Center|NY|41.84|-74.95
+Calliham|TX|28.48|-98.35
+Calmar|IA|43.20|-91.91
+Calpella|CA|39.22|-123.22
+Calpine|CA|39.61|-120.40
+Calumet|IA|42.94|-95.55
+Calumet|MI|47.24|-88.46
+Calumet|MN|47.32|-93.28
+Calumet|OK|35.55|-98.15
+Calumet|PA|40.21|-79.49
+Calumet City|IL|41.62|-87.55
+Calvary|GA|30.75|-84.31
+Calvert|AL|31.16|-88.01
+Calvert|TX|30.98|-96.67
+Calvert City|KY|37.01|-88.38
+Calverton|NY|40.93|-72.74
+Calverton|VA|38.63|-77.69
+Calvin|KY|36.72|-83.62
+Calvin|LA|31.97|-92.78
+Calvin|ND|48.85|-98.88
+Calvin|OK|34.88|-96.27
+Calvin|PA|40.34|-78.03
+Calvin|WV|38.34|-80.71
+Calypso|NC|35.15|-78.11
+Camak|GA|33.45|-82.65
+Camanche|IA|41.79|-90.27
+Camano Island|WA|48.18|-122.52
+Camargo|IL|39.80|-88.15
+Camargo|OK|36.02|-99.28
+Camas|WA|45.61|-122.41
+Camas Valley|OR|43.06|-123.67
+Cambra|PA|41.20|-76.31
+Cambria|CA|35.56|-121.08
+Cambria|IL|37.78|-89.12
+Cambria|WI|43.57|-89.12
+Cambria Heights|NY|40.69|-73.74
+Cambridge|IA|41.90|-93.53
+Cambridge|ID|44.59|-116.68
+Cambridge|IL|41.31|-90.18
+Cambridge|KS|37.32|-96.66
+Cambridge|MD|38.56|-76.09
+Cambridge|ME|45.05|-69.44
+Cambridge|MN|45.56|-93.29
+Cambridge|NE|40.28|-100.17
+Cambridge|NY|43.05|-73.38
+Cambridge|OH|40.03|-81.58
+Cambridge|VT|44.62|-72.88
+Cambridge|WI|42.99|-89.02
+Cambridge City|IN|39.82|-85.17
+Cambridge Springs|PA|41.80|-80.06
+Cambridgeport|VT|43.15|-72.56
+Camby|IN|39.64|-86.31
+Camden|AL|32.00|-87.30
+Camden|IL|40.15|-90.75
+Camden|IN|40.60|-86.52
+Camden|ME|44.21|-69.08
+Camden|MI|41.74|-84.72
+Camden|MO|39.20|-94.03
+Camden|MS|32.79|-89.87
+Camden|NC|36.33|-76.15
+Camden|NY|43.34|-75.75
+Camden|OH|39.61|-84.61
+Camden|TN|36.06|-88.11
+Camden|TX|30.90|-94.75
+Camden|WV|39.09|-80.59
+Camden On Gauley|WV|38.39|-80.59
+Camden Point|MO|39.45|-94.74
+Camden Wyoming|DE|39.10|-75.60
+Camdenton|MO|38.02|-92.77
+Cameron|AZ|35.99|-111.50
+Cameron|IL|40.89|-90.50
+Cameron|LA|29.79|-93.44
+Cameron|MO|39.73|-94.24
+Cameron|MT|45.14|-111.65
+Cameron|NC|35.31|-79.35
+Cameron|NY|42.21|-77.44
+Cameron|OH|39.77|-80.95
+Cameron|OK|35.15|-94.51
+Cameron|SC|33.57|-80.71
+Cameron|TX|30.85|-96.98
+Cameron|WI|45.40|-91.73
+Cameron|WV|39.82|-80.57
+Cameron Mills|NY|42.19|-77.36
+Camilla|GA|31.22|-84.23
+Camillus|NY|43.04|-76.28
+Camino|CA|38.75|-120.67
+Camp|AR|36.40|-91.73
+Camp Creek|WV|37.48|-81.11
+Camp Crook|SD|45.64|-104.03
+Camp Dennison|OH|39.20|-84.29
+Camp Douglas|WI|43.99|-90.24
+Camp Grove|IL|41.08|-89.63
+Camp H M Smith|HI|21.40|-157.90
+Camp Hill|AL|32.78|-85.65
+Camp Lake|WI|42.54|-88.14
+Camp Meeker|CA|38.42|-122.95
+Camp Murray|WA|47.07|-122.11
+Camp Nelson|CA|36.14|-118.61
+Camp Pendleton|CA|33.24|-117.38
+Camp Point|IL|40.03|-91.08
+Camp Sherman|OR|44.46|-121.64
+Camp Verde|AZ|34.57|-111.86
+Camp Wood|TX|29.68|-100.01
+Campaign|TN|35.77|-85.62
+Campbell|AL|31.92|-88.01
+Campbell|MN|46.14|-96.44
+Campbell|MO|36.52|-90.08
+Campbell|NE|40.30|-98.74
+Campbell|NY|42.24|-77.21
+Campbell|OH|41.08|-80.59
+Campbell|TX|33.15|-95.94
+Campbell Hall|NY|41.44|-74.25
+Campbell Hill|IL|37.92|-89.58
+Campbellsburg|IN|38.67|-86.24
+Campbellsburg|KY|38.52|-85.16
+Campbellsport|WI|43.60|-88.27
+Campbellton|FL|30.96|-85.38
+Campbellton|TX|28.77|-98.26
+Campbelltown|PA|40.28|-76.59
+Campo|CA|32.66|-116.49
+Campo|CO|37.12|-102.55
+Campo Seco|CA|38.23|-120.85
+Campobello|SC|35.11|-82.14
+Campti|LA|31.90|-93.09
+Campton|KY|37.73|-83.49
+Campton|NH|43.84|-71.67
+Camptonville|CA|39.45|-121.05
+Camptown|PA|41.73|-76.23
+Campus|IL|41.02|-88.31
+Cana|VA|36.60|-80.67
+Canaan|CT|42.02|-73.32
+Canaan|IN|38.89|-85.22
+Canaan|ME|44.74|-69.55
+Canaan|NH|43.66|-72.03
+Canaan|NY|42.41|-73.42
+Canaan|VT|44.98|-71.56
+Canada|KY|37.59|-82.33
+Canadensis|PA|41.23|-75.26
+Canadian|OK|35.16|-95.62
+Canadian|TX|35.90|-100.38
+Canadys|SC|33.06|-80.63
+Canajoharie|NY|42.87|-74.60
+Canal Fulton|OH|40.89|-81.58
+Canal Point|FL|26.86|-80.63
+Canal Winchester|OH|39.83|-82.80
+Canalou|MO|36.75|-89.69
+Canandaigua|NY|42.87|-77.28
+Canaseraga|NY|42.46|-77.80
+Canastota|NY|43.09|-75.76
+Canby|CA|41.47|-120.92
+Canby|MN|44.72|-96.28
+Canby|OR|45.25|-122.68
+Candia|NH|43.06|-71.30
+Candler|FL|29.06|-81.97
+Candler|NC|35.54|-82.70
+Cando|ND|48.49|-99.21
+Candor|NC|35.22|-79.79
+Candor|NY|42.21|-76.33
+Cane Valley|KY|37.18|-85.32
+Caneadea|NY|42.36|-78.18
+Canehill|AR|35.85|-94.44
+Caney|KS|37.02|-95.91
+Caney|OK|34.22|-96.26
+Caneyville|KY|37.42|-86.47
+Canfield|OH|41.03|-80.76
+Canisteo|NY|42.26|-77.59
+Canistota|SD|43.59|-97.29
+Canjilon|NM|36.48|-106.44
+Canmer|KY|37.27|-85.72
+Cannel City|KY|37.79|-83.27
+Cannelburg|IN|38.67|-87.00
+Cannelton|IN|37.95|-86.72
+Cannelton|WV|38.19|-81.30
+Cannon|KY|36.92|-83.85
+Cannon Afb|NM|34.38|-103.32
+Cannon Ball|ND|46.39|-100.60
+Cannon Beach|OR|45.89|-123.96
+Cannon Falls|MN|44.50|-92.86
+Cannonsburg|MI|43.07|-85.48
+Cannonville|UT|37.54|-112.05
+Canon|GA|34.35|-83.13
+Canones|NM|36.18|-106.44
+Canonsburg|PA|40.27|-80.17
+Canova|SD|43.89|-97.53
+Canterbury|CT|41.68|-72.00
+Canterbury|NH|43.36|-71.56
+Cantil|CA|35.31|-117.97
+Canton|CT|41.84|-72.90
+Canton|IL|40.56|-90.02
+Canton|KS|38.39|-97.43
+Canton|MA|42.16|-71.14
+Canton|ME|44.46|-70.30
+Canton|MN|43.57|-91.91
+Canton|MO|40.14|-91.55
+Canton|MS|32.62|-90.01
+Canton|NC|35.51|-82.84
+Canton|NY|44.59|-75.16
+Canton|OK|36.04|-98.58
+Canton|PA|41.65|-76.86
+Canton|SD|43.30|-96.59
+Canton|TX|32.51|-95.90
+Canton Center|CT|41.85|-72.90
+Cantonment|FL|30.61|-87.33
+Cantrall|IL|39.92|-89.69
+Cantril|IA|40.65|-92.05
+Cantua Creek|CA|36.49|-120.34
+Cantwell|AK|63.40|-148.90
+Canute|OK|35.40|-99.28
+Canutillo|TX|31.93|-106.59
+Canvas|WV|38.26|-80.74
+Canyon|CA|37.83|-122.17
+Canyon|MN|47.08|-92.46
+Canyon City|OR|44.39|-118.95
+Canyon Creek|MT|46.76|-112.28
+Canyon Dam|CA|39.56|-121.58
+Canyon Lake|TX|29.91|-98.24
+Canyonville|OR|42.93|-123.28
+Capac|MI|43.03|-82.93
+Capay|CA|38.72|-122.09
+Cape Canaveral|FL|28.39|-80.60
+Cape Charles|VA|37.28|-75.97
+Cape Elizabeth|ME|43.60|-70.23
+Cape Fair|MO|36.73|-93.57
+Cape May|NJ|38.97|-74.92
+Cape May Court House|NJ|39.14|-74.78
+Cape May Point|NJ|38.94|-74.97
+Cape Neddick|ME|43.21|-70.64
+Cape Porpoise|ME|43.37|-70.60
+Cape Vincent|NY|44.12|-76.32
+Capeville|VA|37.20|-75.95
+Capistrano Beach|CA|33.46|-117.66
+Capitan|NM|33.56|-105.53
+Capitol|MT|45.44|-104.07
+Capitola|CA|36.98|-121.96
+Caplinger Mills|MO|37.79|-93.80
+Capon Bridge|WV|39.28|-78.46
+Capon Springs|WV|39.14|-78.48
+Caprock|NM|33.39|-103.64
+Capron|IL|42.41|-88.75
+Capron|VA|36.72|-77.24
+Capshaw|AL|34.77|-86.79
+Captain Cook|HI|19.44|-155.89
+Captiva|FL|26.52|-82.18
+Capulin|CO|37.28|-106.11
+Capulin|NM|36.78|-104.00
+Caputa|SD|43.95|-102.79
+Caratunk|ME|45.24|-69.94
+Caraway|AR|35.76|-90.34
+Carbon|IA|41.05|-94.82
+Carbon|IN|39.59|-87.11
+Carbon|TX|32.27|-98.83
+Carbon Cliff|IL|41.49|-90.39
+Carbon Hill|AL|33.91|-87.54
+Carbon Hill|OH|39.50|-82.24
+Carbonado|WA|47.08|-122.05
+Carbondale|CO|39.25|-107.20
+Carbondale|KS|38.82|-95.69
+Carbondale|OH|39.38|-82.27
+Carbondale|PA|41.58|-75.51
+Cardale|PA|39.96|-79.87
+Cardiff By The Sea|CA|33.02|-117.27
+Cardin|OK|36.98|-94.86
+Cardinal|VA|37.41|-76.36
+Cardington|OH|40.51|-82.93
+Cardwell|MO|36.04|-90.29
+Cardwell|MT|45.89|-111.78
+Carefree|AZ|33.82|-111.91
+Carencro|LA|30.32|-92.04
+Caret|VA|37.98|-76.96
+Carey|ID|43.27|-113.89
+Carey|OH|40.95|-83.38
+Careywood|ID|48.05|-116.59
+Caribou|ME|46.87|-68.02
+Carl Junction|MO|37.18|-94.56
+Carle Place|NY|40.75|-73.61
+Carleton|MI|42.05|-83.38
+Carleton|NE|40.30|-97.67
+Carlin|NV|40.72|-116.11
+Carlinville|IL|39.29|-89.87
+Carlisle|AR|34.79|-91.75
+Carlisle|IA|41.48|-93.49
+Carlisle|IN|38.98|-87.37
+Carlisle|KY|38.32|-84.03
+Carlisle|MA|42.53|-71.35
+Carlisle|NY|42.76|-74.46
+Carlisle|SC|34.57|-81.48
+Carlock|IL|40.60|-89.11
+Carlos|MN|45.97|-95.31
+Carlotta|CA|40.51|-123.97
+Carlsbad|TX|31.63|-100.67
+Carlsborg|WA|48.09|-123.17
+Carlstadt|NJ|40.84|-74.09
+Carlton|GA|33.99|-83.00
+Carlton|MN|46.65|-92.47
+Carlton|OR|45.29|-123.15
+Carlton|PA|41.48|-80.02
+Carlton|TX|31.89|-98.18
+Carlton|WA|48.25|-120.11
+Carlyle|IL|38.61|-89.38
+Carman|IL|40.76|-91.06
+Carmel|ME|44.81|-68.99
+Carmel|NY|41.44|-73.68
+Carmel By The Sea|CA|36.56|-121.92
+Carmel Valley|CA|36.48|-121.72
+Carmen|ID|45.26|-113.86
+Carmen|OK|36.58|-98.46
+Carmi|IL|38.08|-88.17
+Carmichaels|PA|39.88|-79.97
+Carmine|TX|30.14|-96.69
+Carnation|WA|47.64|-121.91
+Carnegie|OK|35.12|-98.58
+Carnegie|PA|40.40|-80.09
+Carnelian Bay|CA|39.23|-120.08
+Carnesville|GA|34.36|-83.25
+Carney|MI|45.59|-87.54
+Carney|OK|35.81|-97.02
+Caro|MI|43.48|-83.38
+Caroga Lake|NY|43.19|-74.52
+Caroleen|NC|35.28|-81.80
+Carolina|RI|41.47|-71.68
+Carolina|WV|39.48|-80.27
+Carolina Beach|NC|34.04|-77.90
+Caroline|WI|44.73|-88.89
+Carp Lake|MI|45.74|-84.77
+Carpenter|IA|43.41|-93.01
+Carpenter|SD|44.66|-97.92
+Carpenter|WY|41.04|-104.28
+Carpentersville|IL|42.12|-88.26
+Carpio|ND|48.43|-101.71
+Carr|CO|40.87|-104.89
+Carrabelle|FL|29.87|-84.64
+Carrboro|NC|35.91|-79.09
+Carrie|KY|37.33|-83.03
+Carrier|OK|36.49|-98.04
+Carrier Mills|IL|37.68|-88.63
+Carriere|MS|30.62|-89.58
+Carrington|ND|47.46|-98.89
+Carrizo Springs|TX|28.53|-99.86
+Carrizozo|NM|33.65|-105.87
+Carroll|IA|42.07|-94.87
+Carroll|NE|42.28|-97.19
+Carroll|OH|39.80|-82.71
+Carrolls|WA|46.07|-122.86
+Carrollton|AL|33.25|-88.13
+Carrollton|IL|39.30|-90.41
+Carrollton|KY|38.67|-85.17
+Carrollton|MI|43.46|-83.93
+Carrollton|MO|39.37|-93.49
+Carrollton|MS|33.52|-89.95
+Carrollton|OH|40.58|-81.08
+Carrollton|VA|36.95|-76.54
+Carrolltown|PA|40.59|-78.70
+Carrsville|VA|36.75|-76.84
+Carson|IA|41.24|-95.42
+Carson|MS|31.48|-89.83
+Carson|ND|46.46|-101.54
+Carson|NM|36.36|-105.77
+Carson|VA|37.04|-77.44
+Carson|WA|45.75|-121.84
+Carson City|MI|43.17|-84.87
+Carsonville|MI|43.43|-82.60
+Carter|KY|38.43|-83.13
+Carter|MT|47.78|-110.98
+Carter|OK|35.22|-99.48
+Carter Lake|IA|41.29|-95.91
+Carteret|NJ|40.58|-74.23
+Cartersville|VA|37.65|-78.14
+Carterville|IL|37.77|-89.10
+Carterville|MO|37.15|-94.44
+Carthage|AR|34.08|-92.56
+Carthage|IL|40.41|-91.10
+Carthage|IN|39.75|-85.58
+Carthage|MO|37.16|-94.31
+Carthage|MS|32.79|-89.52
+Carthage|NC|35.31|-79.40
+Carthage|NY|43.98|-75.60
+Carthage|SD|44.15|-97.71
+Carthage|TN|36.28|-85.95
+Carthage|TX|32.15|-94.35
+Cartwright|ND|47.80|-103.95
+Cartwright|OK|33.87|-96.57
+Caruthers|CA|36.54|-119.84
+Caruthersville|MO|36.18|-89.67
+Carver|MA|41.89|-70.77
+Carver|MN|44.72|-93.69
+Carversville|PA|40.39|-75.06
+Carville|LA|30.22|-91.09
+Cary|IL|42.22|-88.24
+Cary|MS|32.81|-90.93
+Caryville|FL|30.71|-85.80
+Caryville|TN|36.30|-84.20
+Casa|AR|35.03|-93.05
+Casa Blanca|NM|35.05|-107.47
+Casanova|VA|38.65|-77.70
+Casar|NC|35.51|-81.64
+Cascade|CO|38.90|-104.97
+Cascade|IA|42.29|-91.01
+Cascade|ID|44.69|-115.64
+Cascade|MD|39.70|-77.50
+Cascade|MO|37.30|-90.27
+Cascade|MT|47.29|-111.72
+Cascade|VA|36.59|-79.66
+Cascade|WI|43.66|-88.09
+Cascade Locks|OR|45.67|-121.87
+Cascadia|OR|44.40|-122.48
+Cascilla|MS|33.91|-90.04
+Casco|ME|43.96|-70.53
+Casco|MI|42.77|-82.67
+Casco|WI|44.58|-87.62
+Caseville|MI|43.94|-83.27
+Casey|IA|41.51|-94.52
+Casey|IL|39.30|-87.99
+Caseyville|IL|38.63|-90.01
+Cash|AR|35.83|-90.94
+Cashiers|NC|35.10|-83.09
+Cashion|AZ|33.44|-112.30
+Cashion|OK|35.80|-97.68
+Cashmere|WA|47.52|-120.50
+Cashton|WI|43.75|-90.76
+Cashtown|PA|39.89|-77.36
+Casmalia|CA|34.85|-120.53
+Casnovia|MI|43.24|-85.83
+Cason|TX|33.02|-94.82
+Caspar|CA|39.36|-123.79
+Caspian|MI|46.06|-88.63
+Cass|WV|38.39|-79.99
+Cass City|MI|43.58|-83.17
+Cass Lake|MN|47.35|-94.61
+Cassadaga|FL|28.97|-81.24
+Cassadaga|NY|42.35|-79.30
+Cassandra|PA|40.41|-78.64
+Cassatt|SC|34.34|-80.50
+Casscoe|AR|34.51|-91.30
+Cassel|CA|40.93|-121.57
+Casselton|ND|46.90|-97.21
+Cassoday|KS|38.03|-96.67
+Cassopolis|MI|41.90|-85.99
+Casstown|OH|40.07|-84.11
+Cassville|GA|34.24|-84.85
+Cassville|MO|36.68|-93.85
+Cassville|NY|42.91|-75.26
+Cassville|PA|40.29|-78.03
+Cassville|WI|42.73|-90.96
+Cassville|WV|39.67|-80.06
+Castalia|IA|43.14|-91.66
+Castalia|NC|36.09|-78.07
+Castalia|OH|41.39|-82.80
+Castalian Springs|TN|36.38|-86.31
+Castana|IA|42.07|-95.91
+Castanea|PA|41.12|-77.43
+Castell|TX|30.70|-98.96
+Castella|CA|41.11|-122.32
+Castile|NY|42.64|-78.05
+Castle|OK|35.47|-96.38
+Castle Creek|NY|42.26|-75.91
+Castle Dale|UT|39.21|-111.02
+Castle Hayne|NC|34.32|-77.91
+Castle Point|NY|41.55|-73.96
+Castle Rock|MN|44.55|-93.15
+Castle Rock|WA|46.28|-122.91
+Castleberry|AL|31.30|-87.02
+Castleford|ID|42.52|-114.87
+Castleton|IL|41.12|-89.71
+Castleton|VA|38.60|-78.12
+Castleton|VT|43.62|-73.17
+Castleton On Hudson|NY|42.54|-73.71
+Castlewood|SD|44.73|-97.02
+Castlewood|VA|36.88|-82.29
+Castor|LA|32.25|-93.09
+Castorland|NY|43.88|-75.46
+Castroville|CA|36.77|-121.76
+Castroville|TX|29.36|-98.88
+Cat Spring|TX|29.75|-96.39
+Cataldo|ID|47.55|-116.44
+Catalina|AZ|32.51|-110.92
+Cataract|WI|44.09|-90.84
+Catarina|TX|28.36|-99.59
+Catasauqua|PA|40.66|-75.47
+Cataula|GA|32.62|-84.92
+Cataumet|MA|41.67|-70.62
+Catawba|NC|35.68|-81.05
+Catawba|OH|40.00|-83.62
+Catawba|SC|34.85|-80.93
+Catawba|VA|37.37|-80.13
+Catawba|WI|45.51|-90.51
+Catawissa|MO|38.40|-90.78
+Catawissa|PA|40.92|-76.44
+Catharine|KS|38.93|-99.22
+Catharpin|VA|38.85|-77.57
+Cathay|ND|47.63|-99.40
+Catherine|AL|32.18|-87.48
+Catheys Valley|CA|37.44|-120.14
+Cathlamet|WA|46.20|-123.36
+Catlett|VA|38.64|-77.64
+Catlettsburg|KY|38.38|-82.63
+Catlin|IL|40.07|-87.71
+Cato|NY|43.18|-76.56
+Catonsville|MD|39.28|-76.74
+Catoosa|OK|36.17|-95.73
+Catron|MO|36.69|-89.77
+Catskill|NY|42.23|-73.90
+Cattaraugus|NY|42.33|-78.89
+Caulfield|MO|36.60|-92.07
+Causey|NM|33.78|-103.09
+Cavalier|ND|48.79|-97.71
+Cave City|AR|35.95|-91.54
+Cave City|KY|37.12|-85.94
+Cave In Rock|IL|37.47|-88.17
+Cave Junction|OR|42.13|-123.63
+Cave Spring|GA|34.12|-85.34
+Cave Springs|AR|36.27|-94.22
+Cavendish|VT|43.38|-72.61
+Cavetown|MD|39.65|-77.58
+Cavour|SD|44.37|-98.02
+Cawker City|KS|39.51|-98.43
+Cawood|KY|36.78|-83.29
+Cayce|SC|33.96|-81.07
+Cayucos|CA|35.44|-120.89
+Cayuga|IN|39.93|-87.46
+Cayuga|ND|46.13|-97.41
+Cayuga|NY|42.91|-76.70
+Cayuga|TX|31.96|-95.97
+Cayuta|NY|42.28|-76.70
+Cazadero|CA|38.59|-123.20
+Cazenovia|NY|42.94|-75.84
+Cazenovia|WI|43.50|-90.28
+Cebolla|NM|36.47|-106.58
+Cecil|AL|32.29|-85.98
+Cecil|AR|35.43|-94.04
+Cecil|GA|31.04|-83.39
+Cecil|OH|41.22|-84.63
+Cecil|PA|40.32|-80.19
+Cecil|WI|44.81|-88.42
+Cecilia|KY|37.67|-86.05
+Cecilia|LA|30.34|-91.85
+Cecilton|MD|39.40|-75.87
+Cedar|IA|41.21|-92.51
+Cedar|KS|39.66|-98.94
+Cedar|MI|44.86|-85.81
+Cedar|MN|45.34|-93.23
+Cedar Bluff|AL|34.24|-85.60
+Cedar Bluff|VA|37.09|-81.76
+Cedar Bluffs|NE|41.38|-96.57
+Cedar Brook|NJ|39.72|-74.90
+Cedar Creek|NE|41.04|-96.10
+Cedar Creek|TX|30.10|-97.50
+Cedar Crest|NM|35.13|-106.36
+Cedar Falls|NC|35.80|-79.88
+Cedar Glen|CA|34.25|-117.15
+Cedar Grove|IN|39.35|-84.89
+Cedar Grove|NC|36.20|-79.17
+Cedar Grove|NJ|40.85|-74.23
+Cedar Grove|TN|35.86|-88.55
+Cedar Grove|WI|43.58|-87.84
+Cedar Grove|WV|38.22|-81.43
+Cedar Hill|MO|38.36|-90.65
+Cedar Hill|TN|36.55|-87.00
+Cedar Island|NC|35.01|-76.32
+Cedar Key|FL|29.17|-83.02
+Cedar Knolls|NJ|40.82|-74.46
+Cedar Lake|IN|41.37|-87.48
+Cedar Lake|MI|43.41|-84.98
+Cedar Lane|TX|28.94|-95.74
+Cedar Mountain|NC|35.15|-82.64
+Cedar Point|IL|41.26|-89.12
+Cedar Point|KS|38.26|-96.82
+Cedar Rapids|NE|41.56|-98.16
+Cedar Ridge|CA|39.20|-121.02
+Cedar Run|PA|41.53|-77.49
+Cedar Springs|GA|31.17|-85.04
+Cedar Springs|MI|43.22|-85.55
+Cedar Vale|KS|37.13|-96.47
+Cedar Valley|UT|40.30|-112.09
+Cedarbluff|MS|33.62|-88.83
+Cedarburg|WI|43.30|-88.00
+Cedarcreek|MO|36.57|-93.02
+Cedaredge|CO|38.91|-107.93
+Cedarhurst|NY|40.62|-73.73
+Cedarpines Park|CA|34.25|-117.33
+Cedars|PA|40.22|-75.36
+Cedartown|GA|34.01|-85.25
+Cedarvale|NM|34.37|-105.70
+Cedarville|AR|35.60|-94.37
+Cedarville|CA|41.48|-120.15
+Cedarville|IL|42.38|-89.64
+Cedarville|MI|46.00|-84.35
+Cedarville|NJ|39.34|-75.20
+Cedarville|OH|39.75|-83.80
+Cedarville|WV|38.85|-80.83
+Cee Vee|TX|34.23|-100.46
+Celeste|TX|33.26|-96.21
+Celestine|IN|38.39|-86.76
+Celina|OH|40.56|-84.63
+Celina|TN|36.55|-85.50
+Celina|TX|33.31|-96.77
+Celoron|NY|42.11|-79.28
+Cement|OK|34.93|-98.15
+Cement City|MI|42.06|-84.33
+Centenary|SC|34.03|-79.35
+Centennial|WY|41.34|-105.99
+Center|CO|37.73|-106.09
+Center|KY|37.12|-85.70
+Center|MO|39.52|-91.54
+Center|ND|47.15|-101.16
+Center|NE|42.60|-97.87
+Center|TX|31.79|-94.19
+Center Barnstead|NH|43.36|-71.24
+Center City|MN|45.45|-92.79
+Center Conway|NH|43.99|-71.06
+Center Cross|VA|37.79|-76.75
+Center Harbor|NH|43.71|-71.48
+Center Hill|FL|28.66|-82.00
+Center Junction|IA|42.12|-91.09
+Center Line|MI|42.48|-83.02
+Center Lovell|ME|44.18|-70.89
+Center Moriches|NY|40.80|-72.80
+Center Ossipee|NH|43.77|-71.13
+Center Point|IA|42.19|-91.78
+Center Point|LA|31.25|-92.21
+Center Point|TX|29.94|-99.04
+Center Point|WV|39.41|-80.64
+Center Ridge|AR|35.40|-92.56
+Center Rutland|VT|43.60|-73.02
+Center Sandwich|NH|43.82|-71.45
+Center Strafford|NH|43.26|-71.11
+Center Tuftonboro|NH|43.68|-71.26
+Center Valley|PA|40.54|-75.42
+Centerbrook|CT|41.35|-72.42
+Centerburg|OH|40.29|-82.68
+Centereach|NY|40.87|-73.08
+Centerfield|UT|39.13|-111.82
+Centerpoint|IN|39.39|-87.09
+Centerport|NY|40.89|-73.38
+Centerport|PA|40.49|-76.01
+Centerton|AR|36.37|-94.31
+Centertown|KY|37.41|-87.01
+Centertown|MO|38.63|-92.40
+Centerview|MO|38.79|-93.87
+Centerville|AR|35.10|-93.18
+Centerville|GA|32.63|-83.68
+Centerville|IA|40.73|-92.87
+Centerville|IN|39.81|-85.00
+Centerville|KS|38.21|-94.99
+Centerville|LA|29.75|-91.44
+Centerville|MO|37.43|-90.98
+Centerville|NY|42.47|-78.25
+Centerville|PA|41.72|-79.79
+Centerville|SD|43.12|-96.96
+Centerville|TN|35.78|-87.48
+Centerville|TX|31.27|-95.92
+Centerville|UT|40.93|-111.88
+Centerville|WA|45.70|-120.95
+Centrahoma|OK|34.61|-96.34
+Central|AK|65.47|-144.75
+Central|AZ|32.87|-109.79
+Central|IN|38.10|-86.17
+Central|SC|34.74|-82.79
+Central|UT|37.42|-113.62
+Central Bridge|NY|42.74|-74.35
+Central City|CO|39.80|-105.51
+Central City|IA|42.20|-91.49
+Central City|KY|37.30|-87.12
+Central City|NE|41.12|-98.00
+Central City|PA|40.09|-78.84
+Central Falls|RI|41.89|-71.39
+Central Islip|NY|40.79|-73.20
+Central Lake|MI|45.07|-85.27
+Central Point|OR|42.39|-122.92
+Central Square|NY|43.31|-76.18
+Central Valley|NY|41.33|-74.12
+Central Village|CT|41.72|-71.91
+Centralia|IL|38.52|-89.14
+Centralia|KS|39.74|-96.15
+Centralia|MO|39.20|-92.15
+Centralia|TX|31.26|-95.04
+Centralia|WA|46.72|-122.97
+Centre|AL|34.11|-85.61
+Centre Hall|PA|40.83|-77.67
+Centreville|AL|32.95|-87.12
+Centreville|MD|39.06|-76.05
+Centreville|MI|41.92|-85.50
+Centreville|MS|31.09|-91.10
+Centuria|WI|45.45|-92.55
+Century|FL|30.97|-87.32
+Ceredo|WV|38.40|-82.56
+Ceres|CA|37.58|-120.95
+Ceres|NY|42.01|-78.26
+Ceres|VA|37.00|-81.36
+Ceresco|MI|42.21|-85.11
+Ceresco|NE|41.07|-96.64
+Cerrillos|NM|35.42|-106.13
+Cerritos|CA|33.87|-118.07
+Cerro|NM|36.75|-105.61
+Cerro Gordo|IL|39.87|-88.73
+Cerro Gordo|NC|34.30|-78.92
+Cerulean|KY|36.95|-87.66
+Ceylon|MN|43.54|-94.61
+Chacon|NM|36.14|-105.39
+Chadbourn|NC|34.32|-78.83
+Chadds Ford|PA|39.86|-75.59
+Chadron|NE|42.82|-103.00
+Chadwick|IL|42.00|-89.90
+Chadwick|MO|36.92|-93.05
+Chadwicks|NY|43.02|-75.27
+Chaffee|MO|37.17|-89.65
+Chaffee|NY|42.56|-78.50
+Chalfont|PA|40.29|-75.21
+Chalk Hill|PA|39.85|-79.60
+Chalkyitsik|AK|66.65|-143.72
+Challenge|CA|39.47|-121.19
+Challis|ID|44.50|-114.19
+Chalmers|IN|40.67|-86.86
+Chama|CO|37.16|-105.38
+Chama|NM|36.90|-106.58
+Chamberino|NM|32.04|-106.69
+Chamberlain|ME|43.88|-69.48
+Chambers|AZ|35.24|-109.52
+Chambers|NE|42.19|-98.74
+Chambersburg|IL|39.81|-90.66
+Chambersville|PA|40.71|-79.16
+Chamisal|NM|36.13|-105.74
+Chamois|MO|38.65|-91.77
+Champion|MI|46.47|-87.83
+Champion|NE|40.46|-101.75
+Champion|PA|40.04|-79.32
+Champlain|NY|44.98|-73.45
+Champlain|VA|38.02|-76.97
+Champlin|MN|45.17|-93.38
+Chana|IL|41.99|-89.21
+Chancellor|AL|31.18|-85.81
+Chancellor|SD|43.41|-96.98
+Chandler|IN|38.04|-87.38
+Chandler|MN|43.92|-95.93
+Chandler|OK|35.70|-96.88
+Chandler|TX|32.26|-95.54
+Chandler Heights|AZ|33.21|-111.70
+Chandlers Valley|PA|41.94|-79.31
+Chandlersville|OH|39.89|-81.83
+Chandlerville|IL|40.04|-90.12
+Changewater|NJ|40.74|-74.94
+Chanhassen|MN|44.87|-93.54
+Channahon|IL|41.43|-88.21
+Channelview|TX|29.79|-95.13
+Channing|MI|46.15|-88.08
+Channing|TX|35.68|-102.33
+Chanute|KS|37.67|-95.46
+Chaparral|NM|32.22|-106.26
+Chapel Hill|TN|35.64|-86.68
+Chapin|IA|42.83|-93.22
+Chapin|IL|39.77|-90.41
+Chapin|SC|34.13|-81.33
+Chaplin|CT|41.80|-72.14
+Chaplin|KY|37.90|-85.20
+Chapman|AL|31.64|-86.73
+Chapman|KS|38.97|-97.02
+Chapman|NE|40.99|-98.22
+Chapman Ranch|TX|27.60|-97.46
+Chapmansboro|TN|36.38|-87.11
+Chapmanville|WV|37.97|-82.02
+Chappaqua|NY|41.17|-73.77
+Chappell|KY|37.01|-83.35
+Chappell|NE|41.10|-102.45
+Chappell Hill|TX|30.18|-96.23
+Chappells|SC|34.19|-81.86
+Chaptico|MD|38.35|-76.78
+Chardon|OH|41.57|-81.21
+Charenton|LA|29.88|-91.53
+Chariton|IA|41.02|-93.30
+Charlemont|MA|42.61|-72.89
+Charleroi|PA|40.14|-79.92
+Charles City|IA|43.07|-92.68
+Charles City|VA|37.37|-77.11
+Charles Town|WV|39.28|-77.86
+Charleston|AR|35.31|-94.03
+Charleston|IL|39.49|-88.18
+Charleston|ME|45.07|-69.09
+Charleston|MO|36.92|-89.33
+Charleston|MS|33.97|-90.11
+Charleston|TN|35.26|-84.77
+Charleston Afb|SC|32.90|-80.07
+Charlestown|IN|38.46|-85.66
+Charlestown|MA|42.38|-71.06
+Charlestown|MD|39.57|-75.98
+Charlestown|NH|43.26|-72.41
+Charlestown|RI|41.40|-71.66
+Charlevoix|MI|45.27|-85.23
+Charlo|MT|47.44|-114.17
+Charlotte|AR|35.82|-91.44
+Charlotte|IA|41.98|-90.48
+Charlotte|MI|42.57|-84.84
+Charlotte|TN|36.23|-87.28
+Charlotte|TX|28.86|-98.71
+Charlotte|VT|44.31|-73.23
+Charlotte Court House|VA|37.09|-78.64
+Charlotte Hall|MD|38.48|-76.80
+Charlottesville|IN|39.84|-85.63
+Charlotteville|NY|42.53|-74.68
+Charlton|MA|42.14|-71.97
+Charlton City|MA|42.15|-71.99
+Charlton Depot|MA|42.17|-71.98
+Charlton Heights|WV|38.12|-81.23
+Charm|OH|40.51|-81.78
+Charmco|WV|38.00|-80.74
+Charter Oak|IA|42.07|-95.60
+Chartley|MA|41.95|-71.23
+Chase|KS|38.36|-98.36
+Chase|LA|32.10|-91.70
+Chase|MD|39.36|-76.37
+Chase|MI|43.89|-85.64
+Chase City|VA|36.81|-78.46
+Chase Mills|NY|44.87|-75.07
+Chaseburg|WI|43.68|-91.08
+Chaseley|ND|47.45|-99.82
+Chaska|MN|44.81|-93.61
+Chassell|MI|47.00|-88.55
+Chataignier|LA|30.57|-92.32
+Chatawa|MS|31.11|-90.49
+Chateaugay|NY|44.91|-74.07
+Chatfield|MN|43.84|-92.16
+Chatfield|OH|40.95|-82.94
+Chatfield|TX|32.30|-96.39
+Chatham|IL|39.67|-89.71
+Chatham|LA|32.29|-92.44
+Chatham|MA|41.69|-69.97
+Chatham|MI|46.35|-86.93
+Chatham|MS|33.10|-91.10
+Chatham|NJ|40.73|-74.40
+Chatham|NY|42.35|-73.59
+Chatham|PA|39.85|-75.81
+Chatham|VA|36.83|-79.43
+Chatom|AL|31.49|-88.27
+Chatsworth|GA|34.76|-84.79
+Chatsworth|IA|42.92|-96.51
+Chatsworth|IL|40.75|-88.29
+Chatsworth|NJ|39.80|-74.53
+Chattahoochee|FL|30.68|-84.83
+Chattanooga|OK|34.43|-98.65
+Chattaroy|WA|47.92|-117.29
+Chattaroy|WV|37.70|-82.27
+Chaumont|NY|44.08|-76.12
+Chauncey|GA|32.10|-83.06
+Chauncey|OH|39.40|-82.13
+Chauncey|WV|37.77|-81.99
+Chautauqua|KS|37.03|-96.18
+Chautauqua|NY|42.21|-79.47
+Chauvin|LA|29.46|-90.60
+Chavies|KY|37.35|-83.36
+Chazy|NY|44.89|-73.45
+Chebanse|IL|41.03|-87.90
+Chebeague Island|ME|43.74|-70.12
+Cheboygan|MI|45.61|-84.49
+Check|VA|37.04|-80.23
+Checotah|OK|35.44|-95.53
+Chefornak|AK|60.15|-164.21
+Chehalis|WA|46.64|-122.97
+Chelan|WA|47.85|-120.03
+Chelan Falls|WA|47.80|-119.99
+Chelmsford|MA|42.59|-71.36
+Chelsea|AL|33.30|-86.66
+Chelsea|IA|41.91|-92.41
+Chelsea|MA|42.40|-71.03
+Chelsea|MI|42.32|-84.03
+Chelsea|NY|41.55|-73.97
+Chelsea|OK|36.54|-95.45
+Chelsea|VT|44.00|-72.48
+Cheltenham|MD|38.75|-76.84
+Cheltenham|PA|40.06|-75.10
+Chemult|OR|43.15|-121.80
+Chemung|NY|42.04|-76.62
+Chenango Bridge|NY|42.17|-75.87
+Chenango Forks|NY|42.28|-75.85
+Cheney|KS|37.64|-97.77
+Cheney|WA|47.49|-117.58
+Cheneyville|LA|31.02|-92.30
+Chenoa|IL|40.74|-88.72
+Chepachet|RI|41.92|-71.68
+Cheraw|CO|38.11|-103.51
+Cheraw|SC|34.69|-79.92
+Cheriton|VA|37.29|-75.97
+Cherokee|AL|34.74|-87.97
+Cherokee|IA|42.75|-95.56
+Cherokee|KS|37.37|-94.84
+Cherokee|NC|35.51|-83.31
+Cherokee|OK|36.76|-98.36
+Cherokee|TX|30.98|-98.66
+Cherry|IL|41.43|-89.21
+Cherry Creek|NY|42.31|-79.12
+Cherry Creek|SD|44.61|-101.50
+Cherry Fork|OH|38.89|-83.62
+Cherry Log|GA|34.78|-84.39
+Cherry Plain|NY|42.65|-73.37
+Cherry Point|NC|34.90|-76.90
+Cherry Tree|PA|40.76|-78.85
+Cherry Valley|AR|35.40|-90.76
+Cherry Valley|IL|42.22|-88.96
+Cherry Valley|MA|42.24|-71.88
+Cherry Valley|NY|42.78|-74.74
+Cherryfield|ME|44.62|-67.94
+Cherryvale|KS|37.27|-95.56
+Cherryville|MO|37.81|-91.23
+Cherryville|NC|35.37|-81.35
+Cherryville|PA|40.75|-75.54
+Chesaning|MI|43.18|-84.11
+Chesapeake|OH|38.46|-82.45
+Chesapeake Beach|MD|38.67|-76.54
+Chesapeake City|MD|39.51|-75.84
+Cheshire|MA|42.56|-73.16
+Cheshire|OH|38.96|-82.12
+Cheshire|OR|44.18|-123.37
+Chesnee|SC|35.12|-81.87
+Chest Springs|PA|40.57|-78.60
+Chester|AR|35.69|-94.20
+Chester|CA|40.30|-121.23
+Chester|CT|41.40|-72.46
+Chester|GA|32.40|-83.17
+Chester|IA|43.47|-92.42
+Chester|ID|44.00|-111.54
+Chester|IL|37.92|-89.82
+Chester|MA|42.28|-72.99
+Chester|MD|38.96|-76.28
+Chester|MT|48.45|-110.98
+Chester|NE|40.03|-97.62
+Chester|NH|42.97|-71.25
+Chester|NJ|40.79|-74.68
+Chester|NY|41.36|-74.27
+Chester|OH|39.09|-81.92
+Chester|OK|36.26|-98.88
+Chester|SC|34.71|-81.22
+Chester|SD|43.90|-96.98
+Chester|TX|30.94|-94.56
+Chester|UT|39.48|-111.56
+Chester|VT|43.28|-72.60
+Chester|WV|40.60|-80.56
+Chester Gap|VA|38.85|-78.14
+Chester Heights|PA|39.89|-75.48
+Chester Springs|PA|40.10|-75.64
+Chesterfield|IL|39.26|-90.08
+Chesterfield|MA|42.39|-72.83
+Chesterfield|NH|42.88|-72.45
+Chesterfield|NJ|40.12|-74.64
+Chesterfield|SC|34.73|-80.10
+Chesterhill|OH|39.50|-81.88
+Chesterland|OH|41.53|-81.34
+Chesterton|IN|41.61|-87.05
+Chestertown|NY|43.65|-73.81
+Chesterville|OH|40.48|-82.68
+Chestnut|IL|40.06|-89.19
+Chestnut Hill|MA|42.32|-71.16
+Chestnut Mound|TN|36.20|-85.83
+Chestnut Mountain|GA|34.21|-83.79
+Chestnut Ridge|PA|39.98|-79.81
+Chestnutridge|MO|36.84|-93.23
+Cheswick|PA|40.57|-79.84
+Cheswold|DE|39.22|-75.58
+Chetek|WI|45.32|-91.65
+Chetopa|KS|37.04|-95.08
+Chevak|AK|61.53|-165.59
+Chewalla|TN|35.00|-88.65
+Chewelah|WA|48.29|-117.78
+Chewsville|MD|39.64|-77.64
+Cheyenne|OK|35.61|-99.67
+Cheyenne Wells|CO|38.82|-102.36
+Cheyney|PA|39.92|-75.52
+Chicago Park|CA|39.14|-120.97
+Chicago Ridge|IL|41.70|-87.78
+Chichester|NH|43.24|-71.41
+Chichester|NY|42.09|-74.27
+Chickamauga|GA|34.86|-85.32
+Chickasaw|OH|40.44|-84.49
+Chicken|AK|64.07|-141.94
+Chico|TX|33.32|-97.80
+Chicora|PA|40.95|-79.75
+Chicota|TX|33.87|-95.57
+Chidester|AR|33.67|-93.00
+Chignik|AK|56.30|-158.42
+Chignik Lagoon|AK|58.27|-156.65
+Chignik Lake|AK|56.24|-158.76
+Chilcoot|CA|39.80|-120.14
+Childersburg|AL|33.25|-86.36
+Childress|TX|34.41|-100.24
+Childs|MD|39.65|-75.87
+Childwold|NY|44.29|-74.68
+Chilhowee|MO|38.61|-93.87
+Chilhowie|VA|36.77|-81.67
+Chili|WI|44.63|-90.36
+Chillicothe|IA|41.09|-92.53
+Chillicothe|IL|40.90|-89.51
+Chillicothe|MO|39.80|-93.55
+Chillicothe|OH|39.34|-82.99
+Chillicothe|TX|34.24|-99.52
+Chilmark|MA|41.36|-70.74
+Chilo|OH|38.79|-84.14
+Chiloquin|OR|42.55|-121.75
+Chilton|TX|31.31|-97.09
+Chilton|WI|44.02|-88.18
+Chimacum|WA|47.99|-122.79
+Chimayo|NM|36.00|-105.95
+Chimney Rock|NC|35.44|-82.24
+China|TX|30.01|-94.36
+China Grove|NC|35.57|-80.59
+China Spring|TX|31.67|-97.30
+China Village|ME|44.85|-69.50
+Chinchilla|PA|41.49|-75.69
+Chincoteague Island|VA|37.93|-75.36
+Chinese Camp|CA|37.86|-120.41
+Chinle|AZ|36.13|-109.60
+Chino Hills|CA|33.98|-117.73
+Chino Valley|AZ|34.78|-112.47
+Chinook|MT|48.58|-109.22
+Chinook|WA|46.27|-123.95
+Chinquapin|NC|34.83|-77.76
+Chipley|FL|30.71|-85.55
+Chippewa Bay|NY|44.44|-75.76
+Chippewa Lake|MI|43.76|-85.28
+Chippewa Lake|OH|41.07|-81.90
+Chireno|TX|31.51|-94.43
+Chisago City|MN|45.36|-92.89
+Chisholm|MN|47.50|-92.86
+Chitina|AK|61.52|-144.44
+Chittenango|NY|43.06|-75.88
+Chittenden|VT|43.71|-72.93
+Chloe|WV|38.67|-81.09
+Chloride|AZ|35.39|-114.22
+Choccolocco|AL|33.66|-85.70
+Chocorua|NH|43.89|-71.24
+Chocowinity|NC|35.48|-77.09
+Choctaw|AR|35.58|-92.55
+Choctaw|OK|35.47|-97.27
+Chokio|MN|45.55|-96.17
+Chokoloskee|FL|25.81|-81.36
+Choteau|MT|47.84|-112.20
+Choudrant|LA|32.56|-92.52
+Chouteau|OK|36.17|-95.34
+Chowchilla|CA|37.10|-120.27
+Chriesman|TX|30.60|-96.77
+Chrisman|IL|39.80|-87.66
+Chrisney|IN|38.01|-87.04
+Christchurch|VA|37.60|-76.45
+Christiana|PA|39.90|-76.04
+Christiana|TN|35.70|-86.37
+Christiansburg|OH|40.06|-84.03
+Christine|ND|46.57|-96.80
+Christine|TX|28.79|-98.49
+Christmas|FL|28.55|-81.01
+Christmas Valley|OR|43.24|-120.64
+Christopher|IL|37.98|-89.06
+Christoval|TX|31.23|-100.52
+Chromo|CO|37.04|-106.84
+Chualar|CA|36.59|-121.43
+Chuckey|TN|36.26|-82.69
+Chugiak|AK|61.41|-149.45
+Chugwater|WY|41.75|-104.82
+Chula|GA|31.54|-83.55
+Chula|MO|39.92|-93.48
+Chunchula|AL|30.99|-88.13
+Chunky|MS|32.35|-88.96
+Church Creek|MD|38.43|-76.17
+Church Hill|MD|39.15|-75.99
+Church Hill|TN|36.54|-82.73
+Church Point|LA|30.40|-92.22
+Church Road|VA|37.20|-77.66
+Church Rock|NM|35.53|-108.60
+Church View|VA|37.67|-76.66
+Churchs Ferry|ND|48.29|-99.14
+Churchton|MD|38.80|-76.52
+Churchville|MD|39.56|-76.25
+Churchville|NY|43.07|-77.83
+Churchville|VA|38.23|-79.18
+Churdan|IA|42.16|-94.49
+Churubusco|IN|41.23|-85.32
+Churubusco|NY|44.94|-73.94
+Cibecue|AZ|34.04|-110.49
+Cibola|AZ|33.32|-114.67
+Cibolo|TX|29.57|-98.23
+Cicero|IL|41.84|-87.76
+Cicero|IN|40.13|-86.04
+Cicero|NY|43.17|-76.10
+Cima|CA|35.24|-115.50
+Cimarron|CO|38.39|-107.48
+Cimarron|KS|37.81|-100.34
+Cimarron|NM|36.46|-105.07
+Cincinnati|IA|40.63|-92.92
+Cincinnatus|NY|42.54|-75.90
+Cinebar|WA|46.58|-122.57
+Circle|AK|65.82|-144.08
+Circle|MT|47.43|-105.61
+Circle Pines|MN|45.15|-93.14
+Circleville|KS|39.52|-95.85
+Circleville|NY|41.52|-74.39
+Circleville|OH|39.60|-82.93
+Circleville|UT|38.18|-112.23
+Circleville|WV|38.62|-79.54
+Cisco|GA|34.96|-84.66
+Cisco|IL|40.00|-88.70
+Cisco|TX|32.38|-98.99
+Cisco|UT|38.97|-109.32
+Cisne|IL|38.52|-88.44
+Cissna Park|IL|40.59|-87.88
+Citra|FL|29.39|-82.11
+Citronelle|AL|31.04|-88.25
+Clackamas|OR|45.41|-122.52
+Claflin|KS|38.54|-98.54
+Claiborne|MD|38.84|-76.27
+Claire City|SD|45.88|-97.11
+Clairfield|TN|36.56|-83.94
+Clairton|PA|40.32|-79.93
+Clallam Bay|WA|48.23|-124.20
+Clam Gulch|AK|60.23|-151.39
+Clam Lake|WI|46.16|-90.90
+Clancy|MT|46.47|-111.99
+Clara|MS|31.59|-88.70
+Clara City|MN|44.96|-95.35
+Clarcona|FL|28.61|-81.50
+Clare|IA|42.60|-94.31
+Clare|IL|42.01|-88.83
+Clare|MI|43.82|-84.76
+Claremont|CA|34.11|-117.72
+Claremont|IL|38.74|-87.97
+Claremont|MN|44.05|-92.99
+Claremont|NC|35.72|-81.13
+Claremont|NH|43.37|-72.34
+Claremont|SD|45.67|-98.04
+Claremont|VA|37.23|-76.96
+Clarence|IA|41.89|-91.06
+Clarence|LA|31.82|-93.03
+Clarence|MO|39.74|-92.25
+Clarence|NY|42.98|-78.62
+Clarence|PA|41.06|-77.93
+Clarence Center|NY|43.04|-78.64
+Clarendon|AR|34.66|-91.26
+Clarendon|NC|34.18|-78.76
+Clarendon|NY|43.19|-78.06
+Clarendon|PA|41.73|-79.17
+Clarendon|TX|34.95|-100.90
+Clarendon Hills|IL|41.80|-87.96
+Claridge|PA|40.37|-79.62
+Clarinda|IA|40.75|-95.04
+Clarington|OH|39.78|-80.91
+Clarington|PA|41.32|-79.15
+Clarion|PA|41.21|-79.38
+Clarissa|MN|46.14|-94.96
+Clarita|OK|34.48|-96.43
+Clark|CO|40.73|-106.92
+Clark|MO|39.28|-92.34
+Clark|NJ|40.62|-74.31
+Clark|PA|41.29|-80.42
+Clark|SD|44.88|-97.73
+Clark Fork|ID|48.14|-116.17
+Clark Mills|NY|43.09|-75.38
+Clarkdale|AZ|34.77|-112.06
+Clarkdale|GA|33.91|-84.56
+Clarkedale|AR|35.31|-90.24
+Clarkesville|GA|34.65|-83.52
+Clarkfield|MN|44.77|-95.83
+Clarkia|ID|47.01|-116.25
+Clarklake|MI|42.12|-84.35
+Clarkrange|TN|36.21|-84.98
+Clarkridge|AR|36.47|-92.33
+Clarks|LA|32.03|-92.14
+Clarks|NE|41.23|-97.85
+Clarks Grove|MN|43.76|-93.32
+Clarks Hill|IN|40.25|-86.72
+Clarks Hill|SC|33.65|-82.15
+Clarks Mills|PA|41.39|-80.18
+Clarks Point|AK|58.82|-158.53
+Clarks Summit|PA|41.49|-75.71
+Clarksboro|NJ|39.80|-75.22
+Clarksburg|CA|38.39|-121.56
+Clarksburg|IN|39.42|-85.35
+Clarksburg|MD|39.24|-77.28
+Clarksburg|MO|38.64|-92.67
+Clarksburg|OH|39.49|-83.16
+Clarksburg|PA|40.50|-79.37
+Clarksburg|TN|35.87|-88.39
+Clarksdale|MO|39.81|-94.54
+Clarksdale|MS|34.26|-90.63
+Clarkson|KY|37.43|-86.21
+Clarkson|NE|41.70|-97.11
+Clarkson|NY|43.23|-77.93
+Clarkston|GA|33.81|-84.24
+Clarkston|UT|41.92|-112.05
+Clarkston|WA|46.39|-117.06
+Clarksville|AR|35.49|-93.49
+Clarksville|FL|30.36|-85.19
+Clarksville|IA|42.80|-92.66
+Clarksville|IN|38.31|-85.76
+Clarksville|MD|39.21|-76.95
+Clarksville|MI|42.83|-85.25
+Clarksville|MO|39.35|-90.94
+Clarksville|NY|42.58|-73.96
+Clarksville|OH|39.40|-83.96
+Clarksville|PA|39.97|-80.05
+Clarksville|TX|33.62|-95.05
+Clarksville|VA|36.62|-78.56
+Clarkton|MO|36.45|-89.97
+Clarkton|NC|34.50|-78.63
+Claryville|NY|41.97|-74.53
+Clatonia|NE|40.47|-96.86
+Clatskanie|OR|46.07|-123.21
+Claude|TX|35.10|-101.38
+Claudville|VA|36.59|-80.42
+Claunch|NM|34.06|-105.95
+Claverack|NY|42.23|-73.73
+Clawson|MI|42.54|-83.15
+Clawson|UT|39.12|-111.10
+Claxton|GA|32.16|-81.91
+Clay|AL|33.70|-86.60
+Clay|KY|37.48|-87.84
+Clay|NY|43.17|-76.17
+Clay|WV|38.48|-81.07
+Clay Center|KS|39.38|-97.13
+Clay Center|NE|40.51|-98.04
+Clay Center|OH|41.57|-83.36
+Clay City|IL|38.67|-88.35
+Clay City|IN|39.27|-87.11
+Clay City|KY|37.85|-83.93
+Clay Springs|AZ|34.36|-110.30
+Clayhole|KY|37.45|-83.19
+Claymont|DE|39.80|-75.46
+Claypool|AZ|33.42|-110.81
+Claypool|IN|41.12|-85.87
+Claysburg|PA|40.28|-78.51
+Claysville|PA|40.12|-80.41
+Clayton|AL|31.89|-85.45
+Clayton|CA|37.92|-121.91
+Clayton|DE|39.26|-75.69
+Clayton|GA|34.88|-83.41
+Clayton|ID|44.27|-114.41
+Clayton|IL|40.01|-90.96
+Clayton|IN|39.67|-86.50
+Clayton|KS|39.74|-100.18
+Clayton|LA|31.72|-91.52
+Clayton|MI|41.86|-84.21
+Clayton|NJ|39.66|-75.09
+Clayton|NM|36.44|-103.19
+Clayton|NY|44.14|-76.06
+Clayton|OH|39.86|-84.34
+Clayton|OK|34.59|-95.38
+Clayton|TX|32.10|-94.49
+Clayton|WA|48.01|-117.56
+Clayton|WI|45.31|-92.14
+Clayton Lake|ME|46.61|-69.52
+Claytonville|IL|40.57|-87.80
+Clayville|NY|42.98|-75.25
+Clayville|RI|41.78|-71.67
+Cle Elum|WA|47.21|-120.97
+Clear|AK|64.30|-149.16
+Clear Brook|VA|39.27|-78.10
+Clear Creek|IN|39.17|-86.50
+Clear Creek|WV|37.92|-81.34
+Clear Fork|WV|37.63|-81.68
+Clear Lake|IA|43.14|-93.39
+Clear Lake|MN|45.48|-93.97
+Clear Lake|SD|44.76|-96.69
+Clear Lake|WI|45.24|-92.27
+Clear Spring|MD|39.67|-77.91
+Clearbrook|MN|47.71|-95.38
+Clearfield|IA|40.79|-94.49
+Clearfield|KY|38.13|-83.44
+Clearfield|PA|41.02|-78.44
+Clearlake|CA|38.96|-122.64
+Clearlake|WA|48.47|-122.24
+Clearlake Oaks|CA|39.07|-122.66
+Clearlake Park|CA|38.97|-122.65
+Clearmont|MO|40.52|-95.01
+Clearmont|WY|44.66|-106.46
+Clearville|PA|39.85|-78.44
+Clearwater|KS|37.51|-97.51
+Clearwater|MN|45.39|-94.05
+Clearwater|NE|42.13|-98.19
+Clearwater|SC|33.50|-81.86
+Clearwater Beach|FL|27.96|-82.83
+Cleaton|KY|37.25|-87.09
+Cleghorn|IA|42.81|-95.71
+Clementon|NJ|39.80|-75.01
+Clements|CA|38.19|-121.08
+Clements|MD|38.34|-76.73
+Clements|MN|44.39|-95.05
+Clemmons|NC|36.03|-80.40
+Clemons|IA|42.09|-93.17
+Clemons|NY|43.64|-73.43
+Clendenin|WV|38.45|-81.36
+Cleo Springs|OK|36.41|-98.44
+Clermont|GA|34.48|-83.79
+Clermont|IA|43.01|-91.66
+Clermont|KY|37.93|-85.66
+Cleveland|AL|33.98|-86.56
+Cleveland|AR|35.40|-92.70
+Cleveland|GA|34.58|-83.75
+Cleveland|MN|44.32|-93.83
+Cleveland|MO|38.69|-94.57
+Cleveland|NC|35.74|-80.71
+Cleveland|ND|46.89|-99.13
+Cleveland|NM|35.99|-105.43
+Cleveland|NY|43.24|-75.85
+Cleveland|OK|36.26|-96.42
+Cleveland|SC|35.07|-82.61
+Cleveland|UT|39.35|-110.85
+Cleveland|VA|36.95|-82.13
+Cleveland|WI|43.92|-87.77
+Cleveland|WV|38.71|-80.39
+Clever|MO|37.04|-93.44
+Cleverdale|NY|43.47|-73.64
+Cleves|OH|39.19|-84.73
+Clewiston|FL|26.72|-80.95
+Cliff|NM|32.96|-108.61
+Cliff Island|ME|43.70|-70.11
+Clifford|IN|39.28|-85.87
+Clifford|MI|43.31|-83.17
+Clifford|ND|47.36|-97.41
+Clifford|PA|41.65|-75.60
+Clifford|VA|37.54|-78.95
+Cliffside|NC|35.24|-81.78
+Cliffside Park|NJ|40.82|-73.99
+Cliffwood|NJ|40.44|-74.24
+Clifton|AZ|33.13|-109.25
+Clifton|CO|39.08|-108.45
+Clifton|ID|42.22|-112.00
+Clifton|IL|40.94|-87.92
+Clifton|KS|39.62|-97.26
+Clifton|OH|39.80|-83.83
+Clifton|SC|34.98|-81.82
+Clifton|TN|35.38|-87.95
+Clifton|TX|31.79|-97.52
+Clifton|VA|38.78|-77.38
+Clifton Forge|VA|37.82|-79.81
+Clifton Heights|PA|39.92|-75.29
+Clifton Hill|MO|39.43|-92.67
+Clifton Park|NY|42.85|-73.79
+Clifton Springs|NY|42.96|-77.14
+Clifty|KY|37.00|-87.15
+Climax|CO|39.23|-106.31
+Climax|GA|30.88|-84.44
+Climax|MI|42.23|-85.32
+Climax|MN|47.68|-96.87
+Climax|NC|35.93|-79.70
+Climax|NY|42.37|-73.85
+Climax Springs|MO|38.14|-92.95
+Climbing Hill|IA|42.34|-96.09
+Clinchco|VA|37.14|-82.34
+Clinchfield|GA|32.34|-83.69
+Clines Corners|NM|35.01|-105.67
+Clint|TX|31.55|-106.20
+Clinton|AL|32.91|-87.99
+Clinton|AR|35.60|-92.48
+Clinton|CT|41.29|-72.53
+Clinton|IL|40.15|-88.96
+Clinton|IN|39.66|-87.42
+Clinton|KY|36.67|-88.97
+Clinton|LA|30.82|-90.93
+Clinton|MA|42.42|-71.68
+Clinton|MD|38.75|-76.90
+Clinton|ME|44.64|-69.53
+Clinton|MI|42.06|-83.94
+Clinton|MN|45.46|-96.42
+Clinton|MO|38.40|-93.78
+Clinton|MT|46.77|-113.70
+Clinton|NJ|40.64|-74.91
+Clinton|NY|43.06|-75.38
+Clinton|OH|40.94|-81.59
+Clinton|OK|35.51|-98.98
+Clinton|PA|40.51|-80.34
+Clinton|SC|34.47|-81.88
+Clinton|WA|47.95|-122.39
+Clinton|WI|42.55|-88.87
+Clinton Corners|NY|41.87|-73.77
+Clintondale|NY|41.67|-74.06
+Clintonville|PA|41.20|-79.87
+Clintonville|WI|44.64|-88.74
+Clintwood|VA|37.16|-82.45
+Clio|AL|31.69|-85.59
+Clio|CA|39.75|-120.60
+Clio|IA|40.63|-93.45
+Clio|MI|43.18|-83.72
+Clio|SC|34.58|-79.55
+Clipper Mills|CA|39.53|-121.16
+Clitherall|MN|46.28|-95.63
+Clive|IA|41.61|-93.75
+Clockville|NY|43.04|-75.74
+Clontarf|MN|45.38|-95.68
+Clopton|AL|31.64|-85.39
+Cloquet|MN|46.75|-92.54
+Closplint|KY|36.87|-83.04
+Closter|NJ|40.97|-73.96
+Clothier|WV|37.95|-81.81
+Cloudcroft|NM|32.89|-105.67
+Cloutierville|LA|31.54|-92.92
+Clover|SC|35.11|-81.22
+Clover|VA|36.86|-78.79
+Cloverdale|AL|34.94|-87.77
+Cloverdale|CA|38.79|-123.01
+Cloverdale|IN|39.51|-86.79
+Cloverdale|MI|42.60|-85.31
+Cloverdale|OH|41.04|-84.29
+Cloverdale|OR|45.29|-123.84
+Cloverdale|VA|37.37|-79.91
+Cloverport|KY|37.77|-86.63
+Clubb|MO|37.21|-90.35
+Clune|PA|40.55|-79.32
+Cluster Springs|VA|36.61|-78.95
+Clute|TX|29.03|-95.40
+Clutier|IA|42.08|-92.38
+Clyde|KS|39.58|-97.41
+Clyde|MO|40.26|-94.67
+Clyde|NC|35.56|-82.92
+Clyde|NY|43.09|-76.87
+Clyde|OH|41.30|-82.99
+Clyde|TX|32.38|-99.52
+Clyde Park|MT|45.83|-110.62
+Clyman|WI|43.31|-88.71
+Clymer|NY|42.06|-79.67
+Clymer|PA|40.67|-79.01
+Clyo|GA|32.51|-81.31
+Coachella|CA|33.67|-116.18
+Coahoma|MS|34.37|-90.52
+Coahoma|TX|32.29|-101.32
+Coal Center|PA|40.10|-79.88
+Coal City|IL|41.29|-88.28
+Coal City|IN|39.23|-87.05
+Coal City|WV|37.68|-81.21
+Coal Creek|CO|38.36|-105.15
+Coal Hill|AR|35.44|-93.67
+Coal Mountain|WV|37.67|-81.73
+Coal Run|OH|39.57|-81.58
+Coal Township|PA|40.79|-76.55
+Coal Valley|IL|41.44|-90.47
+Coaldale|CO|38.38|-105.78
+Coaldale|PA|40.82|-75.91
+Coalfield|TN|36.03|-84.42
+Coalgate|OK|34.53|-96.22
+Coalgood|KY|36.82|-83.24
+Coaling|AL|33.14|-87.34
+Coalinga|CA|36.16|-120.35
+Coalmont|CO|40.54|-106.53
+Coalmont|IN|39.19|-87.23
+Coalmont|TN|35.35|-85.70
+Coalport|PA|40.75|-78.54
+Coalton|OH|39.11|-82.61
+Coalton|WV|38.91|-79.98
+Coalville|UT|40.84|-111.32
+Coarsegold|CA|37.22|-119.75
+Coatesville|IN|39.69|-86.67
+Coatesville|PA|39.98|-75.83
+Coats|KS|37.51|-98.85
+Coats|NC|35.41|-78.66
+Coatsburg|IL|40.06|-91.17
+Coatsville|MO|40.57|-92.64
+Cobalt|CT|41.57|-72.56
+Cobalt|ID|45.09|-114.23
+Cobb|CA|38.82|-122.71
+Cobb|GA|31.96|-83.96
+Cobb|WI|42.97|-90.33
+Cobb Island|MD|38.26|-76.85
+Cobbs Creek|VA|37.50|-76.39
+Cobbtown|GA|32.26|-82.13
+Cobden|IL|37.54|-89.25
+Cobleskill|NY|42.68|-74.49
+Coburn|PA|40.84|-77.45
+Cochecton|NY|41.69|-74.97
+Cochecton Center|NY|41.65|-74.98
+Cochise|AZ|32.10|-109.92
+Cochiti Lake|NM|35.65|-106.34
+Cochiti Pueblo|NM|35.61|-106.35
+Cochran|GA|32.40|-83.32
+Cochrane|WI|44.27|-91.77
+Cochranton|PA|41.52|-80.06
+Cochranville|PA|39.88|-75.92
+Cockeysville|MD|39.49|-76.67
+Cocolalla|ID|48.12|-116.66
+Cocolamus|PA|40.65|-77.21
+Coconut Creek|FL|26.25|-80.18
+Coden|AL|30.39|-88.21
+Codorus|PA|39.87|-76.76
+Cody|NE|42.83|-101.29
+Cody|WY|44.52|-109.08
+Coeburn|VA|36.96|-82.47
+Coello|IL|37.99|-89.07
+Coeymans|NY|42.48|-73.80
+Coeymans Hollow|NY|42.49|-73.92
+Coffee Creek|MT|47.35|-110.09
+Coffee Springs|AL|31.14|-85.92
+Coffeen|IL|39.09|-89.39
+Coffeeville|AL|31.78|-88.07
+Coffeeville|MS|33.92|-89.68
+Coffey|MO|40.10|-94.03
+Coffeyville|KS|37.04|-95.63
+Coffman Cove|AK|55.95|-132.75
+Cofield|NC|36.33|-76.87
+Cogan Station|PA|41.32|-77.07
+Coggon|IA|42.28|-91.54
+Cogswell|ND|46.07|-97.82
+Cohagen|MT|47.13|-106.50
+Cohasset|MA|42.24|-70.81
+Cohasset|MN|47.27|-93.64
+Cohoctah|MI|42.76|-83.95
+Cohocton|NY|42.50|-77.50
+Cohoes|NY|42.78|-73.71
+Cohutta|GA|34.93|-84.95
+Coila|MS|33.37|-89.99
+Coin|IA|40.67|-95.22
+Coinjock|NC|36.38|-75.93
+Cokato|MN|45.07|-94.19
+Cokeburg|PA|40.10|-80.07
+Coker|AL|33.29|-87.69
+Cokercreek|TN|35.25|-84.30
+Cokeville|WY|42.06|-110.92
+Colbert|GA|34.04|-83.22
+Colbert|OK|33.86|-96.50
+Colbert|WA|47.84|-117.38
+Colburn|ID|48.36|-116.63
+Colby|KS|39.38|-101.04
+Colby|WI|44.91|-90.31
+Colchester|CT|41.57|-72.34
+Colchester|IL|40.42|-90.78
+Colcord|OK|36.23|-94.65
+Colcord|WV|37.94|-81.44
+Cold Bay|AK|55.19|-162.72
+Cold Brook|NY|43.30|-75.00
+Cold Spring|MN|45.45|-94.44
+Cold Spring|NY|41.44|-73.93
+Cold Spring Harbor|NY|40.86|-73.44
+Colden|NY|42.66|-78.69
+Coldiron|KY|36.82|-83.47
+Coldspring|TX|30.60|-95.11
+Coldwater|KS|37.25|-99.31
+Coldwater|MI|41.93|-85.01
+Coldwater|MS|34.69|-89.99
+Coldwater|OH|40.48|-84.65
+Cole Camp|MO|38.45|-93.19
+Colebrook|CT|41.99|-73.10
+Colebrook|NH|44.91|-71.48
+Coleharbor|ND|47.54|-101.22
+Coleman|FL|28.80|-82.07
+Coleman|GA|31.67|-84.89
+Coleman|MI|43.75|-84.59
+Coleman|OK|34.26|-96.46
+Coleman|TX|31.83|-99.43
+Coleman|WI|45.07|-88.06
+Coleman Falls|VA|37.49|-79.32
+Colerain|NC|36.19|-76.85
+Colerain|OH|40.12|-80.81
+Coleraine|MN|47.29|-93.43
+Coleridge|NE|42.51|-97.20
+Coles Point|VA|38.14|-76.64
+Colesburg|IA|42.64|-91.20
+Coleville|CA|38.50|-119.48
+Colfax|CA|39.08|-120.95
+Colfax|IA|41.68|-93.26
+Colfax|IL|40.57|-88.62
+Colfax|IN|40.20|-86.66
+Colfax|LA|31.51|-92.66
+Colfax|NC|36.10|-80.01
+Colfax|ND|46.46|-96.87
+Colfax|WA|46.88|-117.37
+Colfax|WI|45.00|-91.74
+Colfax|WV|39.43|-80.13
+Colgate|WI|43.20|-88.24
+Collbran|CO|39.25|-107.92
+College Corner|OH|39.58|-84.81
+College Grove|TN|35.78|-86.75
+College Place|WA|46.05|-118.41
+College Point|NY|40.79|-73.84
+College Springs|IA|40.62|-95.12
+College Station|AR|34.71|-92.23
+Collegedale|TN|35.05|-85.06
+Collegeport|TX|28.73|-96.17
+Collegeville|MN|45.58|-94.42
+Collegeville|PA|40.19|-75.44
+Collettsville|NC|35.99|-81.73
+Colleyville|TX|32.89|-97.15
+Colliers|WV|40.35|-80.55
+Colliersville|NY|42.51|-74.98
+Collingswood|NJ|39.92|-75.06
+Collins|GA|32.19|-82.11
+Collins|IA|41.90|-93.30
+Collins|MO|37.88|-93.66
+Collins|MS|31.67|-89.54
+Collins|NY|42.50|-78.89
+Collins|OH|41.24|-82.49
+Collins|WI|44.09|-87.99
+Collins Center|NY|42.49|-78.85
+Collinston|LA|32.70|-91.86
+Collinston|UT|41.78|-112.07
+Collinsville|AL|34.27|-85.86
+Collinsville|CT|41.85|-72.93
+Collinsville|IL|38.68|-89.99
+Collinsville|MS|32.56|-88.88
+Collinsville|OH|39.52|-84.61
+Collinsville|OK|36.37|-95.85
+Collinsville|TX|33.56|-96.90
+Collinsville|VA|36.72|-79.91
+Collinwood|TN|35.16|-87.72
+Collison|IL|40.22|-87.80
+Collyer|KS|39.00|-100.09
+Colman|SD|43.96|-96.82
+Colmar|PA|40.27|-75.26
+Colmesneil|TX|30.90|-94.39
+Colo|IA|42.01|-93.31
+Cologne|MN|44.76|-93.80
+Cologne|NJ|39.51|-74.61
+Coloma|CA|38.80|-120.89
+Coloma|MI|42.20|-86.32
+Coloma|WI|44.03|-89.49
+Colome|SD|43.23|-99.69
+Colon|MI|41.96|-85.33
+Colon|NE|41.29|-96.61
+Colona|IL|41.49|-90.32
+Colonia|NJ|40.59|-74.32
+Colonial Beach|VA|38.18|-77.00
+Colonial Heights|VA|37.27|-77.40
+Colony|KS|38.08|-95.33
+Colony|OK|35.34|-98.67
+Colora|MD|39.67|-76.09
+Colorado City|AZ|36.99|-112.98
+Colorado City|CO|37.94|-104.84
+Colorado City|TX|32.40|-100.86
+Colp|IL|37.81|-89.08
+Colquitt|GA|31.17|-84.73
+Colrain|MA|42.68|-72.73
+Colstrip|MT|45.93|-106.64
+Colt|AR|35.09|-90.89
+Colton|CA|34.03|-117.29
+Colton|NY|44.50|-74.93
+Colton|OH|41.42|-84.01
+Colton|OR|45.16|-122.42
+Colton|SD|43.80|-96.96
+Colton|WA|46.59|-117.17
+Coltons Point|MD|38.24|-76.76
+Colts Neck|NJ|40.30|-74.18
+Columbia|AL|31.34|-85.15
+Columbia|CA|38.04|-120.40
+Columbia|CT|41.70|-72.31
+Columbia|IA|41.18|-93.16
+Columbia|IL|38.43|-90.20
+Columbia|KY|37.12|-85.27
+Columbia|LA|32.10|-92.12
+Columbia|MS|31.26|-89.80
+Columbia|NC|35.91|-76.23
+Columbia|NJ|40.94|-75.06
+Columbia|PA|40.04|-76.49
+Columbia|SD|45.65|-98.32
+Columbia|VA|37.71|-78.18
+Columbia City|IN|41.16|-85.47
+Columbia City|OR|45.89|-122.81
+Columbia Cross Roads|PA|41.86|-76.78
+Columbia Falls|ME|44.67|-67.75
+Columbia Falls|MT|48.35|-114.18
+Columbia Station|OH|41.32|-81.93
+Columbiana|AL|33.18|-86.62
+Columbiana|OH|40.89|-80.70
+Columbiaville|MI|43.15|-83.38
+Columbiaville|NY|42.32|-73.75
+Columbus|AR|33.79|-93.81
+Columbus|KS|37.17|-94.89
+Columbus|KY|36.76|-89.10
+Columbus|MI|42.89|-82.67
+Columbus|MT|45.63|-109.26
+Columbus|NC|35.25|-82.20
+Columbus|ND|48.84|-102.80
+Columbus|NJ|40.06|-74.69
+Columbus|NM|31.83|-107.64
+Columbus|PA|41.94|-79.57
+Columbus|TX|29.70|-96.55
+Columbus|WI|43.33|-89.03
+Columbus City|IA|41.26|-91.37
+Columbus Grove|OH|40.91|-84.07
+Columbus Junction|IA|41.29|-91.30
+Colusa|CA|39.23|-122.03
+Colusa|IL|40.57|-91.17
+Colver|PA|40.54|-78.79
+Colville|WA|48.58|-117.86
+Colwell|IA|43.16|-92.59
+Colwich|KS|37.78|-97.54
+Comanche|OK|34.38|-97.98
+Comanche|TX|31.91|-98.61
+Combes|TX|26.25|-97.74
+Combined Locks|WI|44.27|-88.31
+Combs|AR|35.86|-93.81
+Combs|KY|37.26|-83.22
+Comer|GA|34.09|-83.12
+Comfort|NC|35.01|-77.52
+Comfort|TX|29.97|-98.91
+Comfort|WV|38.14|-81.60
+Comfrey|MN|44.11|-94.91
+Comins|MI|44.83|-84.03
+Commack|NY|40.84|-73.28
+Commerce|MO|37.16|-89.45
+Commerce|OK|36.93|-94.87
+Commerce Township|MI|42.58|-83.50
+Commercial Point|OH|39.77|-83.06
+Commiskey|IN|38.85|-85.64
+Commodore|PA|40.70|-78.91
+Como|CO|39.16|-105.82
+Como|MS|34.51|-89.92
+Como|NC|36.50|-77.01
+Como|TN|36.29|-88.51
+Como|TX|33.01|-95.47
+Comptche|CA|39.28|-123.59
+Compton|AR|36.10|-93.31
+Compton|IL|41.69|-89.09
+Compton|MD|38.28|-76.70
+Comstock|MI|42.29|-85.51
+Comstock|MN|46.67|-96.74
+Comstock|NE|41.56|-99.25
+Comstock|NY|43.46|-73.40
+Comstock|TX|29.75|-101.26
+Comstock|WI|45.49|-92.09
+Comstock Park|MI|43.06|-85.68
+Conasauga|TN|35.00|-84.73
+Concan|TX|29.50|-99.71
+Concepcion|TX|27.38|-98.31
+Conception|MO|40.24|-94.69
+Conception Junction|MO|40.27|-94.69
+Conchas Dam|NM|35.38|-104.21
+Concho|AZ|34.45|-109.67
+Concho|OK|35.62|-97.98
+Conconully|WA|48.55|-119.75
+Concord|AR|35.64|-91.83
+Concord|GA|33.10|-84.45
+Concord|IL|39.82|-90.37
+Concord|MA|42.46|-71.37
+Concord|MI|42.19|-84.65
+Concord|NE|42.38|-96.98
+Concord|PA|40.23|-77.72
+Concord|TX|31.31|-95.99
+Concord|VA|37.34|-78.98
+Concord|VT|44.45|-71.87
+Concordia|KS|39.55|-97.66
+Concordia|MO|38.98|-93.58
+Concrete|WA|48.53|-121.66
+Conda|ID|42.72|-111.60
+Conde|SD|45.14|-98.15
+Condon|MT|47.51|-113.71
+Condon|OR|45.23|-120.19
+Conehatta|MS|32.47|-89.27
+Conejos|CO|37.10|-106.03
+Conestee|SC|34.77|-82.35
+Conestoga|PA|39.94|-76.36
+Conesus|NY|42.72|-77.67
+Conesville|IA|41.38|-91.35
+Conesville|OH|40.18|-81.90
+Conetoe|NC|35.82|-77.45
+Conewango Valley|NY|42.26|-79.02
+Confluence|PA|39.81|-79.36
+Conger|MN|43.62|-93.53
+Congers|NY|41.15|-73.94
+Congerville|IL|40.62|-89.20
+Congress|AZ|34.18|-112.77
+Conifer|CO|39.52|-105.32
+Conklin|MI|43.15|-85.85
+Conklin|NY|42.05|-75.81
+Conley|GA|33.64|-84.34
+Conneaut|OH|41.93|-80.58
+Conneaut Lake|PA|41.62|-80.31
+Conneautville|PA|41.75|-80.34
+Connell|WA|46.66|-118.85
+Connellsville|PA|40.03|-79.56
+Connelly|NY|41.91|-73.99
+Connelly Springs|NC|35.74|-81.51
+Conner|MT|45.92|-114.06
+Connersville|IN|39.64|-85.15
+Connerville|OK|34.42|-96.63
+Connoquenessing|PA|40.82|-80.01
+Conover|NC|35.73|-81.22
+Conover|OH|40.15|-84.03
+Conover|WI|46.04|-89.24
+Conowingo|MD|39.68|-76.16
+Conrad|IA|42.23|-92.89
+Conrad|MT|48.18|-111.94
+Conrath|WI|45.35|-91.06
+Conroy|IA|41.73|-92.00
+Constable|NY|44.94|-74.33
+Constableville|NY|43.56|-75.46
+Constantia|NY|43.27|-76.00
+Constantine|MI|41.85|-85.66
+Continental|OH|41.11|-84.24
+Continental Divide|NM|35.42|-108.32
+Contoocook|NH|43.20|-71.70
+Convent|LA|30.02|-90.83
+Convent Station|NJ|40.80|-74.48
+Converse|IN|40.58|-85.88
+Converse|LA|31.73|-93.69
+Converse|SC|34.99|-81.83
+Converse|TX|29.52|-98.32
+Convoy|OH|40.93|-84.72
+Conway|MA|42.51|-72.70
+Conway|MI|45.42|-84.87
+Conway|MO|37.51|-92.79
+Conway|NC|36.42|-77.25
+Conway|NH|43.97|-71.15
+Conway|PA|40.66|-80.23
+Conway|WA|48.34|-122.35
+Conway Springs|KS|37.39|-97.63
+Conyngham|PA|40.99|-76.06
+Cook|MN|47.84|-92.72
+Cook|NE|40.50|-96.15
+Cook Springs|AL|33.59|-86.39
+Cook Sta|MO|37.82|-91.56
+Cooke City|MT|45.02|-109.91
+Cooks|MI|45.90|-86.53
+Cooksburg|PA|41.34|-79.20
+Cookson|OK|35.71|-94.91
+Cookstown|NJ|40.05|-74.56
+Cooksville|IL|40.54|-88.73
+Cooksville|MD|39.32|-77.01
+Cookville|TX|33.24|-94.87
+Cool|CA|38.89|-120.98
+Cool Ridge|WV|37.67|-81.09
+Cooleemee|NC|35.81|-80.56
+Coolidge|AZ|32.96|-111.53
+Coolidge|GA|30.99|-83.88
+Coolidge|KS|38.02|-102.01
+Coolidge|TX|31.74|-96.66
+Coolin|ID|48.52|-116.84
+Coolspring|PA|41.04|-79.08
+Coolville|OH|39.21|-81.83
+Coon Rapids|IA|41.89|-94.68
+Coon Valley|WI|43.72|-91.01
+Cooper|IA|42.04|-94.40
+Cooper|TX|33.38|-95.66
+Cooper Landing|AK|60.48|-149.82
+Coopers Mills|ME|44.26|-69.55
+Coopers Plains|NY|42.18|-77.14
+Coopersburg|PA|40.51|-75.39
+Cooperstown|ND|47.45|-98.15
+Cooperstown|NY|42.70|-74.92
+Cooperstown|PA|41.50|-79.88
+Coopersville|MI|43.06|-85.95
+Coos Bay|OR|43.22|-124.20
+Coosa|GA|34.33|-85.23
+Coosada|AL|32.51|-86.33
+Coosawhatchie|SC|32.59|-80.93
+Cooter|MO|36.05|-89.81
+Copake|NY|42.11|-73.55
+Copake Falls|NY|42.14|-73.51
+Copalis Beach|WA|47.11|-124.17
+Copalis Crossing|WA|47.16|-124.14
+Copan|OK|36.91|-95.91
+Cope|CO|39.68|-102.99
+Cope|SC|33.37|-80.96
+Copeland|FL|25.95|-81.36
+Copeland|KS|37.57|-100.61
+Copemish|MI|44.45|-85.89
+Copen|WV|38.84|-80.73
+Copenhagen|NY|43.88|-75.68
+Copeville|TX|33.09|-96.42
+Copiague|NY|40.68|-73.40
+Coplay|PA|40.67|-75.50
+Copper Center|AK|61.98|-145.33
+Copper City|MI|47.28|-88.39
+Copper Harbor|MI|47.47|-87.89
+Copper Hill|VA|37.06|-80.15
+Copperas Cove|TX|31.20|-97.93
+Copperhill|TN|35.02|-84.37
+Copperopolis|CA|37.94|-120.64
+Coquille|OR|43.19|-124.20
+Cora|WV|37.83|-81.90
+Cora|WY|43.14|-109.92
+Coral|MI|43.36|-85.38
+Coral|PA|40.50|-79.17
+Coral Gables|FL|25.72|-80.27
+Coral Springs|FL|26.27|-80.27
+Coralville|IA|41.69|-91.59
+Coram|MT|48.43|-114.06
+Coram|NY|40.88|-73.01
+Coraopolis|PA|40.50|-80.20
+Corapeake|NC|36.52|-76.60
+Corbett|OR|45.52|-122.24
+Corbettsville|NY|42.02|-75.79
+Corbin|VA|38.20|-77.39
+Corcoran|CA|36.09|-119.56
+Cord|AR|35.82|-91.34
+Cordell|OK|35.28|-98.95
+Corder|MO|39.10|-93.64
+Cordesville|SC|33.14|-79.88
+Cordova|AK|60.54|-145.75
+Cordova|AL|33.77|-87.18
+Cordova|IL|41.69|-90.31
+Cordova|MD|38.87|-76.00
+Cordova|NC|34.91|-79.82
+Cordova|NE|40.72|-97.34
+Cordova|NM|36.01|-105.86
+Cordova|SC|33.43|-80.89
+Corea|ME|44.41|-67.98
+Corfu|NY|42.98|-78.39
+Corinna|ME|44.93|-69.23
+Corinne|UT|41.55|-112.15
+Corinne|WV|37.57|-81.36
+Corinth|KY|38.53|-84.58
+Corinth|ME|44.98|-69.01
+Corinth|NY|43.24|-73.84
+Corinth|VT|44.03|-72.28
+Corn|OK|35.38|-98.78
+Cornelia|GA|34.52|-83.55
+Cornelius|NC|35.47|-80.87
+Cornelius|OR|45.53|-123.04
+Cornell|IL|41.03|-88.77
+Cornell|MI|45.91|-87.22
+Cornell|WI|45.16|-91.17
+Cornersville|TN|35.34|-86.83
+Cornettsville|KY|37.13|-83.08
+Corning|AR|36.42|-90.59
+Corning|CA|39.93|-122.20
+Corning|IA|40.99|-94.74
+Corning|KS|39.66|-96.03
+Corning|OH|39.64|-82.11
+Cornish|ME|43.78|-70.78
+Cornish|NH|43.50|-72.34
+Cornish|UT|41.94|-111.97
+Cornish Flat|NH|43.50|-72.28
+Cornland|IL|39.94|-89.40
+Cornucopia|WI|46.84|-91.10
+Cornville|AZ|34.73|-111.91
+Cornwall|CT|41.83|-73.33
+Cornwall|NY|41.42|-74.04
+Cornwall|PA|40.28|-76.41
+Cornwall Bridge|CT|41.82|-73.37
+Cornwall On Hudson|NY|41.43|-74.01
+Cornwallville|NY|42.36|-74.16
+Corolla|NC|36.32|-75.81
+Corona|NM|34.17|-105.53
+Corona|NY|40.75|-73.86
+Corona|SD|45.36|-96.66
+Corona Del Mar|CA|33.60|-117.87
+Corral|ID|43.53|-114.73
+Corrales|NM|35.23|-106.62
+Correctionville|IA|42.47|-95.78
+Correll|MN|45.29|-96.18
+Corrigan|TX|31.04|-94.81
+Corriganville|MD|39.70|-78.80
+Corry|PA|41.92|-79.66
+Corryton|TN|36.12|-83.81
+Corsica|PA|41.18|-79.20
+Corsica|SD|43.42|-98.36
+Cortaro|AZ|32.42|-111.11
+Cortez|CO|37.35|-108.58
+Cortez|FL|27.47|-82.68
+Cortland|IL|41.92|-88.69
+Cortland|IN|38.97|-85.96
+Cortland|NE|40.50|-96.72
+Cortland|NY|42.60|-76.19
+Cortland|OH|41.33|-80.73
+Cortlandt Manor|NY|41.28|-73.89
+Corunna|IN|41.45|-85.14
+Corunna|MI|43.04|-84.03
+Corvallis|MT|46.31|-114.10
+Corwith|IA|42.99|-93.96
+Cory|CO|38.79|-107.99
+Cory|IN|39.34|-87.20
+Corydon|IA|40.78|-93.33
+Corydon|IN|38.22|-86.11
+Corydon|KY|37.74|-87.70
+Cos Cob|CT|41.05|-73.59
+Cosby|MO|39.86|-94.70
+Cosby|TN|35.83|-83.22
+Coshocton|OH|40.28|-81.87
+Cosmopolis|WA|46.95|-123.77
+Cosmos|MN|44.96|-94.70
+Cossayuna|NY|43.18|-73.43
+Cost|TX|29.43|-97.55
+Costa|WV|38.16|-81.71
+Costilla|NM|36.93|-105.67
+Cotati|CA|38.33|-122.70
+Cotopaxi|CO|38.37|-105.69
+Cottage Grove|MN|44.83|-92.94
+Cottage Grove|OR|43.78|-123.05
+Cottage Grove|TN|36.35|-88.46
+Cottage Grove|WI|43.08|-89.20
+Cottage Hills|IL|38.91|-90.08
+Cottageville|SC|32.96|-80.48
+Cottageville|WV|38.86|-81.82
+Cottekill|NY|41.85|-74.10
+Cotter|AR|36.27|-92.54
+Cottleville|MO|38.75|-90.65
+Cotton|GA|31.16|-84.07
+Cotton|MN|47.15|-92.44
+Cotton Center|TX|33.98|-102.03
+Cotton Plant|AR|35.02|-91.23
+Cotton Valley|LA|32.82|-93.43
+Cottondale|AL|33.18|-87.39
+Cottondale|FL|30.80|-85.38
+Cottonport|LA|30.99|-92.06
+Cottonton|AL|32.15|-85.07
+Cottontown|TN|36.49|-86.60
+Cottonwood|AL|31.05|-85.32
+Cottonwood|AZ|34.71|-112.01
+Cottonwood|CA|40.37|-122.34
+Cottonwood|ID|46.04|-116.37
+Cottonwood|MN|44.60|-95.69
+Cottonwood Falls|KS|38.36|-96.54
+Cotuit|MA|41.62|-70.44
+Cotulla|TX|28.44|-99.23
+Couch|MO|36.59|-91.27
+Couderay|WI|45.84|-91.29
+Coudersport|PA|41.78|-77.96
+Cougar|WA|46.05|-122.30
+Coulee City|WA|47.60|-119.28
+Coulee Dam|WA|48.04|-118.94
+Coulter|IA|42.74|-93.37
+Coulters|PA|40.43|-80.02
+Coulterville|CA|37.72|-120.12
+Coulterville|IL|38.18|-89.65
+Counce|TN|35.04|-88.29
+Council|ID|44.76|-116.45
+Council|NC|34.43|-78.41
+Council Grove|KS|38.70|-96.55
+Council Hill|OK|35.56|-95.65
+Counselor|NM|36.21|-107.46
+Country Club Hills|IL|41.56|-87.72
+Countyline|OK|34.45|-97.56
+Coupeville|WA|48.22|-122.68
+Coupland|TX|30.49|-97.37
+Coupon|PA|40.52|-78.53
+Courtenay|ND|47.23|-98.55
+Courtland|AL|34.67|-87.31
+Courtland|CA|38.31|-121.56
+Courtland|KS|39.79|-97.89
+Courtland|MN|44.28|-94.35
+Courtland|MS|34.26|-89.94
+Courtland|VA|36.72|-77.08
+Coushatta|LA|32.02|-93.26
+Cove|AR|34.42|-94.39
+Cove|OR|45.32|-117.81
+Cove City|NC|35.20|-77.30
+Covel|WV|37.49|-81.32
+Covelo|CA|39.82|-123.06
+Coventry|CT|41.78|-72.33
+Coventry|RI|41.69|-71.58
+Coventry|VT|44.87|-72.26
+Covert|MI|42.29|-86.27
+Covesville|VA|37.91|-78.71
+Covington|IN|40.13|-87.38
+Covington|MI|46.54|-88.54
+Covington|OH|40.12|-84.35
+Covington|OK|36.31|-97.58
+Covington|PA|41.74|-77.08
+Covington|TN|35.56|-89.65
+Covington|TX|32.16|-97.26
+Covington|VA|37.78|-79.99
+Cowan|TN|35.18|-86.02
+Cowansville|PA|40.92|-79.59
+Coward|SC|33.99|-79.75
+Cowarts|AL|31.20|-85.30
+Cowden|IL|39.23|-88.89
+Cowdrey|CO|40.86|-106.31
+Cowen|WV|38.41|-80.54
+Coweta|OK|35.96|-95.65
+Cowgill|MO|39.56|-93.93
+Cowiche|WA|46.67|-120.71
+Cowlesville|NY|42.81|-78.45
+Cowley|WY|44.88|-108.46
+Cowpens|SC|35.04|-81.82
+Coxs Creek|KY|37.91|-85.47
+Coxs Mills|WV|39.03|-80.85
+Coxsackie|NY|42.35|-73.82
+Coy|AL|31.89|-87.39
+Coy|AR|34.54|-91.87
+Coyanosa|TX|31.23|-103.05
+Coyle|OK|35.90|-97.26
+Coyote|CA|37.21|-121.74
+Coyote|NM|36.10|-106.67
+Coyote Springs|NV|36.16|-114.93
+Cozad|NE|40.86|-99.99
+Crab Orchard|KY|37.45|-84.49
+Crab Orchard|NE|40.32|-96.41
+Crab Orchard|TN|35.95|-84.82
+Crab Orchard|WV|37.74|-81.25
+Crabtree|OR|44.63|-122.89
+Crabtree|PA|40.36|-79.47
+Craddockville|VA|37.58|-75.86
+Craftsbury|VT|44.64|-72.37
+Craftsbury Common|VT|44.68|-72.36
+Cragford|AL|33.22|-85.71
+Cragsmoor|NY|41.67|-74.38
+Craig|AK|55.47|-133.12
+Craig|MO|40.13|-95.33
+Craig|NE|41.77|-96.39
+Craigmont|ID|46.25|-116.47
+Craigsville|VA|38.08|-79.36
+Craigsville|WV|38.33|-80.64
+Craigville|IN|40.79|-85.09
+Craley|PA|39.95|-76.51
+Cramerton|NC|35.24|-81.08
+Cranberry|PA|41.32|-79.63
+Cranberry Isles|ME|44.25|-68.26
+Cranberry Lake|NY|44.23|-74.86
+Cranberry Township|PA|40.69|-80.11
+Cranbury|NJ|40.30|-74.51
+Crandall|GA|34.94|-84.76
+Crandall|IN|38.29|-86.07
+Crandall|TX|32.63|-96.46
+Crandon|WI|45.54|-88.91
+Crane|IN|38.89|-86.90
+Crane|MO|36.93|-93.53
+Crane|MT|47.58|-104.26
+Crane|OR|43.43|-118.46
+Crane|TX|31.40|-102.35
+Crane Hill|AL|34.08|-87.05
+Crane Lake|MN|48.26|-92.49
+Cranesville|PA|41.92|-80.31
+Cranfills Gap|TX|31.75|-97.81
+Cranford|NJ|40.66|-74.31
+Cranks|KY|36.76|-83.18
+Crapo|MD|38.33|-76.11
+Crary|ND|48.09|-98.57
+Craryville|NY|42.18|-73.66
+Crater Lake|OR|42.95|-122.18
+Crawford|CO|38.69|-107.61
+Crawford|GA|33.91|-83.16
+Crawford|MS|33.32|-88.57
+Crawford|NE|42.68|-103.41
+Crawford|OK|35.84|-99.81
+Crawford|TN|36.24|-85.17
+Crawford|TX|31.56|-97.39
+Crawford|WV|38.87|-80.44
+Crawfordsville|AR|35.21|-90.34
+Crawfordsville|IA|41.21|-91.54
+Crawfordsville|IN|40.03|-86.91
+Crawfordsville|OR|44.36|-122.85
+Crawfordville|GA|33.57|-82.89
+Crawley|WV|37.94|-80.63
+Crayne|KY|37.27|-88.08
+Creal Springs|IL|37.62|-88.84
+Cream Ridge|NJ|40.14|-74.47
+Creamery|PA|40.19|-75.42
+Creede|CO|37.82|-106.93
+Creedmoor|NC|36.12|-78.69
+Creekside|PA|40.72|-79.20
+Creighton|MO|38.51|-94.09
+Creighton|NE|42.47|-97.89
+Creighton|PA|40.58|-79.78
+Crenshaw|MS|34.45|-90.17
+Creola|AL|30.90|-88.02
+Creola|OH|39.35|-82.50
+Creole|LA|29.86|-93.00
+Cresbard|SD|45.17|-98.94
+Crescent|GA|31.51|-81.37
+Crescent|IA|41.36|-95.83
+Crescent|OK|35.94|-97.60
+Crescent|OR|43.44|-121.71
+Crescent|PA|40.56|-80.23
+Crescent City|FL|29.43|-81.56
+Crescent City|IL|40.74|-87.85
+Crescent Mills|CA|40.07|-120.92
+Crescent Valley|NV|40.41|-116.58
+Cresco|IA|43.36|-92.13
+Cresco|PA|41.15|-75.28
+Cressey|CA|37.42|-120.67
+Cresskill|NJ|40.94|-73.97
+Cresson|TX|32.53|-97.62
+Cressona|PA|40.63|-76.19
+Crest Hill|IL|41.55|-88.10
+Crestline|CA|34.24|-117.28
+Crestline|KS|37.17|-94.70
+Crestline|OH|40.79|-82.74
+Creston|CA|35.48|-120.44
+Creston|IA|41.05|-94.35
+Creston|IL|41.93|-88.96
+Creston|NC|36.45|-81.65
+Creston|NE|41.71|-97.36
+Creston|OH|40.98|-81.92
+Creston|WA|47.80|-118.53
+Creston|WV|38.94|-81.24
+Crestone|CO|37.95|-105.69
+Crestwood|IL|41.64|-87.74
+Crestwood|KY|38.33|-85.46
+Creswell|NC|35.87|-76.42
+Creswell|OR|43.91|-123.03
+Crete|IL|41.44|-87.60
+Crete|NE|40.62|-96.96
+Creve Coeur|IL|40.64|-89.60
+Crewe|VA|37.17|-78.11
+Criders|VA|38.75|-79.00
+Crimora|VA|38.17|-78.84
+Cripple Creek|CO|38.83|-105.15
+Cripple Creek|VA|36.81|-81.10
+Crisfield|MD|37.98|-75.84
+Crittenden|KY|38.77|-84.60
+Crittenden|NY|42.95|-78.47
+Critz|VA|36.62|-80.13
+Crivitz|WI|45.26|-88.08
+Crocheron|MD|38.24|-76.05
+Crocker|MO|37.94|-92.27
+Crockett|CA|38.05|-122.22
+Crockett|KY|37.99|-83.09
+Crockett|TX|31.32|-95.39
+Crockett|VA|36.88|-81.21
+Crockett Mills|TN|35.87|-89.17
+Crocketts Bluff|AR|34.45|-91.27
+Crocketville|SC|32.92|-81.08
+Crofton|KY|37.03|-87.49
+Crofton|MD|39.01|-76.68
+Crofton|NE|42.74|-97.54
+Croghan|NY|43.91|-75.35
+Cromona|KY|37.19|-82.70
+Crompond|NY|41.30|-73.86
+Cromwell|CT|41.61|-72.67
+Cromwell|IA|41.04|-94.46
+Cromwell|IN|41.38|-85.60
+Cromwell|KY|37.34|-86.77
+Cromwell|MN|46.67|-92.87
+Cromwell|OK|35.34|-96.45
+Crook|CO|40.87|-102.85
+Crooked Creek|AK|61.82|-158.00
+Crooks|SD|43.67|-96.82
+Crookston|MN|47.78|-96.59
+Crookston|NE|42.93|-100.77
+Crooksville|OH|39.76|-82.08
+Cropsey|IL|40.60|-88.49
+Cropseyville|NY|42.77|-73.47
+Cropwell|AL|33.53|-86.30
+Crosby|MN|46.51|-93.99
+Crosby|MS|31.29|-91.18
+Crosby|ND|48.88|-103.27
+Crosby|PA|41.75|-78.39
+Crosby|TX|29.92|-95.06
+Crosbyton|TX|33.66|-101.23
+Cross|SC|33.34|-80.19
+Cross Anchor|SC|34.64|-81.86
+Cross City|FL|29.64|-83.20
+Cross Fork|PA|41.47|-77.81
+Cross Hill|SC|34.27|-81.98
+Cross Junction|VA|39.37|-78.31
+Cross Plains|IN|38.95|-85.21
+Cross Plains|TN|36.55|-86.68
+Cross Plains|TX|32.15|-99.19
+Cross Plains|WI|43.11|-89.64
+Cross River|NY|41.27|-73.60
+Cross Timbers|MO|38.02|-93.20
+Cross Village|MI|45.63|-85.04
+Crossett|AR|33.16|-92.00
+Crosslake|MN|46.68|-94.11
+Crossnore|NC|36.02|-81.93
+Crossroads|NM|33.53|-103.36
+Crossville|AL|34.26|-86.03
+Crossville|IL|38.17|-88.06
+Croswell|MI|43.26|-82.63
+Crothersville|IN|38.81|-85.85
+Croton|OH|40.24|-82.70
+Croton Falls|NY|41.35|-73.66
+Crouse|NC|35.42|-81.31
+Crouseville|ME|46.76|-68.10
+Crow Agency|MT|45.63|-107.50
+Crowder|MS|34.17|-90.14
+Crowder|OK|35.13|-95.66
+Crowell|TX|33.99|-99.70
+Crowheart|WY|43.37|-109.30
+Crowley|TX|32.58|-97.37
+Crown|PA|41.39|-79.27
+Crown City|OH|38.61|-82.27
+Crown King|AZ|34.22|-112.33
+Crown Point|NY|43.95|-73.47
+Crownpoint|NM|35.72|-108.03
+Crownsville|MD|39.05|-76.59
+Crows Landing|CA|37.42|-121.04
+Crowville|LA|32.24|-91.59
+Croydon|PA|40.09|-74.90
+Croydon|UT|41.07|-111.52
+Crozet|VA|38.13|-78.71
+Crozier|VA|37.67|-77.79
+Crucible|PA|39.95|-79.97
+Cruger|MS|33.31|-90.23
+Crum|WV|37.94|-82.46
+Crum Lynne|PA|39.87|-75.34
+Crump|TN|35.22|-88.32
+Crumpler|NC|36.46|-81.40
+Crumpton|MD|39.23|-75.92
+Crumrod|AR|34.13|-90.98
+Crystal|MI|43.26|-84.90
+Crystal|ND|48.59|-97.67
+Crystal Bay|MN|44.95|-93.58
+Crystal Bay|NV|39.23|-120.00
+Crystal Beach|FL|28.09|-82.78
+Crystal City|MO|38.23|-90.38
+Crystal City|TX|28.69|-99.83
+Crystal Falls|MI|46.11|-88.35
+Crystal Hill|VA|36.85|-78.92
+Crystal Lake|IA|43.22|-93.79
+Crystal Spring|PA|39.92|-78.23
+Crystal Springs|FL|28.18|-82.15
+Crystal Springs|MS|31.99|-90.37
+Cub Run|KY|37.31|-86.08
+Cuba|AL|32.41|-88.36
+Cuba|IL|40.50|-90.18
+Cuba|KS|39.80|-97.45
+Cuba|MO|38.09|-91.41
+Cuba|NM|36.05|-107.19
+Cuba|NY|42.19|-78.28
+Cuba|OH|39.36|-83.86
+Cuba City|WI|42.60|-90.47
+Cubero|NM|35.09|-107.52
+Cucumber|WV|37.28|-81.63
+Cudahy|WI|42.95|-87.86
+Cuddebackville|NY|41.48|-74.60
+Cuddy|PA|40.35|-80.17
+Cuero|TX|29.09|-97.28
+Cuervo|NM|35.03|-104.41
+Culberson|NC|34.99|-84.17
+Culbertson|MT|48.15|-104.51
+Culbertson|NE|40.22|-100.85
+Culdesac|ID|46.38|-116.65
+Cullen|LA|32.97|-93.45
+Cullen|VA|37.16|-78.65
+Culleoka|TN|35.47|-87.00
+Culloden|GA|32.90|-84.06
+Culloden|WV|38.42|-82.07
+Cullom|IL|40.88|-88.28
+Cullowhee|NC|35.24|-83.15
+Culpeper|VA|38.51|-77.99
+Culver|IN|41.22|-86.43
+Culver|OR|44.48|-121.23
+Cumberland|IA|41.26|-94.87
+Cumberland|KY|36.97|-82.98
+Cumberland|NC|35.00|-78.97
+Cumberland|OH|39.85|-81.66
+Cumberland|RI|41.95|-71.42
+Cumberland|VA|37.50|-78.26
+Cumberland|WI|45.54|-92.03
+Cumberland Center|ME|43.80|-70.26
+Cumberland City|TN|36.37|-87.63
+Cumberland Foreside|ME|43.76|-70.20
+Cumberland Furnace|TN|36.27|-87.39
+Cumberland Gap|TN|36.55|-83.68
+Cumbola|PA|40.71|-76.14
+Cumby|TX|33.11|-95.79
+Cummaquid|MA|41.70|-70.28
+Cumming|IA|41.48|-93.75
+Cummings|KS|39.48|-95.29
+Cummings|ND|47.54|-96.99
+Cummington|MA|42.46|-72.92
+Cumnock|NC|35.47|-79.17
+Cuney|TX|32.04|-95.42
+Cunningham|KS|37.63|-98.36
+Cunningham|KY|36.90|-88.87
+Cunningham|TN|36.38|-87.42
+Cunningham|TX|33.41|-95.37
+Curdsville|KY|37.73|-87.33
+Curlew|IA|42.96|-94.80
+Curlew|WA|48.91|-118.65
+Curllsville|PA|41.20|-79.45
+Curran|MI|44.73|-83.83
+Currie|MN|44.09|-95.70
+Currie|NC|34.45|-78.09
+Currituck|NC|36.44|-76.01
+Curryville|MO|39.33|-91.35
+Curryville|PA|40.28|-78.34
+Curtice|OH|41.65|-83.29
+Curtis|AR|34.01|-93.10
+Curtis|MI|46.20|-85.79
+Curtis|NE|40.61|-100.51
+Curtis|WA|46.50|-123.15
+Curtis Bay|MD|39.21|-76.56
+Curtiss|WI|44.96|-90.46
+Curtisville|PA|40.64|-79.85
+Curwensville|PA|40.97|-78.53
+Cushing|IA|42.46|-95.68
+Cushing|ME|43.99|-69.27
+Cushing|MN|46.20|-94.62
+Cushing|OK|35.98|-96.75
+Cushing|TX|31.80|-94.85
+Cushing|WI|45.56|-92.62
+Cushman|AR|35.87|-91.75
+Cusick|WA|48.39|-117.33
+Cusseta|AL|32.78|-85.28
+Cusseta|GA|32.30|-84.76
+Custar|OH|41.30|-83.83
+Custer|KY|37.74|-86.24
+Custer|MI|43.93|-86.18
+Custer|MT|46.13|-107.60
+Custer|SD|43.66|-103.43
+Custer|WA|48.94|-122.62
+Custer|WI|44.57|-89.42
+Custer City|OK|35.69|-98.91
+Custer City|PA|41.91|-78.65
+Cut Bank|MT|48.66|-112.37
+Cut Off|LA|29.52|-90.34
+Cutchogue|NY|41.01|-72.48
+Cuthbert|GA|31.77|-84.79
+Cutler|CA|36.52|-119.29
+Cutler|IL|38.04|-89.57
+Cutler|IN|40.48|-86.45
+Cutler|ME|44.68|-67.25
+Cutler|OH|39.40|-81.77
+Cutten|CA|40.80|-124.17
+Cuttingsville|VT|43.52|-72.87
+Cuttyhunk|MA|41.42|-70.93
+Cyclone|PA|41.82|-78.60
+Cyclone|WV|37.73|-81.69
+Cygnet|OH|41.24|-83.64
+Cylinder|IA|43.15|-94.51
+Cynthiana|IN|38.19|-87.70
+Cynthiana|KY|38.40|-84.29
+Cynthiana|OH|39.17|-83.35
+Cypress|CA|33.82|-118.04
+Cypress|FL|30.72|-85.08
+Cypress|IL|37.37|-88.97
+Cypress Inn|TN|35.06|-87.79
+Cyril|OK|34.90|-98.21
+Cyrus|MN|45.64|-95.71

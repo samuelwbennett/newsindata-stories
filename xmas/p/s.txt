@@ -1,0 +1,2764 @@
+Sacramento|CA|38.58|-121.49
+San Antonio|TX|29.44|-98.46
+San Diego|CA|32.72|-117.16
+Saint Louis|MO|38.64|-90.26
+Seattle|WA|47.61|-122.33
+San Jose|CA|37.33|-121.89
+Salt Lake City|UT|40.69|-111.90
+San Francisco|CA|37.77|-122.42
+Saint Paul|MN|44.97|-93.11
+Shreveport|LA|32.61|-93.75
+Springfield|IL|39.75|-89.61
+Saint Petersburg|FL|27.82|-82.72
+Spokane|WA|47.65|-117.43
+Syracuse|NY|43.04|-76.15
+Stockton|CA|37.97|-121.31
+Springfield|MA|42.12|-72.59
+Sarasota|FL|27.33|-82.52
+Savannah|GA|32.01|-81.08
+Santa Barbara|CA|34.42|-119.70
+Stamford|CT|41.05|-73.54
+Silver Spring|MD|38.99|-77.03
+South Bend|IN|41.67|-86.26
+Springfield|MO|37.21|-93.30
+San Bernardino|CA|34.11|-117.29
+Scottsdale|AZ|33.52|-111.90
+Sioux Falls|SD|43.55|-96.79
+Salem|OR|44.94|-123.02
+Staten Island|NY|40.60|-74.15
+Scranton|PA|41.41|-75.66
+Spring|TX|30.11|-95.47
+Saginaw|MI|43.42|-84.01
+Saint Cloud|MN|45.56|-94.16
+Santa Ana|CA|33.75|-117.87
+Santa Fe|NM|35.66|-105.98
+Santa Monica|CA|34.02|-118.49
+Schenectady|NY|42.81|-73.94
+Sioux City|IA|42.50|-96.38
+Springfield|VA|38.80|-77.24
+Saint Joseph|MO|39.76|-94.84
+Salinas|CA|36.68|-121.66
+San Luis Obispo|CA|35.28|-120.66
+Santa Rosa|CA|38.44|-122.71
+South Lake Tahoe|CA|38.91|-120.00
+Spartanburg|SC|34.94|-81.92
+Suffolk|VA|36.80|-76.58
+San Angelo|TX|31.46|-100.44
+Santa Clara|CA|37.35|-121.96
+Schaumburg|IL|42.03|-88.08
+Sparks|NV|39.55|-119.72
+Saint Augustine|FL|29.93|-81.39
+Sandy|UT|40.59|-111.87
+Santa Cruz|CA|36.99|-122.02
+Shawnee|KS|39.04|-94.72
+Southfield|MI|42.49|-83.22
+Spring Hill|FL|28.48|-82.55
+Springfield|OH|39.93|-83.81
+Saint Cloud|FL|28.25|-81.26
+San Mateo|CA|37.55|-122.32
+San Rafael|CA|37.97|-122.53
+Santa Clarita|CA|34.39|-118.54
+Santa Maria|CA|34.95|-120.44
+Sebring|FL|27.47|-81.44
+Sedona|AZ|34.78|-111.77
+Simi Valley|CA|34.27|-118.78
+Slidell|LA|30.28|-89.78
+Sterling|VA|39.01|-77.43
+Sterling Heights|MI|42.58|-83.03
+Stillwater|OK|36.12|-97.06
+Sugar Land|TX|29.62|-95.63
+Sunnyvale|CA|37.38|-122.02
+Surprise|AZ|33.63|-112.37
+Saint Charles|MO|38.77|-90.53
+Saint George|UT|37.10|-113.58
+Salisbury|MD|38.39|-75.63
+Salisbury|NC|35.67|-80.48
+San Marcos|CA|33.14|-117.17
+San Pedro|CA|33.76|-118.30
+Seminole|FL|27.85|-82.79
+Sherman Oaks|CA|34.15|-118.45
+Sierra Vista|AZ|31.55|-110.27
+Spring Valley|CA|32.74|-117.00
+Springdale|AR|36.18|-94.14
+State College|PA|40.79|-77.86
+Statesboro|GA|32.44|-81.78
+Stone Mountain|GA|33.80|-84.18
+Stuart|FL|27.18|-80.23
+Summerville|SC|33.01|-80.18
+Sumter|SC|33.91|-80.36
+Saint Clair Shores|MI|42.49|-82.90
+Salem|VA|37.29|-80.07
+San Clemente|CA|33.44|-117.62
+San Gabriel|CA|34.10|-118.10
+San Jacinto|CA|33.79|-116.96
+San Leandro|CA|37.70|-122.15
+San Tan Valley|AZ|33.19|-111.53
+Sanford|FL|28.80|-81.28
+Sanford|NC|35.47|-79.17
+Searcy|AR|35.25|-91.73
+Sebastian|FL|27.79|-80.54
+Selma|AL|32.42|-87.02
+Seneca|SC|34.69|-82.95
+Sevierville|TN|35.85|-83.54
+Shasta Lake|CA|40.69|-122.37
+Shawnee|OK|35.33|-96.93
+Sheboygan|WI|43.74|-87.72
+Shelby|NC|35.29|-81.54
+Shelbyville|TN|35.49|-86.46
+Sherman|TX|33.64|-96.61
+Smyrna|GA|33.86|-84.54
+Snohomish|WA|47.90|-122.07
+Somerset|KY|37.10|-84.54
+Somerville|MA|42.39|-71.10
+Southeastern|PA|39.98|-75.75
+Springfield|OR|44.06|-123.02
+Stafford|VA|38.46|-77.43
+Statesville|NC|35.80|-80.89
+Steamboat Springs|CO|40.62|-106.86
+Stevens Point|WI|44.52|-89.53
+Sulphur|LA|30.22|-93.36
+Sun City|AZ|33.61|-112.28
+Safford|AZ|32.81|-109.69
+Saint Albans|VT|44.81|-73.09
+Saint Charles|IL|41.93|-88.35
+Salem|MA|42.58|-70.89
+Salina|KS|38.83|-97.63
+Sammamish|WA|47.61|-122.04
+San Anselmo|CA|37.98|-122.57
+San Fernando|CA|34.28|-118.44
+San Juan Capistrano|CA|33.50|-117.66
+San Marcos|TX|29.96|-97.97
+San Marino|CA|34.12|-118.11
+San Quentin|CA|37.94|-122.48
+San Ramon|CA|37.76|-121.93
+San Ysidro|CA|32.91|-116.80
+Sandusky|OH|41.44|-82.71
+Santa Fe|TX|29.39|-95.10
+Santa Fe Springs|CA|33.95|-118.08
+Santa Paula|CA|34.35|-119.07
+Santee|CA|32.84|-116.98
+Sapulpa|OK|36.01|-96.10
+Saratoga|CA|37.27|-122.03
+Sausalito|CA|37.86|-122.49
+Sayreville|NJ|40.45|-74.38
+Scarborough|ME|43.58|-70.31
+Scotts Valley|CA|37.06|-122.01
+Scottsbluff|NE|41.87|-103.66
+Scottsboro|AL|34.68|-86.10
+Sebastopol|CA|38.40|-122.83
+Secaucus|NJ|40.76|-74.07
+Sedalia|MO|38.70|-93.23
+Seffner|FL|27.93|-82.36
+Seguin|TX|29.59|-97.97
+Seminole|OK|35.24|-96.67
+Sewanee|TN|35.19|-85.91
+Shallotte|NC|33.95|-78.41
+Shelbyville|KY|38.21|-85.22
+Shenandoah|IA|40.76|-95.37
+Shepherdsville|KY|38.00|-85.70
+Show Low|AZ|34.30|-110.02
+Shrewsbury|MA|42.32|-71.81
+Sidney|NE|41.18|-102.99
+Sidney|OH|40.29|-84.16
+Sierra Madre|CA|34.16|-118.05
+Silver City|NM|32.76|-108.21
+Silver Springs|FL|29.24|-82.03
+Silverdale|WA|47.68|-122.71
+Silverthorne|CO|39.70|-106.16
+Simpsonville|SC|34.72|-82.27
+Skokie|IL|42.04|-87.74
+Smithfield|VA|36.94|-76.66
+Snellville|GA|33.84|-84.02
+Snyder|TX|32.73|-100.92
+Soddy Daisy|TN|35.24|-85.19
+Solvang|CA|34.66|-120.14
+Somerset|MA|41.74|-71.16
+Somerset|NJ|40.50|-74.49
+Somerset|PA|39.99|-79.06
+South Burlington|VT|44.45|-73.13
+South Charleston|WV|38.37|-81.70
+South Jordan|UT|40.56|-111.94
+South Pasadena|CA|34.11|-118.15
+South Portland|ME|43.64|-70.26
+South San Francisco|CA|37.66|-122.42
+Southampton|NY|40.89|-72.40
+Southaven|MS|34.96|-89.96
+Southern Md Facility|MD|38.83|-76.88
+Southern Pines|NC|35.22|-79.41
+Spanish Fort|AL|30.69|-87.90
+Spearfish|SD|44.50|-103.87
+Spotsylvania|VA|38.22|-77.67
+Stacy|MN|45.40|-93.00
+Stafford|TX|29.62|-95.56
+Starkville|MS|33.46|-88.83
+Staunton|VA|38.16|-79.06
+Stennis Space Center|MS|30.40|-89.50
+Stephentown|NY|42.57|-73.39
+Stephenville|TX|32.22|-98.22
+Steubenville|OH|40.36|-80.66
+Stillwater|MN|45.04|-92.92
+Stockbridge|MA|42.35|-73.28
+Stony Brook|NY|40.92|-73.13
+Storrs Mansfield|CT|41.80|-72.25
+Strasburg|VA|39.03|-78.36
+Stratford|CT|41.20|-73.13
+Strongsville|OH|41.31|-81.84
+Studio City|CA|34.15|-118.39
+Suffield|CT|41.99|-72.65
+Suitland|MD|38.85|-76.92
+Sulphur Springs|TX|33.14|-95.60
+Summerfield|FL|29.00|-82.02
+Summit|NJ|40.72|-74.36
+Sumner|WA|47.14|-122.17
+Sun City|CA|33.73|-117.18
+Sun City Center|FL|27.72|-82.40
+Sun City West|AZ|33.67|-112.35
+Sun Prairie|WI|43.19|-89.24
+Sun Valley|CA|34.22|-118.37
+Sun Valley|ID|43.64|-114.33
+Sunland|CA|34.26|-118.32
+Susanville|CA|40.41|-120.65
+Sylacauga|AL|33.17|-86.31
+Sylmar|CA|34.31|-118.44
+Syosset|NY|40.82|-73.50
+S Coffeyville|OK|36.98|-95.61
+Sabael|NY|43.73|-74.31
+Sabattus|ME|44.11|-70.07
+Sabetha|KS|39.90|-95.81
+Sabillasville|MD|39.68|-77.47
+Sabin|MN|46.77|-96.60
+Sabina|OH|39.49|-83.65
+Sabinal|TX|29.33|-99.48
+Sabine|WV|37.68|-81.50
+Sabine Pass|TX|29.73|-93.89
+Sabinsville|PA|41.84|-77.62
+Sabula|IA|42.07|-90.20
+Sac City|IA|42.43|-94.98
+Sacaton|AZ|33.12|-111.74
+Sachse|TX|32.96|-96.60
+Sackets Harbor|NY|43.94|-76.11
+Saco|ME|43.52|-70.45
+Saco|MT|48.64|-107.43
+Sacramento|KY|37.42|-87.27
+Sacramento|NM|32.81|-105.62
+Sacramento|PA|40.64|-76.61
+Sacred Heart|MN|44.80|-95.35
+Sacul|TX|31.83|-94.92
+Saddle Brook|NJ|40.90|-74.10
+Saddle River|NJ|41.04|-74.10
+Saddlestring|WY|44.50|-106.87
+Sadieville|KY|38.39|-84.54
+Sadler|TX|33.73|-96.84
+Sadorus|IL|39.96|-88.34
+Sadsburyville|PA|39.99|-75.89
+Saegertown|PA|41.73|-80.15
+Safety Harbor|FL|28.01|-82.70
+Saffell|AR|35.88|-91.30
+Safford|AL|32.30|-87.37
+Sag Harbor|NY|40.98|-72.31
+Sagamore|MA|41.77|-70.53
+Sagamore|PA|40.78|-79.23
+Sagamore Beach|MA|41.79|-70.52
+Sagaponack|NY|40.93|-72.27
+Sage|AR|36.07|-91.79
+Saginaw|AL|33.21|-86.78
+Saginaw|MN|46.88|-92.39
+Saginaw|MO|37.02|-94.47
+Sagle|ID|48.20|-116.55
+Sagola|MI|46.08|-88.07
+Saguache|CO|38.10|-106.19
+Sahuarita|AZ|31.95|-111.00
+Sailor Springs|IL|38.76|-88.36
+Saint Agatha|ME|47.24|-68.32
+Saint Albans|ME|44.93|-69.40
+Saint Albans|MO|38.58|-90.78
+Saint Albans|NY|40.70|-73.76
+Saint Albans|WV|38.38|-81.83
+Saint Albans Bay|VT|44.81|-73.14
+Saint Amant|LA|30.24|-90.84
+Saint Ann|MO|38.73|-90.39
+Saint Anne|IL|41.05|-87.66
+Saint Ansgar|IA|43.41|-92.92
+Saint Anthony|IA|42.15|-93.18
+Saint Anthony|ID|43.96|-111.70
+Saint Anthony|IN|38.32|-86.82
+Saint Anthony|ND|46.59|-100.90
+Saint Augustine|IL|40.73|-90.38
+Saint Benedict|LA|30.53|-90.11
+Saint Benedict|OR|44.98|-122.46
+Saint Benedict|PA|40.63|-78.73
+Saint Bernard|LA|29.86|-89.84
+Saint Bernice|IN|39.88|-87.44
+Saint Bonaventure|NY|42.08|-78.47
+Saint Boniface|PA|40.67|-78.68
+Saint Bonifacius|MN|44.90|-93.75
+Saint Catharine|KY|37.77|-85.20
+Saint Charles|AR|34.39|-91.15
+Saint Charles|IA|41.29|-93.82
+Saint Charles|ID|42.11|-111.39
+Saint Charles|KY|37.16|-87.57
+Saint Charles|MI|43.29|-84.16
+Saint Charles|MN|43.96|-92.05
+Saint Charles|SD|43.09|-99.09
+Saint Charles|VA|36.83|-83.05
+Saint Clair|MI|42.83|-82.51
+Saint Clair|MN|44.08|-93.86
+Saint Clair|MO|38.33|-90.97
+Saint Clair|PA|40.72|-76.19
+Saint Clairsville|OH|40.08|-80.98
+Saint Cloud|WI|43.81|-88.18
+Saint Croix|IN|38.18|-86.61
+Saint Croix Falls|WI|45.51|-92.61
+Saint David|AZ|31.90|-110.22
+Saint David|IL|40.49|-90.05
+Saint David|ME|47.33|-68.23
+Saint Donatus|IA|42.32|-90.49
+Saint Edward|NE|41.57|-97.88
+Saint Elizabeth|MO|38.27|-92.26
+Saint Elmo|AL|30.50|-88.25
+Saint Elmo|IL|39.03|-88.86
+Saint Francis|AR|36.45|-90.15
+Saint Francis|KS|39.68|-101.91
+Saint Francis|KY|37.60|-85.43
+Saint Francis|ME|47.14|-68.95
+Saint Francis|MN|45.39|-93.36
+Saint Francis|SD|43.14|-100.91
+Saint Francis|WI|42.97|-87.87
+Saint Francisville|IL|38.59|-87.65
+Saint Francisville|LA|30.87|-91.42
+Saint Gabriel|LA|30.25|-91.09
+Saint George|GA|30.52|-82.04
+Saint George|KS|39.21|-96.43
+Saint George|SC|33.18|-80.57
+Saint George Island|AK|56.59|-169.62
+Saint Georges|DE|39.56|-75.65
+Saint Germain|WI|45.92|-89.49
+Saint Hedwig|TX|29.44|-98.20
+Saint Helen|MI|44.37|-84.42
+Saint Helena|CA|38.51|-122.46
+Saint Helena|NE|42.80|-97.30
+Saint Helena Island|SC|32.37|-80.54
+Saint Helens|KY|37.58|-83.65
+Saint Helens|OR|45.86|-122.83
+Saint Henry|OH|40.41|-84.63
+Saint Hilaire|MN|48.01|-96.22
+Saint Ignace|MI|46.00|-84.70
+Saint Ignatius|MT|47.33|-114.08
+Saint Inigoes|MD|38.14|-76.41
+Saint Jacob|IL|38.71|-89.79
+Saint James|LA|30.03|-90.86
+Saint James|MD|39.57|-77.76
+Saint James|MN|43.99|-94.62
+Saint James|MO|38.01|-91.61
+Saint James|NY|40.88|-73.16
+Saint James City|FL|26.53|-82.09
+Saint Jo|TX|33.74|-97.56
+Saint Joe|AR|35.99|-92.79
+Saint Joe|IN|41.32|-84.90
+Saint John|IN|41.45|-87.48
+Saint John|ND|48.94|-99.76
+Saint John|WA|47.08|-117.57
+Saint Johns|AZ|34.50|-109.38
+Saint Johns|FL|30.08|-81.55
+Saint Johns|MI|43.01|-84.57
+Saint Johns|OH|40.56|-84.08
+Saint Johns|PA|41.03|-76.01
+Saint Johnsbury|VT|44.43|-72.01
+Saint Johnsbury Center|VT|44.46|-72.02
+Saint Johnsville|NY|43.02|-74.65
+Saint Joseph|IL|40.12|-88.05
+Saint Joseph|LA|31.92|-91.28
+Saint Joseph|MI|42.06|-86.48
+Saint Joseph|MN|45.57|-94.34
+Saint Joseph|TN|35.04|-87.50
+Saint Landry|LA|30.90|-92.30
+Saint Lawrence|SD|44.52|-98.88
+Saint Leo|FL|28.33|-82.27
+Saint Leonard|MD|38.45|-76.51
+Saint Libory|IL|38.36|-89.71
+Saint Libory|NE|41.09|-98.36
+Saint Louis|MI|43.43|-84.60
+Saint Louis|OK|35.06|-96.84
+Saint Louisville|OH|40.18|-82.36
+Saint Lucas|IA|43.07|-91.93
+Saint Marie|MT|48.40|-106.54
+Saint Maries|ID|47.30|-116.57
+Saint Marks|FL|30.16|-84.21
+Saint Martin|MN|45.50|-94.67
+Saint Martinville|LA|30.22|-91.78
+Saint Mary|KY|37.58|-85.36
+Saint Mary|MO|37.83|-89.98
+Saint Mary Of The Woods|IN|39.51|-87.47
+Saint Marys|AK|62.12|-163.24
+Saint Marys|GA|30.73|-81.55
+Saint Marys|IA|41.31|-93.74
+Saint Marys|KS|39.20|-96.07
+Saint Marys|OH|40.54|-84.39
+Saint Marys|PA|41.43|-78.55
+Saint Marys|WV|39.39|-81.17
+Saint Marys City|MD|38.19|-76.43
+Saint Matthews|SC|33.70|-80.87
+Saint Maurice|LA|31.76|-92.96
+Saint Meinrad|IN|38.17|-86.81
+Saint Michael|AK|63.48|-162.11
+Saint Michael|MN|45.21|-93.66
+Saint Michael|ND|47.98|-98.87
+Saint Michael|PA|40.34|-78.77
+Saint Michaels|AZ|35.64|-109.10
+Saint Michaels|MD|38.78|-76.22
+Saint Nazianz|WI|44.01|-87.92
+Saint Olaf|IA|42.92|-91.38
+Saint Onge|SD|44.55|-103.72
+Saint Paris|OH|40.11|-83.96
+Saint Patrick|MO|40.43|-91.69
+Saint Paul|AR|35.85|-93.73
+Saint Paul|IA|40.77|-91.52
+Saint Paul|IN|39.43|-85.60
+Saint Paul|KS|37.52|-95.17
+Saint Paul|NE|41.22|-98.44
+Saint Paul|OR|45.20|-122.97
+Saint Paul|VA|36.93|-82.34
+Saint Paul Island|AK|57.18|-170.28
+Saint Paul Park|MN|44.83|-92.99
+Saint Pauls|NC|34.80|-78.97
+Saint Peter|IL|38.87|-88.86
+Saint Peter|MN|44.34|-93.98
+Saint Peters|MO|38.78|-90.62
+Saint Peters|PA|40.19|-75.73
+Saint Petersburg|PA|41.16|-79.65
+Saint Regis|MT|47.34|-115.17
+Saint Regis Falls|NY|44.66|-74.52
+Saint Robert|MO|37.83|-92.13
+Saint Rose|LA|29.96|-90.31
+Saint Simons Island|GA|31.23|-81.35
+Saint Stephen|MN|45.71|-94.28
+Saint Stephen|SC|33.34|-79.92
+Saint Stephens|AL|31.53|-88.05
+Saint Stephens|WY|42.98|-108.42
+Saint Stephens Church|VA|37.85|-77.06
+Saint Thomas|MO|38.39|-92.19
+Saint Thomas|ND|48.63|-97.45
+Saint Thomas|PA|39.92|-77.79
+Saint Vincent|MN|48.95|-97.17
+Saint Vrain|NM|34.48|-103.47
+Saint Xavier|MT|45.40|-107.89
+Sainte Genevieve|MO|37.87|-90.18
+Sainte Marie|IL|38.93|-88.03
+Salado|AR|35.69|-91.60
+Salado|TX|30.95|-97.53
+Salamanca|NY|42.16|-78.73
+Salamonia|IN|40.38|-84.87
+Salcha|AK|64.51|-146.95
+Sale City|GA|31.26|-84.04
+Sale Creek|TN|35.39|-85.10
+Salem|AL|32.62|-85.18
+Salem|AR|36.38|-91.88
+Salem|CT|41.50|-72.27
+Salem|FL|29.85|-83.44
+Salem|IA|40.86|-91.63
+Salem|IL|38.63|-88.95
+Salem|IN|38.61|-86.08
+Salem|KY|37.26|-88.27
+Salem|MI|42.41|-83.58
+Salem|MO|37.62|-91.53
+Salem|NE|40.06|-95.73
+Salem|NH|42.78|-71.22
+Salem|NJ|39.56|-75.45
+Salem|NM|32.71|-107.22
+Salem|NY|43.18|-73.33
+Salem|OH|40.90|-80.86
+Salem|SC|34.87|-82.96
+Salem|SD|43.74|-97.38
+Salem|UT|40.01|-111.60
+Salem|WI|42.57|-88.13
+Salem|WV|39.28|-80.56
+Salemburg|NC|35.05|-78.47
+Salesville|OH|40.01|-81.37
+Salford|PA|40.30|-75.45
+Salfordville|PA|40.29|-75.44
+Salida|CA|37.71|-121.09
+Salida|CO|38.53|-106.00
+Salina|OK|36.31|-95.12
+Salina|PA|40.52|-79.50
+Salina|UT|38.96|-111.88
+Saline|LA|32.20|-92.92
+Saline|MI|42.17|-83.78
+Salineno|TX|26.52|-99.11
+Salineville|OH|40.62|-80.83
+Salisbury|CT|42.00|-73.42
+Salisbury|MA|42.85|-70.86
+Salisbury|MO|39.43|-92.80
+Salisbury|NH|43.41|-71.70
+Salisbury|PA|39.75|-79.08
+Salisbury|VT|43.90|-73.10
+Salisbury Center|NY|43.16|-74.78
+Salisbury Mills|NY|41.45|-74.12
+Salix|IA|42.33|-96.29
+Salix|PA|40.30|-78.78
+Salkum|WA|46.53|-122.63
+Salley|SC|33.60|-81.32
+Sallis|MS|33.00|-89.76
+Sallisaw|OK|35.49|-94.78
+Salmon|ID|45.16|-113.88
+Salol|MN|48.85|-95.54
+Salome|AZ|33.75|-113.57
+Salsbury Cove|ME|44.43|-68.28
+Salt Flat|TX|31.82|-105.22
+Salt Lick|KY|38.10|-83.63
+Salt Point|NY|41.80|-73.80
+Salt Rock|WV|38.33|-82.25
+Salter Path|NC|34.69|-76.89
+Salters|SC|33.56|-79.83
+Saltese|MT|47.41|-115.51
+Saltillo|MS|34.38|-88.67
+Saltillo|PA|40.21|-78.01
+Saltillo|TN|35.38|-88.25
+Saltillo|TX|33.18|-95.34
+Salton City|CA|33.31|-115.96
+Saltsburg|PA|40.54|-79.40
+Saltville|VA|36.89|-81.74
+Saluda|NC|35.24|-82.33
+Saluda|SC|34.02|-81.78
+Saluda|VA|37.59|-76.59
+Salvisa|KY|37.92|-84.86
+Salvo|NC|35.55|-75.47
+Salyer|CA|40.86|-123.57
+Salyersville|KY|37.73|-83.03
+Samantha|AL|33.31|-87.45
+Samaria|MI|41.81|-83.58
+Samburg|TN|36.38|-89.35
+Samnorwood|TX|35.05|-100.28
+Samoa|CA|40.80|-124.19
+Samson|AL|31.10|-86.07
+San Acacia|NM|34.23|-106.90
+San Andreas|CA|38.19|-120.64
+San Antonio|FL|28.34|-82.29
+San Antonio|NM|33.82|-106.83
+San Ardo|CA|35.99|-120.86
+San Augustine|TX|31.52|-94.13
+San Benito|TX|26.13|-97.64
+San Bruno|CA|37.62|-122.43
+San Carlos|AZ|33.35|-110.45
+San Carlos|CA|37.50|-122.27
+San Cristobal|NM|36.61|-105.64
+San Diego|TX|27.77|-98.25
+San Dimas|CA|34.10|-117.82
+San Elizario|TX|31.55|-106.25
+San Felipe|TX|29.80|-96.10
+San Fidel|NM|35.08|-107.60
+San Geronimo|CA|38.01|-122.66
+San Gregorio|CA|37.33|-122.36
+San Isidro|TX|26.72|-98.45
+San Joaquin|CA|36.61|-120.19
+San Jon|NM|35.12|-103.28
+San Jose|IL|40.30|-89.69
+San Jose|NM|35.46|-105.44
+San Juan|TX|26.20|-98.15
+San Juan Bautista|CA|36.85|-121.53
+San Lorenzo|CA|37.68|-122.13
+San Lucas|CA|36.13|-121.02
+San Luis|AZ|32.49|-114.78
+San Luis|CO|37.11|-105.48
+San Luis Rey|CA|33.23|-117.32
+San Manuel|AZ|32.62|-110.60
+San Martin|CA|37.09|-121.60
+San Mateo|FL|29.59|-81.59
+San Miguel|CA|35.90|-120.59
+San Miguel|NM|32.16|-106.73
+San Pablo|CA|37.97|-122.34
+San Patricio|NM|33.39|-105.35
+San Perlita|TX|26.50|-97.64
+San Pierre|IN|41.21|-86.87
+San Rafael|NM|35.11|-107.88
+San Saba|TX|31.16|-98.73
+San Simeon|CA|35.67|-121.14
+San Simon|AZ|32.04|-109.17
+San Ygnacio|TX|27.04|-99.44
+San Ysidro|NM|35.56|-106.77
+Sanborn|IA|43.19|-95.66
+Sanborn|MN|44.22|-95.13
+Sanborn|ND|46.93|-98.23
+Sanborn|NY|43.14|-78.88
+Sanbornton|NH|43.55|-71.60
+Sanbornville|NH|43.55|-71.02
+Sand Coulee|MT|47.40|-111.17
+Sand Creek|MI|41.83|-84.10
+Sand Creek|WI|45.17|-91.69
+Sand Fork|WV|38.91|-80.75
+Sand Lake|MI|43.30|-85.54
+Sand Lake|NY|42.64|-73.50
+Sand Point|AK|55.32|-160.49
+Sand Springs|MT|47.10|-107.49
+Sand Springs|OK|36.13|-96.14
+Sandborn|IN|38.88|-87.20
+Sanders|AZ|35.22|-109.33
+Sanders|KY|38.66|-84.97
+Sanders|MT|46.29|-107.10
+Sanderson|FL|30.25|-82.27
+Sanderson|TX|30.12|-102.40
+Sandersville|GA|32.98|-82.84
+Sandersville|MS|31.79|-89.04
+Sandgap|KY|37.49|-84.09
+Sandhill|MS|32.50|-89.87
+Sandia|TX|28.02|-97.87
+Sandia Park|NM|35.17|-106.32
+Sandisfield|MA|42.11|-73.12
+Sandoval|IL|38.61|-89.11
+Sandown|NH|42.93|-71.19
+Sandpoint|ID|48.31|-116.53
+Sandston|VA|37.52|-77.28
+Sandstone|MN|46.13|-92.59
+Sandstone|WV|37.76|-80.87
+Sandusky|MI|43.41|-82.84
+Sandusky|NY|42.49|-78.37
+Sandwich|IL|41.64|-88.64
+Sandwich|MA|41.71|-70.48
+Sandy|OR|45.38|-122.22
+Sandy Creek|NY|43.65|-76.13
+Sandy Hook|CT|41.41|-73.25
+Sandy Hook|KY|38.13|-83.08
+Sandy Hook|MS|31.05|-89.82
+Sandy Hook|VA|37.75|-77.91
+Sandy Lake|PA|41.34|-80.05
+Sandy Level|VA|36.99|-79.56
+Sandy Point|ME|44.51|-68.81
+Sandy Point|VA|38.07|-76.55
+Sandy Ridge|NC|36.49|-80.09
+Sandy Ridge|PA|40.81|-78.24
+Sandy Spring|MD|39.15|-77.03
+Sandy Springs|SC|34.60|-82.76
+Sandyville|OH|40.64|-81.37
+Sandyville|WV|38.91|-81.65
+Sanford|CO|37.26|-105.90
+Sanford|ME|43.43|-70.76
+Sanford|MI|43.72|-84.40
+Sanford|TX|35.70|-101.53
+Sanford|VA|37.92|-75.68
+Sanger|CA|36.72|-119.55
+Sanger|TX|33.36|-97.18
+Sangerfield|NY|42.92|-75.35
+Sangerville|ME|45.14|-69.32
+Sanibel|FL|26.45|-82.09
+Sanostee|NM|36.42|-108.87
+Santa|ID|47.15|-116.43
+Santa Anna|TX|31.72|-99.32
+Santa Clara|NM|32.78|-108.15
+Santa Clara|UT|37.13|-113.68
+Santa Claus|IN|38.12|-86.93
+Santa Cruz|NM|35.99|-106.03
+Santa Elena|TX|26.58|-98.51
+Santa Fe|MO|39.40|-91.83
+Santa Fe|TN|35.76|-87.15
+Santa Margarita|CA|35.36|-120.26
+Santa Maria|TX|26.08|-97.85
+Santa Rita Park|CA|37.19|-120.65
+Santa Rosa|NM|34.85|-104.59
+Santa Rosa|TX|26.26|-97.83
+Santa Rosa Beach|FL|30.37|-86.25
+Santa Teresa|NM|31.84|-106.68
+Santa Ynez|CA|34.62|-120.07
+Santa Ysabel|CA|33.15|-116.70
+Santaquin|UT|39.97|-111.80
+Santee|SC|33.48|-80.48
+Santiago|MN|45.54|-93.82
+Santo|TX|32.60|-98.18
+Santo Domingo Pueblo|NM|35.53|-106.34
+Sapello|NM|35.76|-105.11
+Sapelo Island|GA|31.40|-81.28
+Sapphire|NC|35.07|-83.00
+Saragosa|TX|31.04|-103.64
+Sarah|MS|34.59|-90.16
+Sarah Ann|WV|37.71|-81.99
+Sarahsville|OH|39.82|-81.42
+Saraland|AL|30.83|-88.09
+Saranac|MI|42.94|-85.20
+Saranac|NY|44.70|-73.75
+Saranac Lake|NY|44.32|-74.13
+Saratoga|AR|33.76|-93.88
+Saratoga|IN|40.23|-84.92
+Saratoga|NC|35.65|-77.78
+Saratoga|TX|30.28|-94.53
+Saratoga|WY|41.50|-106.75
+Saratoga Springs|NY|43.07|-73.74
+Saratoga Springs|UT|40.35|-111.90
+Sarcoxie|MO|37.07|-94.12
+Sardinia|NY|42.53|-78.52
+Sardinia|OH|38.98|-83.80
+Sardinia|SC|33.83|-80.08
+Sardis|AL|32.28|-86.99
+Sardis|GA|32.98|-81.77
+Sardis|MS|34.43|-89.92
+Sardis|OH|39.65|-80.92
+Sardis|TN|35.44|-88.31
+Sarepta|LA|32.94|-93.44
+Sargeant|MN|43.81|-92.76
+Sargent|GA|33.43|-84.87
+Sargent|NE|41.65|-99.38
+Sargents|CO|38.40|-106.42
+Sargentville|ME|44.31|-68.69
+Sarita|TX|27.15|-97.86
+Sarles|ND|48.95|-99.00
+Sarona|WI|45.71|-91.76
+Saronville|NE|40.60|-97.94
+Sartell|MN|45.63|-94.21
+Sarver|PA|40.71|-79.74
+Sasabe|AZ|31.49|-111.54
+Sasakwa|OK|34.95|-96.54
+Sassafras|KY|37.22|-83.06
+Sassamansville|PA|40.34|-75.58
+Sasser|GA|31.72|-84.35
+Satanta|KS|37.44|-100.97
+Satartia|MS|32.61|-90.60
+Satellite Beach|FL|28.18|-80.60
+Satin|TX|31.36|-97.01
+Satsop|WA|47.00|-123.48
+Satsuma|AL|30.85|-88.05
+Satsuma|FL|29.56|-81.64
+Saucier|MS|30.60|-89.15
+Saugatuck|MI|42.65|-86.17
+Saugerties|NY|42.07|-73.98
+Saugus|MA|42.46|-71.01
+Sauk Centre|MN|45.73|-94.97
+Sauk City|WI|43.27|-89.74
+Sauk Rapids|MN|45.60|-94.16
+Saukville|WI|43.39|-87.96
+Saul|KY|37.33|-83.39
+Saulsbury|TN|35.05|-89.08
+Saulsville|WV|37.64|-81.46
+Sault Sainte Marie|MI|46.42|-84.29
+Saunderstown|RI|41.51|-71.44
+Saunemin|IL|40.89|-88.41
+Sauquoit|NY|43.01|-75.26
+Sautee Nacoochee|GA|34.72|-83.69
+Savage|MD|39.14|-76.82
+Savage|MN|44.76|-93.34
+Savage|MT|47.52|-104.28
+Savanna|IL|42.10|-90.14
+Savanna|OK|34.84|-95.84
+Savannah|MO|39.92|-94.83
+Savannah|NY|43.09|-76.76
+Savannah|OH|40.97|-82.37
+Savannah|TN|35.20|-88.20
+Saverton|MO|39.65|-91.27
+Savery|WY|41.04|-107.42
+Savona|NY|42.30|-77.21
+Savonburg|KS|37.75|-95.15
+Savoonga|AK|63.68|-170.47
+Savoy|IL|40.07|-88.25
+Savoy|MA|42.58|-73.02
+Savoy|TX|33.61|-96.35
+Sawyer|KS|37.51|-98.66
+Sawyer|MI|41.88|-86.59
+Sawyer|MN|46.68|-92.69
+Sawyer|ND|48.09|-101.07
+Sawyer|OK|34.03|-95.36
+Sawyerville|AL|32.76|-87.74
+Sawyerville|IL|39.08|-89.80
+Saxapahaw|NC|35.95|-79.33
+Saxe|VA|36.91|-78.63
+Saxeville|WI|44.18|-89.11
+Saxis|VA|37.93|-75.72
+Saxon|WI|46.50|-90.44
+Saxon|WV|37.79|-81.43
+Saxonburg|PA|40.74|-79.84
+Saxton|PA|40.22|-78.25
+Saxtons River|VT|43.14|-72.51
+Saybrook|IL|40.43|-88.52
+Saylorsburg|PA|40.90|-75.37
+Sayner|WI|45.99|-89.52
+Sayre|AL|33.71|-86.98
+Sayre|OK|35.30|-99.64
+Sayre|PA|41.98|-76.52
+Sayville|NY|40.75|-73.09
+Scales Mound|IL|42.47|-90.26
+Scalf|KY|36.93|-83.69
+Scaly Mountain|NC|35.03|-83.33
+Scammon|KS|37.28|-94.81
+Scammon Bay|AK|61.84|-165.58
+Scandia|KS|39.79|-97.78
+Scandia|MN|45.27|-92.83
+Scandinavia|WI|44.46|-89.17
+Scappoose|OR|45.77|-122.89
+Scarbro|WV|37.95|-81.15
+Scarsdale|NY|40.99|-73.80
+Scarville|IA|43.47|-93.64
+Scenery Hill|PA|40.09|-80.07
+Scenic|SD|43.80|-102.54
+Schaefferstown|PA|40.30|-76.29
+Schaghticoke|NY|42.91|-73.62
+Schaller|IA|42.51|-95.28
+Schell City|MO|38.01|-94.16
+Scheller|IL|38.17|-89.09
+Schellsburg|PA|40.05|-78.65
+Schenevus|NY|42.59|-74.81
+Schenley|PA|40.68|-79.66
+Schererville|IN|41.49|-87.46
+Schertz|TX|29.58|-98.28
+Schiller Park|IL|41.96|-87.87
+Schlater|MS|33.62|-90.36
+Schleswig|IA|42.16|-95.44
+Schley|VA|37.39|-76.45
+Schnecksville|PA|40.68|-75.62
+Schneider|IN|41.19|-87.48
+Schnellville|IN|38.34|-86.76
+Schodack Landing|NY|42.48|-73.75
+Schoenchen|KS|38.71|-99.33
+Schofield|WI|44.91|-89.58
+Schofield Barracks|HI|21.50|-158.06
+Schoharie|NY|42.66|-74.30
+Schoolcraft|MI|42.13|-85.66
+Schooleys Mountain|NJ|40.80|-74.81
+Schriever|LA|29.71|-90.85
+Schroeder|MN|47.54|-90.93
+Schroon Lake|NY|43.84|-73.77
+Schulenburg|TX|29.69|-96.91
+Schulter|OK|35.51|-95.96
+Schurz|NV|38.96|-118.78
+Schuyler|NE|41.46|-97.06
+Schuyler|VA|37.80|-78.69
+Schuyler Falls|NY|44.63|-73.56
+Schuyler Lake|NY|42.78|-75.05
+Schuylerville|NY|43.09|-73.60
+Schuylkill Haven|PA|40.63|-76.17
+Schwenksville|PA|40.25|-75.46
+Schwertner|TX|30.82|-97.51
+Science Hill|KY|37.17|-84.65
+Scio|NY|42.17|-77.99
+Scio|OH|40.40|-81.10
+Scio|OR|44.72|-122.77
+Sciota|IL|40.58|-90.73
+Sciota|PA|40.93|-75.33
+Scioto Furnace|OH|38.79|-82.76
+Scipio|IN|39.07|-85.71
+Scipio|UT|39.25|-112.11
+Scipio Center|NY|42.77|-76.59
+Scituate|MA|42.20|-70.75
+Scobey|MS|33.93|-89.89
+Scobey|MT|48.79|-105.42
+Scooba|MS|32.84|-88.49
+Scotch Plains|NJ|40.64|-74.37
+Scotia|CA|40.46|-124.05
+Scotia|NE|41.48|-98.69
+Scotia|SC|32.68|-81.25
+Scotland|AR|35.51|-92.59
+Scotland|CT|41.70|-72.09
+Scotland|GA|32.05|-82.82
+Scotland|IN|38.91|-86.90
+Scotland|MD|38.08|-76.35
+Scotland|PA|39.97|-77.58
+Scotland|SD|43.12|-97.73
+Scotland|TX|33.65|-98.47
+Scotland Neck|NC|36.13|-77.43
+Scotrun|PA|41.08|-75.33
+Scott|AR|34.69|-92.12
+Scott|LA|30.25|-92.10
+Scott|MS|33.56|-91.04
+Scott|OH|40.99|-84.58
+Scott Air Force Base|IL|38.54|-89.86
+Scott Bar|CA|41.77|-122.99
+Scott City|KS|38.48|-100.91
+Scott City|MO|37.21|-89.52
+Scott Depot|WV|38.45|-81.90
+Scottdale|GA|33.79|-84.26
+Scottdale|PA|40.10|-79.59
+Scottown|OH|38.59|-82.40
+Scotts|MI|42.18|-85.47
+Scotts|NC|35.83|-81.01
+Scotts Hill|TN|35.51|-88.24
+Scotts Mills|OR|44.99|-122.62
+Scottsburg|IN|38.69|-85.80
+Scottsburg|NY|42.66|-77.70
+Scottsburg|OR|43.68|-123.80
+Scottsburg|VA|36.79|-78.79
+Scottsmoor|FL|28.77|-80.87
+Scottsville|KY|36.76|-86.19
+Scottsville|NY|43.02|-77.77
+Scottsville|TX|32.55|-94.24
+Scottsville|VA|37.80|-78.47
+Scottville|IL|39.48|-90.10
+Scottville|MI|43.95|-86.28
+Scottville|NC|36.48|-81.33
+Scranton|AR|35.36|-93.55
+Scranton|IA|42.01|-94.55
+Scranton|KS|38.79|-95.75
+Scranton|NC|35.47|-76.50
+Scranton|ND|46.09|-103.14
+Scranton|SC|33.93|-79.77
+Screven|GA|31.52|-82.04
+Scribner|NE|41.66|-96.64
+Scroggins|TX|33.05|-95.20
+Scuddy|KY|37.20|-83.08
+Scurry|TX|32.48|-96.39
+Sea Cliff|NY|40.85|-73.64
+Sea Girt|NJ|40.13|-74.04
+Sea Island|GA|31.20|-81.33
+Sea Isle City|NJ|39.15|-74.70
+Seabeck|WA|47.59|-122.87
+Seaboard|NC|36.49|-77.41
+Seabrook|NH|42.89|-70.86
+Seabrook|SC|32.57|-80.72
+Seabrook|TX|29.58|-95.04
+Seadrift|TX|28.41|-96.70
+Seaford|DE|38.64|-75.60
+Seaford|NY|40.68|-73.49
+Seaford|VA|37.19|-76.43
+Seaforth|MN|44.48|-95.33
+Seagoville|TX|32.65|-96.56
+Seagraves|TX|32.93|-102.58
+Seagrove|NC|35.53|-79.70
+Seahurst|WA|47.47|-122.36
+Seal Beach|CA|33.76|-118.08
+Seal Cove|ME|44.29|-68.40
+Seal Harbor|ME|44.30|-68.25
+Seal Rock|OR|44.49|-123.96
+Seale|AL|32.31|-85.17
+Sealevel|NC|34.88|-76.39
+Sealston|VA|38.27|-77.17
+Sealy|TX|29.78|-96.16
+Seaman|OH|38.96|-83.59
+Seanor|PA|40.21|-78.90
+Searchlight|NV|35.51|-114.89
+Searles|MN|44.23|-94.43
+Sears|MI|43.88|-85.15
+Searsboro|IA|41.57|-92.70
+Searsmont|ME|44.38|-69.22
+Searsport|ME|44.49|-68.93
+Seaside|CA|36.62|-121.79
+Seaside|OR|45.99|-123.92
+Seaside Heights|NJ|39.95|-74.08
+Seaside Park|NJ|39.92|-74.08
+Seaton|IL|41.07|-90.83
+Seatonville|IL|41.36|-89.27
+Seaview|VA|37.27|-75.95
+Seaview|WA|46.33|-124.05
+Sebago|ME|43.90|-70.69
+Sebasco Estates|ME|43.77|-69.86
+Sebastian|TX|26.34|-97.81
+Sebastopol|MS|32.57|-89.34
+Sebec|ME|45.25|-69.10
+Sebeka|MN|46.63|-95.07
+Sebewaing|MI|43.73|-83.44
+Sebree|KY|37.59|-87.53
+Sebring|OH|40.92|-81.02
+Seco|KY|37.18|-82.74
+Second Mesa|AZ|35.79|-110.51
+Secondcreek|WV|37.67|-80.45
+Secor|IL|40.72|-89.13
+Secretary|MD|38.61|-75.95
+Section|AL|34.54|-85.99
+Sedalia|CO|39.31|-105.07
+Sedalia|IN|40.42|-86.51
+Sedalia|KY|36.57|-88.58
+Sedalia|NC|36.08|-79.62
+Sedalia|OH|39.73|-83.48
+Sedan|KS|37.13|-96.17
+Sedan|NM|36.23|-103.14
+Sedgewickville|MO|37.54|-89.93
+Sedgwick|AR|35.96|-90.90
+Sedgwick|CO|40.91|-102.53
+Sedgwick|KS|37.92|-97.42
+Sedgwick|ME|44.34|-68.64
+Sedley|VA|36.78|-76.98
+Sedro Woolley|WA|48.53|-122.23
+Seekonk|MA|41.84|-71.32
+Seeley|CA|32.79|-115.69
+Seeley Lake|MT|47.18|-113.48
+Seelyville|IN|39.49|-87.27
+Seiad Valley|CA|41.89|-123.24
+Seibert|CO|39.32|-102.88
+Seiling|OK|36.13|-98.89
+Sekiu|WA|48.30|-124.47
+Selah|WA|46.68|-120.54
+Selawik|AK|66.60|-160.01
+Selby|SD|45.48|-100.05
+Selbyville|DE|38.47|-75.16
+Selbyville|WV|38.75|-80.24
+Selden|KS|39.52|-100.53
+Selden|NY|40.87|-73.04
+Seldovia|AK|59.45|-151.70
+Selfridge|ND|46.04|-101.15
+Seligman|AZ|35.32|-112.95
+Seligman|MO|36.53|-93.94
+Selinsgrove|PA|40.82|-76.87
+Selkirk|NY|42.55|-73.81
+Sellers|SC|34.26|-79.48
+Sellersburg|IN|38.40|-85.79
+Sellersville|PA|40.36|-75.32
+Sells|AZ|32.03|-112.01
+Selma|CA|36.57|-119.62
+Selma|IA|40.86|-92.17
+Selma|IN|40.17|-85.27
+Selma|NC|35.56|-78.26
+Selma|OR|42.27|-123.55
+Selma|VA|37.81|-79.84
+Selman City|TX|32.18|-94.94
+Selmer|TN|35.17|-88.60
+Seltzer|PA|40.70|-76.23
+Seminary|MS|31.53|-89.48
+Seminole|AL|30.50|-87.47
+Seminole|PA|40.95|-79.34
+Seminole|TX|32.72|-102.68
+Semmes|AL|30.75|-88.27
+Semora|NC|36.51|-79.09
+Senath|MO|36.13|-90.16
+Senatobia|MS|34.63|-89.89
+Seneca|IL|41.32|-88.61
+Seneca|KS|39.85|-96.03
+Seneca|MO|36.84|-94.58
+Seneca|NE|42.04|-100.83
+Seneca|OR|44.13|-118.97
+Seneca|PA|41.37|-79.68
+Seneca|SD|45.03|-99.46
+Seneca|WI|43.27|-90.96
+Seneca Castle|NY|42.89|-77.10
+Seneca Falls|NY|42.91|-76.79
+Seneca Rocks|WV|38.83|-79.39
+Senecaville|OH|39.93|-81.46
+Seney|MI|46.39|-85.97
+Senoia|GA|33.28|-84.59
+Sentinel|OK|35.16|-99.17
+Sentinel Butte|ND|46.83|-103.80
+Sequatchie|TN|35.16|-85.64
+Sequim|WA|48.09|-123.12
+Sequoia National Park|CA|36.60|-118.71
+Serafina|NM|35.40|-105.32
+Serena|IL|41.50|-88.75
+Sergeant Bluff|IA|42.40|-96.35
+Sergeantsville|NJ|40.45|-74.94
+Servia|IN|40.96|-85.74
+Sesser|IL|38.09|-89.06
+Seth|WV|38.10|-81.64
+Seven Mile|OH|39.48|-84.55
+Seven Springs|NC|35.21|-77.91
+Seven Valleys|PA|39.86|-76.74
+Severance|CO|40.52|-104.85
+Severance|NY|43.88|-73.73
+Severn|MD|39.13|-76.70
+Severn|NC|36.52|-77.19
+Severn|VA|37.42|-76.51
+Severna Park|MD|39.08|-76.56
+Severy|KS|37.62|-96.23
+Sevier|UT|38.58|-112.31
+Seville|FL|29.32|-81.53
+Seville|GA|31.96|-83.60
+Seville|OH|41.02|-81.86
+Seward|AK|60.13|-149.40
+Seward|IL|42.24|-89.36
+Seward|NE|40.91|-97.10
+Seward|PA|40.41|-79.02
+Sewaren|NJ|40.55|-74.26
+Sewell|NJ|39.75|-75.09
+Sewickley|PA|40.56|-80.16
+Sextons Creek|KY|37.33|-83.77
+Sextonville|WI|43.28|-90.29
+Seymour|CT|41.39|-73.08
+Seymour|IA|40.67|-93.14
+Seymour|IL|40.11|-88.43
+Seymour|IN|38.96|-85.88
+Seymour|MO|37.17|-92.79
+Seymour|TN|35.87|-83.75
+Seymour|TX|33.59|-99.26
+Seymour|WI|44.51|-88.32
+Shabbona|IL|41.76|-88.88
+Shacklefords|VA|37.52|-76.71
+Shade|OH|39.21|-82.02
+Shade Gap|PA|40.17|-77.87
+Shady Cove|OR|42.61|-122.81
+Shady Dale|GA|33.44|-83.63
+Shady Grove|FL|30.29|-83.63
+Shady Grove|PA|39.78|-77.67
+Shady Point|OK|35.13|-94.67
+Shady Side|MD|38.84|-76.51
+Shady Spring|WV|37.74|-81.01
+Shady Valley|TN|36.53|-81.91
+Shadyside|OH|39.97|-80.76
+Shafer|MN|45.36|-92.76
+Shafter|CA|35.50|-119.28
+Shaftsburg|MI|42.80|-84.30
+Shaftsbury|VT|42.96|-73.22
+Shageluk|AK|62.68|-159.56
+Shakopee|MN|44.78|-93.52
+Shaktoolik|AK|64.35|-161.19
+Shalimar|FL|30.45|-86.57
+Shallowater|TX|33.69|-101.98
+Shambaugh|IA|40.66|-95.03
+Shamokin|PA|40.79|-76.56
+Shamokin Dam|PA|40.85|-76.82
+Shamrock|OK|35.91|-96.58
+Shamrock|TX|35.21|-100.25
+Shandaken|NY|42.14|-74.38
+Shandon|CA|35.65|-120.37
+Shandon|OH|39.33|-84.71
+Shaniko|OR|45.00|-120.75
+Shanks|WV|39.28|-78.70
+Shanksville|PA|40.02|-78.91
+Shannock|RI|41.46|-71.64
+Shannon|AL|33.41|-86.87
+Shannon|GA|34.33|-85.23
+Shannon|IL|42.16|-89.75
+Shannon|MS|34.12|-88.73
+Shannon|NC|34.90|-79.18
+Shannon City|IA|40.90|-94.26
+Shapleigh|ME|43.57|-70.83
+Sharon|CT|41.87|-73.46
+Sharon|GA|33.56|-82.79
+Sharon|KS|37.25|-98.41
+Sharon|MA|42.11|-71.18
+Sharon|MS|32.64|-90.09
+Sharon|ND|47.61|-97.91
+Sharon|OK|36.27|-99.36
+Sharon|PA|41.23|-80.50
+Sharon|SC|34.91|-81.37
+Sharon|TN|36.24|-88.85
+Sharon|VT|43.77|-72.42
+Sharon|WI|42.52|-88.73
+Sharon Center|OH|41.10|-81.73
+Sharon Grove|KY|36.93|-87.10
+Sharon Hill|PA|39.90|-75.27
+Sharon Springs|KS|38.89|-101.74
+Sharon Springs|NY|42.76|-74.59
+Sharpes|FL|28.31|-80.69
+Sharples|WV|37.92|-81.83
+Sharps|VA|37.82|-76.70
+Sharps Chapel|TN|36.37|-83.81
+Sharpsburg|GA|33.40|-84.65
+Sharpsburg|IA|40.80|-94.64
+Sharpsburg|KY|38.21|-83.89
+Sharpsburg|MD|39.44|-77.75
+Sharpsburg|NC|35.87|-77.84
+Sharpsburg|OH|39.44|-81.91
+Sharpsville|IN|40.37|-86.11
+Sharpsville|PA|41.27|-80.47
+Sharptown|MD|38.54|-75.72
+Shartlesville|PA|40.51|-76.10
+Shasta|CA|40.61|-122.50
+Shattuck|OK|36.29|-99.88
+Shauck|OH|40.61|-82.66
+Shaver Lake|CA|37.14|-119.27
+Shavertown|PA|41.30|-75.97
+Shaw|MS|33.60|-90.77
+Shaw Afb|SC|33.92|-80.34
+Shaw Island|WA|48.56|-122.98
+Shawanee|TN|36.58|-83.65
+Shawanese|PA|41.35|-76.03
+Shawano|WI|44.79|-88.60
+Shawboro|NC|36.38|-76.09
+Shawmut|ME|44.62|-69.59
+Shawmut|MT|46.39|-109.60
+Shawnee|CO|39.42|-105.55
+Shawnee|OH|39.61|-82.21
+Shawnee|WY|42.75|-105.01
+Shawnee Mission|KS|38.90|-94.83
+Shawnee On Delaware|PA|41.01|-75.11
+Shawneetown|IL|37.71|-88.18
+Shawsville|VA|37.15|-80.27
+Shawville|PA|41.07|-78.36
+Sheakleyville|PA|41.44|-80.21
+Sheboygan Falls|WI|43.73|-87.82
+Shedd|OR|44.45|-123.11
+Sheep Springs|NM|36.14|-108.71
+Sheffield|AL|34.76|-87.70
+Sheffield|IA|42.88|-93.22
+Sheffield|IL|41.39|-89.71
+Sheffield|MA|42.10|-73.36
+Sheffield|PA|41.70|-79.03
+Sheffield|TX|30.69|-101.86
+Sheffield|VT|44.62|-72.12
+Sheffield Lake|OH|41.48|-82.10
+Shelbiana|KY|37.41|-82.47
+Shelbina|MO|39.69|-92.04
+Shelburn|IN|39.18|-87.39
+Shelburne|VT|44.39|-73.22
+Shelburne Falls|MA|42.60|-72.74
+Shelby|AL|33.08|-86.55
+Shelby|IA|41.53|-95.45
+Shelby|IN|41.19|-87.34
+Shelby|MI|43.61|-86.36
+Shelby|MS|33.95|-90.76
+Shelby|MT|48.50|-111.84
+Shelby|NE|41.19|-97.43
+Shelby|OH|40.88|-82.65
+Shelby Gap|KY|37.23|-82.53
+Shelbyville|IL|39.46|-88.81
+Shelbyville|IN|39.50|-85.79
+Shelbyville|MI|42.59|-85.63
+Shelbyville|MO|39.81|-92.05
+Shelbyville|TX|31.71|-93.97
+Sheldahl|IA|41.86|-93.70
+Sheldon|IA|43.18|-95.84
+Sheldon|IL|40.78|-87.57
+Sheldon|MO|37.68|-94.25
+Sheldon|ND|46.55|-97.45
+Sheldon|SC|32.54|-80.81
+Sheldon|VT|44.89|-72.95
+Sheldon|WI|45.32|-90.91
+Sheldon Springs|VT|44.91|-72.98
+Sheldonville|MA|42.03|-71.39
+Shell|WY|44.60|-107.79
+Shell Knob|MO|36.62|-93.62
+Shell Lake|WI|45.75|-91.96
+Shell Rock|IA|42.71|-92.59
+Shelley|ID|43.38|-112.11
+Shellman|GA|31.76|-84.61
+Shellsburg|IA|42.08|-91.87
+Shelly|MN|47.46|-96.78
+Shelocta|PA|40.64|-79.32
+Shelter Island|NY|41.06|-72.34
+Shelter Island Heights|NY|41.08|-72.36
+Shelton|CT|41.30|-73.13
+Shelton|NE|40.77|-98.74
+Shelton|WA|47.22|-123.10
+Shenandoah|PA|40.82|-76.20
+Shenandoah|VA|38.50|-78.61
+Shenandoah Junction|WV|39.37|-77.82
+Shenorock|NY|41.33|-73.74
+Shepardsville|IN|39.60|-87.42
+Shepherd|MI|43.57|-84.59
+Shepherd|MT|45.95|-108.34
+Shepherd|TX|30.50|-95.00
+Shepherdstown|WV|39.43|-77.82
+Sheppard Afb|TX|33.98|-98.51
+Sheppton|PA|40.90|-76.12
+Sherard|MS|34.20|-90.73
+Sherborn|MA|42.23|-71.38
+Sherburn|MN|43.66|-94.73
+Sherburne|NY|42.69|-75.48
+Sheridan|AR|34.32|-92.37
+Sheridan|CA|39.00|-121.37
+Sheridan|IL|41.52|-88.67
+Sheridan|IN|40.13|-86.22
+Sheridan|ME|46.66|-68.41
+Sheridan|MI|43.21|-85.05
+Sheridan|MO|40.49|-94.57
+Sheridan|MT|45.42|-112.17
+Sheridan|NY|42.49|-79.24
+Sheridan|OR|45.09|-123.40
+Sheridan|TX|29.49|-96.67
+Sheridan|WY|44.78|-106.96
+Sheridan Lake|CO|38.47|-102.29
+Sherman|CT|41.57|-73.49
+Sherman|IL|39.91|-89.59
+Sherman|ME|45.87|-68.38
+Sherman|MS|34.36|-88.84
+Sherman|NY|42.16|-79.59
+Shermans Dale|PA|40.33|-77.18
+Sherrard|IL|41.30|-90.49
+Sherrill|AR|34.36|-91.99
+Sherrill|IA|42.62|-90.81
+Sherrill|NY|43.07|-75.60
+Sherrills Ford|NC|35.60|-81.03
+Sherrodsville|OH|40.52|-81.23
+Sherwood|AR|34.88|-92.23
+Sherwood|MD|38.74|-76.33
+Sherwood|MI|42.01|-85.24
+Sherwood|ND|48.96|-101.70
+Sherwood|OH|41.29|-84.54
+Sherwood|OR|45.35|-122.86
+Sherwood|TN|35.05|-85.93
+Sherwood|WI|44.18|-88.28
+Shevlin|MN|47.50|-95.25
+Sheyenne|ND|47.82|-99.06
+Shickley|NE|40.41|-97.71
+Shickshinny|PA|41.15|-76.11
+Shidler|OK|36.78|-96.66
+Shields|ND|46.18|-101.26
+Shiloh|GA|32.81|-84.70
+Shiloh|NC|36.26|-76.04
+Shiloh|NJ|39.46|-75.30
+Shiloh|OH|40.93|-82.52
+Shiloh|TN|35.12|-88.36
+Shiner|TX|29.43|-97.16
+Shingle Springs|CA|38.65|-120.96
+Shinglehouse|PA|41.96|-78.19
+Shingleton|MI|46.35|-86.48
+Shingletown|CA|40.51|-121.89
+Shinnston|WV|39.39|-80.28
+Shiocton|WI|44.50|-88.56
+Shipman|IL|39.20|-89.96
+Shipman|VA|37.76|-78.81
+Shippensburg|PA|40.05|-77.52
+Shippenville|PA|41.25|-79.43
+Shippingport|PA|40.63|-80.41
+Shiprock|NM|36.66|-108.74
+Shipshewana|IN|41.66|-85.59
+Shirland|IL|42.44|-89.20
+Shirley|AR|35.65|-92.31
+Shirley|IL|40.42|-89.08
+Shirley|IN|39.92|-85.52
+Shirley|MA|42.57|-71.65
+Shirley|NY|40.80|-72.87
+Shirley|WV|39.40|-80.77
+Shirley Basin|WY|41.72|-107.00
+Shirley Mills|ME|45.36|-69.62
+Shirleysburg|PA|40.30|-77.87
+Shiro|TX|30.61|-95.89
+Shishmaref|AK|66.23|-166.14
+Shoals|IN|38.68|-86.78
+Shoals|WV|38.34|-82.49
+Shobonier|IL|38.84|-89.08
+Shock|WV|38.76|-81.00
+Shoemakersville|PA|40.50|-75.96
+Shohola|PA|41.42|-74.92
+Shokan|NY|41.98|-74.21
+Shongaloo|LA|32.97|-93.30
+Shonto|AZ|36.62|-110.65
+Shoreham|NY|40.95|-72.89
+Shoreham|VT|43.89|-73.31
+Shorewood|IL|41.51|-88.22
+Short Creek|WV|40.19|-80.67
+Short Hills|NJ|40.74|-74.33
+Shorter|AL|32.38|-85.92
+Shorterville|AL|31.50|-85.11
+Shortsville|NY|42.98|-77.24
+Shortt Gap|VA|37.16|-81.87
+Shoshone|CA|35.97|-116.27
+Shoshone|ID|42.95|-114.38
+Shoshoni|WY|43.25|-108.10
+Shoup|ID|45.38|-114.28
+Showell|MD|38.40|-75.22
+Shreve|OH|40.69|-82.03
+Shrewsbury|NJ|40.33|-74.06
+Shrewsbury|PA|39.76|-76.67
+Shrub Oak|NY|41.33|-73.83
+Shubert|NE|40.23|-95.69
+Shubuta|MS|31.96|-88.72
+Shullsburg|WI|42.58|-90.23
+Shumway|IL|39.19|-88.64
+Shungnak|AK|66.89|-157.14
+Shunk|PA|41.55|-76.75
+Shuqualak|MS|32.98|-88.56
+Shushan|NY|43.11|-73.32
+Shutesbury|MA|42.48|-72.42
+Siasconset|MA|41.26|-69.96
+Sibley|IA|43.41|-95.74
+Sibley|IL|40.58|-88.38
+Sibley|LA|32.51|-93.30
+Sibley|MO|39.16|-94.18
+Sibley|MS|31.47|-91.40
+Sicily Island|LA|31.85|-91.68
+Sicklerville|NJ|39.74|-74.99
+Side Lake|MN|47.67|-93.04
+Sidell|IL|39.91|-87.82
+Sidman|PA|40.33|-78.75
+Sidnaw|MI|46.50|-88.71
+Sidney|AR|36.07|-91.64
+Sidney|IA|40.75|-95.64
+Sidney|IL|40.02|-88.07
+Sidney|KY|37.61|-82.36
+Sidney|MI|43.24|-85.12
+Sidney|MT|47.71|-104.16
+Sidney|NY|42.31|-75.39
+Sidney|TX|31.93|-98.77
+Sidney Center|NY|42.24|-75.29
+Sidon|MS|33.41|-90.18
+Sieper|LA|31.20|-92.79
+Sierra Blanca|TX|31.19|-105.32
+Sierra City|CA|39.59|-120.63
+Sierraville|CA|39.58|-120.37
+Sigel|IL|39.22|-88.48
+Sigel|PA|41.31|-79.05
+Signal Hill|CA|33.80|-118.17
+Signal Mountain|TN|35.15|-85.34
+Sigourney|IA|41.33|-92.20
+Sigurd|UT|38.85|-111.97
+Sikes|LA|32.07|-92.44
+Sikeston|MO|36.89|-89.58
+Silas|AL|31.77|-88.31
+Siler|KY|36.70|-83.95
+Siler City|NC|35.74|-79.46
+Silerton|TN|35.36|-88.83
+Siletz|OR|44.73|-123.91
+Silex|MO|39.12|-91.04
+Siloam|GA|33.54|-83.08
+Siloam|NC|36.30|-80.58
+Siloam Springs|AR|36.18|-94.53
+Silsbee|TX|30.32|-94.19
+Silt|CO|39.50|-107.67
+Siluria|AL|33.23|-86.83
+Silva|MO|37.21|-90.44
+Silvana|WA|48.20|-122.25
+Silver|TX|32.05|-100.69
+Silver Bay|MN|47.36|-91.22
+Silver Bay|NY|43.70|-73.51
+Silver City|IA|41.11|-95.63
+Silver City|MS|33.05|-90.49
+Silver City|NV|39.27|-119.64
+Silver Creek|GA|34.16|-85.14
+Silver Creek|MN|45.32|-93.98
+Silver Creek|MS|31.58|-90.02
+Silver Creek|NE|41.32|-97.67
+Silver Creek|NY|42.54|-79.16
+Silver Creek|WA|46.55|-122.48
+Silver Gate|MT|45.00|-109.99
+Silver Grove|KY|39.03|-84.39
+Silver Lake|IN|41.07|-85.88
+Silver Lake|KS|39.11|-95.86
+Silver Lake|MN|44.91|-94.20
+Silver Lake|NH|43.88|-71.19
+Silver Lake|NY|42.69|-78.02
+Silver Lake|OR|43.14|-121.00
+Silver Lake|WI|42.55|-88.16
+Silver Plume|CO|39.70|-105.75
+Silver Point|TN|36.10|-85.73
+Silver Spring|PA|40.06|-76.43
+Silver Springs|NV|39.38|-119.27
+Silver Springs|NY|42.67|-78.08
+Silver Star|MT|45.70|-112.25
+Silverado|CA|33.75|-117.62
+Silverdale|PA|40.34|-75.27
+Silverhill|AL|30.52|-87.75
+Silverlake|WA|46.32|-122.76
+Silverpeak|NV|37.72|-117.80
+Silverstreet|SC|34.22|-81.77
+Silverton|CO|37.81|-107.67
+Silverton|ID|47.50|-115.97
+Silverton|OR|44.99|-122.76
+Silverton|TX|34.46|-101.32
+Silverwood|MI|43.31|-83.27
+Silvis|IL|41.50|-90.41
+Simla|CO|39.21|-104.07
+Simmesport|LA|30.98|-91.83
+Simms|MT|47.50|-111.89
+Simms|TX|33.34|-94.55
+Simon|WV|37.62|-81.76
+Simonton|TX|29.68|-95.98
+Simpson|IL|37.47|-88.76
+Simpson|KS|39.39|-97.93
+Simpson|LA|31.26|-93.02
+Simpson|NC|35.58|-77.28
+Simpson|WV|39.27|-80.09
+Simpsonville|KY|38.23|-85.35
+Simpsonville|MD|39.24|-76.94
+Sims|AR|34.65|-93.67
+Sims|IL|38.39|-88.53
+Sims|NC|35.74|-78.09
+Simsboro|LA|32.54|-92.80
+Simsbury|CT|41.88|-72.80
+Sinai|SD|44.24|-97.04
+Sinclair|ME|47.12|-68.32
+Sinclair|WY|41.78|-107.12
+Sinclairville|NY|42.25|-79.27
+Singer|LA|30.53|-93.47
+Singers Glen|VA|38.56|-78.92
+Sinking Spring|OH|39.07|-83.39
+Sinks Grove|WV|37.66|-80.54
+Sinnamahoning|PA|41.38|-78.07
+Sinsinawa|WI|42.52|-90.54
+Sinton|TX|28.03|-97.52
+Sioux Center|IA|43.08|-96.18
+Sioux Rapids|IA|42.91|-95.14
+Sipesville|PA|40.10|-79.09
+Sipsey|AL|33.82|-87.08
+Siren|WI|45.78|-92.39
+Sisseton|SD|45.67|-97.07
+Sister Bay|WI|45.19|-87.11
+Sisters|OR|44.32|-121.51
+Sistersville|WV|39.56|-80.98
+Sitka|AK|57.05|-135.32
+Sitka|KY|37.89|-82.84
+Six Lakes|MI|43.43|-85.14
+Six Mile|SC|34.83|-82.83
+Six Mile Run|PA|40.16|-78.21
+Sixes|OR|42.83|-124.44
+Sizerock|KY|37.22|-83.50
+Skagway|AK|59.47|-135.30
+Skamokawa|WA|46.30|-123.43
+Skandia|MI|46.35|-87.25
+Skaneateles|NY|42.93|-76.41
+Skaneateles Falls|NY|42.99|-76.46
+Skanee|MI|46.87|-88.17
+Skellytown|TX|35.57|-101.17
+Skelton|WV|37.80|-81.18
+Skiatook|OK|36.37|-96.01
+Skidmore|MO|40.29|-95.08
+Skidmore|TX|28.21|-97.71
+Skillman|NJ|40.42|-74.69
+Skippack|PA|40.23|-75.40
+Skippers|VA|36.60|-77.59
+Skipperville|AL|31.57|-85.54
+Skipwith|VA|36.73|-78.53
+Skowhegan|ME|44.78|-69.70
+Skull Valley|AZ|34.51|-112.69
+Skwentna|AK|61.99|-151.40
+Skyforest|CA|34.24|-117.18
+Skykomish|WA|47.69|-121.37
+Skyland|NC|35.48|-82.52
+Skytop|PA|41.23|-75.24
+Slab Fork|WV|37.69|-81.33
+Slade|KY|37.80|-83.70
+Slagle|LA|31.20|-93.13
+Slanesville|WV|39.37|-78.52
+Slate Hill|NY|41.38|-74.48
+Slate Run|PA|41.47|-77.50
+Slate Spring|MS|33.74|-89.38
+Slatedale|PA|40.75|-75.66
+Slater|CO|41.00|-107.34
+Slater|IA|41.88|-93.68
+Slater|MO|39.22|-93.05
+Slater|SC|35.03|-82.49
+Slatersville|RI|42.00|-71.58
+Slaterville Springs|NY|42.40|-76.36
+Slatington|PA|40.73|-75.62
+Slaton|TX|33.44|-101.64
+Slatyfork|WV|38.39|-79.99
+Slaughter|LA|30.74|-91.07
+Slaughters|KY|37.51|-87.51
+Slayden|TN|36.29|-87.47
+Slayton|MN|43.99|-95.76
+Sledge|MS|34.38|-90.21
+Sleepy Eye|MN|44.28|-94.73
+Sleetmute|AK|61.70|-157.17
+Slemp|KY|37.07|-83.11
+Slick|OK|35.79|-96.28
+Slickville|PA|40.47|-79.51
+Slidell|TX|33.38|-97.39
+Sligo|PA|41.11|-79.48
+Slinger|WI|43.33|-88.28
+Slingerlands|NY|42.65|-73.87
+Slippery Rock|PA|41.05|-80.05
+Sloan|IA|42.24|-96.23
+Sloan|NV|35.94|-115.21
+Sloansville|NY|42.76|-74.36
+Sloatsburg|NY|41.16|-74.20
+Slocomb|AL|31.10|-85.58
+Slocum|RI|41.53|-71.53
+Sloughhouse|CA|38.51|-121.10
+Slovan|PA|40.36|-80.39
+Smackover|AR|33.34|-92.74
+Smallwood|NY|41.66|-74.82
+Smarr|GA|32.99|-83.88
+Smartsville|CA|39.21|-121.30
+Smartt|TN|35.64|-85.84
+Smelterville|ID|47.54|-116.21
+Smethport|PA|41.80|-78.47
+Smicksburg|PA|40.84|-79.16
+Smilax|KY|37.12|-83.25
+Smiley|TX|29.27|-97.62
+Smith|NV|38.77|-119.30
+Smith Center|KS|39.80|-98.78
+Smith Lake|NM|35.48|-108.18
+Smith Mills|KY|37.83|-87.79
+Smith River|CA|41.94|-124.16
+Smithboro|IL|38.87|-89.33
+Smithboro|NY|42.04|-76.40
+Smithburg|WV|39.29|-80.73
+Smithdale|MS|31.37|-90.68
+Smithers|WV|38.18|-81.31
+Smithfield|IL|40.49|-90.29
+Smithfield|KY|38.39|-85.27
+Smithfield|ME|44.63|-69.81
+Smithfield|NC|35.51|-78.35
+Smithfield|NE|40.58|-99.73
+Smithfield|OH|40.27|-80.78
+Smithfield|PA|39.79|-79.81
+Smithfield|RI|41.90|-71.52
+Smithfield|UT|41.84|-111.85
+Smithfield|WV|39.51|-80.56
+Smithland|IA|42.24|-95.95
+Smithland|KY|37.24|-88.38
+Smithmill|PA|40.75|-78.40
+Smiths Creek|MI|42.91|-82.57
+Smiths Grove|KY|37.06|-86.19
+Smiths Station|AL|32.54|-85.10
+Smithsburg|MD|39.65|-77.57
+Smithshire|IL|40.76|-90.76
+Smithton|IL|38.42|-89.99
+Smithton|MO|38.66|-93.11
+Smithton|PA|40.16|-79.74
+Smithtown|NY|40.85|-73.21
+Smithville|AR|36.09|-91.27
+Smithville|GA|31.88|-84.23
+Smithville|IN|39.07|-86.51
+Smithville|MO|39.39|-94.56
+Smithville|MS|34.06|-88.39
+Smithville|OH|40.86|-81.86
+Smithville|OK|34.50|-94.70
+Smithville|TN|35.93|-85.80
+Smithville|TX|30.02|-97.15
+Smithville|WV|39.07|-81.06
+Smithville Flats|NY|42.40|-75.82
+Smithwick|SD|43.30|-103.22
+Smoaks|SC|33.10|-80.81
+Smock|PA|40.00|-79.77
+Smokerun|PA|40.99|-78.42
+Smoketown|PA|40.04|-76.20
+Smoot|WV|37.88|-80.67
+Smoot|WY|42.62|-110.92
+Smyer|TX|33.59|-102.17
+Smyrna|DE|39.29|-75.60
+Smyrna|MI|43.06|-85.26
+Smyrna|NC|34.76|-76.53
+Smyrna|NY|42.69|-75.61
+Smyrna|SC|35.03|-81.39
+Smyrna|TN|35.97|-86.50
+Smyrna Mills|ME|46.15|-68.21
+Sneads|FL|30.73|-84.93
+Sneads Ferry|NC|34.54|-77.40
+Sneedville|TN|36.53|-83.25
+Snelling|CA|37.54|-120.38
+Snook|TX|30.47|-96.48
+Snoqualmie|WA|47.53|-121.82
+Snoqualmie Pass|WA|47.45|-121.43
+Snover|MI|43.49|-82.93
+Snow|OK|34.44|-95.46
+Snow Camp|NC|35.91|-79.43
+Snow Hill|MD|38.19|-75.41
+Snow Hill|NC|35.44|-77.70
+Snow Lake|AR|34.07|-91.01
+Snow Shoe|PA|41.04|-77.95
+Snowflake|AZ|34.50|-110.08
+Snowmass|CO|39.23|-107.03
+Snowmass Village|CO|39.22|-106.93
+Snowshoe|WV|38.41|-80.01
+Snowville|UT|41.97|-112.73
+Snyder|CO|40.33|-103.60
+Snyder|NE|41.70|-96.79
+Snyder|OK|34.65|-98.95
+Snydersburg|PA|41.33|-79.36
+Snydertown|PA|40.88|-76.67
+Soap Lake|WA|47.38|-119.49
+Sobieski|WI|44.71|-88.11
+Social Circle|GA|33.68|-83.68
+Society Hill|SC|34.45|-79.89
+Socorro|NM|34.05|-106.89
+Sod|WV|38.26|-81.89
+Soda Springs|CA|39.32|-120.43
+Soda Springs|ID|42.67|-111.57
+Sodus|MI|42.05|-86.39
+Sodus|NY|43.22|-77.05
+Sodus Point|NY|43.25|-76.98
+Solana Beach|CA|32.99|-117.26
+Solano|NM|35.85|-104.07
+Soldier|IA|41.99|-95.78
+Soldier|KS|39.50|-95.97
+Soldier|KY|38.26|-83.28
+Soldiers Grove|WI|43.39|-90.77
+Soldotna|AK|60.48|-151.14
+Solebury|PA|40.38|-75.01
+Soledad|CA|36.42|-121.32
+Solen|ND|46.37|-100.78
+Solgohachia|AR|35.27|-92.68
+Solo|MO|37.24|-91.96
+Solomon|AZ|32.81|-109.63
+Solomon|KS|38.92|-97.35
+Solomons|MD|38.33|-76.47
+Solon|IA|41.81|-91.51
+Solon|ME|44.97|-69.83
+Solon|OH|41.39|-81.44
+Solon Springs|WI|46.42|-91.81
+Solsberry|IN|39.12|-86.74
+Solsville|NY|42.91|-75.52
+Solway|MN|47.55|-95.12
+Somerdale|NJ|39.84|-75.03
+Somerdale|OH|40.56|-81.35
+Somers|CT|42.00|-72.46
+Somers|IA|42.36|-94.45
+Somers|MT|48.08|-114.24
+Somers|NY|41.33|-73.70
+Somers|WI|42.64|-87.90
+Somers Point|NJ|39.32|-74.60
+Somerset|CA|38.60|-120.59
+Somerset|CO|38.95|-107.38
+Somerset|IN|40.67|-85.83
+Somerset|MI|42.02|-84.38
+Somerset|OH|39.79|-82.30
+Somerset|TX|29.22|-98.67
+Somerset|VA|38.20|-78.24
+Somerset|WI|45.13|-92.69
+Somerset Center|MI|42.04|-84.41
+Somersville|CT|41.98|-72.49
+Somersworth|NH|43.25|-70.88
+Somerton|AZ|32.56|-114.71
+Somerville|AL|34.50|-86.80
+Somerville|IN|38.28|-87.38
+Somerville|NJ|40.59|-74.69
+Somerville|OH|39.56|-84.62
+Somerville|TN|35.28|-89.39
+Somerville|TX|30.41|-96.54
+Somerville|VA|38.51|-77.60
+Somes Bar|CA|41.45|-123.46
+Somis|CA|34.28|-119.01
+Somonauk|IL|41.64|-88.68
+Sondheimer|LA|32.58|-91.15
+Sonoita|AZ|31.67|-110.62
+Sonoma|CA|38.28|-122.47
+Sonora|CA|38.00|-120.34
+Sonora|KY|37.52|-85.92
+Sonora|TX|30.56|-100.63
+Sontag|MS|31.65|-90.20
+Sonyea|NY|42.68|-77.83
+Sopchoppy|FL|30.07|-84.45
+Soper|OK|34.04|-95.69
+Soperton|GA|32.39|-82.59
+Sophia|NC|35.83|-79.90
+Sophia|WV|37.71|-81.25
+Soquel|CA|37.00|-121.95
+Sorento|IL|38.97|-89.57
+Sorrento|FL|28.80|-81.53
+Sorrento|LA|30.19|-90.86
+Sorrento|ME|44.49|-68.18
+Soso|MS|31.76|-89.31
+Soudan|MN|47.82|-92.25
+Souderton|PA|40.29|-75.34
+Soulsbyville|CA|37.99|-120.26
+Sound Beach|NY|40.96|-72.97
+Sour Lake|TX|30.15|-94.37
+Souris|ND|48.87|-100.74
+South Acworth|NH|43.20|-72.27
+South Amana|IA|41.76|-91.93
+South Amboy|NJ|40.46|-74.27
+South Barre|MA|42.39|-72.10
+South Barre|VT|44.18|-72.50
+South Bay|FL|26.67|-80.73
+South Beach|OR|44.57|-124.06
+South Beloit|IL|42.48|-89.03
+South Bend|NE|41.01|-96.25
+South Bend|TX|33.01|-98.69
+South Bend|WA|46.65|-123.82
+South Berwick|ME|43.23|-70.79
+South Bethlehem|NY|42.53|-73.85
+South Bloomingville|OH|39.42|-82.59
+South Boardman|MI|44.64|-85.25
+South Boston|VA|36.70|-78.92
+South Bound Brook|NJ|40.55|-74.53
+South Branch|MI|44.50|-83.87
+South Bristol|ME|43.87|-69.56
+South Britain|CT|41.47|-73.25
+South Butler|NY|43.13|-76.77
+South Byron|NY|43.04|-78.06
+South Cairo|NY|42.27|-73.96
+South Canaan|PA|41.62|-75.27
+South Carrollton|KY|37.34|-87.14
+South Carver|MA|41.85|-70.70
+South Casco|ME|43.91|-70.52
+South Charleston|OH|39.85|-83.67
+South Chatham|MA|41.68|-70.02
+South China|ME|44.40|-69.58
+South Cle Elum|WA|47.19|-120.95
+South Colby|WA|47.52|-122.54
+South Colton|NY|44.50|-74.86
+South Dartmouth|MA|41.57|-70.98
+South Dayton|NY|42.37|-79.05
+South Deerfield|MA|42.48|-72.62
+South Dennis|MA|41.71|-70.16
+South Dennis|NJ|39.10|-74.85
+South Dos Palos|CA|36.96|-120.65
+South Easton|MA|42.03|-71.10
+South Egremont|MA|42.10|-73.46
+South El Monte|CA|34.06|-118.04
+South Elgin|IL|42.00|-88.30
+South English|IA|41.45|-92.07
+South Fallsburg|NY|41.70|-74.64
+South Fork|CO|37.67|-106.61
+South Fork|PA|40.36|-78.79
+South Freeport|ME|43.82|-70.12
+South Fulton|TN|36.48|-88.88
+South Gardiner|ME|44.18|-69.76
+South Gate|CA|33.95|-118.20
+South Gibson|PA|41.73|-75.63
+South Glastonbury|CT|41.66|-72.57
+South Glens Falls|NY|43.28|-73.63
+South Grafton|MA|42.18|-71.69
+South Greenfield|MO|37.37|-93.84
+South Hackensack|NJ|40.86|-74.05
+South Hadley|MA|42.24|-72.58
+South Hamilton|MA|42.62|-70.86
+South Harwich|MA|41.69|-70.03
+South Haven|KS|37.05|-97.40
+South Haven|MI|42.40|-86.25
+South Haven|MN|45.29|-94.21
+South Heart|ND|46.81|-103.02
+South Heights|PA|40.58|-80.24
+South Hero|VT|44.64|-73.31
+South Hill|VA|36.71|-78.15
+South Holland|IL|41.60|-87.59
+South Houston|TX|29.66|-95.23
+South Hutchinson|KS|38.03|-97.94
+South International Falls|MN|48.59|-93.40
+South Jamesport|NY|40.94|-72.58
+South Kent|CT|41.70|-73.47
+South Kortright|NY|42.38|-74.73
+South Lancaster|MA|42.44|-71.69
+South Lebanon|OH|39.37|-84.21
+South Lee|MA|42.28|-73.28
+South Lima|NY|42.86|-77.69
+South Londonderry|VT|43.17|-72.85
+South Lyme|CT|41.30|-72.26
+South Lyon|MI|42.46|-83.66
+South Milford|IN|41.53|-85.27
+South Mills|NC|36.45|-76.30
+South Milwaukee|WI|42.91|-87.86
+South Montrose|PA|41.80|-75.89
+South Mountain|PA|39.85|-77.49
+South Naknek|AK|58.66|-156.98
+South New Berlin|NY|42.53|-75.39
+South Newbury|NH|43.30|-72.00
+South Newfane|VT|42.94|-72.73
+South Orange|NJ|40.75|-74.26
+South Orleans|MA|41.76|-69.98
+South Otselic|NY|42.66|-75.77
+South Ozone Park|NY|40.67|-73.82
+South Padre Island|TX|26.24|-97.19
+South Paris|ME|44.22|-70.50
+South Park|PA|40.29|-80.00
+South Pekin|IL|40.49|-89.65
+South Pittsburg|TN|35.03|-85.72
+South Plainfield|NJ|40.58|-74.41
+South Plains|TX|34.22|-101.31
+South Plymouth|NY|42.61|-75.63
+South Point|OH|38.43|-82.55
+South Pomfret|VT|43.68|-72.53
+South Portsmouth|KY|38.71|-83.02
+South Prairie|WA|47.14|-122.10
+South Range|MI|47.07|-88.65
+South Range|WI|46.57|-91.94
+South Richmond Hill|NY|40.69|-73.82
+South River|NJ|40.44|-74.38
+South Rockwood|MI|42.06|-83.27
+South Roxana|IL|38.82|-90.06
+South Royalton|VT|43.81|-72.52
+South Ryegate|VT|44.20|-72.11
+South Saint Paul|MN|44.89|-93.05
+South Salem|NY|41.26|-73.54
+South Salem|OH|39.30|-83.27
+South Seaville|NJ|39.18|-74.76
+South Shore|KY|38.71|-82.94
+South Shore|SD|45.10|-96.99
+South Sioux City|NE|42.47|-96.42
+South Solon|OH|39.74|-83.60
+South Sterling|PA|41.26|-75.35
+South Strafford|VT|43.83|-72.37
+South Sutton|NH|43.30|-71.93
+South Tamworth|NH|43.81|-71.31
+South Thomaston|ME|44.04|-69.14
+South Vienna|OH|39.95|-83.62
+South Wales|NY|42.71|-78.55
+South Walpole|MA|42.10|-71.28
+South Wayne|WI|42.58|-89.89
+South Webster|OH|38.82|-82.72
+South Wellfleet|MA|41.92|-70.00
+South West City|MO|36.53|-94.60
+South Weymouth|MA|42.18|-70.95
+South Whitley|IN|41.07|-85.61
+South Williamson|KY|37.67|-82.29
+South Willington|CT|41.86|-72.30
+South Wilmington|IL|41.17|-88.28
+South Windham|CT|41.67|-72.17
+South Windham|ME|43.74|-70.42
+South Windsor|CT|41.83|-72.56
+South Woodstock|CT|41.94|-71.95
+South Woodstock|VT|43.56|-72.54
+South Yarmouth|MA|41.67|-70.19
+Southampton|MA|42.22|-72.72
+Southampton|PA|40.19|-75.01
+Southard|OK|36.06|-98.59
+Southborough|MA|42.29|-71.53
+Southbridge|MA|42.08|-72.04
+Southbury|CT|41.48|-73.22
+Southfield|MA|42.08|-73.26
+Southfields|NY|41.25|-74.18
+Southgate|MI|42.20|-83.20
+Southington|CT|41.61|-72.87
+Southington|OH|41.30|-80.95
+Southlake|TX|32.95|-97.15
+Southmayd|TX|33.63|-96.77
+Southmont|NC|35.66|-80.28
+Southold|NY|41.06|-72.43
+Southport|CT|41.14|-73.29
+Southport|ME|43.82|-69.66
+Southport|NC|33.97|-78.04
+Southside|TN|36.36|-87.31
+Southside|WV|38.71|-82.00
+Southview|PA|40.33|-80.26
+Southwest|PA|40.36|-79.44
+Southwest Harbor|ME|44.28|-68.33
+Southwick|MA|42.05|-72.77
+Southworth|WA|47.51|-122.50
+Spaceport City|NM|32.99|-106.97
+Spade|TX|33.93|-102.16
+Spalding|MI|45.70|-87.51
+Spalding|NE|41.69|-98.37
+Spanaway|WA|47.07|-122.39
+Spangle|WA|47.43|-117.38
+Spangler|PA|40.64|-78.77
+Spanish Fork|UT|40.11|-111.65
+Spanishburg|WV|37.46|-81.11
+Sparkill|NY|41.03|-73.92
+Sparkman|AR|33.91|-92.85
+Sparks|GA|31.18|-83.45
+Sparks|NE|42.94|-100.26
+Sparks|OK|35.61|-96.82
+Sparks Glencoe|MD|39.55|-76.68
+Sparland|IL|41.01|-89.46
+Sparr|FL|29.33|-82.10
+Sparrow Bush|NY|41.44|-74.72
+Sparrows Point|MD|39.23|-76.45
+Sparta|GA|33.26|-83.09
+Sparta|IL|38.13|-89.70
+Sparta|KY|38.73|-84.88
+Sparta|MI|43.16|-85.69
+Sparta|MO|36.98|-93.11
+Sparta|NC|36.51|-81.14
+Sparta|NJ|41.03|-74.64
+Sparta|OH|40.53|-82.82
+Sparta|TN|35.94|-85.44
+Sparta|VA|38.01|-77.23
+Sparta|WI|43.95|-90.81
+Spartansburg|PA|41.79|-79.68
+Spavinaw|OK|36.39|-95.05
+Spearman|TX|36.19|-101.20
+Spearsville|LA|32.95|-92.59
+Spearville|KS|37.82|-99.74
+Speculator|NY|43.50|-74.37
+Speed|NC|35.97|-77.45
+Speedwell|TN|36.48|-83.81
+Speedwell|VA|36.80|-81.18
+Speer|IL|40.99|-89.65
+Spelter|WV|39.35|-80.32
+Spencer|IA|43.15|-95.15
+Spencer|ID|44.36|-112.19
+Spencer|IN|39.29|-86.78
+Spencer|MA|42.24|-71.99
+Spencer|NC|35.69|-80.43
+Spencer|NE|42.88|-98.71
+Spencer|NY|42.25|-76.49
+Spencer|OH|41.10|-82.10
+Spencer|OK|35.52|-97.35
+Spencer|SD|43.76|-97.59
+Spencer|TN|35.73|-85.43
+Spencer|VA|36.60|-80.04
+Spencer|WI|44.74|-90.31
+Spencer|WV|38.79|-81.33
+Spencerport|NY|43.19|-77.80
+Spencertown|NY|42.31|-73.50
+Spencerville|IN|41.27|-84.94
+Spencerville|MD|39.12|-76.97
+Spencerville|OH|40.70|-84.34
+Spencerville|OK|34.15|-95.38
+Speonk|NY|40.82|-72.71
+Sperry|IA|40.94|-91.19
+Sperry|OK|36.30|-95.98
+Sperryville|VA|38.62|-78.25
+Spiceland|IN|39.83|-85.44
+Spicer|MN|45.22|-94.91
+Spicewood|TX|30.39|-98.05
+Spickard|MO|40.24|-93.59
+Spillville|IA|43.20|-91.94
+Spindale|NC|35.36|-81.93
+Spinnerstown|PA|40.44|-75.44
+Spirit Lake|IA|43.43|-95.11
+Spirit Lake|ID|47.97|-116.87
+Spiritwood|ND|46.99|-98.52
+Spiro|OK|35.25|-94.63
+Spivey|KS|37.44|-98.18
+Splendora|TX|30.23|-95.20
+Spofford|NH|42.91|-72.41
+Spokane|MO|36.86|-93.28
+Spooner|WI|45.85|-91.92
+Spotswood|NJ|40.38|-74.39
+Spottsville|KY|37.84|-87.42
+Spout Spring|VA|37.36|-78.91
+Spraggs|PA|39.74|-80.21
+Sprague|NE|40.63|-96.75
+Sprague|WA|47.32|-117.99
+Sprague River|OR|42.45|-121.44
+Spragueville|IA|42.07|-90.47
+Sprakers|NY|42.85|-74.45
+Sprankle Mills|PA|41.01|-79.11
+Spray|OR|44.82|-119.83
+Spreckels|CA|36.63|-121.66
+Spring Arbor|MI|42.21|-84.55
+Spring Branch|TX|29.92|-98.38
+Spring Brook|NY|42.81|-78.67
+Spring Church|PA|40.62|-79.45
+Spring City|PA|40.18|-75.57
+Spring City|TN|35.69|-84.82
+Spring City|UT|39.47|-111.47
+Spring Creek|NV|40.75|-115.60
+Spring Creek|PA|41.92|-79.45
+Spring Creek|TN|35.77|-88.68
+Spring Dale|WV|37.88|-80.80
+Spring Gap|MD|39.57|-78.72
+Spring Garden|AL|33.98|-85.55
+Spring Glen|NY|41.66|-74.42
+Spring Glen|PA|40.63|-76.62
+Spring Green|WI|43.19|-90.07
+Spring Grove|IL|42.44|-88.22
+Spring Grove|MN|43.56|-91.64
+Spring Grove|PA|39.86|-76.88
+Spring Grove|VA|37.19|-76.99
+Spring Hill|KS|38.76|-94.82
+Spring Hill|TN|35.72|-86.90
+Spring Hope|NC|35.93|-78.11
+Spring House|PA|40.18|-75.23
+Spring Lake|MI|43.09|-86.19
+Spring Lake|MN|47.64|-93.92
+Spring Lake|NC|35.18|-78.98
+Spring Lake|NJ|40.15|-74.04
+Spring Mills|PA|40.86|-77.57
+Spring Mount|PA|40.28|-75.46
+Spring Park|MN|44.94|-93.63
+Spring Run|PA|40.17|-77.71
+Spring Valley|IL|41.33|-89.20
+Spring Valley|MN|43.68|-92.37
+Spring Valley|NY|41.12|-74.05
+Spring Valley|OH|39.61|-84.03
+Spring Valley|WI|44.84|-92.29
+Springboro|OH|39.56|-84.23
+Springboro|PA|41.81|-80.38
+Springbrook|IA|42.17|-90.48
+Springbrook|WI|45.95|-91.68
+Springdale|MT|45.74|-110.23
+Springdale|PA|40.54|-79.78
+Springdale|UT|37.19|-113.01
+Springdale|WA|48.00|-117.83
+Springer|NM|36.38|-104.59
+Springer|OK|34.30|-97.12
+Springerton|IL|38.17|-88.37
+Springerville|AZ|34.17|-109.33
+Springfield|AR|35.27|-92.55
+Springfield|CO|37.41|-102.62
+Springfield|GA|32.37|-81.36
+Springfield|ID|43.08|-112.67
+Springfield|KY|37.73|-85.21
+Springfield|LA|30.42|-90.58
+Springfield|ME|45.43|-68.11
+Springfield|MN|44.23|-94.98
+Springfield|NE|41.08|-96.14
+Springfield|NH|43.49|-72.05
+Springfield|NJ|40.70|-74.32
+Springfield|PA|39.93|-75.33
+Springfield|SC|33.53|-81.25
+Springfield|SD|42.87|-97.93
+Springfield|TN|36.50|-86.88
+Springfield|VT|43.30|-72.48
+Springfield|WI|42.64|-88.42
+Springfield|WV|39.46|-78.69
+Springfield Center|NY|42.84|-74.86
+Springfield Gardens|NY|40.66|-73.76
+Springhill|LA|33.00|-93.46
+Springlake|TX|34.24|-102.31
+Springport|IN|40.05|-85.38
+Springport|MI|42.38|-84.70
+Springs|PA|39.75|-79.12
+Springtown|PA|40.56|-75.29
+Springtown|TX|32.97|-97.68
+Springvale|ME|43.47|-70.81
+Springview|NE|42.85|-99.81
+Springville|AL|33.74|-86.44
+Springville|CA|36.14|-118.80
+Springville|IA|42.06|-91.44
+Springville|IN|38.95|-86.61
+Springville|NY|42.52|-78.68
+Springville|PA|41.71|-75.90
+Springville|TN|36.27|-88.15
+Springville|UT|40.16|-111.60
+Springwater|NY|42.68|-77.58
+Sproul|PA|40.27|-78.46
+Spruce|MI|44.82|-83.50
+Spruce Creek|PA|40.62|-78.14
+Spruce Head|ME|44.01|-69.17
+Spruce Pine|AL|34.42|-87.81
+Spruce Pine|NC|35.91|-82.07
+Spur|TX|33.48|-100.86
+Spurgeon|IN|38.25|-87.26
+Spurger|TX|30.64|-94.17
+Spurlockville|WV|38.11|-82.03
+Squaw Lake|MN|47.64|-94.15
+Squire|WV|37.24|-81.61
+Squires|MO|36.85|-92.58
+Squirrel Island|ME|44.02|-69.52
+St Columbans|NE|41.09|-96.09
+St John|KS|38.00|-98.76
+Staatsburg|NY|41.85|-73.90
+Stacy|NC|34.84|-76.43
+Stacyville|IA|43.45|-92.76
+Stacyville|ME|45.86|-68.51
+Stafford|CT|41.98|-72.29
+Stafford|KS|37.96|-98.59
+Stafford|NY|42.98|-78.09
+Stafford|OH|39.71|-81.28
+Stafford Springs|CT|41.97|-72.29
+Staffordsville|KY|37.83|-82.88
+Staffordsville|VA|37.25|-80.73
+Staffordville|CT|41.99|-72.26
+Stahlstown|PA|40.14|-79.34
+Staley|NC|35.80|-79.55
+Stambaugh|KY|37.92|-82.80
+Stambaugh|MI|46.08|-88.63
+Stamford|NE|40.12|-99.58
+Stamford|NY|42.42|-74.61
+Stamford|TX|32.95|-99.79
+Stamford|VT|42.76|-73.07
+Stamping Ground|KY|38.29|-84.68
+Stamps|AR|33.36|-93.50
+Stanaford|WV|37.82|-81.15
+Stanardsville|VA|38.31|-78.48
+Stanberry|MO|40.23|-94.54
+Stanchfield|MN|45.67|-93.24
+Standard|CA|37.97|-120.31
+Standard|IL|41.26|-89.18
+Standish|CA|40.35|-120.41
+Standish|ME|43.81|-70.48
+Standish|MI|43.97|-83.94
+Stanfield|AZ|32.88|-111.97
+Stanfield|NC|35.21|-80.44
+Stanfield|OR|45.79|-119.21
+Stanford|CA|37.42|-122.16
+Stanford|IL|40.44|-89.22
+Stanford|IN|39.09|-86.67
+Stanford|KY|37.52|-84.69
+Stanford|MT|47.15|-110.20
+Stanfordville|NY|41.89|-73.69
+Stanhope|IA|42.29|-93.78
+Stanhope|NJ|40.92|-74.70
+Stanley|IA|42.64|-91.81
+Stanley|ID|44.37|-114.86
+Stanley|NC|35.35|-81.10
+Stanley|ND|48.35|-102.42
+Stanley|NM|35.13|-106.03
+Stanley|NY|42.83|-77.12
+Stanley|VA|38.57|-78.51
+Stanley|WI|44.97|-90.94
+Stanleytown|VA|36.73|-79.95
+Stanton|AL|32.73|-86.90
+Stanton|CA|33.80|-118.00
+Stanton|IA|40.99|-95.10
+Stanton|KY|37.82|-83.79
+Stanton|MI|43.31|-85.10
+Stanton|MO|38.27|-91.11
+Stanton|ND|47.31|-101.39
+Stanton|NE|41.91|-97.21
+Stanton|NJ|40.58|-74.83
+Stanton|TN|35.45|-89.33
+Stanton|TX|32.14|-101.81
+Stantonsburg|NC|35.59|-77.84
+Stantonville|TN|35.18|-88.44
+Stanville|KY|37.57|-82.63
+Stanwood|IA|41.90|-91.17
+Stanwood|MI|43.60|-85.44
+Stanwood|WA|48.20|-122.38
+Staplehurst|NE|40.98|-97.19
+Staples|MN|46.35|-94.76
+Staples|TX|29.77|-97.82
+Stapleton|AL|30.75|-87.78
+Stapleton|GA|33.19|-82.46
+Stapleton|NE|41.49|-100.48
+Star|ID|43.70|-116.50
+Star|MS|32.09|-90.05
+Star|NC|35.42|-79.78
+Star|TX|31.47|-98.32
+Star City|AR|33.94|-91.87
+Star City|IN|40.96|-86.54
+Star Junction|PA|40.07|-79.77
+Star Lake|NY|44.16|-75.03
+Star Lake|WI|46.06|-89.49
+Star Prairie|WI|45.20|-92.55
+Star Tannery|VA|39.09|-78.43
+Starbuck|MN|45.59|-95.54
+Starbuck|WA|46.51|-118.10
+Starford|PA|40.70|-78.96
+Stark|KS|37.68|-95.14
+Stark City|MO|36.88|-94.15
+Starke|FL|29.96|-82.12
+Starks|LA|30.31|-93.66
+Starksboro|VT|44.23|-73.02
+Starkweather|ND|48.45|-98.85
+Starlight|PA|41.93|-75.32
+Starr|SC|34.40|-82.69
+Starrucca|PA|41.89|-75.45
+Start|LA|32.49|-91.86
+Startex|SC|34.93|-82.10
+Startup|WA|47.87|-121.77
+State Center|IA|42.01|-93.17
+State Farm|VA|37.65|-77.83
+State Line|IN|40.20|-87.53
+State Line|MS|31.39|-88.52
+State Line|PA|39.72|-77.72
+State Park|SC|34.09|-80.97
+State Road|NC|36.34|-80.87
+State University|AR|35.84|-90.67
+Stateline|NV|38.96|-119.91
+Statenville|GA|30.71|-83.02
+Statham|GA|33.96|-83.59
+Staunton|IL|39.01|-89.79
+Staunton|IN|39.49|-87.19
+Stayton|OR|44.80|-122.76
+Steamboat Rock|IA|42.42|-93.06
+Steamburg|NY|42.08|-78.92
+Stearns|KY|36.71|-84.52
+Stebbins|AK|63.52|-162.29
+Stedman|NC|35.03|-78.69
+Steedman|MO|38.76|-91.79
+Steele|AL|33.94|-86.23
+Steele|KY|37.40|-82.21
+Steele|MO|36.09|-89.83
+Steele|ND|46.85|-99.93
+Steele City|NE|40.04|-97.02
+Steeles Tavern|VA|37.97|-79.22
+Steeleville|IL|38.01|-89.67
+Steelville|MO|37.89|-91.30
+Steen|MN|43.53|-96.24
+Steens|MS|33.57|-88.33
+Steep Falls|ME|43.77|-70.64
+Steger|IL|41.47|-87.64
+Stehekin|WA|48.31|-120.66
+Steilacoom|WA|47.17|-122.59
+Steinauer|NE|40.22|-96.23
+Steinhatchee|FL|29.67|-83.37
+Stella|MO|36.75|-94.21
+Stella|NC|34.78|-77.13
+Stella|NE|40.23|-95.77
+Stella Niagara|NY|43.20|-79.04
+Stem|NC|36.20|-78.72
+Stendal|IN|38.28|-87.12
+Stephan|SD|44.25|-99.45
+Stephen|MN|48.45|-96.87
+Stephens|AR|33.45|-93.02
+Stephens|GA|33.77|-83.12
+Stephens City|VA|39.08|-78.19
+Stephenson|MI|45.42|-87.63
+Stephenson|VA|39.20|-78.09
+Stephenson|WV|37.58|-81.33
+Stephensport|KY|37.90|-86.52
+Steptoe|WA|47.01|-117.36
+Sterling|AK|60.51|-150.85
+Sterling|CO|40.63|-103.22
+Sterling|CT|41.72|-71.82
+Sterling|IL|41.81|-89.71
+Sterling|KS|38.21|-98.21
+Sterling|MA|42.44|-71.78
+Sterling|MI|44.07|-84.05
+Sterling|ND|46.84|-100.27
+Sterling|NE|40.46|-96.39
+Sterling|NY|43.33|-76.67
+Sterling|OH|40.94|-81.83
+Sterling|OK|34.75|-98.17
+Sterling|PA|41.34|-75.39
+Sterling|UT|39.19|-111.69
+Sterling City|TX|31.84|-101.00
+Sterling Forest|NY|41.18|-74.32
+Sterlington|LA|32.71|-92.10
+Sterrett|AL|33.45|-86.49
+Stet|MO|39.42|-93.76
+Stetson|ME|44.88|-69.11
+Stetsonville|WI|45.08|-90.28
+Steuben|ME|44.50|-67.95
+Steuben|WI|43.20|-90.86
+Stevens|PA|40.22|-76.16
+Stevens Village|AK|66.01|-149.09
+Stevensburg|VA|38.44|-77.88
+Stevenson|AL|34.88|-85.85
+Stevenson|CT|41.39|-73.19
+Stevenson|MD|39.41|-76.71
+Stevenson|WA|45.69|-121.91
+Stevenson Ranch|CA|34.38|-118.61
+Stevensville|MD|38.94|-76.34
+Stevensville|MI|42.02|-86.51
+Stevensville|MT|46.53|-114.05
+Stevensville|PA|41.77|-76.17
+Stevensville|VA|37.71|-76.94
+Stevinson|CA|37.33|-120.88
+Steward|IL|41.85|-89.02
+Stewardson|IL|39.27|-88.63
+Stewart|MN|44.73|-94.45
+Stewart|MS|33.51|-89.48
+Stewart|OH|39.32|-81.89
+Stewart|TN|36.32|-87.87
+Stewarts Point|CA|38.71|-123.35
+Stewartstown|PA|39.77|-76.60
+Stewartsville|MO|39.80|-94.52
+Stewartsville|NJ|40.69|-75.11
+Stewartville|MN|43.86|-92.49
+Stickney|SD|43.58|-98.51
+Stidham|OK|35.38|-95.71
+Stigler|OK|35.27|-95.11
+Stilesville|IN|39.64|-86.62
+Still Pond|MD|39.33|-76.05
+Still River|MA|42.49|-71.61
+Stillman Valley|IL|42.12|-89.19
+Stillmore|GA|32.44|-82.22
+Stillwater|ME|44.91|-68.69
+Stillwater|NJ|41.04|-74.87
+Stillwater|NY|43.00|-73.66
+Stillwater|OH|40.32|-81.31
+Stillwater|PA|41.15|-76.37
+Stilwell|KS|38.79|-94.66
+Stilwell|OK|35.81|-94.63
+Stinesville|IN|39.30|-86.65
+Stinnett|KY|37.09|-83.39
+Stinnett|TX|35.84|-101.45
+Stinson Beach|CA|37.90|-122.64
+Stirling|NJ|40.68|-74.50
+Stirling City|CA|39.91|-121.53
+Stirum|ND|46.25|-97.83
+Stites|ID|46.00|-115.93
+Stittville|NY|43.22|-75.29
+Stitzer|WI|42.92|-90.61
+Stockbridge|GA|33.56|-84.22
+Stockbridge|MI|42.46|-84.18
+Stockbridge|VT|43.77|-72.78
+Stockbridge|WI|44.07|-88.30
+Stockdale|OH|38.96|-82.86
+Stockdale|PA|40.08|-79.85
+Stockdale|TX|29.23|-97.94
+Stockertown|PA|40.75|-75.26
+Stockett|MT|47.32|-111.13
+Stockholm|ME|47.04|-68.14
+Stockholm|NJ|41.10|-74.53
+Stockholm|SD|45.10|-96.81
+Stockholm|WI|44.51|-92.23
+Stockland|IL|40.61|-87.59
+Stockport|IA|40.86|-91.81
+Stockport|OH|39.55|-81.83
+Stockton|AL|31.01|-87.86
+Stockton|GA|31.02|-83.01
+Stockton|IA|41.59|-90.86
+Stockton|IL|42.35|-90.02
+Stockton|KS|39.44|-99.29
+Stockton|MD|38.05|-75.41
+Stockton|MN|44.03|-91.77
+Stockton|MO|37.72|-93.80
+Stockton|NJ|40.44|-74.96
+Stockton|NY|42.32|-79.38
+Stockton|UT|40.44|-112.36
+Stockton Springs|ME|44.51|-68.86
+Stockville|NE|40.49|-100.38
+Stockwell|IN|40.28|-86.77
+Stoddard|NH|43.07|-72.11
+Stoddard|WI|43.69|-91.19
+Stokes|NC|35.71|-77.27
+Stokesdale|NC|36.26|-79.97
+Stollings|WV|37.83|-81.96
+Stone|KY|37.59|-82.27
+Stone Creek|OH|40.41|-81.59
+Stone Harbor|NJ|39.05|-74.76
+Stone Lake|WI|45.83|-91.51
+Stone Park|IL|41.90|-87.88
+Stone Ridge|NY|41.86|-74.17
+Stoneboro|PA|41.34|-80.10
+Stonefort|IL|37.64|-88.62
+Stoneham|CO|40.69|-103.64
+Stoneham|MA|42.48|-71.10
+Stoneham|ME|44.26|-70.89
+Stoneville|MS|33.41|-90.91
+Stoneville|NC|36.47|-79.90
+Stonewall|LA|32.28|-93.80
+Stonewall|MS|32.16|-88.77
+Stonewall|NC|35.14|-76.74
+Stonewall|OK|34.65|-96.53
+Stonewall|TX|30.21|-98.61
+Stoney Fork|KY|36.83|-83.53
+Stonington|CT|41.37|-71.92
+Stonington|IL|39.64|-89.19
+Stonington|ME|44.18|-68.67
+Stony Creek|NY|43.42|-73.95
+Stony Creek|VA|36.94|-77.44
+Stony Point|NC|35.87|-81.06
+Stony Point|NY|41.23|-74.00
+Stony Ridge|OH|41.51|-83.51
+Stonyford|CA|39.32|-122.54
+Stopover|KY|37.51|-82.08
+Storden|MN|44.05|-95.30
+Storm Lake|IA|42.65|-95.20
+Stormville|NY|41.55|-73.73
+Storrie|CA|39.92|-121.32
+Story|AR|34.67|-93.54
+Story|WY|44.58|-106.90
+Story City|IA|42.18|-93.60
+Stotts City|MO|37.10|-93.95
+Stottville|NY|42.29|-73.73
+Stoughton|MA|42.13|-71.11
+Stoughton|WI|42.93|-89.22
+Stout|IA|42.53|-92.71
+Stout|OH|38.65|-83.21
+Stoutland|MO|37.87|-92.51
+Stoutsville|MO|39.56|-91.83
+Stoutsville|OH|39.61|-82.82
+Stovall|NC|36.45|-78.57
+Stover|MO|38.44|-92.99
+Stow|MA|42.43|-71.52
+Stow|NY|42.16|-79.41
+Stow|OH|41.17|-81.44
+Stowe|VT|44.47|-72.69
+Stowell|TX|29.78|-94.39
+Stoy|IL|38.99|-87.84
+Stoystown|PA|40.09|-78.97
+Strabane|PA|40.25|-80.20
+Strafford|MO|37.28|-93.11
+Strafford|NH|43.25|-71.16
+Strafford|VT|43.87|-72.36
+Strandburg|SD|45.04|-96.79
+Strandquist|MN|48.45|-96.47
+Strang|NE|40.42|-97.59
+Strang|OK|36.41|-95.08
+Strasburg|CO|39.78|-104.27
+Strasburg|IL|39.36|-88.63
+Strasburg|MO|38.77|-94.16
+Strasburg|ND|46.10|-100.21
+Strasburg|OH|40.60|-81.54
+Strasburg|PA|39.97|-76.18
+Stratford|CA|36.18|-119.82
+Stratford|IA|42.28|-93.90
+Stratford|NJ|39.83|-75.01
+Stratford|NY|43.18|-74.68
+Stratford|OK|34.77|-96.98
+Stratford|SD|45.29|-98.28
+Stratford|TX|36.33|-101.99
+Stratford|VA|38.15|-76.84
+Stratford|WA|47.43|-119.28
+Stratford|WI|44.79|-90.06
+Stratham|NH|43.02|-70.90
+Strathcona|MN|48.55|-96.09
+Strathmere|NJ|39.20|-74.66
+Strathmore|CA|36.15|-119.08
+Strattanville|PA|41.20|-79.31
+Stratton|CO|39.31|-102.60
+Stratton|ME|45.11|-70.42
+Stratton|NE|40.14|-101.22
+Stratton|OH|40.52|-80.63
+Straughn|IN|39.83|-85.27
+Strausstown|PA|40.49|-76.18
+Strawberry|AR|35.97|-91.29
+Strawberry|CA|38.20|-120.01
+Strawberry Plains|TN|36.07|-83.66
+Strawberry Point|IA|42.68|-91.54
+Strawberry Valley|CA|39.69|-121.05
+Strawn|IL|40.65|-88.40
+Strawn|TX|32.59|-98.50
+Streamwood|IL|42.02|-88.17
+Streator|IL|41.12|-88.83
+Street|MD|39.66|-76.37
+Streeter|ND|46.70|-99.30
+Streetman|TX|31.89|-96.30
+Streetsboro|OH|41.25|-81.34
+Stringer|MS|31.84|-89.26
+Stringtown|OK|34.47|-96.00
+Stroh|IN|41.58|-85.20
+Stromsburg|NE|41.11|-97.57
+Strong|AR|33.12|-92.36
+Strong|ME|44.82|-70.22
+Strong City|KS|38.41|-96.52
+Stronghurst|IL|40.75|-90.93
+Strongstown|PA|40.57|-78.90
+Stroud|OK|35.74|-96.67
+Stroudsburg|PA|40.99|-75.25
+Strum|WI|44.57|-91.38
+Strunk|KY|36.62|-84.43
+Struthers|OH|41.05|-80.60
+Stryker|MT|48.67|-114.77
+Stryker|OH|41.49|-84.41
+Strykersville|NY|42.72|-78.43
+Stuart|IA|41.50|-94.32
+Stuart|NE|42.57|-99.14
+Stuart|OK|34.88|-96.14
+Stuart|VA|36.65|-80.24
+Stuarts Draft|VA|38.01|-79.03
+Studley|VA|37.68|-77.29
+Stump Creek|PA|41.01|-78.84
+Stumpy Point|NC|35.70|-75.77
+Sturbridge|MA|42.11|-72.08
+Sturdivant|MO|37.07|-90.01
+Sturgeon|MO|39.21|-92.30
+Sturgeon|PA|40.39|-80.21
+Sturgeon Bay|WI|44.84|-87.38
+Sturgeon Lake|MN|46.38|-92.82
+Sturgis|KY|37.55|-88.00
+Sturgis|MI|41.81|-85.43
+Sturgis|MS|33.36|-89.05
+Sturgis|SD|44.37|-103.36
+Sturkie|AR|36.47|-91.89
+Sturtevant|WI|42.70|-87.90
+Stuttgart|AR|34.49|-91.55
+Stuyvesant|NY|42.36|-73.76
+Stuyvesant Falls|NY|42.34|-73.73
+Suamico|WI|44.64|-88.03
+Subiaco|AR|35.32|-93.60
+Sublette|IL|41.63|-89.24
+Sublette|KS|37.52|-100.82
+Sublime|TX|29.49|-96.79
+Sublimity|OR|44.84|-122.80
+Suburb Maryland Fac|MD|39.14|-77.21
+Succasunna|NJ|40.85|-74.65
+Success|AR|36.45|-90.73
+Success|MO|37.46|-92.09
+Suches|GA|34.73|-84.05
+Sudan|TX|34.07|-102.53
+Sudbury|MA|42.38|-71.43
+Sudlersville|MD|39.18|-75.85
+Suffern|NY|41.12|-74.12
+Sugar City|CO|38.24|-103.66
+Sugar City|ID|43.85|-111.69
+Sugar Grove|IL|41.77|-88.44
+Sugar Grove|NC|36.26|-81.84
+Sugar Grove|OH|39.63|-82.53
+Sugar Grove|PA|41.95|-79.32
+Sugar Grove|VA|36.77|-81.41
+Sugar Grove|WV|38.49|-79.36
+Sugar Hill|NH|44.22|-71.80
+Sugar Loaf|NY|41.32|-74.29
+Sugar Run|PA|41.60|-76.26
+Sugar Tree|TN|35.79|-88.03
+Sugar Valley|GA|34.55|-85.03
+Sugarcreek|OH|40.51|-81.66
+Sugarloaf|CA|34.24|-116.83
+Sugarloaf|PA|41.00|-76.07
+Sugartown|LA|30.83|-93.02
+Suisun City|CA|38.24|-122.04
+Sula|MT|45.84|-113.87
+Sulligent|AL|33.85|-88.15
+Sullivan|IL|39.59|-88.60
+Sullivan|IN|39.10|-87.41
+Sullivan|KY|37.49|-87.93
+Sullivan|ME|44.55|-68.13
+Sullivan|MO|38.23|-91.16
+Sullivan|NH|43.00|-72.20
+Sullivan|OH|41.04|-82.22
+Sullivan|WI|43.00|-88.60
+Sullivan City|TX|26.27|-98.56
+Sullivans Island|SC|32.76|-79.84
+Sully|IA|41.57|-92.85
+Sulphur|IN|38.23|-86.49
+Sulphur|KY|38.49|-85.25
+Sulphur|OK|34.51|-96.98
+Sulphur Bluff|TX|33.33|-95.37
+Sulphur Rock|AR|35.75|-91.51
+Sulphur Springs|AR|36.48|-94.45
+Sulphur Springs|IN|40.01|-85.44
+Sulphur Springs|OH|40.87|-82.88
+Sultan|WA|47.86|-121.74
+Sultana|CA|36.55|-119.34
+Sumas|WA|48.97|-122.21
+Sumatra|FL|30.02|-84.98
+Sumatra|MT|46.62|-107.55
+Sumava Resorts|IN|41.17|-87.43
+Sumerco|WV|38.23|-81.91
+Sumerduck|VA|38.47|-77.70
+Sumiton|AL|33.77|-87.04
+Summer Lake|OR|42.94|-120.79
+Summer Shade|KY|36.89|-85.71
+Summerdale|AL|30.48|-87.70
+Summerdale|PA|40.31|-76.93
+Summerfield|IL|38.60|-89.75
+Summerfield|KS|39.98|-96.33
+Summerfield|LA|32.92|-92.82
+Summerfield|NC|36.22|-79.89
+Summerfield|OH|39.80|-81.33
+Summerfield|TX|34.74|-102.51
+Summerhill|PA|40.39|-78.76
+Summerland|CA|34.42|-119.60
+Summerland Key|FL|24.67|-81.51
+Summers|AR|36.01|-94.50
+Summersville|KY|37.34|-85.62
+Summersville|MO|37.15|-91.68
+Summersville|WV|38.30|-80.84
+Summerton|SC|33.59|-80.36
+Summertown|TN|35.43|-87.32
+Summerville|GA|34.49|-85.34
+Summerville|OR|45.51|-118.03
+Summerville|PA|41.11|-79.17
+Summit|AR|36.25|-92.69
+Summit|MS|31.30|-90.47
+Summit|NY|42.53|-74.55
+Summit|SD|45.35|-97.04
+Summit|UT|37.80|-112.94
+Summit Argo|IL|41.78|-87.82
+Summit Hill|PA|40.83|-75.87
+Summit Lake|WI|45.40|-89.22
+Summit Point|WV|39.23|-77.96
+Summit Station|OH|40.00|-82.75
+Summit Station|PA|40.55|-76.20
+Summitville|IN|40.34|-85.64
+Summitville|NY|41.62|-74.45
+Summitville|OH|40.68|-80.89
+Summitville|TN|35.56|-85.99
+Sumner|GA|31.51|-83.74
+Sumner|IA|42.84|-92.12
+Sumner|IL|38.72|-87.86
+Sumner|ME|44.37|-70.45
+Sumner|MI|43.31|-84.79
+Sumner|MO|39.66|-93.22
+Sumner|MS|33.98|-90.39
+Sumner|NE|40.95|-99.52
+Sumner|TX|33.76|-95.68
+Sumneytown|PA|40.33|-75.45
+Sumpter|OR|44.75|-118.20
+Sumrall|MS|31.36|-89.58
+Sumterville|FL|28.74|-82.06
+Sun|LA|30.65|-89.89
+Sun City|FL|27.68|-82.48
+Sun City|KS|37.38|-98.92
+Sun River|MT|47.48|-111.72
+Sun Valley|AZ|34.98|-110.06
+Sun Valley|NV|39.60|-119.78
+Sunapee|NH|43.39|-72.09
+Sunbright|TN|36.26|-84.70
+Sunburg|MN|45.36|-95.20
+Sunburst|MT|48.85|-111.74
+Sunbury|NC|36.43|-76.61
+Sunbury|OH|40.27|-82.85
+Sunbury|PA|40.86|-76.78
+Suncook|NH|43.16|-71.42
+Sundance|WY|44.41|-104.38
+Sunderland|MA|42.45|-72.57
+Sunderland|MD|38.65|-76.58
+Sundown|TX|33.45|-102.49
+Sunfield|MI|42.77|-84.98
+Sunflower|AL|31.37|-88.01
+Sunflower|MS|33.56|-90.55
+Sunland Park|NM|31.82|-106.60
+Sunman|IN|39.24|-85.09
+Sunny Side|GA|33.35|-84.29
+Sunnyside|NY|40.74|-73.92
+Sunnyside|UT|39.55|-110.39
+Sunnyside|WA|46.32|-120.01
+Sunnyvale|TX|32.80|-96.56
+Sunol|CA|37.61|-121.90
+Sunray|TX|36.01|-101.81
+Sunrise Beach|MO|38.16|-92.79
+Sunset|LA|30.39|-92.09
+Sunset|ME|44.21|-68.70
+Sunset|SC|34.97|-82.81
+Sunset|TX|33.45|-97.77
+Sunset Beach|CA|33.72|-118.07
+Sunset Beach|NC|33.88|-78.52
+Sunshine|LA|30.30|-91.18
+Sunspot|NM|32.87|-105.78
+Supai|AZ|36.22|-112.69
+Superior|AZ|33.29|-111.10
+Superior|IA|43.43|-94.95
+Superior|MT|47.17|-114.89
+Superior|NE|40.03|-98.08
+Superior|WI|46.70|-92.09
+Superior|WY|41.76|-108.97
+Suplee|PA|40.10|-75.88
+Supply|NC|34.02|-78.29
+Suquamish|WA|47.73|-122.56
+Surfside|CA|33.73|-118.08
+Surgoinsville|TN|36.47|-82.83
+Suring|WI|45.02|-88.36
+Surprise|NE|41.11|-97.31
+Surprise|NY|42.39|-73.96
+Surrency|GA|31.65|-82.20
+Surrey|ND|48.24|-101.12
+Surry|ME|44.49|-68.51
+Surry|VA|37.13|-76.77
+Surveyor|WV|37.76|-81.31
+Susan|VA|37.35|-76.32
+Susquehanna|PA|41.95|-75.59
+Sussex|NJ|41.23|-74.60
+Sussex|VA|36.92|-77.28
+Sussex|WI|43.14|-88.23
+Sutersville|PA|40.24|-79.79
+Sutherland|IA|42.98|-95.48
+Sutherland|NE|41.16|-101.14
+Sutherland|VA|37.19|-77.57
+Sutherland Springs|TX|29.29|-98.05
+Sutherlin|OR|43.39|-123.30
+Sutherlin|VA|36.63|-79.19
+Sutter|CA|39.18|-121.78
+Sutter|IL|40.29|-91.37
+Sutter Creek|CA|38.42|-120.80
+Sutton|AK|61.73|-148.78
+Sutton|MA|42.13|-71.76
+Sutton|ND|47.39|-98.43
+Sutton|NE|40.61|-97.86
+Sutton|VT|44.65|-72.02
+Sutton|WV|38.65|-80.68
+Suttons Bay|MI|44.97|-85.64
+Suwanee|GA|34.04|-84.03
+Suwannee|FL|29.33|-83.14
+Swain|NY|42.48|-77.89
+Swainsboro|GA|32.57|-82.35
+Swaledale|IA|42.96|-93.31
+Swampscott|MA|42.47|-70.91
+Swan|IA|41.46|-93.30
+Swan Lake|MS|33.93|-90.19
+Swan Lake|NY|41.73|-74.83
+Swan River|MN|47.07|-93.20
+Swan Valley|ID|43.46|-111.34
+Swanlake|ID|42.32|-111.98
+Swannanoa|NC|35.62|-82.41
+Swanquarter|NC|35.42|-76.29
+Swans Island|ME|44.15|-68.45
+Swansboro|NC|34.70|-77.14
+Swansea|MA|41.75|-71.21
+Swansea|SC|33.73|-81.09
+Swanton|MD|39.48|-79.24
+Swanton|NE|40.38|-97.08
+Swanton|OH|41.59|-83.87
+Swanton|VT|44.92|-73.12
+Swanville|MN|45.94|-94.63
+Swanzey|NH|42.84|-72.33
+Swarthmore|PA|39.90|-75.35
+Swartswood|NJ|41.10|-74.85
+Swartz|LA|32.49|-92.16
+Swartz Creek|MI|42.95|-83.82
+Swatara|MN|46.92|-93.75
+Swayzee|IN|40.51|-85.83
+Swea City|IA|43.40|-94.32
+Swedesboro|NJ|39.75|-75.34
+Swedesburg|IA|41.10|-91.55
+Sweeden|KY|37.26|-86.30
+Sweeny|TX|29.04|-95.70
+Sweet|ID|43.99|-116.32
+Sweet Briar|VA|37.55|-79.07
+Sweet Grass|MT|49.00|-111.96
+Sweet Home|AR|34.69|-92.24
+Sweet Home|OR|44.40|-122.73
+Sweet Home|TX|29.34|-97.08
+Sweet Springs|MO|38.97|-93.42
+Sweet Valley|PA|41.31|-76.13
+Sweet Water|AL|32.08|-87.92
+Sweetser|IN|40.56|-85.77
+Sweetwater|OK|35.45|-99.90
+Sweetwater|TN|35.60|-84.46
+Sweetwater|TX|32.47|-100.40
+Swengel|PA|40.89|-77.13
+Swepsonville|NC|36.02|-79.36
+Swift|MN|48.85|-95.22
+Swifton|AR|35.83|-91.13
+Swiftown|MS|33.38|-90.35
+Swiftwater|PA|41.09|-75.35
+Swink|CO|38.01|-103.63
+Swink|OK|34.02|-95.20
+Swisher|IA|41.83|-91.67
+Swiss|WV|38.23|-81.13
+Swisshome|OR|44.09|-123.83
+Switchback|WV|37.37|-81.39
+Switz City|IN|39.04|-87.05
+Switzer|WV|37.78|-81.99
+Swoope|VA|38.16|-79.19
+Swords Creek|VA|37.07|-81.91
+Sybertsville|PA|41.00|-76.08
+Sycamore|AL|33.25|-86.20
+Sycamore|GA|31.66|-83.61
+Sycamore|IL|41.99|-88.69
+Sycamore|KS|37.33|-95.72
+Sycamore|OH|40.94|-83.15
+Sycamore|PA|39.94|-80.29
+Sycamore|SC|33.02|-81.23
+Sydney|FL|27.96|-82.21
+Sykeston|ND|47.44|-99.40
+Sykesville|MD|39.46|-76.97
+Sykesville|PA|41.05|-78.82
+Sylva|NC|35.35|-83.20
+Sylvan Beach|MI|43.37|-86.42
+Sylvan Beach|NY|43.20|-75.73
+Sylvan Grove|KS|39.03|-98.37
+Sylvania|AL|34.56|-85.79
+Sylvania|GA|32.74|-81.63
+Sylvania|OH|41.71|-83.71
+Sylvania|PA|41.81|-76.86
+Sylvester|GA|31.54|-83.86
+Sylvester|TX|32.72|-100.25
+Sylvester|WV|38.01|-81.55
+Sylvia|KS|37.96|-98.41
+Symsonia|KY|36.90|-88.52
+Syracuse|IN|41.41|-85.72
+Syracuse|KS|37.98|-101.77
+Syracuse|MO|38.65|-92.89
+Syracuse|NE|40.66|-96.18
+Syracuse|OH|39.00|-81.97
+Syracuse|UT|41.09|-112.05
+Syria|VA|38.50|-78.32

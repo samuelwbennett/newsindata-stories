@@ -1,0 +1,1119 @@
+Dallas|TX|32.77|-96.78
+Denver|CO|39.74|-104.98
+Des Moines|IA|41.67|-93.57
+Detroit|MI|42.33|-83.09
+Dayton|OH|39.75|-84.20
+Durham|NC|36.03|-78.89
+Duluth|MN|46.78|-92.11
+Daytona Beach|FL|29.21|-81.02
+Denton|TX|33.21|-97.12
+Davenport|IA|41.56|-90.61
+Decatur|GA|33.77|-84.29
+Delray Beach|FL|26.46|-80.08
+Danbury|CT|41.39|-73.45
+Dearborn|MI|42.31|-83.18
+Decatur|IL|39.85|-88.97
+Decatur|AL|34.61|-86.98
+Dothan|AL|31.22|-85.39
+Dover|DE|39.16|-75.52
+Dubuque|IA|42.50|-90.68
+Dulles|VA|39.01|-77.45
+Duluth|GA|33.98|-84.13
+Dunnellon|FL|29.05|-82.46
+Dalton|GA|34.77|-84.96
+Daly City|CA|37.70|-122.46
+Davenport|FL|28.22|-81.64
+Del Rio|TX|29.39|-100.91
+Deland|FL|29.03|-81.30
+Deltona|FL|28.97|-81.18
+Des Plaines|IL|42.03|-87.89
+Douglasville|GA|33.73|-84.75
+Downey|CA|33.94|-118.13
+Dade City|FL|28.33|-82.24
+Danville|VA|36.59|-79.41
+Davis|CA|38.55|-121.74
+Deerfield Beach|FL|26.31|-80.10
+Denham Springs|LA|30.46|-90.90
+Dorchester|MA|42.30|-71.07
+Douglas|AZ|31.35|-109.55
+Douglas|GA|31.50|-82.85
+Dover|NH|43.20|-70.87
+Duarte|CA|34.14|-117.96
+Duncan|OK|34.51|-97.94
+Duncanville|TX|32.66|-96.91
+Durango|CO|37.28|-107.88
+Dahlonega|GA|34.53|-83.98
+Dallas|GA|33.91|-84.84
+Dallas|PA|41.34|-75.97
+Dalton|MA|42.47|-73.16
+Danville|CA|37.82|-121.94
+Danville|IL|40.15|-87.65
+Danville|KY|37.65|-84.77
+Danville|PA|40.97|-76.61
+Darlington|SC|34.34|-79.86
+Davidson|NC|35.49|-80.82
+Davis|OK|34.50|-97.11
+Dearborn Heights|MI|42.31|-83.27
+Debary|FL|28.88|-81.31
+Dedham|MA|42.21|-71.13
+Defuniak Springs|FL|30.79|-86.16
+Delano|CA|35.77|-119.25
+Deming|NM|32.24|-107.74
+Denison|TX|33.73|-96.54
+Desert Hot Springs|CA|33.91|-116.44
+Desoto|TX|32.60|-96.86
+Destin|FL|30.39|-86.48
+Detroit Lakes|MN|46.82|-95.85
+Dickinson|ND|46.84|-102.77
+Dickson|TN|36.11|-87.38
+Dinosaur|CO|40.32|-108.68
+District Heights|MD|38.84|-76.88
+Dodgeville|WI|42.97|-90.14
+Dover|NJ|40.89|-74.56
+Downers Grove|IL|41.78|-88.01
+Doylestown|PA|40.33|-75.12
+Dublin|GA|32.50|-82.93
+Dublin|OH|40.10|-83.13
+Dumfries|VA|38.58|-77.32
+Dunedin|FL|27.96|-82.75
+Dunn|NC|35.31|-78.61
+Durant|OK|33.96|-96.29
+Duxbury|MA|42.01|-70.71
+Dyersburg|TN|36.04|-89.38
+D Hanis|TX|29.34|-99.28
+D Lo|MS|31.99|-89.90
+Dacoma|OK|36.66|-98.59
+Dacono|CO|40.08|-104.93
+Dacula|GA|33.99|-83.88
+Dadeville|AL|32.82|-85.77
+Dadeville|MO|37.51|-93.70
+Dafter|MI|46.33|-84.39
+Daggett|CA|34.87|-116.89
+Daggett|MI|45.49|-87.61
+Dagmar|MT|48.61|-104.24
+Dagsboro|DE|38.56|-75.21
+Dagus Mines|PA|41.35|-78.61
+Dahinda|IL|40.96|-90.14
+Dahlen|ND|48.16|-97.96
+Dahlgren|IL|38.20|-88.64
+Dahlgren|VA|38.34|-77.04
+Dailey|WV|38.80|-79.90
+Daingerfield|TX|33.03|-94.74
+Dairy|OR|42.24|-121.52
+Daisetta|TX|30.11|-94.64
+Daisy|GA|32.15|-81.83
+Daisy|MO|37.52|-89.82
+Daisy|OK|34.54|-95.71
+Daisytown|PA|40.07|-79.97
+Dakota|IL|42.40|-89.55
+Dakota|MN|43.91|-91.39
+Dakota City|IA|42.72|-94.20
+Dakota City|NE|42.38|-96.45
+Dalbo|MN|45.68|-93.44
+Dale|IL|37.99|-88.49
+Dale|IN|38.17|-87.01
+Dale|NY|42.83|-78.17
+Dale|SC|32.55|-80.68
+Dale|TX|29.95|-97.58
+Dale|WI|44.27|-88.68
+Daleville|AL|31.28|-85.73
+Daleville|IN|40.13|-85.51
+Daleville|MS|32.55|-88.66
+Daleville|VA|37.41|-79.92
+Dalhart|TX|36.07|-102.52
+Dallardsville|TX|30.63|-94.63
+Dallas|NC|35.33|-81.19
+Dallas|OR|44.92|-123.32
+Dallas|SD|43.24|-99.51
+Dallas|WI|45.25|-91.84
+Dallas|WV|39.98|-80.55
+Dallas Center|IA|41.69|-93.97
+Dallas City|IL|40.57|-91.13
+Dallastown|PA|39.91|-76.65
+Dallesport|WA|45.63|-121.17
+Dalmatia|PA|40.65|-76.88
+Dalton|MN|46.17|-95.92
+Dalton|MO|39.40|-92.99
+Dalton|NE|41.41|-102.97
+Dalton|NY|42.54|-77.93
+Dalton|OH|40.78|-81.70
+Dalton|PA|41.54|-75.70
+Dalton|WI|43.67|-89.19
+Dalton City|IL|39.71|-88.80
+Dalzell|IL|41.35|-89.17
+Dalzell|SC|34.01|-80.47
+Damar|KS|39.32|-99.58
+Damariscotta|ME|44.03|-69.50
+Damascus|AR|35.37|-92.41
+Damascus|GA|31.30|-84.72
+Damascus|MD|39.28|-77.21
+Damascus|OH|40.90|-80.96
+Damascus|OR|45.42|-122.46
+Damascus|PA|41.74|-75.13
+Damascus|VA|36.64|-81.78
+Dameron|MD|38.15|-76.36
+Dammeron Valley|UT|37.28|-113.66
+Damon|TX|29.30|-95.70
+Dana|IA|42.11|-94.24
+Dana|IL|40.95|-88.96
+Dana|IN|39.84|-87.47
+Dana|KY|37.55|-82.67
+Dana|NC|35.33|-82.38
+Dana Point|CA|33.47|-117.70
+Danboro|PA|40.35|-75.13
+Danbury|IA|42.27|-95.73
+Danbury|NC|36.46|-80.22
+Danbury|NE|40.04|-100.42
+Danbury|NH|43.51|-71.87
+Danbury|TX|29.23|-95.34
+Danbury|WI|45.97|-92.29
+Danby|VT|43.36|-73.01
+Danciger|TX|29.17|-95.82
+Dandridge|TN|36.00|-83.42
+Dane|WI|43.24|-89.51
+Danese|WV|37.96|-80.94
+Danevang|TX|29.06|-96.21
+Danforth|IL|40.82|-87.99
+Danforth|ME|45.67|-67.87
+Dania|FL|26.05|-80.14
+Daniel|WY|42.92|-110.13
+Daniels|WV|37.73|-81.11
+Danielson|CT|41.80|-71.88
+Danielsville|GA|34.17|-83.28
+Danielsville|PA|40.79|-75.52
+Dannebrog|NE|41.12|-98.55
+Dannemora|NY|44.72|-73.72
+Dansville|MI|42.55|-84.29
+Dansville|NY|42.57|-77.71
+Dante|SD|43.00|-98.17
+Dante|VA|37.01|-82.28
+Danube|MN|44.79|-95.10
+Danvers|IL|40.54|-89.19
+Danvers|MA|42.57|-70.94
+Danvers|MN|45.28|-95.72
+Danville|AL|34.39|-87.15
+Danville|AR|35.05|-93.39
+Danville|GA|32.61|-83.25
+Danville|IA|40.85|-91.31
+Danville|IN|39.76|-86.53
+Danville|KS|37.27|-97.87
+Danville|ME|44.02|-70.29
+Danville|NH|42.92|-71.12
+Danville|OH|40.46|-82.26
+Danville|VT|44.43|-72.11
+Danville|WA|48.97|-118.49
+Danville|WV|38.08|-81.83
+Daphne|AL|30.62|-87.89
+Darby|MT|46.03|-114.19
+Darby|PA|39.92|-75.27
+Dardanelle|AR|35.20|-93.19
+Darden|TN|35.66|-88.22
+Darfur|MN|44.05|-94.84
+Darien|CT|41.08|-73.49
+Darien|GA|31.38|-81.43
+Darien|IL|41.74|-87.98
+Darien|WI|42.60|-88.75
+Darien Center|NY|42.89|-78.39
+Darling|MS|34.36|-90.27
+Darlington|IN|40.11|-86.76
+Darlington|MD|39.65|-76.23
+Darlington|MO|40.20|-94.40
+Darlington|PA|40.80|-80.46
+Darlington|WI|42.69|-90.11
+Darragh|PA|40.27|-79.68
+Darrington|WA|48.24|-121.59
+Darrouzett|TX|36.45|-100.33
+Darrow|LA|30.13|-90.97
+Dartmouth|MA|41.76|-71.07
+Darwin|CA|36.29|-117.60
+Darwin|MN|45.10|-94.42
+Dassel|MN|45.10|-94.33
+Dateland|AZ|32.87|-113.46
+Datil|NM|34.04|-108.02
+Datto|AR|36.39|-90.72
+Daufuskie Island|SC|32.11|-80.87
+Dauphin|PA|40.38|-76.93
+Dauphin Island|AL|30.25|-88.11
+Davenport|CA|37.04|-122.21
+Davenport|ND|46.70|-97.09
+Davenport|NE|40.31|-97.81
+Davenport|NY|42.47|-74.84
+Davenport|OK|35.71|-96.77
+Davenport|VA|37.11|-82.15
+Davenport|WA|47.68|-118.17
+Davenport Center|NY|42.45|-74.90
+Davey|NE|40.96|-96.69
+David|KY|37.58|-82.87
+David City|NE|41.25|-97.13
+Davidson|OK|34.25|-99.06
+Davidsonville|MD|38.94|-76.64
+Davidsville|PA|40.22|-78.94
+Davilla|TX|30.79|-97.28
+Davin|WV|37.73|-81.81
+Davis|IL|42.44|-89.41
+Davis|NC|34.80|-76.46
+Davis|SD|43.29|-96.98
+Davis|WV|39.09|-79.46
+Davis City|IA|40.63|-93.81
+Davis Creek|CA|41.73|-120.37
+Davis Junction|IL|42.10|-89.08
+Davis Station|SC|33.60|-80.26
+Davis Wharf|VA|37.55|-75.88
+Davisboro|GA|32.94|-82.62
+Davisburg|MI|42.75|-83.54
+Davison|MI|43.03|-83.53
+Daviston|AL|33.03|-85.75
+Davisville|MO|37.79|-91.21
+Davisville|WV|39.21|-81.48
+Davy|WV|37.48|-81.65
+Dawes|WV|38.14|-81.45
+Dawn|MO|39.67|-93.60
+Dawn|TX|34.91|-102.20
+Dawson|AL|34.36|-85.93
+Dawson|GA|31.77|-84.52
+Dawson|IA|41.83|-94.22
+Dawson|IL|39.86|-89.46
+Dawson|MN|44.93|-96.05
+Dawson|ND|46.87|-99.75
+Dawson|NE|40.14|-95.83
+Dawson|PA|40.06|-79.66
+Dawson|TX|31.90|-96.71
+Dawson Springs|KY|37.20|-87.68
+Dawsonville|GA|34.45|-84.16
+Day|FL|30.19|-83.29
+Dayhoit|KY|36.84|-83.38
+Daykin|NE|40.32|-97.30
+Days Creek|OR|42.98|-123.14
+Dayton|IA|42.26|-94.06
+Dayton|ID|42.12|-111.99
+Dayton|IN|40.38|-86.77
+Dayton|KY|39.11|-84.47
+Dayton|MD|39.23|-77.00
+Dayton|MN|45.20|-93.47
+Dayton|MT|47.86|-114.28
+Dayton|NJ|40.38|-74.51
+Dayton|NV|39.28|-119.53
+Dayton|NY|42.41|-78.98
+Dayton|OR|45.20|-123.08
+Dayton|PA|40.87|-79.27
+Dayton|TN|35.50|-85.01
+Dayton|TX|30.01|-94.88
+Dayton|VA|38.47|-79.08
+Dayton|WA|46.31|-117.97
+Dayton|WY|44.88|-107.30
+Dayville|CT|41.85|-71.87
+Dayville|OR|44.47|-119.53
+Dazey|ND|47.18|-98.16
+De Armanville|AL|33.76|-85.84
+De Beque|CO|39.31|-108.23
+De Berry|TX|32.25|-94.14
+De Borgia|MT|47.39|-115.35
+De Graff|OH|40.31|-83.92
+De Kalb|MO|39.58|-94.93
+De Kalb|MS|32.72|-88.73
+De Kalb|TX|33.51|-94.62
+De Kalb Junction|NY|44.49|-75.29
+De Lancey|PA|41.14|-78.96
+De Land|IL|40.11|-88.64
+De Leon|TX|32.11|-98.55
+De Leon Springs|FL|29.12|-81.35
+De Mossville|KY|38.76|-84.49
+De Pere|WI|44.44|-88.08
+De Peyster|NY|44.50|-75.48
+De Queen|AR|34.04|-94.34
+De Ruyter|NY|42.75|-75.86
+De Smet|SD|44.39|-97.56
+De Soto|GA|31.95|-84.03
+De Soto|IA|41.52|-94.03
+De Soto|IL|37.81|-89.22
+De Soto|KS|38.95|-94.97
+De Soto|MO|38.12|-90.55
+De Soto|WI|43.48|-91.13
+De Tour Village|MI|45.99|-83.94
+De Valls Bluff|AR|34.74|-91.50
+De Witt|AR|34.29|-91.33
+De Witt|IA|41.83|-90.52
+De Witt|MO|39.38|-93.22
+De Witt|NE|40.39|-96.93
+De Young|PA|41.42|-78.67
+Deadwood|OR|44.15|-123.68
+Deadwood|SD|44.38|-103.73
+Deal|NJ|40.25|-74.00
+Deal Island|MD|38.15|-75.95
+Deale|MD|38.78|-76.55
+Deane|KY|37.24|-82.77
+Deansboro|NY|42.98|-75.44
+Deanville|TX|30.43|-96.76
+Dearborn|MO|39.52|-94.77
+Dearing|GA|33.41|-82.40
+Dearing|KS|37.06|-95.71
+Deary|ID|46.81|-116.52
+Death Valley|CA|36.47|-116.89
+Deatsville|AL|32.61|-86.40
+Deaver|WY|44.93|-108.60
+Debord|KY|37.83|-82.55
+Decatur|AR|36.33|-94.45
+Decatur|IA|40.74|-93.83
+Decatur|IN|40.83|-84.93
+Decatur|MI|42.10|-86.03
+Decatur|MS|32.44|-89.12
+Decatur|NE|42.00|-96.26
+Decatur|OH|38.82|-83.70
+Decatur|TN|35.51|-84.81
+Decatur|TX|33.24|-97.57
+Decaturville|TN|35.56|-88.13
+Decherd|TN|35.23|-86.06
+Decker|IN|38.51|-87.55
+Decker|MI|43.48|-83.06
+Decker|MT|45.18|-106.87
+Deckerville|MI|43.52|-82.72
+Declo|ID|42.52|-113.43
+Decorah|IA|43.32|-91.79
+Dedham|IA|41.91|-94.81
+Deedsville|IN|40.91|-86.10
+Deep Gap|NC|36.21|-81.52
+Deep River|CT|41.38|-72.45
+Deep River|IA|41.57|-92.36
+Deep Run|NC|35.16|-77.69
+Deep Water|WV|38.13|-81.26
+Deepwater|MO|38.24|-93.73
+Deepwater|NJ|39.68|-75.49
+Deer|AR|35.85|-93.32
+Deer Creek|IL|40.62|-89.33
+Deer Creek|MN|46.39|-95.32
+Deer Creek|OK|36.80|-97.51
+Deer Grove|IL|41.63|-89.70
+Deer Harbor|WA|48.62|-123.00
+Deer Island|OR|45.94|-122.90
+Deer Isle|ME|44.23|-68.64
+Deer Lodge|MT|46.39|-112.75
+Deer Lodge|TN|36.22|-84.82
+Deer Park|AL|31.22|-88.32
+Deer Park|CA|38.55|-122.48
+Deer Park|NY|40.76|-73.33
+Deer Park|TX|29.68|-95.12
+Deer Park|WA|47.95|-117.48
+Deer Park|WI|45.17|-92.36
+Deer River|MN|47.38|-93.85
+Deer River|NY|43.93|-75.59
+Deer Trail|CO|39.59|-104.07
+Deerbrook|WI|45.24|-89.19
+Deerfield|IL|42.17|-87.86
+Deerfield|KS|38.01|-101.14
+Deerfield|MA|42.54|-72.61
+Deerfield|MI|41.89|-83.78
+Deerfield|MO|37.82|-94.56
+Deerfield|NH|43.14|-71.25
+Deerfield|OH|41.04|-81.05
+Deerfield|VA|38.18|-79.42
+Deerfield|WI|43.06|-89.09
+Deerfield Street|NJ|39.53|-75.22
+Deering|AK|66.07|-162.71
+Deering|MO|36.19|-89.88
+Deering|ND|48.41|-101.03
+Deersville|OH|40.29|-81.18
+Deerton|MI|46.43|-87.05
+Deerwood|MN|46.44|-93.88
+Deeth|NV|41.07|-115.27
+Deferiet|NY|44.04|-75.68
+Defiance|IA|41.81|-95.35
+Defiance|MO|38.66|-90.83
+Defiance|OH|41.28|-84.36
+Defiance|PA|40.16|-78.23
+Deford|MI|43.47|-83.17
+Deforest|WI|43.25|-89.34
+Dekalb|IL|41.90|-88.75
+Del Mar|CA|32.97|-117.25
+Del Norte|CO|37.64|-106.41
+Del Rey|CA|36.65|-119.59
+Del Rio|TN|35.88|-83.02
+Del Valle|TX|30.17|-97.61
+Delafield|WI|43.05|-88.40
+Delancey|NY|42.29|-75.11
+Delano|MN|45.03|-93.80
+Delano|PA|40.84|-76.07
+Delano|TN|35.26|-84.60
+Delanson|NY|42.75|-74.19
+Delaplaine|AR|36.20|-90.73
+Delaplane|VA|38.91|-77.97
+Delavan|IL|40.37|-89.53
+Delavan|MN|43.77|-94.02
+Delavan|WI|42.62|-88.63
+Delaware|AR|35.28|-93.35
+Delaware|IA|42.48|-91.31
+Delaware|NJ|40.89|-75.06
+Delaware|OH|40.29|-83.07
+Delaware|OK|36.78|-95.62
+Delaware City|DE|39.57|-75.60
+Delaware Water Gap|PA|40.98|-75.14
+Delbarton|WV|37.72|-82.19
+Delcambre|LA|29.95|-91.99
+Delco|NC|34.28|-78.26
+Delevan|NY|42.49|-78.48
+Delhi|CA|37.43|-120.78
+Delhi|IA|42.43|-91.33
+Delhi|LA|32.39|-91.47
+Delhi|NY|42.29|-74.92
+Delia|KS|39.27|-95.96
+Delight|AR|34.02|-93.52
+Dell|AR|35.86|-90.04
+Dell|MT|44.72|-112.70
+Dell City|TX|31.92|-105.21
+Dell Rapids|SD|43.82|-96.72
+Dellrose|TN|35.12|-86.81
+Dellroy|OH|40.59|-81.20
+Dellslow|WV|39.61|-79.90
+Dellwood|WI|43.96|-89.94
+Delmar|AL|34.17|-87.61
+Delmar|DE|38.48|-75.58
+Delmar|IA|42.00|-90.61
+Delmar|MD|38.44|-75.56
+Delmar|NY|42.62|-73.84
+Delmita|TX|26.68|-98.41
+Delmont|NJ|39.20|-74.97
+Delmont|PA|40.41|-79.58
+Delmont|SD|43.26|-98.16
+Deloit|IA|42.12|-95.30
+Delong|IN|41.14|-86.42
+Delphi|IN|40.57|-86.68
+Delphi Falls|NY|42.88|-75.91
+Delphia|KY|37.02|-83.10
+Delphos|KS|39.27|-97.77
+Delphos|OH|40.83|-84.32
+Delray|WV|39.19|-78.60
+Delta|AL|33.46|-85.68
+Delta|CO|38.73|-108.06
+Delta|IA|41.32|-92.34
+Delta|LA|32.33|-90.93
+Delta|MO|37.20|-89.74
+Delta|OH|41.56|-83.99
+Delta|PA|39.75|-76.34
+Delta|UT|39.38|-112.53
+Delta City|MS|33.07|-90.80
+Delta Junction|AK|64.04|-145.73
+Deltaville|VA|37.55|-76.35
+Delton|MI|42.51|-85.41
+Dema|KY|37.40|-82.78
+Demarest|NJ|40.95|-73.96
+Deming|WA|48.80|-122.09
+Demopolis|AL|32.49|-87.84
+Demorest|GA|34.58|-83.57
+Demotte|IN|41.17|-87.25
+Denair|CA|37.54|-120.78
+Denali National Park|AK|63.54|-149.99
+Denbo|PA|40.01|-79.94
+Dendron|VA|37.10|-76.90
+Denhoff|ND|47.57|-100.26
+Denio|NV|41.99|-118.63
+Denison|IA|42.02|-95.36
+Denison|KS|39.35|-95.61
+Denmark|IA|40.74|-91.34
+Denmark|ME|43.98|-70.79
+Denmark|NY|43.90|-75.58
+Denmark|SC|33.32|-81.14
+Denmark|TN|35.56|-88.98
+Denmark|WI|44.36|-87.83
+Dennard|AR|35.73|-92.56
+Dennehotso|AZ|36.78|-109.86
+Dennis|KS|37.32|-95.41
+Dennis|MA|41.73|-70.19
+Dennis|MS|34.55|-88.21
+Dennis|TX|32.62|-97.93
+Dennis Port|MA|41.66|-70.13
+Dennison|IL|39.45|-87.59
+Dennison|MN|44.43|-92.96
+Dennison|OH|40.41|-81.32
+Denniston|KY|37.92|-83.54
+Dennisville|NJ|39.19|-74.83
+Dennysville|ME|44.90|-67.22
+Dent|MN|46.56|-95.76
+Denton|GA|31.72|-82.75
+Denton|KS|39.72|-95.27
+Denton|KY|38.26|-82.86
+Denton|MD|38.86|-75.84
+Denton|MT|47.32|-109.88
+Denton|NC|35.62|-80.10
+Denton|NE|40.74|-96.84
+Denver|IA|42.67|-92.34
+Denver|IN|40.87|-86.08
+Denver|MO|40.42|-94.31
+Denver|NC|35.48|-80.99
+Denver|NY|42.25|-74.54
+Denver|PA|40.23|-76.12
+Denver City|TX|32.97|-102.83
+Denville|NJ|40.89|-74.48
+Depauville|NY|44.14|-76.06
+Depauw|IN|38.34|-86.21
+Depew|NY|42.91|-78.70
+Depew|OK|35.76|-96.49
+Depoe Bay|OR|44.83|-124.05
+Deport|TX|33.52|-95.37
+Deposit|NY|42.07|-75.43
+Deptford|NJ|39.75|-75.00
+Depue|IL|41.31|-89.33
+Deputy|IN|38.78|-85.63
+Dequincy|LA|30.42|-93.42
+Derby|CT|41.32|-73.08
+Derby|IA|40.94|-93.48
+Derby|IN|38.02|-86.58
+Derby|KS|37.55|-97.25
+Derby|NY|42.70|-78.98
+Derby|OH|39.77|-83.21
+Derby|VT|44.95|-72.14
+Derby Line|VT|44.99|-72.08
+Deridder|LA|30.83|-93.27
+Derma|MS|33.86|-89.30
+Dermott|AR|33.52|-91.44
+Derrick City|PA|41.97|-78.56
+Derry|NH|42.89|-71.30
+Derry|NM|32.79|-107.28
+Derry|PA|40.33|-79.33
+Derwent|OH|39.92|-81.54
+Derwood|MD|39.13|-77.15
+Des Allemands|LA|29.81|-90.44
+Des Arc|AR|34.98|-91.51
+Des Arc|MO|37.30|-90.63
+Des Lacs|ND|48.26|-101.57
+Des Moines|NM|36.73|-103.87
+Descanso|CA|32.87|-116.60
+Desdemona|TX|32.28|-98.57
+Desert Center|CA|33.81|-115.37
+Desha|AR|35.74|-91.70
+Deshler|NE|40.14|-97.73
+Deshler|OH|41.22|-83.90
+Desmet|ID|47.13|-116.89
+Destrehan|LA|29.96|-90.37
+Detroit|AL|34.03|-88.17
+Detroit|ME|44.76|-69.32
+Detroit|OR|44.73|-122.15
+Detroit|TX|33.66|-95.24
+Devault|PA|40.08|-75.56
+Devens|MA|42.54|-71.61
+Devers|TX|30.00|-94.57
+Deville|LA|31.36|-92.17
+Devils Elbow|MO|37.85|-92.06
+Devils Lake|ND|48.11|-98.86
+Devils Tower|WY|44.52|-104.69
+Devine|TX|29.15|-98.91
+Devol|OK|34.20|-98.58
+Devon|PA|40.05|-75.42
+Dewar|IA|42.53|-92.22
+Dewar|OK|35.46|-95.95
+Dewart|PA|41.11|-76.88
+Deweese|NE|40.35|-98.14
+Dewey|AZ|34.54|-112.26
+Dewey|IL|40.31|-88.28
+Dewey|OK|36.80|-95.93
+Deweyville|TX|30.29|-93.75
+Deweyville|UT|41.70|-112.09
+Dewitt|IL|40.18|-88.76
+Dewitt|KY|36.88|-83.74
+Dewitt|MI|42.84|-84.58
+Dewitt|VA|37.05|-77.64
+Dewittville|NY|42.24|-79.42
+Dewy Rose|GA|34.19|-82.94
+Dexter|GA|32.44|-83.05
+Dexter|IA|41.52|-94.21
+Dexter|KS|37.16|-96.69
+Dexter|KY|36.72|-88.24
+Dexter|ME|45.02|-69.28
+Dexter|MI|42.36|-83.90
+Dexter|MN|43.72|-92.73
+Dexter|MO|36.79|-89.96
+Dexter|NM|33.19|-104.38
+Dexter|NY|44.01|-76.06
+Dexter|OR|43.92|-122.84
+Dexter City|OH|39.65|-81.47
+Dhs|MD|38.75|-76.85
+Dhs|VA|38.99|-77.45
+Diablo|CA|37.84|-121.97
+Diagonal|IA|40.82|-94.36
+Diamond|MO|37.01|-94.32
+Diamond|OH|41.09|-81.04
+Diamond|OR|42.95|-118.69
+Diamond Bar|CA|34.01|-117.81
+Diamond City|AR|36.46|-92.92
+Diamond Point|NY|43.52|-73.70
+Diamond Springs|CA|38.69|-120.81
+Diamondhead|MS|30.37|-89.38
+Diamondville|WY|41.78|-110.54
+Diana|TX|32.77|-94.70
+Diana|WV|38.58|-80.43
+Diaz|AR|35.63|-91.26
+Dibble|OK|35.01|-97.63
+Diberville|MS|30.44|-88.90
+Diboll|TX|31.20|-94.77
+Dice|KY|37.38|-83.24
+Dickens|IA|43.15|-94.99
+Dickens|NE|40.80|-101.01
+Dickens|TX|33.63|-100.82
+Dickerson|MD|39.21|-77.42
+Dickerson Run|PA|40.04|-79.66
+Dickey|ND|46.54|-98.47
+Dickeyville|WI|42.63|-90.59
+Dickinson|AL|31.76|-87.71
+Dickinson|TX|29.46|-95.03
+Dickinson Center|NY|44.72|-74.55
+Dierks|AR|34.13|-94.02
+Dieterich|IL|39.03|-88.41
+Dietrich|ID|42.91|-114.27
+Diggins|MO|37.17|-92.85
+Diggs|VA|37.43|-76.26
+Dighton|KS|38.47|-100.46
+Dighton|MA|41.81|-71.14
+Dike|IA|42.47|-92.61
+Dike|TX|33.26|-95.44
+Dill City|OK|35.28|-99.15
+Dillard|GA|34.98|-83.32
+Dillard|OR|43.11|-123.42
+Dille|WV|38.49|-80.83
+Diller|NE|40.12|-96.95
+Dilley|TX|28.68|-99.17
+Dilliner|PA|39.76|-79.98
+Dillingham|AK|59.04|-158.52
+Dillon|CO|39.60|-105.97
+Dillon|MT|45.23|-112.64
+Dillon|SC|34.41|-79.38
+Dillon Beach|CA|38.25|-122.97
+Dillonvale|OH|40.23|-80.80
+Dillsboro|IN|39.00|-85.06
+Dillsboro|NC|35.37|-83.26
+Dillsburg|PA|40.10|-77.03
+Dilltown|PA|40.47|-79.00
+Dillwyn|VA|37.41|-78.43
+Dilworth|MN|46.88|-96.70
+Dime Box|TX|30.36|-96.82
+Dimmitt|TX|34.53|-102.30
+Dimock|PA|41.75|-75.90
+Dimock|SD|43.47|-98.00
+Dimondale|MI|42.65|-84.65
+Dinero|TX|28.23|-97.96
+Dingess|WV|37.87|-82.20
+Dingle|ID|42.18|-111.22
+Dingmans Ferry|PA|41.24|-74.94
+Dinuba|CA|36.53|-119.39
+Dinwiddie|VA|37.08|-77.56
+Discovery Bay|CA|37.90|-121.61
+Disney|OK|36.48|-95.02
+Disputanta|VA|37.15|-77.27
+Distant|PA|40.97|-79.36
+Dittmer|MO|38.32|-90.69
+Divernon|IL|39.57|-89.66
+Divide|CO|38.96|-105.20
+Divide|MT|45.80|-112.81
+Dividing Creek|NJ|39.27|-75.09
+Dix|IL|38.43|-88.97
+Dix|NE|41.23|-103.48
+Dixfield|ME|44.55|-70.42
+Dixie|GA|30.77|-83.68
+Dixie|WA|46.14|-118.15
+Dixie|WV|38.25|-81.19
+Dixmont|ME|44.70|-69.10
+Dixon|CA|38.44|-121.81
+Dixon|IA|41.71|-90.76
+Dixon|IL|41.85|-89.49
+Dixon|KY|37.51|-87.70
+Dixon|MO|37.98|-92.09
+Dixon|MT|47.31|-114.31
+Dixon|NE|42.42|-96.98
+Dixon|NM|36.18|-105.86
+Dixon|WY|41.04|-107.50
+Dixon Springs|TN|36.45|-86.05
+Dixons Mills|AL|32.07|-87.75
+Dixonville|PA|40.72|-79.01
+Dobbin|TX|30.34|-95.77
+Dobbins|CA|39.37|-121.23
+Dobbs Ferry|NY|41.01|-73.87
+Dobson|NC|36.37|-80.71
+Docena|AL|33.56|-86.93
+Doctors Inlet|FL|30.11|-81.77
+Dodd City|TX|33.56|-96.06
+Doddridge|AR|33.11|-93.95
+Doddsville|MS|33.63|-90.53
+Dodge|ND|47.30|-102.20
+Dodge|NE|41.71|-96.90
+Dodge|TX|30.77|-95.38
+Dodge|WI|44.14|-91.52
+Dodge Center|MN|44.03|-92.86
+Dodge City|KS|37.76|-100.02
+Dodgertown|CA|34.07|-118.24
+Dodgeville|MI|47.09|-88.58
+Dodson|LA|32.07|-92.68
+Dodson|MT|48.40|-108.25
+Dodson|TX|34.76|-100.03
+Doe Hill|VA|38.43|-79.44
+Doe Run|MO|37.73|-90.50
+Doerun|GA|31.31|-83.93
+Dogue|VA|38.23|-77.22
+Dola|OH|40.76|-83.70
+Dolan Springs|AZ|35.57|-114.38
+Doland|SD|44.82|-98.09
+Dolgeville|NY|43.10|-74.76
+Dollar Bay|MI|47.12|-88.51
+Dolliver|IA|43.47|-94.62
+Dolomite|AL|33.47|-86.96
+Dolores|CO|37.47|-108.47
+Dolph|AR|36.22|-92.12
+Dolphin|VA|36.83|-77.79
+Dolton|IL|41.63|-87.60
+Dona Ana|NM|32.39|-106.81
+Donahue|IA|41.71|-90.68
+Donald|OR|45.22|-122.84
+Donalds|SC|34.33|-82.34
+Donaldson|AR|34.22|-92.91
+Donaldson|IN|41.36|-86.44
+Donaldson|MN|48.57|-96.90
+Donaldsonville|LA|30.10|-91.00
+Donalsonville|GA|31.05|-84.88
+Donegal|PA|40.10|-79.38
+Dongola|IL|37.37|-89.13
+Donie|TX|31.49|-96.24
+Doniphan|MO|36.65|-90.81
+Doniphan|NE|40.77|-98.38
+Donna|TX|26.17|-98.05
+Donnellson|IA|40.66|-91.57
+Donnellson|IL|39.03|-89.49
+Donnelly|ID|44.67|-116.04
+Donnelly|MN|45.70|-96.06
+Donnelsville|OH|39.92|-83.94
+Donner|LA|29.70|-90.94
+Donnybrook|ND|48.49|-101.90
+Donora|PA|40.18|-79.86
+Donovan|IL|40.89|-87.60
+Doole|TX|31.40|-99.60
+Doon|IA|43.29|-96.20
+Dora|AL|33.74|-87.05
+Dora|MO|36.76|-92.24
+Dora|NM|33.94|-103.34
+Doran|VA|37.09|-81.83
+Dorchester|IA|43.44|-91.51
+Dorchester|NE|40.65|-97.11
+Dorchester|NJ|39.27|-74.98
+Dorchester|SC|33.12|-80.40
+Dorchester|WI|45.00|-90.36
+Dorchester Center|MA|42.29|-71.07
+Dorena|OR|43.74|-122.89
+Dormansville|NY|42.61|-73.97
+Dornsife|PA|40.76|-76.76
+Dorothy|NJ|39.40|-74.83
+Dorothy|WV|37.96|-81.50
+Dorr|MI|42.72|-85.76
+Dorrance|KS|38.83|-98.57
+Dorris|CA|41.92|-121.97
+Dorset|OH|41.66|-80.67
+Dorset|VT|43.26|-73.08
+Dorsey|IL|38.98|-89.98
+Dorton|KY|37.28|-82.58
+Dos Palos|CA|37.00|-120.63
+Dos Rios|CA|39.72|-123.35
+Doss|TX|30.46|-99.17
+Doswell|VA|37.84|-77.51
+Dothan|WV|38.04|-81.06
+Doty|WA|46.64|-123.28
+Double Springs|AL|34.14|-87.40
+Doucette|TX|30.82|-94.43
+Douds|IA|40.84|-92.09
+Dougherty|IA|42.92|-93.04
+Dougherty|OK|34.40|-97.05
+Dougherty|TX|33.94|-101.09
+Douglas|AK|58.28|-134.40
+Douglas|AL|34.17|-86.32
+Douglas|MA|42.05|-71.75
+Douglas|MI|42.64|-86.20
+Douglas|ND|47.87|-101.51
+Douglas|NE|40.58|-96.40
+Douglas|OK|36.25|-97.69
+Douglas|WY|42.76|-105.39
+Douglas City|CA|40.63|-122.92
+Douglas Flat|CA|38.11|-120.45
+Douglass|KS|37.52|-96.99
+Douglass|TX|31.66|-94.87
+Douglassville|PA|40.27|-75.74
+Douglassville|TX|33.18|-94.35
+Dousman|WI|43.01|-88.47
+Dove Creek|CO|37.76|-108.92
+Dover|AR|35.41|-93.14
+Dover|FL|27.99|-82.21
+Dover|GA|32.58|-81.72
+Dover|ID|48.25|-116.61
+Dover|IL|41.44|-89.40
+Dover|KS|38.96|-95.92
+Dover|KY|38.69|-83.87
+Dover|MA|42.24|-71.29
+Dover|MN|44.00|-92.14
+Dover|MO|39.19|-93.67
+Dover|NC|35.26|-77.36
+Dover|OH|40.53|-81.48
+Dover|OK|35.98|-97.91
+Dover|PA|40.01|-76.86
+Dover|TN|36.49|-87.88
+Dover Afb|DE|39.13|-75.48
+Dover Foxcroft|ME|45.19|-69.20
+Dover Plains|NY|41.74|-73.59
+Dovray|MN|44.05|-95.55
+Dow|IL|39.03|-90.30
+Dow City|IA|41.91|-95.49
+Dowagiac|MI|41.99|-86.12
+Dowell|IL|37.94|-89.24
+Dowell|MD|38.34|-76.45
+Dowelltown|TN|35.97|-85.91
+Dowling|MI|42.50|-85.25
+Downey|ID|42.42|-112.11
+Downieville|CA|39.57|-120.83
+Downing|MO|40.49|-92.37
+Downing|WI|45.10|-92.11
+Downingtown|PA|40.02|-75.72
+Downs|IL|40.40|-88.87
+Downs|KS|39.50|-98.54
+Downsville|LA|32.65|-92.37
+Downsville|NY|42.07|-75.02
+Downsville|WI|44.77|-91.93
+Dows|IA|42.66|-93.51
+Doyle|CA|40.00|-120.11
+Doyle|TN|35.84|-85.52
+Doylesburg|PA|40.22|-77.68
+Doylestown|OH|40.97|-81.68
+Doylestown|WI|43.43|-89.15
+Doyline|LA|32.49|-93.40
+Dozier|AL|31.51|-86.37
+Dracut|MA|42.68|-71.32
+Dragoon|AZ|32.03|-110.04
+Drain|OR|43.69|-123.29
+Drake|CO|40.43|-105.38
+Drake|KY|36.98|-86.39
+Drake|ND|47.90|-100.38
+Drakes Branch|VA|36.97|-78.56
+Drakesboro|KY|37.21|-87.05
+Drakesville|IA|40.83|-92.51
+Draper|SD|43.93|-100.51
+Draper|UT|40.50|-111.88
+Draper|VA|36.97|-80.82
+Drasco|AR|35.66|-91.94
+Dravosburg|PA|40.35|-79.89
+Drayden|MD|38.17|-76.47
+Drayton|ND|48.61|-97.22
+Drayton|SC|34.97|-81.91
+Drayton Plains|MI|42.68|-83.36
+Drennen|WV|38.32|-80.83
+Dresden|KS|39.61|-100.41
+Dresden|ME|44.08|-69.75
+Dresden|NY|42.68|-76.96
+Dresden|OH|40.11|-82.00
+Dresden|TN|36.30|-88.70
+Dresher|PA|40.14|-75.16
+Dresser|WI|45.35|-92.56
+Drew|MS|33.87|-90.54
+Drewryville|VA|36.69|-77.36
+Drewsey|OR|43.86|-118.47
+Drewsville|NH|43.13|-72.39
+Drexel|MO|38.50|-94.59
+Drexel|NC|35.76|-81.60
+Drexel Hill|PA|39.95|-75.30
+Drift|KY|37.49|-82.76
+Drifting|PA|41.02|-78.11
+Drifton|PA|41.00|-75.91
+Driftwood|PA|41.38|-78.16
+Driftwood|TX|30.11|-98.03
+Driggs|ID|43.73|-111.12
+Dripping Springs|TX|30.23|-98.10
+Driscoll|ND|46.85|-100.14
+Driscoll|TX|27.67|-97.75
+Driver|AR|35.63|-90.01
+Drummond|MT|46.66|-113.24
+Drummond|OK|36.28|-98.04
+Drummond|WI|46.31|-91.29
+Drummond Island|MI|46.01|-83.74
+Drummonds|TN|35.45|-89.92
+Drumore|PA|39.82|-76.25
+Drumright|OK|35.99|-96.52
+Drums|PA|41.03|-75.98
+Drury|MA|42.64|-72.99
+Drury|MO|36.93|-92.37
+Dry Branch|GA|32.72|-83.46
+Dry Creek|LA|30.69|-92.98
+Dry Creek|WV|37.87|-81.44
+Dry Fork|VA|36.74|-79.46
+Dry Prong|LA|31.60|-92.57
+Dry Ridge|KY|38.70|-84.62
+Dry Run|PA|40.18|-77.74
+Drybranch|WV|38.30|-81.55
+Dryden|ME|44.60|-70.23
+Dryden|MI|42.94|-83.15
+Dryden|NY|42.49|-76.29
+Dryden|TX|30.04|-102.11
+Dryden|VA|36.78|-82.93
+Dryden|WA|47.54|-120.56
+Dryfork|WV|38.95|-79.44
+Drytown|CA|38.44|-120.85
+Du Bois|IL|38.22|-89.21
+Du Bois|NE|40.04|-96.06
+Du Bois|PA|41.13|-78.75
+Du Pont|GA|30.99|-82.87
+Du Quoin|IL|38.01|-89.23
+Duanesburg|NY|42.77|-74.08
+Dubach|LA|32.69|-92.68
+Dubberly|LA|32.52|-93.21
+Dublin|CA|37.72|-121.92
+Dublin|IN|39.81|-85.20
+Dublin|MS|34.06|-90.50
+Dublin|NC|34.66|-78.73
+Dublin|NH|42.90|-72.05
+Dublin|PA|40.38|-75.20
+Dublin|TX|32.09|-98.35
+Dublin|VA|37.11|-80.69
+Dubois|ID|44.19|-112.33
+Dubois|IN|38.47|-86.78
+Dubois|WY|43.55|-109.65
+Duchesne|UT|40.16|-110.40
+Duck|WV|38.56|-80.98
+Duck Creek Village|UT|37.52|-112.66
+Duck Hill|MS|33.56|-89.64
+Duck River|TN|35.75|-87.36
+Ducktown|TN|35.03|-84.38
+Duckwater|NV|38.93|-115.71
+Ducor|CA|35.89|-119.05
+Dudley|GA|32.53|-83.09
+Dudley|MA|42.05|-71.89
+Dudley|MO|36.81|-90.12
+Dudley|NC|35.29|-78.03
+Dudley|PA|40.21|-78.18
+Due West|SC|34.33|-82.40
+Duenweg|MO|37.08|-94.41
+Duff|TN|36.51|-84.05
+Duffield|VA|36.71|-82.83
+Dufur|OR|45.39|-121.14
+Dugger|IN|39.07|-87.26
+Dugspur|VA|36.81|-80.61
+Dugway|UT|40.27|-112.69
+Duke|MO|37.66|-92.01
+Duke|OK|34.67|-99.55
+Duke Center|PA|41.95|-78.49
+Dukedom|TN|36.48|-88.69
+Dulac|LA|29.37|-90.70
+Dulce|NM|36.86|-107.06
+Dulzura|CA|32.62|-116.73
+Dumas|AR|33.89|-91.49
+Dumas|MS|34.65|-88.81
+Dumas|TX|35.88|-101.97
+Dumont|CO|39.76|-105.60
+Dumont|IA|42.74|-92.97
+Dumont|MN|45.67|-96.41
+Dumont|NJ|40.94|-73.99
+Dunbar|KY|37.17|-86.77
+Dunbar|NE|40.66|-96.01
+Dunbar|PA|39.97|-79.64
+Dunbar|WI|45.60|-88.11
+Dunbar|WV|38.37|-81.74
+Dunbarton|NH|43.10|-71.62
+Dunbridge|OH|41.46|-83.61
+Duncan|AZ|32.88|-109.22
+Duncan|MS|34.05|-90.77
+Duncan|NE|41.39|-97.49
+Duncan|SC|34.92|-82.13
+Duncan Falls|OH|39.88|-81.91
+Duncannon|PA|40.41|-77.05
+Duncans Mills|CA|38.45|-123.06
+Duncansville|PA|40.43|-78.44
+Duncanville|AL|33.06|-87.44
+Duncombe|IA|42.45|-94.06
+Dundalk|MD|39.27|-76.49
+Dundas|IL|38.83|-88.10
+Dundas|MN|44.40|-93.20
+Dundas|VA|36.91|-78.01
+Dundee|FL|28.02|-81.62
+Dundee|IA|42.59|-91.55
+Dundee|IL|42.10|-88.29
+Dundee|KY|37.55|-86.78
+Dundee|MI|41.95|-83.65
+Dundee|MS|34.54|-90.37
+Dundee|NY|42.51|-77.00
+Dundee|OH|40.59|-81.61
+Dundee|OR|45.28|-123.02
+Dunellen|NJ|40.59|-74.46
+Dunfermline|IL|40.49|-90.03
+Dungannon|VA|36.82|-82.50
+Dunkerton|IA|42.58|-92.16
+Dunkirk|IN|40.39|-85.23
+Dunkirk|MD|38.74|-76.64
+Dunkirk|NY|42.49|-79.33
+Dunkirk|OH|40.78|-83.63
+Dunlap|CA|36.74|-119.09
+Dunlap|IA|41.86|-95.63
+Dunlap|IL|40.84|-89.64
+Dunlap|TN|35.38|-85.39
+Dunlevy|PA|40.12|-79.86
+Dunlo|PA|40.29|-78.72
+Dunlow|WV|38.02|-82.43
+Dunmor|KY|37.08|-87.01
+Dunmore|WV|38.36|-79.86
+Dunn|TX|32.57|-100.89
+Dunn Center|ND|47.35|-102.62
+Dunn Loring|VA|38.90|-77.22
+Dunnegan|MO|37.70|-93.52
+Dunnell|MN|43.55|-94.79
+Dunnigan|CA|38.89|-122.00
+Dunning|NE|41.81|-100.09
+Dunnsville|VA|37.85|-76.85
+Dunnville|KY|37.19|-84.98
+Dunreith|IN|39.80|-85.44
+Dunseith|ND|48.86|-100.02
+Dunsmuir|CA|41.21|-122.27
+Dunstable|MA|42.67|-71.50
+Duplessis|LA|30.30|-90.95
+Dupo|IL|38.52|-90.21
+Dupont|CO|39.84|-104.92
+Dupont|IN|38.89|-85.51
+Dupont|LA|30.93|-91.95
+Dupont|OH|41.05|-84.32
+Dupont|WA|47.10|-122.63
+Dupree|SD|45.01|-101.63
+Dupuyer|MT|48.19|-112.50
+Duquesne|PA|40.37|-79.85
+Durand|IL|42.43|-89.31
+Durand|MI|42.91|-83.99
+Durand|WI|44.63|-91.93
+Durango|IA|42.55|-90.86
+Durant|FL|27.91|-82.18
+Durant|IA|41.61|-90.91
+Durant|MS|33.08|-89.86
+Durbin|WV|38.55|-79.83
+Durham|CA|39.63|-121.79
+Durham|CT|41.47|-72.69
+Durham|KS|38.50|-97.26
+Durham|ME|43.97|-70.18
+Durham|MO|39.96|-91.67
+Durham|NH|43.12|-70.92
+Durham|NY|42.40|-74.18
+Durham|OK|35.84|-99.91
+Durham|PA|40.58|-75.22
+Durhamville|NY|43.16|-75.67
+Durkee|OR|44.50|-117.41
+Duryea|PA|41.35|-75.76
+Dushore|PA|41.52|-76.40
+Duson|LA|30.19|-92.15
+Dustin|OK|35.25|-96.06
+Dutch Flat|CA|39.20|-120.83
+Dutch Harbor|AK|53.89|-166.54
+Dutch John|UT|40.93|-109.39
+Dutchtown|MO|37.24|-89.70
+Dutton|AL|34.60|-85.91
+Dutton|MT|47.86|-111.69
+Dutton|VA|37.50|-76.45
+Dutzow|MO|38.61|-91.00
+Duvall|WA|47.73|-121.94
+Dwale|KY|37.62|-82.72
+Dwarf|KY|37.34|-83.13
+Dwight|IL|41.09|-88.42
+Dwight|KS|38.84|-96.58
+Dwight|NE|41.09|-96.99
+Dycusburg|KY|37.16|-88.18
+Dyer|AR|35.49|-94.14
+Dyer|IN|41.49|-87.51
+Dyer|NV|37.78|-118.08
+Dyer|TN|36.07|-89.02
+Dyersville|IA|42.48|-91.12
+Dyess|AR|35.60|-90.22
+Dyess Afb|TX|32.42|-99.82
+Dyke|VA|38.27|-78.56
+Dysart|IA|42.17|-92.32
+Dysart|PA|40.61|-78.53

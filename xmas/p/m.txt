@@ -1,0 +1,2527 @@
+Miami|FL|25.77|-80.21
+Minneapolis|MN|44.98|-93.27
+Memphis|TN|35.18|-89.97
+Milwaukee|WI|43.04|-87.94
+Madison|WI|43.07|-89.42
+Mobile|AL|30.68|-88.11
+Montgomery|AL|32.31|-86.21
+Macon|GA|32.81|-83.67
+Mesa|AZ|33.41|-111.81
+Marietta|GA|33.94|-84.55
+Metairie|LA|29.98|-90.15
+Maple Plain|MN|45.02|-93.47
+Midland|TX|31.96|-102.06
+Melbourne|FL|28.08|-80.61
+Modesto|CA|37.66|-121.01
+Monroe|LA|32.51|-92.11
+Manchester|NH|43.00|-71.45
+Missoula|MT|46.87|-114.01
+Mansfield|OH|40.76|-82.52
+Meridian|MS|32.40|-88.66
+Miami Beach|FL|25.79|-80.13
+Midland|MI|43.64|-84.26
+Montpelier|VT|44.26|-72.58
+Moreno Valley|CA|33.94|-117.23
+Morgantown|WV|39.63|-79.96
+Muncie|IN|40.20|-85.40
+Murfreesboro|TN|35.85|-86.42
+Myrtle Beach|SC|33.72|-78.97
+Manassas|VA|38.76|-77.47
+Mc Lean|VA|38.93|-77.18
+Mountain View|CA|37.39|-122.08
+Muskegon|MI|43.23|-86.25
+Martinsburg|WV|39.46|-77.96
+Mcallen|TX|26.22|-98.23
+Mckeesport|PA|40.35|-79.86
+Merced|CA|37.31|-120.48
+Merrifield|VA|38.87|-77.23
+Mesquite|TX|32.77|-96.61
+Madera|CA|36.96|-120.05
+Manchester|CT|41.78|-72.52
+Manhattan|KS|39.22|-96.61
+Martinsville|VA|36.68|-79.87
+Maryville|TN|35.72|-83.98
+Mckinney|TX|33.20|-96.62
+Millington|TN|35.33|-89.90
+Milton|FL|30.66|-87.06
+Minot|ND|48.24|-101.30
+Mission|KS|39.03|-94.66
+Monterey|CA|36.60|-121.88
+Moorhead|MN|46.87|-96.77
+Morristown|TN|36.21|-83.28
+Mount Vernon|NY|40.91|-73.83
+Madison|AL|34.71|-86.74
+Magnolia|TX|30.21|-95.74
+Malibu|CA|34.01|-118.81
+Mandeville|LA|30.42|-90.05
+Mankato|MN|44.16|-94.01
+Marianna|FL|30.76|-85.21
+Marshall|TX|32.53|-94.36
+Marshfield|WI|44.67|-90.17
+Massillon|OH|40.81|-81.50
+Matthews|NC|35.11|-80.70
+Media|PA|39.92|-75.40
+Melrose Park|IL|41.90|-87.86
+Melville|NY|40.79|-73.42
+Meridian|ID|43.62|-116.40
+Merritt Island|FL|28.39|-80.67
+Mesquite|NV|36.81|-114.07
+Middleboro|MA|41.89|-70.91
+Midlothian|VA|37.48|-77.64
+Milledgeville|GA|33.08|-83.24
+Mineral Wells|WV|39.22|-81.50
+Mishawaka|IN|41.66|-86.16
+Mission|TX|26.29|-98.33
+Mission Hills|CA|34.26|-118.47
+Mission Viejo|CA|33.61|-117.64
+Monroe|NC|35.01|-80.55
+Monterey Park|CA|34.05|-118.12
+Monticello|AR|33.63|-91.79
+Montrose|CO|38.47|-107.89
+Moraga|CA|37.78|-121.96
+Morristown|NJ|40.80|-74.49
+Moultrie|GA|31.17|-83.76
+Mount Pleasant|MI|43.60|-84.85
+Mount Pleasant|SC|32.85|-79.82
+Murrieta|CA|33.56|-117.21
+Muskogee|OK|35.74|-95.34
+Mabank|TX|32.33|-96.09
+Macomb|MI|42.66|-82.91
+Madison|FL|30.48|-83.40
+Madison|MS|32.46|-90.11
+Madison|TN|36.22|-86.74
+Magnolia|AR|33.25|-93.23
+Mahwah|NJ|41.09|-74.18
+Maitland|FL|28.63|-81.36
+Manchester|TN|35.50|-86.08
+Manhattan Beach|CA|33.84|-118.35
+Manitowoc|WI|44.11|-87.64
+Manteca|CA|37.80|-121.22
+Marana|AZ|32.42|-111.21
+Marco Island|FL|25.94|-81.71
+Maricopa|AZ|32.98|-111.99
+Marina Del Rey|CA|33.88|-118.38
+Marion|IN|40.56|-85.67
+Marion|OH|40.60|-83.10
+Marrero|LA|29.88|-90.11
+Marshall|VA|38.85|-77.88
+Martin|TN|36.34|-88.85
+Marysville|OH|40.24|-83.36
+Marysville|WA|48.08|-122.18
+Mason City|IA|43.15|-93.20
+Mc Cormick|SC|33.88|-82.30
+Mc Rae Helena|GA|32.07|-82.91
+Mcalester|OK|34.93|-95.76
+Mccomb|MS|31.21|-90.43
+Mcdonough|GA|33.46|-84.10
+Mchenry|IL|42.34|-88.26
+Mcminnville|TN|35.68|-85.77
+Meadville|PA|41.65|-80.15
+Mechanicsburg|PA|40.20|-77.02
+Mechanicsville|VA|37.65|-77.33
+Medford|MA|42.42|-71.11
+Medford|OR|42.31|-122.87
+Medina|OH|41.13|-81.85
+Melcher Dallas|IA|41.23|-93.24
+Menlo Park|CA|37.41|-122.26
+Menomonee Falls|WI|43.17|-88.12
+Mentor|OH|41.68|-81.34
+Mequon|WI|43.24|-87.99
+Meriden|CT|41.54|-72.81
+Merrillville|IN|41.48|-87.36
+Miami|OK|36.86|-94.87
+Miamisburg|OH|39.69|-84.27
+Michigan City|IN|41.70|-86.89
+Mid Florida|FL|28.76|-81.29
+Middleburg|FL|30.08|-81.86
+Middleburg|VA|38.97|-77.74
+Middletown|CT|41.56|-72.66
+Middletown|NY|41.47|-74.41
+Middletown|OH|39.52|-84.39
+Middletown|VA|39.02|-78.26
+Milford|CT|41.23|-73.06
+Milford|MI|42.59|-83.62
+Mill Valley|CA|37.90|-122.54
+Millstone Township|NJ|40.21|-74.66
+Milpitas|CA|37.43|-121.90
+Minden|LA|32.62|-93.29
+Mineral Wells|TX|32.81|-98.11
+Minot Afb|ND|48.42|-101.33
+Missouri City|TX|29.58|-95.53
+Moapa|NV|36.68|-114.66
+Mohave Valley|AZ|34.87|-114.59
+Mojave|CA|35.05|-118.17
+Moline|IL|41.50|-90.51
+Monroe|GA|33.81|-83.71
+Monroe|MI|41.92|-83.46
+Monroe|NY|41.33|-74.19
+Monroeville|AL|31.52|-87.34
+Monrovia|CA|34.15|-118.00
+Montclair|NJ|40.83|-74.21
+Montgomery|TX|30.40|-95.70
+Monticello|FL|30.53|-83.88
+Montrose|CA|34.21|-118.23
+Mooresville|NC|35.58|-80.85
+Moorpark|CA|34.28|-118.88
+Morgan City|LA|29.70|-91.26
+Morgan Hill|CA|37.14|-121.66
+Morganton|NC|35.74|-81.70
+Morro Bay|CA|35.37|-120.85
+Morrow|GA|33.54|-84.34
+Moscow|ID|46.73|-116.99
+Moss Point|MS|30.49|-88.51
+Mount Clemens|MI|42.60|-82.88
+Mount Dora|FL|28.79|-81.65
+Mount Hope|WV|37.89|-81.19
+Mount Juliet|TN|36.19|-86.51
+Mount Pleasant|TX|33.17|-94.97
+Mount Vernon|WA|48.40|-122.17
+Mountain Home|AR|36.33|-92.38
+Muscle Shoals|AL|34.75|-87.65
+Mabel|MN|43.54|-91.78
+Mabelvale|AR|34.65|-92.38
+Maben|MS|33.57|-89.06
+Maben|WV|37.64|-81.39
+Mabie|WV|38.88|-79.98
+Mableton|GA|33.83|-84.60
+Mabscott|WV|37.77|-81.21
+Mabton|WA|46.21|-120.02
+Mac Arthur|WV|37.75|-81.21
+Macatawa|MI|42.77|-86.21
+Macclenny|FL|30.27|-82.13
+Macclesfield|NC|35.75|-77.67
+Macdoel|CA|41.88|-121.94
+Macdona|TX|29.33|-98.69
+Macedon|NY|43.08|-77.34
+Macedonia|IA|41.19|-95.43
+Macedonia|IL|38.01|-88.70
+Macedonia|OH|41.32|-81.50
+Maceo|KY|37.84|-87.00
+Macfarlan|WV|39.08|-81.18
+Machesney Park|IL|42.35|-89.04
+Machias|ME|44.72|-67.48
+Machias|NY|42.41|-78.51
+Machiasport|ME|44.68|-67.41
+Machipongo|VA|37.40|-75.91
+Mack|CO|39.26|-108.93
+Mackay|ID|43.91|-113.61
+Mackey|IN|38.25|-87.39
+Mackeyville|PA|41.05|-77.46
+Mackinac Island|MI|45.86|-84.62
+Mackinaw|IL|40.54|-89.35
+Mackinaw City|MI|45.78|-84.73
+Macks Creek|MO|37.96|-92.96
+Macks Inn|ID|44.32|-111.60
+Macksburg|IA|41.21|-94.18
+Macksburg|OH|39.62|-81.45
+Macksville|KS|37.94|-98.95
+Mackville|KY|37.76|-85.06
+Macomb|IL|40.46|-90.68
+Macomb|MO|37.10|-92.48
+Macomb|OK|35.12|-97.03
+Macon|IL|39.70|-88.99
+Macon|MO|39.75|-92.46
+Macon|MS|33.10|-88.58
+Macon|NC|36.51|-78.00
+Macon|TN|35.15|-89.48
+Macungie|PA|40.53|-75.57
+Macy|IN|40.96|-86.13
+Macy|NE|42.12|-96.36
+Mad River|CA|40.33|-123.39
+Madawaska|ME|47.33|-68.33
+Madbury|NH|43.17|-70.94
+Madden|MS|32.69|-89.36
+Maddock|ND|47.96|-99.53
+Madelia|MN|44.05|-94.41
+Madeline|CA|40.98|-120.55
+Madera|PA|40.83|-78.43
+Madill|OK|34.08|-96.76
+Madison|AR|35.03|-90.71
+Madison|CA|38.68|-121.97
+Madison|CT|41.31|-72.62
+Madison|GA|33.59|-83.46
+Madison|IL|38.68|-90.16
+Madison|IN|38.76|-85.41
+Madison|KS|38.13|-96.12
+Madison|MD|38.48|-76.24
+Madison|ME|44.81|-69.84
+Madison|MN|44.99|-96.16
+Madison|MO|39.46|-92.23
+Madison|NC|36.37|-79.97
+Madison|NE|41.83|-97.47
+Madison|NH|43.92|-71.13
+Madison|NJ|40.76|-74.42
+Madison|NY|42.90|-75.51
+Madison|OH|41.81|-81.06
+Madison|PA|40.25|-79.68
+Madison|SD|44.01|-97.11
+Madison|VA|38.37|-78.30
+Madison|WV|38.04|-81.79
+Madison Heights|MI|42.50|-83.10
+Madison Heights|VA|37.45|-79.11
+Madison Lake|MN|44.22|-93.83
+Madisonburg|PA|40.93|-77.50
+Madisonville|KY|37.33|-87.50
+Madisonville|LA|30.43|-90.18
+Madisonville|TN|35.49|-84.34
+Madisonville|TX|30.95|-95.91
+Madras|OR|44.64|-121.13
+Madrid|IA|41.88|-93.84
+Madrid|NE|40.85|-101.54
+Madrid|NY|44.77|-75.14
+Maeystown|IL|38.30|-90.14
+Magalia|CA|39.89|-121.58
+Magazine|AR|35.16|-93.80
+Magdalena|NM|34.11|-107.24
+Magee|MS|31.85|-89.75
+Maggie Valley|NC|35.52|-83.09
+Magna|UT|40.70|-112.08
+Magness|AR|35.69|-91.48
+Magnet|NE|42.45|-97.47
+Magnetic Springs|OH|40.35|-83.26
+Magnolia|AL|32.14|-87.70
+Magnolia|DE|39.07|-75.51
+Magnolia|IA|41.69|-95.87
+Magnolia|IL|41.12|-89.23
+Magnolia|KY|37.42|-85.73
+Magnolia|MN|43.64|-96.08
+Magnolia|MS|31.12|-90.48
+Magnolia|NC|34.90|-78.04
+Magnolia|NJ|39.85|-75.04
+Magnolia|OH|40.65|-81.31
+Magnolia Springs|AL|30.40|-87.78
+Mahaffey|PA|40.89|-78.74
+Mahanoy City|PA|40.81|-76.14
+Mahanoy Plane|PA|40.79|-76.24
+Mahaska|KS|39.98|-97.35
+Mahnomen|MN|47.34|-95.89
+Mahomet|IL|40.20|-88.39
+Mahopac|NY|41.37|-73.75
+Mahopac Falls|NY|41.37|-73.76
+Maida|ND|49.00|-98.36
+Maiden|NC|35.58|-81.17
+Maiden Rock|WI|44.61|-92.28
+Maidens|VA|37.71|-77.83
+Maidsville|WV|39.69|-79.98
+Maine|NY|42.25|-76.05
+Mainesburg|PA|41.78|-77.00
+Maineville|OH|39.32|-84.24
+Mainland|PA|40.21|-75.36
+Maitland|MO|40.20|-95.09
+Maize|KS|37.77|-97.47
+Majestic|KY|37.53|-82.09
+Makanda|IL|37.62|-89.21
+Makawao|HI|20.85|-156.33
+Makaweli|HI|21.95|-159.92
+Makinen|MN|47.34|-92.34
+Makoti|ND|47.96|-101.80
+Malabar|FL|27.98|-80.58
+Malad City|ID|42.18|-112.26
+Malaga|NJ|39.58|-75.06
+Malaga|NM|32.18|-104.07
+Malaga|OH|39.86|-81.15
+Malaga|WA|47.36|-120.21
+Malakoff|TX|32.17|-96.01
+Malcolm|AL|31.19|-88.01
+Malcolm|NE|40.91|-96.86
+Malcom|IA|41.77|-92.54
+Malden|IL|41.42|-89.37
+Malden|MA|42.43|-71.06
+Malden|MO|36.57|-89.97
+Malden|WA|47.23|-117.47
+Malden Bridge|NY|42.47|-73.58
+Malden On Hudson|NY|42.10|-73.94
+Malin|OR|42.02|-121.42
+Malinta|OH|41.31|-84.05
+Maljamar|NM|32.86|-103.76
+Mallard|IA|42.94|-94.67
+Mallie|KY|37.27|-82.92
+Mallory|NY|43.32|-76.12
+Mallory|WV|37.73|-81.84
+Malmo|NE|41.30|-96.73
+Malmstrom Afb|MT|47.50|-111.30
+Malo|WA|48.81|-118.60
+Malone|FL|30.96|-85.16
+Malone|KY|37.87|-83.26
+Malone|NY|44.85|-74.29
+Malone|TX|31.92|-96.89
+Malone|WA|46.96|-123.33
+Malone|WI|43.88|-88.29
+Malott|WA|48.25|-119.75
+Malta|ID|42.27|-113.39
+Malta|IL|41.92|-88.87
+Malta|MT|48.37|-107.84
+Malta|OH|39.65|-81.91
+Malta Bend|MO|39.15|-93.38
+Malvern|AL|31.12|-85.56
+Malvern|AR|34.36|-92.83
+Malvern|IA|41.01|-95.58
+Malvern|OH|40.68|-81.18
+Malvern|PA|40.05|-75.53
+Malverne|NY|40.67|-73.67
+Mamaroneck|NY|40.95|-73.73
+Mamers|NC|35.42|-78.93
+Mammoth|AZ|32.72|-110.64
+Mammoth|PA|40.31|-79.62
+Mammoth|WV|38.26|-81.37
+Mammoth Cave|KY|37.28|-86.17
+Mammoth Lakes|CA|37.61|-118.87
+Mammoth Spring|AR|36.41|-91.58
+Mamou|LA|30.65|-92.42
+Man|WV|37.74|-81.88
+Manahawkin|NJ|39.70|-74.26
+Manakin Sabot|VA|37.64|-77.71
+Manasota|FL|27.43|-82.44
+Manasquan|NJ|40.12|-74.06
+Manassa|CO|37.18|-105.93
+Manassas|GA|32.16|-82.02
+Manawa|WI|44.47|-88.92
+Mancelona|MI|44.91|-85.06
+Manchaca|TX|30.12|-97.84
+Manchaug|MA|42.09|-71.75
+Manchester|CA|39.01|-123.65
+Manchester|GA|32.87|-84.63
+Manchester|IA|42.48|-91.45
+Manchester|IL|39.54|-90.33
+Manchester|KY|37.15|-83.78
+Manchester|MA|42.58|-70.77
+Manchester|MD|39.67|-76.89
+Manchester|ME|44.36|-69.87
+Manchester|MI|42.16|-84.03
+Manchester|NY|42.97|-77.23
+Manchester|OH|38.70|-83.62
+Manchester|OK|36.97|-98.04
+Manchester|PA|40.07|-76.73
+Manchester|VT|43.16|-73.07
+Manchester|WA|47.60|-122.62
+Manchester Center|VT|43.17|-73.05
+Manchester Township|NJ|39.95|-74.15
+Mancos|CO|37.35|-108.30
+Mandan|ND|46.83|-100.91
+Mandaree|ND|47.73|-102.68
+Manderson|SD|43.24|-102.47
+Manderson|WY|44.27|-107.96
+Mangham|LA|32.33|-91.80
+Mango|FL|27.98|-82.31
+Mangum|OK|34.91|-99.46
+Manhasset|NY|40.79|-73.69
+Manhattan|IL|41.43|-87.98
+Manhattan|MT|45.80|-111.31
+Manhattan|NV|38.54|-117.07
+Manheim|PA|40.17|-76.42
+Manila|AR|35.84|-90.18
+Manila|UT|40.97|-109.72
+Manilla|IA|41.89|-95.24
+Manilla|IN|39.57|-85.62
+Manistee|MI|44.26|-86.18
+Manistique|MI|46.01|-86.26
+Manito|IL|40.42|-89.79
+Manitou|KY|37.41|-87.56
+Manitou|OK|34.51|-98.98
+Manitou Beach|MI|41.97|-84.28
+Manitou Springs|CO|38.85|-104.91
+Manitowish Waters|WI|46.16|-89.85
+Mankato|KS|39.78|-98.22
+Manley|NE|40.92|-96.17
+Manley Hot Springs|AK|65.00|-150.63
+Manlius|IL|41.46|-89.67
+Manlius|NY|42.99|-75.97
+Manly|IA|43.29|-93.20
+Mannboro|VA|37.34|-77.94
+Mannford|OK|36.09|-96.36
+Manning|IA|41.91|-95.06
+Manning|ND|47.13|-102.68
+Manning|OR|45.66|-123.16
+Manning|SC|33.62|-80.21
+Mannington|WV|39.52|-80.36
+Manns Choice|PA|39.98|-78.64
+Manns Harbor|NC|35.82|-75.85
+Mannsville|KY|37.37|-85.20
+Mannsville|NY|43.72|-76.08
+Mannsville|OK|34.19|-96.88
+Manokin|MD|38.12|-75.76
+Manokotak|AK|59.01|-158.99
+Manomet|MA|41.89|-70.58
+Manor|GA|31.11|-82.57
+Manor|PA|40.33|-79.67
+Manor|TX|30.34|-97.53
+Manorville|NY|40.84|-72.80
+Manorville|PA|40.79|-79.52
+Manquin|VA|37.72|-77.19
+Mansfield|AR|35.04|-94.22
+Mansfield|GA|33.43|-83.79
+Mansfield|IL|40.21|-88.52
+Mansfield|LA|32.02|-93.70
+Mansfield|MA|42.02|-71.22
+Mansfield|MO|37.13|-92.59
+Mansfield|PA|41.81|-77.07
+Mansfield|SD|45.24|-98.56
+Mansfield|TN|36.18|-88.29
+Mansfield|TX|32.58|-97.14
+Mansfield|WA|47.90|-119.41
+Mansfield Center|CT|41.77|-72.20
+Mansfield Depot|CT|41.80|-72.31
+Manson|IA|42.53|-94.53
+Manson|NC|36.46|-78.30
+Manson|WA|47.90|-120.15
+Mansura|LA|31.06|-92.05
+Mantachie|MS|34.32|-88.49
+Mantador|ND|46.16|-96.96
+Mantee|MS|33.71|-89.11
+Manteno|IL|41.25|-87.85
+Manteo|NC|35.89|-75.67
+Manter|KS|37.55|-101.91
+Manti|UT|39.27|-111.64
+Mantoloking|NJ|40.03|-74.06
+Manton|CA|40.43|-121.84
+Manton|MI|44.42|-85.42
+Mantorville|MN|44.07|-92.76
+Mantua|NJ|39.79|-75.18
+Mantua|OH|41.29|-81.23
+Mantua|UT|41.50|-111.94
+Manvel|ND|48.09|-97.19
+Manvel|TX|29.47|-95.35
+Manville|NJ|40.54|-74.59
+Manville|RI|41.97|-71.47
+Manville|WY|42.73|-104.70
+Many|LA|31.59|-93.46
+Many Farms|AZ|36.41|-109.63
+Manzanita|OR|45.72|-123.94
+Manzanola|CO|38.11|-103.88
+Mapaville|MO|38.25|-90.48
+Maple|NC|36.40|-76.00
+Maple|TX|33.85|-102.90
+Maple|WI|46.62|-91.70
+Maple City|KS|37.24|-96.84
+Maple City|MI|44.86|-85.88
+Maple Falls|WA|48.95|-122.13
+Maple Grove|MN|45.07|-93.46
+Maple Heights|OH|41.41|-81.56
+Maple Hill|KS|39.04|-96.04
+Maple Hill|NC|34.66|-77.71
+Maple Lake|MN|45.22|-93.96
+Maple Mount|KY|37.69|-87.32
+Maple Park|IL|41.92|-88.60
+Maple Rapids|MI|43.10|-84.69
+Maple Shade|NJ|39.95|-74.99
+Maple Springs|NY|42.20|-79.42
+Maple Valley|WA|47.38|-122.06
+Maple View|NY|43.46|-76.15
+Maplecrest|NY|42.30|-74.17
+Maplesville|AL|32.80|-86.87
+Mapleton|IA|42.16|-95.79
+Mapleton|IL|40.61|-89.72
+Mapleton|KS|38.02|-94.87
+Mapleton|ME|46.67|-68.15
+Mapleton|MN|43.93|-93.95
+Mapleton|ND|46.86|-97.12
+Mapleton|OR|44.03|-123.87
+Mapleton|UT|40.13|-111.58
+Mapleton Depot|PA|40.39|-77.96
+Mapleville|RI|41.94|-71.64
+Maplewood|NJ|40.73|-74.27
+Maplewood|OH|40.36|-84.06
+Maplewood|WI|44.75|-87.48
+Mappsville|VA|37.85|-75.57
+Maquoketa|IA|42.08|-90.68
+Maquon|IL|40.78|-90.20
+Mar Lin|PA|40.68|-76.24
+Maramec|OK|36.24|-96.68
+Marathon|FL|24.73|-81.04
+Marathon|IA|42.86|-94.98
+Marathon|NY|42.45|-76.04
+Marathon|TX|30.19|-103.22
+Marathon|WI|44.93|-89.84
+Marathon Shores|FL|24.72|-81.06
+Marble|MN|47.32|-93.29
+Marble|NC|35.15|-83.94
+Marble|PA|41.33|-79.45
+Marble Canyon|AZ|36.74|-111.82
+Marble City|OK|35.60|-94.81
+Marble Falls|AR|36.07|-93.16
+Marble Falls|TX|30.58|-98.28
+Marble Hill|GA|34.44|-84.30
+Marble Hill|MO|37.31|-89.98
+Marble Rock|IA|42.96|-92.89
+Marblehead|MA|42.50|-70.87
+Marblemount|WA|48.44|-121.32
+Marbury|AL|32.68|-86.49
+Marbury|MD|38.56|-77.16
+Marceline|MO|39.71|-92.95
+Marcell|MN|47.55|-93.62
+Marcella|AR|35.78|-91.87
+Marcellus|MI|42.03|-85.80
+Marcellus|NY|42.98|-76.33
+March Air Reserve Base|CA|33.95|-117.40
+Marchand|PA|40.86|-79.02
+Marcola|OR|44.21|-122.82
+Marcus|IA|42.82|-95.80
+Marcus|WA|48.66|-118.07
+Marcus Hook|PA|39.83|-75.44
+Marcy|NY|43.16|-75.28
+Mardela Springs|MD|38.49|-75.74
+Marengo|IA|41.79|-92.07
+Marengo|IL|42.24|-88.61
+Marengo|IN|38.37|-86.36
+Marengo|OH|40.39|-82.81
+Marengo|WI|46.41|-90.84
+Marenisco|MI|46.36|-89.68
+Marfa|TX|30.29|-104.08
+Margaret|AL|33.69|-86.47
+Margarettsville|NC|36.52|-77.33
+Margaretville|NY|42.19|-74.62
+Margate|FL|26.24|-80.21
+Margate City|NJ|39.33|-74.51
+Margie|MN|48.09|-93.83
+Maria Stein|OH|40.41|-84.51
+Mariah Hill|IN|38.17|-86.92
+Marianna|AR|34.78|-90.78
+Marianna|PA|40.03|-80.11
+Marianna|WV|37.60|-81.54
+Maribel|WI|44.29|-87.81
+Maricopa|CA|35.06|-119.40
+Marienthal|KS|38.49|-101.21
+Marienville|PA|41.46|-79.13
+Marietta|IL|40.50|-90.39
+Marietta|MN|44.96|-96.41
+Marietta|MS|34.50|-88.45
+Marietta|NC|34.38|-79.13
+Marietta|NY|42.90|-76.28
+Marietta|OH|39.43|-81.46
+Marietta|OK|33.94|-97.11
+Marietta|PA|40.07|-76.56
+Marietta|SC|35.03|-82.51
+Marietta|TX|33.17|-94.54
+Marilla|NY|42.83|-78.56
+Marina|CA|36.68|-121.79
+Marine|IL|38.78|-89.78
+Marine City|MI|42.69|-82.55
+Marine On Saint Croix|MN|45.20|-92.83
+Marinette|WI|45.09|-87.67
+Maringouin|LA|30.46|-91.51
+Marion|AL|32.65|-87.33
+Marion|AR|35.21|-90.20
+Marion|CT|41.56|-72.93
+Marion|IA|42.04|-91.59
+Marion|IL|37.73|-88.93
+Marion|KS|38.36|-97.02
+Marion|KY|37.33|-88.10
+Marion|LA|32.87|-92.29
+Marion|MA|41.71|-70.76
+Marion|MI|44.05|-85.16
+Marion|MS|32.42|-88.65
+Marion|MT|48.08|-114.74
+Marion|NC|35.68|-82.02
+Marion|ND|46.55|-98.37
+Marion|NY|43.15|-77.19
+Marion|PA|39.86|-77.70
+Marion|SC|34.16|-79.39
+Marion|SD|43.42|-97.28
+Marion|TX|29.57|-98.15
+Marion|VA|36.83|-81.53
+Marion|WI|44.68|-88.88
+Marion Center|PA|40.78|-79.03
+Marion Heights|PA|40.80|-76.47
+Marion Junction|AL|32.43|-87.27
+Marion Station|MD|38.03|-75.76
+Marionville|MO|37.00|-93.64
+Marionville|VA|37.46|-75.85
+Mariposa|CA|37.49|-119.92
+Marissa|IL|38.25|-89.75
+Mark|IL|41.27|-89.25
+Mark Center|OH|41.29|-84.63
+Marked Tree|AR|35.53|-90.42
+Markesan|WI|43.71|-89.01
+Markham|IL|41.60|-87.69
+Markham|TX|28.95|-96.09
+Markham|VA|38.90|-78.00
+Markle|IN|40.83|-85.32
+Markleeville|CA|38.77|-119.83
+Markleton|PA|39.87|-79.29
+Markleville|IN|39.99|-85.62
+Markleysburg|PA|39.76|-79.46
+Marks|MS|34.26|-90.28
+Marksville|LA|31.14|-92.08
+Marland|OK|36.56|-97.15
+Marlboro|NJ|40.32|-74.26
+Marlboro|NY|41.61|-73.99
+Marlboro|VT|42.99|-72.72
+Marlborough|CT|41.64|-72.46
+Marlborough|MA|42.35|-71.54
+Marlborough|NH|42.90|-72.20
+Marlette|MI|43.34|-83.06
+Marlin|TX|31.30|-96.89
+Marlin|WA|47.30|-119.06
+Marlinton|WV|38.26|-80.10
+Marlow|NH|43.13|-72.21
+Marlow|OK|34.64|-97.94
+Marlton|NJ|39.88|-74.91
+Marmaduke|AR|36.20|-90.38
+Marmarth|ND|46.33|-103.88
+Marmora|NJ|39.26|-74.66
+Marne|IA|41.45|-95.10
+Marne|MI|43.05|-85.84
+Maroa|IL|40.03|-88.96
+Marquand|MO|37.43|-90.17
+Marquette|IA|43.04|-91.19
+Marquette|KS|38.56|-97.84
+Marquette|MI|46.58|-87.45
+Marquette|NE|41.01|-98.00
+Marquette|WI|43.75|-89.14
+Marquez|TX|31.23|-96.24
+Marriottsville|MD|39.33|-76.91
+Marrowbone|KY|36.83|-85.50
+Mars|PA|40.70|-80.04
+Mars Hill|ME|46.52|-67.86
+Mars Hill|NC|35.85|-82.53
+Marseilles|IL|41.33|-88.69
+Marshall|AK|61.93|-162.27
+Marshall|AR|35.93|-92.64
+Marshall|CA|38.18|-122.89
+Marshall|IL|39.42|-87.69
+Marshall|IN|39.91|-87.18
+Marshall|MI|42.27|-84.96
+Marshall|MN|44.45|-95.78
+Marshall|MO|39.16|-93.24
+Marshall|NC|35.86|-82.71
+Marshall|ND|47.14|-102.33
+Marshall|OK|36.15|-97.62
+Marshall|WA|47.56|-117.50
+Marshall|WI|43.16|-89.08
+Marshallberg|NC|34.73|-76.52
+Marshalls Creek|PA|41.05|-75.21
+Marshalltown|IA|42.04|-92.91
+Marshallville|GA|32.45|-83.94
+Marshallville|OH|40.91|-81.72
+Marshes Siding|KY|36.74|-84.48
+Marshfield|MA|42.11|-70.70
+Marshfield|MO|37.33|-92.92
+Marshfield|VT|44.35|-72.35
+Marshfield Hills|MA|42.15|-70.73
+Marshville|NC|35.02|-80.38
+Marsing|ID|43.54|-116.82
+Marsland|NE|42.44|-103.30
+Marsteller|PA|40.65|-78.81
+Marston|MO|36.52|-89.61
+Marston|NC|34.99|-79.58
+Marstons Mills|MA|41.67|-70.42
+Mart|TX|31.55|-96.84
+Martel|OH|40.67|-82.91
+Martell|CA|38.35|-120.78
+Martell|NE|40.65|-96.74
+Martelle|IA|42.00|-91.32
+Martensdale|IA|41.37|-93.74
+Martha|KY|38.02|-82.96
+Martha|OK|34.73|-99.39
+Marthasville|MO|38.65|-91.15
+Marthaville|LA|31.77|-93.40
+Martin|GA|34.49|-83.18
+Martin|KY|37.57|-82.78
+Martin|MI|42.54|-85.64
+Martin|ND|47.78|-100.12
+Martin|OH|41.57|-83.31
+Martin|PA|39.81|-79.91
+Martin|SC|33.11|-81.50
+Martin|SD|43.17|-101.73
+Martin City|MT|48.39|-114.04
+Martindale|PA|40.15|-76.09
+Martindale|TX|29.84|-97.85
+Martinez|CA|37.99|-122.14
+Martins Creek|PA|40.78|-75.17
+Martins Ferry|OH|40.10|-80.74
+Martinsburg|IA|41.19|-92.27
+Martinsburg|MO|39.10|-91.66
+Martinsburg|NY|43.74|-75.47
+Martinsburg|OH|40.27|-82.36
+Martinsburg|PA|40.30|-78.32
+Martinsdale|MT|46.46|-110.43
+Martinsville|IL|39.32|-87.87
+Martinsville|IN|39.48|-86.47
+Martinsville|MO|40.37|-94.16
+Martinsville|NJ|40.60|-74.56
+Martinsville|OH|39.31|-83.80
+Martinsville|TX|31.64|-94.41
+Martinton|IL|40.91|-87.74
+Martville|NY|43.27|-76.63
+Marty|SD|42.99|-98.43
+Marvel|CO|37.09|-108.13
+Marvell|AR|34.55|-90.94
+Marvin|SD|45.27|-96.91
+Mary Alice|KY|36.78|-83.33
+Mary D|PA|40.75|-76.06
+Mary Esther|FL|30.41|-86.74
+Marydel|DE|39.10|-75.73
+Marydel|MD|39.11|-75.76
+Maryknoll|NY|41.12|-73.73
+Maryland|NY|42.54|-74.90
+Maryland Heights|MO|38.72|-90.45
+Maryland Line|MD|39.71|-76.66
+Marylhurst|OR|45.40|-122.65
+Maryneal|TX|32.20|-100.50
+Marysvale|UT|38.44|-112.25
+Marysville|CA|39.17|-121.51
+Marysville|IN|38.59|-85.64
+Marysville|KS|39.84|-96.64
+Marysville|MI|42.91|-82.48
+Marysville|MT|46.75|-112.30
+Marysville|PA|40.34|-76.97
+Maryus|VA|37.29|-76.40
+Maryville|IL|38.71|-89.97
+Maryville|MO|40.34|-94.87
+Mascot|TN|36.08|-83.74
+Mascot|VA|37.63|-76.71
+Mascotte|FL|28.58|-81.89
+Mascoutah|IL|38.47|-89.79
+Mashantucket|CT|41.48|-71.96
+Mashpee|MA|41.62|-70.49
+Maskell|NE|42.69|-96.98
+Mason|IL|38.96|-88.62
+Mason|KY|38.59|-84.58
+Mason|MI|42.58|-84.46
+Mason|OH|39.34|-84.31
+Mason|TN|35.44|-89.55
+Mason|TX|30.74|-99.23
+Mason|WI|46.44|-91.13
+Mason|WV|39.01|-82.03
+Mason City|IL|40.20|-89.70
+Mason City|NE|41.19|-99.30
+Masonic Home|KY|38.25|-85.66
+Masontown|PA|39.84|-79.90
+Masontown|WV|39.57|-79.79
+Masonville|CO|40.49|-105.21
+Masonville|IA|42.48|-91.59
+Masonville|NY|42.21|-75.37
+Maspeth|NY|40.72|-73.90
+Mass City|MI|46.75|-89.06
+Massapequa|NY|40.67|-73.46
+Massapequa Park|NY|40.68|-73.44
+Massena|IA|41.25|-94.76
+Massena|NY|44.93|-74.88
+Massey|MD|39.31|-75.82
+Masterson|TX|35.64|-101.96
+Mastic|NY|40.81|-72.86
+Mastic Beach|NY|40.77|-72.85
+Masury|OH|41.23|-80.53
+Matador|TX|34.05|-100.84
+Matagorda|TX|28.69|-95.97
+Matamoras|PA|41.37|-74.72
+Matawan|NJ|40.41|-74.24
+Matewan|WV|37.59|-82.07
+Matfield Green|KS|38.14|-96.55
+Matheny|WV|37.66|-81.61
+Mather|CA|38.56|-121.29
+Mather|PA|39.94|-80.08
+Mather|WI|44.14|-90.31
+Matherville|IL|41.26|-90.61
+Matheson|CO|39.13|-103.91
+Mathews|AL|32.13|-86.04
+Mathews|LA|29.69|-90.55
+Mathews|VA|37.44|-76.35
+Mathias|WV|38.87|-78.88
+Mathis|TX|28.08|-97.81
+Mathiston|MS|33.54|-89.13
+Matinicus|ME|43.87|-68.89
+Matlock|IA|43.24|-95.94
+Matlock|WA|47.26|-123.44
+Matoaka|WV|37.42|-81.24
+Mattapan|MA|42.27|-71.09
+Mattapoisett|MA|41.66|-70.82
+Mattaponi|VA|37.61|-76.81
+Mattawa|WA|46.73|-119.78
+Mattawamkeag|ME|45.53|-68.35
+Mattawan|MI|42.25|-85.79
+Mattawana|PA|40.50|-77.72
+Matteson|IL|41.51|-87.74
+Matthews|GA|33.27|-82.33
+Matthews|IN|40.39|-85.50
+Matthews|MO|36.72|-89.63
+Mattituck|NY|40.99|-72.54
+Mattoon|IL|39.48|-88.38
+Mattoon|WI|45.01|-89.05
+Mauckport|IN|38.04|-86.18
+Maud|OK|35.13|-96.76
+Maud|TX|33.34|-94.32
+Maugansville|MD|39.70|-77.75
+Mauk|GA|32.51|-84.40
+Mauldin|SC|34.78|-82.30
+Maumee|OH|41.58|-83.66
+Maumelle|AR|34.85|-92.41
+Maunaloa|HI|21.14|-157.22
+Maunie|IL|38.04|-88.05
+Maupin|OR|45.07|-121.23
+Maurepas|LA|30.27|-90.70
+Maurertown|VA|38.94|-78.47
+Maurice|IA|42.96|-96.17
+Maurice|LA|30.07|-92.11
+Mauricetown|NJ|39.29|-75.00
+Mauriceville|TX|30.20|-93.89
+Maury|NC|35.48|-77.59
+Maury City|TN|35.84|-89.23
+Mauston|WI|43.79|-90.06
+Mavisdale|VA|37.29|-82.03
+Max|MN|47.61|-94.07
+Max|ND|47.82|-101.29
+Max|NE|40.20|-101.41
+Max Meadows|VA|36.91|-80.92
+Maxatawny|PA|40.54|-75.69
+Maxbass|ND|48.77|-101.26
+Maxeys|GA|33.74|-83.17
+Maxie|VA|37.30|-82.17
+Maximo|OH|40.87|-81.17
+Maxton|NC|34.73|-79.31
+Maxwell|CA|39.32|-122.18
+Maxwell|IA|41.90|-93.40
+Maxwell|IN|39.86|-85.77
+Maxwell|NE|41.06|-100.53
+Maxwell|NM|36.54|-104.56
+Maxwell|TX|29.90|-97.81
+Maxwelton|WV|37.88|-80.42
+May|ID|44.60|-113.91
+May|OK|36.62|-99.79
+May|TX|31.96|-98.97
+Maybee|MI|42.03|-83.52
+Maybell|CO|40.67|-108.37
+Maybeury|WV|37.37|-81.37
+Maybrook|NY|41.49|-74.22
+Maydelle|TX|31.80|-95.30
+Mayer|AZ|34.37|-112.13
+Mayer|MN|44.90|-93.89
+Mayersville|MS|32.90|-91.03
+Mayesville|SC|33.95|-80.22
+Mayetta|KS|39.35|-95.69
+Mayfield|KS|37.25|-97.54
+Mayfield|KY|36.73|-88.65
+Mayfield|MI|44.63|-85.53
+Mayfield|NY|43.14|-74.24
+Mayfield|UT|39.12|-111.69
+Mayflower|AR|34.97|-92.40
+Mayhew|MS|33.48|-88.64
+Mayhill|NM|32.91|-105.52
+Mayking|KY|37.13|-82.74
+Maylene|AL|33.23|-86.87
+Maynard|AR|36.44|-90.87
+Maynard|IA|42.78|-91.89
+Maynard|MA|42.43|-71.45
+Maynard|MN|44.92|-95.48
+Maynard|OH|40.13|-80.88
+Maynardville|TN|36.23|-83.84
+Mayo|FL|30.04|-83.15
+Mayo|MD|38.89|-76.51
+Mayo|SC|35.08|-81.86
+Mayodan|NC|36.43|-79.96
+Maypearl|TX|32.30|-97.03
+Mayport|PA|40.99|-79.26
+Mays|IN|39.74|-85.43
+Mays Landing|NJ|39.43|-74.70
+Maysel|WV|38.49|-81.12
+Mayslick|KY|38.52|-83.86
+Maysville|AR|36.38|-94.58
+Maysville|GA|34.25|-83.56
+Maysville|KY|38.62|-83.81
+Maysville|MO|39.91|-94.35
+Maysville|NC|34.87|-77.23
+Maysville|OK|34.81|-97.41
+Maysville|WV|39.07|-79.19
+Maytown|PA|40.08|-76.58
+Mayview|MO|39.05|-93.84
+Mayville|MI|43.36|-83.37
+Mayville|ND|47.50|-97.32
+Mayville|NY|42.24|-79.50
+Mayville|WI|43.50|-88.55
+Maywood|CA|33.99|-118.19
+Maywood|IL|41.88|-87.84
+Maywood|MO|39.93|-91.61
+Maywood|NE|40.66|-100.62
+Maywood|NJ|40.90|-74.06
+Mazama|WA|48.60|-120.39
+Mazeppa|MN|44.26|-92.52
+Mazie|KY|38.03|-82.97
+Mazomanie|WI|43.18|-89.76
+Mazon|IL|41.23|-88.42
+Mc Adams|MS|33.08|-89.64
+Mc Adenville|NC|35.26|-81.08
+Mc Afee|NJ|41.21|-74.54
+Mc Alisterville|PA|40.65|-77.26
+Mc Allister|MT|45.41|-111.78
+Mc Alpin|FL|30.15|-82.97
+Mc Andrews|KY|37.56|-82.28
+Mc Arthur|OH|39.28|-82.48
+Mc Bain|MI|44.22|-85.23
+Mc Bee|SC|34.46|-80.25
+Mc Bride|MO|37.73|-89.81
+Mc Call Creek|MS|31.49|-90.78
+Mc Calla|AL|33.28|-87.10
+Mc Callsburg|IA|42.17|-93.40
+Mc Camey|TX|31.13|-102.22
+Mc Carley|MS|33.59|-89.85
+Mc Carr|KY|37.60|-82.17
+Mc Caskill|AR|33.92|-93.63
+Mc Caulley|TX|32.78|-100.22
+Mc Causland|IA|41.74|-90.45
+Mc Caysville|GA|34.97|-84.43
+Mc Clave|CO|38.09|-102.89
+Mc Clelland|IA|41.29|-95.68
+Mc Clellandtown|PA|39.89|-79.87
+Mc Clellanville|SC|33.12|-79.51
+Mc Clure|IL|37.30|-89.45
+Mc Clure|OH|41.38|-83.94
+Mc Clure|PA|40.70|-77.38
+Mc Clure|VA|37.08|-82.38
+Mc Coll|SC|34.67|-79.56
+Mc Comb|OH|41.11|-83.80
+Mc Connell|IL|42.43|-89.76
+Mc Connells|SC|34.87|-81.24
+Mc Connellsburg|PA|39.94|-77.99
+Mc Connellstown|PA|40.40|-77.97
+Mc Connellsville|NY|43.27|-75.69
+Mc Cook|NE|40.20|-100.63
+Mc Cool|MS|33.16|-89.33
+Mc Cool Junction|NE|40.74|-97.59
+Mc Coy|CO|39.91|-106.73
+Mc Coy|VA|37.17|-80.40
+Mc Cracken|KS|38.60|-99.55
+Mc Crory|AR|35.25|-91.18
+Mc Cune|KS|37.35|-95.04
+Mc Cutchenville|OH|40.98|-83.26
+Mc Dade|TX|30.30|-97.24
+Mc Daniels|KY|37.62|-86.45
+Mc David|FL|30.87|-87.45
+Mc Dermitt|NV|41.97|-117.67
+Mc Dermott|OH|38.84|-83.07
+Mc Donald|KS|39.79|-101.32
+Mc Donald|OH|41.16|-80.73
+Mc Donald|PA|40.37|-80.26
+Mc Donald|TN|35.09|-84.99
+Mc Donough|NY|42.51|-75.76
+Mc Dougal|AR|36.44|-90.38
+Mc Dowell|KY|37.44|-82.72
+Mc Dowell|VA|38.33|-79.50
+Mc Elhattan|PA|41.14|-77.37
+Mc Ewen|TN|36.12|-87.64
+Mc Ewensville|PA|41.07|-76.82
+Mc Fall|MO|40.11|-94.30
+Mc Farlan|NC|34.81|-79.98
+Mc Farland|CA|35.68|-119.23
+Mc Farland|KS|39.05|-96.24
+Mc Farland|WI|43.01|-89.29
+Mc Gaheysville|VA|38.37|-78.74
+Mc Gee|MO|37.12|-90.44
+Mc Gehee|AR|33.63|-91.39
+Mc Gill|NV|39.40|-114.78
+Mc Girk|MO|38.67|-92.61
+Mc Grady|NC|36.31|-81.19
+Mc Grann|PA|40.78|-79.52
+Mc Grath|AK|62.95|-155.57
+Mc Grath|MN|46.20|-93.38
+Mc Graw|NY|42.59|-76.08
+Mc Graws|WV|37.60|-81.54
+Mc Gregor|IA|43.02|-91.19
+Mc Gregor|TX|31.44|-97.39
+Mc Guffey|OH|40.69|-83.81
+Mc Henry|KY|37.38|-86.93
+Mc Henry|MD|39.57|-79.38
+Mc Henry|MS|30.70|-89.15
+Mc Indoe Falls|VT|44.46|-72.14
+Mc Intire|IA|43.45|-92.60
+Mc Intosh|AL|31.24|-88.05
+Mc Intosh|FL|29.44|-82.23
+Mc Intosh|SD|45.71|-101.15
+Mc Intyre|GA|32.85|-83.20
+Mc Intyre|PA|40.57|-79.30
+Mc Kean|PA|42.00|-80.15
+Mc Kee|KY|37.43|-84.03
+Mc Kees Rocks|PA|40.47|-80.09
+Mc Kenney|VA|37.00|-77.74
+Mc Kenzie|AL|31.55|-86.74
+Mc Kenzie|TN|36.13|-88.51
+Mc Kinney|KY|37.45|-84.70
+Mc Kinnon|WY|41.04|-109.87
+Mc Kittrick|CA|35.30|-119.64
+Mc Knightstown|PA|39.87|-77.33
+Mc Lain|MS|31.09|-88.80
+Mc Laughlin|SD|45.88|-100.89
+Mc Lean|IL|40.33|-89.16
+Mc Lean|NY|42.55|-76.29
+Mc Leansboro|IL|38.09|-88.53
+Mc Leansville|NC|36.12|-79.67
+Mc Lemoresville|TN|35.98|-88.57
+Mc Leod|MT|45.60|-109.94
+Mc Leod|TX|32.95|-94.08
+Mc Louth|KS|39.17|-95.22
+Mc Millan|MI|46.30|-85.73
+Mc Nabb|IL|41.17|-89.22
+Mc Naughton|WI|45.72|-89.56
+Mc Neal|AZ|31.51|-109.84
+Mc Neil|AR|33.36|-93.19
+Mc Neil|TX|30.33|-97.77
+Mc Neill|MS|30.67|-89.67
+Mc Quady|KY|37.80|-86.41
+Mc Queeney|TX|29.60|-98.05
+Mc Rae|AR|35.11|-91.82
+Mc Roberts|KY|37.21|-82.67
+Mc Shan|AL|33.26|-88.09
+Mc Sherrystown|PA|39.80|-77.02
+Mc Veytown|PA|40.50|-77.72
+Mc Williams|AL|32.05|-87.26
+McCall|ID|44.89|-116.08
+McCammon|ID|42.63|-112.18
+Mcadoo|PA|40.90|-76.00
+Mcadoo|TX|33.74|-100.98
+Mcalister|NM|34.69|-103.78
+Mcarthur|CA|41.05|-121.40
+Mcbh Kaneohe Bay|HI|21.32|-157.87
+Mcbrides|MI|43.35|-85.05
+Mcchord Afb|WA|47.23|-122.47
+Mccleary|WA|47.03|-123.27
+Mcclellan|CA|38.66|-121.40
+Mccloud|CA|41.25|-122.11
+Mcclusky|ND|47.49|-100.45
+Mcconnell Afb|KS|37.61|-97.30
+Mcconnelsville|OH|39.65|-81.85
+Mccordsville|IN|39.91|-85.92
+Mccurtain|OK|35.14|-95.01
+Mccutcheon Field|NC|34.69|-77.39
+Mcdaniel|MD|38.82|-76.28
+Mcdonald|NM|33.14|-103.32
+Mcfaddin|TX|28.55|-97.01
+Mcgregor|MN|46.61|-93.31
+Mcgregor|ND|48.59|-102.93
+Mcgrew|NE|41.75|-103.42
+Mchenry|ND|47.56|-98.57
+Mcintosh|MN|47.65|-95.89
+Mcintosh|NM|34.86|-106.05
+Mckenna|WA|46.93|-122.56
+Mckinleyville|CA|40.95|-124.08
+Mclean|NE|42.39|-97.48
+Mclean|TX|35.23|-100.60
+Mcleod|ND|46.41|-97.31
+Mcloud|OK|35.43|-97.08
+Mcmechen|WV|39.99|-80.73
+Mcminnville|OR|45.21|-123.20
+Mcnary|AZ|34.08|-109.85
+Mcpherson|KS|38.38|-97.67
+Mcville|ND|47.76|-98.18
+Meacham|OR|45.52|-118.43
+Mead|CO|40.23|-105.00
+Mead|NE|41.24|-96.50
+Mead|OK|33.99|-96.53
+Mead|WA|47.79|-117.31
+Meade|KS|37.28|-100.34
+Meadow|SD|45.35|-102.28
+Meadow|TX|33.33|-102.25
+Meadow|UT|38.89|-112.41
+Meadow Bridge|WV|37.88|-80.85
+Meadow Creek|WV|37.81|-80.92
+Meadow Grove|NE|42.01|-97.73
+Meadow Lands|PA|40.22|-80.23
+Meadow Valley|CA|39.93|-121.06
+Meadow Vista|CA|39.00|-121.03
+Meadowbrook|WV|39.35|-80.32
+Meadowlands|MN|47.10|-92.79
+Meadows Of Dan|VA|36.73|-80.40
+Meadowview|VA|36.76|-81.85
+Meadview|AZ|35.98|-114.08
+Meadville|MO|39.78|-93.30
+Meadville|MS|31.43|-90.86
+Meally|KY|37.81|-82.74
+Means|KY|37.98|-83.74
+Meansville|GA|33.01|-84.32
+Mears|MI|43.68|-86.45
+Mears|VA|37.87|-75.64
+Mebane|NC|36.10|-79.27
+Mecca|CA|33.55|-116.02
+Mecca|IN|39.72|-87.33
+Mechanic Falls|ME|44.11|-70.39
+Mechanicsburg|IL|39.78|-89.41
+Mechanicsburg|OH|40.06|-83.57
+Mechanicstown|OH|40.63|-80.96
+Mechanicsville|IA|41.90|-91.28
+Mechanicsville|MD|38.43|-76.73
+Mechanicsville|PA|40.35|-75.07
+Mechanicville|NY|42.92|-73.72
+Mecklenburg|NY|42.45|-76.71
+Mecosta|MI|43.68|-85.23
+Medanales|NM|36.18|-106.18
+Medaryville|IN|41.09|-86.88
+Meddybemps|ME|45.02|-67.38
+Medfield|MA|42.18|-71.30
+Medford|MN|44.17|-93.24
+Medford|NJ|39.86|-74.82
+Medford|NY|40.82|-72.99
+Medford|OK|36.81|-97.72
+Medford|WI|45.15|-90.35
+Media|IL|40.76|-90.86
+Mediapolis|IA|41.01|-91.13
+Medical Lake|WA|47.62|-117.70
+Medicine Bow|WY|41.90|-106.20
+Medicine Lake|MT|48.49|-104.44
+Medicine Lodge|KS|37.28|-98.58
+Medicine Park|OK|34.73|-98.50
+Medimont|ID|47.46|-116.57
+Medina|ND|46.89|-99.31
+Medina|NY|43.22|-78.39
+Medina|TN|35.81|-88.76
+Medina|TX|29.85|-99.32
+Medina|WA|47.63|-122.23
+Medinah|IL|41.98|-88.05
+Medon|TN|35.43|-88.90
+Medora|IL|39.20|-90.15
+Medora|IN|38.83|-86.19
+Medora|ND|46.94|-103.56
+Medusa|NY|42.45|-74.13
+Medway|MA|42.15|-71.42
+Medway|ME|45.61|-68.52
+Medway|OH|39.88|-84.02
+Meeker|CO|40.04|-107.89
+Meeker|OK|35.52|-97.00
+Meers|OK|34.78|-98.58
+Meeteetse|WY|44.20|-108.95
+Megargel|AL|31.36|-87.44
+Megargel|TX|33.45|-98.93
+Mehama|OR|44.79|-122.62
+Meherrin|VA|37.10|-78.39
+Mehoopany|PA|41.56|-76.10
+Meigs|GA|31.06|-84.08
+Mekinock|ND|48.01|-97.43
+Mekoryuk|AK|60.37|-166.28
+Melba|ID|43.38|-116.55
+Melber|KY|36.92|-88.75
+Melbeta|NE|41.78|-103.52
+Melbourne|AR|36.06|-91.91
+Melbourne|IA|41.93|-93.09
+Melbourne|KY|39.01|-84.35
+Melbourne Beach|FL|28.02|-80.54
+Melcroft|PA|40.05|-79.39
+Meldrim|GA|32.15|-81.37
+Melfa|VA|37.64|-75.75
+Melissa|TX|33.28|-96.57
+Mellen|WI|46.30|-90.66
+Mellenville|NY|42.26|-73.67
+Mellette|SD|45.16|-98.48
+Mellott|IN|40.16|-87.15
+Mellwood|AR|34.22|-90.95
+Melmore|OH|41.02|-83.11
+Melrose|FL|29.73|-82.03
+Melrose|IA|40.97|-93.01
+Melrose|LA|31.61|-92.97
+Melrose|MA|42.46|-71.06
+Melrose|MN|45.66|-94.82
+Melrose|MT|45.63|-112.68
+Melrose|NM|34.45|-103.63
+Melrose|NY|42.84|-73.61
+Melrose|OH|41.08|-84.43
+Melrose|WI|44.14|-91.04
+Melrude|MN|47.25|-92.41
+Melstone|MT|46.60|-107.87
+Melvern|KS|38.50|-95.63
+Melville|LA|30.66|-91.76
+Melville|MT|46.10|-109.78
+Melvin|AL|31.93|-88.46
+Melvin|IA|43.28|-95.59
+Melvin|IL|40.57|-88.26
+Melvin|KY|37.35|-82.68
+Melvin|MI|43.19|-82.84
+Melvin|TX|31.20|-99.58
+Melvin Village|NH|43.71|-71.30
+Melvindale|MI|42.28|-83.18
+Memphis|IN|38.46|-85.78
+Memphis|MI|42.94|-82.80
+Memphis|MO|40.46|-92.19
+Memphis|NE|41.09|-96.43
+Memphis|NY|43.09|-76.40
+Memphis|TX|34.71|-100.53
+Mena|AR|34.58|-94.22
+Menahga|MN|46.76|-95.07
+Menan|ID|43.73|-111.98
+Menard|IL|37.91|-89.84
+Menard|TX|30.91|-99.78
+Menasha|WI|44.21|-88.42
+Mendenhall|MS|31.95|-89.81
+Mendenhall|PA|39.85|-75.64
+Mendham|NJ|40.78|-74.60
+Mendocino|CA|39.32|-123.77
+Mendon|IL|40.09|-91.29
+Mendon|MA|42.10|-71.55
+Mendon|MI|42.01|-85.47
+Mendon|MO|39.58|-93.09
+Mendon|NY|43.00|-77.50
+Mendon|OH|40.68|-84.52
+Mendon|UT|41.71|-111.98
+Mendota|CA|36.74|-120.41
+Mendota|IL|41.54|-89.11
+Mendota|MN|44.89|-93.16
+Mendota|VA|36.72|-82.26
+Menemsha|MA|41.38|-70.64
+Menifee|AR|35.14|-92.55
+Menifee|CA|33.66|-117.17
+Menlo|GA|34.59|-85.48
+Menlo|IA|41.53|-94.41
+Menlo|WA|46.62|-123.65
+Menno|SD|43.23|-97.56
+Meno|OK|36.38|-98.16
+Menoken|ND|46.82|-100.53
+Menominee|MI|45.13|-87.62
+Menomonie|WI|44.87|-91.93
+Mentcle|PA|40.64|-78.88
+Mentmore|NM|35.50|-108.83
+Mentone|AL|34.59|-85.58
+Mentone|CA|34.08|-117.11
+Mentone|IN|41.16|-86.03
+Mentone|TX|31.71|-103.60
+Mentor|MN|47.66|-96.18
+Mer Rouge|LA|32.77|-91.77
+Meraux|LA|29.93|-89.92
+Mercedes|TX|26.15|-97.92
+Mercer|MO|40.52|-93.52
+Mercer|ND|47.49|-100.72
+Mercer|PA|41.23|-80.23
+Mercer|TN|35.48|-89.03
+Mercer|WI|46.17|-90.07
+Mercer Island|WA|47.56|-122.23
+Mercersburg|PA|39.82|-77.91
+Merchantville|NJ|39.95|-75.05
+Mercury|NV|36.66|-115.99
+Meredith|CO|39.32|-106.66
+Meredith|NH|43.63|-71.50
+Meredithville|VA|36.81|-77.95
+Meredosia|IL|39.82|-90.53
+Mereta|TX|31.45|-100.13
+Meridale|NY|42.37|-74.97
+Meriden|IA|42.79|-95.64
+Meriden|KS|39.20|-95.55
+Meriden|NH|43.53|-72.28
+Meriden|WY|41.54|-104.29
+Meridian|CA|39.05|-121.81
+Meridian|GA|31.46|-81.37
+Meridian|NY|43.17|-76.54
+Meridian|OK|35.85|-97.25
+Meridian|TX|31.93|-97.64
+Meridianville|AL|34.86|-86.58
+Merigold|MS|33.84|-90.73
+Merino|CO|40.57|-103.47
+Merion Station|PA|40.00|-75.25
+Merit|TX|33.24|-96.29
+Merkel|TX|32.44|-99.99
+Merlin|OR|42.53|-123.44
+Mermentau|LA|30.19|-92.57
+Merna|IL|40.52|-88.83
+Merna|NE|41.44|-99.80
+Merom|IN|39.06|-87.57
+Merrick|NY|40.67|-73.55
+Merrifield|MN|46.54|-94.13
+Merrill|IA|42.70|-96.23
+Merrill|MI|43.39|-84.33
+Merrill|OR|42.03|-121.60
+Merrill|WI|45.18|-89.69
+Merrillan|WI|44.44|-90.81
+Merrimac|MA|42.83|-71.00
+Merrimac|WI|43.39|-89.63
+Merrimack|NH|42.87|-71.51
+Merriman|NE|42.64|-101.76
+Merritt|MI|44.34|-84.94
+Merritt|NC|35.12|-76.67
+Merrittstown|PA|39.88|-79.83
+Merry Hill|NC|36.09|-76.78
+Merry Point|VA|37.73|-76.48
+Merryville|LA|30.67|-93.56
+Mershon|GA|31.48|-82.22
+Mertens|TX|32.03|-96.90
+Merton|WI|43.15|-88.31
+Mertzon|TX|31.28|-100.82
+Mertztown|PA|40.50|-75.69
+Mesa|CO|39.16|-108.10
+Mesa|ID|44.63|-116.45
+Mesa|WA|46.58|-119.14
+Mesa Verde National Park|CO|37.23|-108.48
+Mescalero|NM|33.22|-105.77
+Mesena|GA|33.46|-82.59
+Meservey|IA|42.91|-93.48
+Meshoppen|PA|41.64|-76.02
+Mesick|MI|44.41|-85.71
+Mesilla|NM|32.27|-106.81
+Mesilla Park|NM|32.21|-106.71
+Mesopotamia|OH|41.46|-80.96
+Mesquite|NM|32.15|-106.67
+Meta|MO|38.25|-92.14
+Metaline|WA|48.85|-117.40
+Metaline Falls|WA|48.86|-117.36
+Metamora|IL|40.78|-89.43
+Metamora|IN|39.43|-85.15
+Metamora|MI|42.94|-83.29
+Metamora|OH|41.70|-83.93
+Metcalf|IL|39.80|-87.80
+Metcalfe|MS|33.45|-90.99
+Methow|WA|48.12|-120.09
+Methuen|MA|42.73|-71.18
+Metlakatla|AK|55.12|-131.58
+Metropolis|IL|37.18|-88.73
+Metter|GA|32.40|-82.06
+Metuchen|NJ|40.54|-74.35
+Metz|MO|38.00|-94.44
+Metz|WV|39.61|-80.42
+Mexia|AL|31.51|-87.41
+Mexia|TX|31.68|-96.50
+Mexican Hat|UT|37.12|-109.99
+Mexican Springs|NM|35.78|-108.82
+Mexico|IN|40.82|-86.12
+Mexico|ME|44.56|-70.54
+Mexico|MO|39.17|-91.89
+Mexico|NY|43.46|-76.24
+Mexico|PA|40.54|-77.35
+Mexico Beach|FL|29.94|-85.41
+Meyers Chuck|AK|55.74|-132.26
+Meyersdale|PA|39.79|-79.03
+Meyersville|TX|28.92|-97.30
+Mi Wuk Village|CA|38.07|-120.18
+Miami|AZ|33.40|-110.87
+Miami|IN|40.61|-86.11
+Miami|MO|39.28|-93.20
+Miami|NM|36.35|-104.79
+Miami|TX|35.72|-100.70
+Miami|WV|38.15|-81.45
+Miami Gardens|FL|25.94|-80.25
+Miamitown|OH|39.22|-84.70
+Miamiville|OH|39.21|-84.30
+Mica|WA|47.55|-117.16
+Micanopy|FL|29.51|-82.31
+Micaville|NC|35.91|-82.21
+Michael|IL|39.24|-90.62
+Michie|TN|35.06|-88.44
+Michigamme|MI|46.53|-88.09
+Michigan|ND|48.02|-98.12
+Michigan Center|MI|42.23|-84.32
+Michigan City|MS|34.96|-89.23
+Michigantown|IN|40.31|-86.38
+Mickleton|NJ|39.79|-75.25
+Mico|TX|29.54|-98.92
+Micro|NC|35.56|-78.20
+Mid Missouri|MO|38.90|-92.10
+Middle Amana|IA|41.80|-91.90
+Middle Bass|OH|41.68|-82.80
+Middle Brook|MO|37.51|-90.84
+Middle Falls|NY|43.10|-73.52
+Middle Granville|NY|43.45|-73.30
+Middle Grove|NY|43.10|-74.02
+Middle Haddam|CT|41.55|-72.55
+Middle Island|NY|40.88|-72.95
+Middle Point|OH|40.90|-84.45
+Middle River|MD|39.34|-76.42
+Middle River|MN|48.44|-96.12
+Middle Village|NY|40.72|-73.88
+Middlebourne|WV|39.49|-80.91
+Middlebranch|OH|40.90|-81.33
+Middlebrook|VA|38.02|-79.28
+Middleburg|KY|37.36|-84.83
+Middleburg|NC|36.40|-78.32
+Middleburg|OH|40.29|-83.58
+Middleburg|PA|40.80|-77.05
+Middleburgh|NY|42.56|-74.33
+Middlebury|CT|41.53|-73.11
+Middlebury|IN|41.68|-85.71
+Middlebury|VT|43.99|-73.17
+Middlebury Center|PA|41.87|-77.31
+Middlefield|CT|41.52|-72.72
+Middlefield|MA|42.36|-73.01
+Middlefield|OH|41.45|-81.04
+Middleport|NY|43.22|-78.48
+Middleport|OH|39.00|-82.06
+Middleport|PA|40.73|-76.09
+Middlesboro|KY|36.62|-83.72
+Middlesex|NC|35.77|-78.21
+Middlesex|NJ|40.58|-74.50
+Middlesex|NY|42.70|-77.28
+Middleton|ID|43.72|-116.61
+Middleton|MA|42.59|-71.01
+Middleton|MI|43.17|-84.76
+Middleton|TN|35.08|-88.90
+Middleton|WI|43.11|-89.51
+Middletown|CA|38.78|-122.65
+Middletown|DE|39.48|-75.68
+Middletown|IA|40.83|-91.26
+Middletown|IL|40.10|-89.58
+Middletown|IN|40.05|-85.54
+Middletown|MD|39.44|-77.55
+Middletown|MO|39.11|-91.39
+Middletown|NJ|40.39|-74.12
+Middletown|PA|40.20|-76.73
+Middletown|RI|41.52|-71.27
+Middletown Springs|VT|43.49|-73.12
+Middleville|MI|42.69|-85.48
+Middleville|NJ|41.06|-74.86
+Middleville|NY|43.14|-74.92
+Midfield|TX|28.94|-96.23
+Midkiff|TX|31.54|-101.92
+Midkiff|WV|38.18|-82.18
+Midland|AR|35.09|-94.35
+Midland|GA|32.56|-84.86
+Midland|IN|39.12|-87.19
+Midland|MD|39.59|-78.95
+Midland|NC|35.25|-80.53
+Midland|OH|39.29|-83.89
+Midland|OR|42.13|-121.82
+Midland|PA|40.68|-80.49
+Midland|SD|44.07|-101.16
+Midland|VA|38.57|-77.71
+Midland City|AL|31.32|-85.49
+Midland Park|NJ|41.00|-74.14
+Midlothian|IL|41.63|-87.74
+Midlothian|MD|39.63|-78.95
+Midlothian|TX|32.48|-96.99
+Midnight|MS|33.05|-90.57
+Midpines|CA|37.58|-119.96
+Midvale|ID|44.44|-116.70
+Midvale|OH|40.44|-81.37
+Midvale|UT|40.62|-111.89
+Midville|GA|32.86|-82.20
+Midway|AL|32.10|-85.53
+Midway|AR|36.39|-92.49
+Midway|FL|30.48|-84.48
+Midway|GA|31.80|-81.39
+Midway|KY|38.15|-84.69
+Midway|PA|40.37|-80.29
+Midway|TN|36.15|-83.03
+Midway|TX|30.98|-95.71
+Midway|UT|40.51|-111.48
+Midway|WV|37.72|-81.24
+Midway City|CA|33.74|-117.98
+Midway Park|NC|34.73|-77.32
+Midwest|WY|43.41|-106.28
+Mifflin|PA|40.57|-77.40
+Mifflinburg|PA|40.92|-77.05
+Mifflintown|PA|40.57|-77.38
+Mifflinville|PA|41.03|-76.31
+Mikado|MI|44.58|-83.44
+Mikana|WI|45.59|-91.60
+Mikkalo|OR|45.44|-120.21
+Milaca|MN|45.78|-93.65
+Milam|TX|31.43|-93.85
+Milam|WV|38.81|-79.07
+Milan|GA|31.96|-83.06
+Milan|IL|41.43|-90.57
+Milan|IN|39.15|-85.13
+Milan|KS|37.26|-97.65
+Milan|MI|42.09|-83.68
+Milan|MN|45.11|-95.87
+Milan|MO|40.18|-93.14
+Milan|NH|44.59|-71.18
+Milan|NM|35.17|-107.89
+Milan|OH|41.31|-82.61
+Milan|PA|41.90|-76.53
+Milan|TN|35.93|-88.77
+Milano|TX|30.73|-96.88
+Milanville|PA|41.67|-75.12
+Milbank|SD|45.21|-96.63
+Milbridge|ME|44.54|-67.88
+Milburn|KY|36.80|-88.90
+Milburn|OK|34.20|-96.54
+Mildred|MT|46.68|-104.96
+Mildred|PA|41.48|-76.38
+Miles|IA|42.10|-90.34
+Miles|TX|31.61|-100.18
+Miles City|MT|46.41|-105.83
+Milesburg|PA|40.94|-77.78
+Milesville|SD|44.43|-101.75
+Miley|SC|32.95|-81.03
+Milfay|OK|35.76|-96.57
+Milford|CA|40.18|-120.39
+Milford|DE|38.92|-75.43
+Milford|IA|43.32|-95.16
+Milford|IL|40.63|-87.69
+Milford|IN|41.40|-85.86
+Milford|KS|39.17|-96.91
+Milford|KY|38.58|-84.16
+Milford|MA|42.15|-71.53
+Milford|ME|44.94|-68.63
+Milford|MO|37.58|-94.16
+Milford|NE|40.76|-97.06
+Milford|NH|42.83|-71.66
+Milford|NJ|40.59|-75.10
+Milford|NY|42.61|-74.97
+Milford|OH|39.17|-84.23
+Milford|PA|41.32|-74.88
+Milford|TX|32.15|-96.96
+Milford|UT|38.33|-112.99
+Milford|VA|38.01|-77.32
+Milford Center|OH|40.18|-83.44
+Milford Square|PA|40.44|-75.40
+Mililani|HI|21.45|-158.02
+Mill City|OR|44.75|-122.48
+Mill Creek|CA|40.33|-121.52
+Mill Creek|IN|41.61|-86.54
+Mill Creek|OK|34.31|-96.79
+Mill Creek|PA|40.47|-77.90
+Mill Creek|WA|47.86|-122.20
+Mill Creek|WV|38.73|-79.98
+Mill Hall|PA|41.09|-77.48
+Mill Neck|NY|40.89|-73.55
+Mill River|MA|42.12|-73.25
+Mill Run|PA|39.97|-79.46
+Mill Shoals|IL|38.24|-88.33
+Mill Spring|MO|37.07|-90.67
+Mill Spring|NC|35.33|-82.16
+Mill Village|PA|41.88|-79.97
+Milladore|WI|44.60|-89.89
+Millboro|VA|38.06|-79.75
+Millbrae|CA|37.60|-122.40
+Millbrook|AL|32.50|-86.36
+Millbrook|IL|41.60|-88.55
+Millbrook|NY|41.78|-73.69
+Millburn|NJ|40.72|-74.30
+Millbury|MA|42.20|-71.76
+Millbury|OH|41.56|-83.44
+Millcreek|IL|37.34|-89.25
+Milldale|CT|41.57|-72.89
+Milledgeville|IL|41.97|-89.78
+Milledgeville|OH|39.59|-83.59
+Milledgeville|TN|35.37|-88.37
+Millen|GA|32.79|-81.96
+Miller|MO|37.22|-93.84
+Miller|NE|40.94|-99.37
+Miller|SD|44.50|-98.99
+Miller City|IL|37.10|-89.35
+Miller City|OH|41.10|-84.13
+Miller Place|NY|40.94|-72.99
+Millers Creek|NC|36.21|-81.25
+Millers Falls|MA|42.58|-72.49
+Millers Tavern|VA|37.83|-76.94
+Millersburg|IA|41.57|-92.16
+Millersburg|IN|41.53|-85.71
+Millersburg|KY|38.30|-84.15
+Millersburg|MI|45.43|-84.09
+Millersburg|OH|40.56|-81.83
+Millersburg|PA|40.56|-76.93
+Millersport|OH|39.90|-82.53
+Millerstown|PA|40.55|-77.13
+Millersview|TX|31.42|-99.72
+Millersville|MD|39.10|-76.62
+Millersville|MO|37.44|-89.80
+Millersville|PA|40.00|-76.36
+Millerton|IA|40.85|-93.31
+Millerton|NY|41.95|-73.53
+Millerton|OK|33.98|-95.00
+Millerton|PA|41.96|-76.97
+Millerville|AL|33.19|-85.93
+Millfield|OH|39.41|-82.11
+Millheim|PA|40.89|-77.47
+Millhousen|IN|39.29|-85.49
+Millican|TX|30.45|-96.22
+Milligan|FL|30.74|-86.66
+Milligan|NE|40.50|-97.40
+Milligan College|TN|36.30|-82.31
+Milliken|CO|40.33|-104.86
+Millington|IL|41.56|-88.60
+Millington|MD|39.27|-75.90
+Millington|MI|43.27|-83.56
+Millington|NJ|40.67|-74.52
+Millinocket|ME|45.66|-68.71
+Millis|MA|42.17|-71.36
+Millmont|PA|40.88|-77.19
+Millport|AL|33.54|-88.20
+Millport|NY|42.26|-76.84
+Millrift|PA|41.41|-74.74
+Millry|AL|31.63|-88.36
+Mills|NE|42.92|-99.45
+Mills|NM|36.13|-104.23
+Mills|PA|41.97|-77.71
+Mills|WY|42.84|-106.37
+Mills River|NC|35.39|-82.57
+Millsap|TX|32.75|-97.96
+Millsboro|DE|38.66|-75.25
+Millsboro|PA|39.99|-79.99
+Millstadt|IL|38.44|-90.09
+Millston|WI|44.19|-90.64
+Millstone|KY|37.18|-82.75
+Millstone|WV|38.80|-81.10
+Milltown|IN|38.34|-86.30
+Milltown|MT|46.87|-113.88
+Milltown|NJ|40.45|-74.44
+Milltown|WI|45.53|-92.50
+Millville|CA|40.57|-122.11
+Millville|DE|38.55|-75.12
+Millville|MA|42.03|-71.58
+Millville|MN|44.24|-92.27
+Millville|NJ|39.37|-75.03
+Millville|PA|41.13|-76.52
+Millville|UT|41.68|-111.82
+Millville|WV|39.29|-77.79
+Millwood|GA|31.25|-82.64
+Millwood|KY|37.44|-86.40
+Millwood|NY|41.20|-73.79
+Millwood|VA|39.07|-78.04
+Millwood|WV|38.90|-81.82
+Milmay|NJ|39.45|-74.87
+Milmine|IL|39.92|-88.66
+Milner|GA|33.14|-84.18
+Milnesand|NM|33.60|-103.28
+Milnesville|PA|41.00|-75.98
+Milnor|ND|46.20|-97.48
+Milo|IA|41.29|-93.45
+Milo|ME|45.24|-68.98
+Milo|MO|37.74|-94.30
+Milroy|IN|39.50|-85.50
+Milroy|MN|44.44|-95.55
+Milroy|PA|40.72|-77.56
+Milton|DE|38.77|-75.30
+Milton|IA|40.67|-92.14
+Milton|IL|39.56|-90.65
+Milton|IN|39.78|-85.14
+Milton|KS|37.44|-97.76
+Milton|KY|38.69|-85.37
+Milton|LA|30.10|-92.08
+Milton|MA|42.25|-71.08
+Milton|NC|36.52|-79.21
+Milton|ND|48.62|-98.02
+Milton|NH|43.42|-71.01
+Milton|NY|41.65|-73.98
+Milton|PA|41.02|-76.84
+Milton|TN|35.92|-86.18
+Milton|VT|44.65|-73.13
+Milton|WA|47.25|-122.32
+Milton|WI|42.78|-88.95
+Milton|WV|38.41|-82.15
+Milton Center|OH|41.30|-83.83
+Milton Freewater|OR|45.95|-118.39
+Milton Mills|NH|43.50|-70.97
+Milton Village|MA|42.27|-71.07
+Miltona|MN|46.05|-95.33
+Miltonvale|KS|39.35|-97.46
+Mimbres|NM|32.91|-108.03
+Mims|FL|28.70|-80.87
+Mina|NV|38.39|-118.11
+Minatare|NE|41.85|-103.49
+Minburn|IA|41.76|-94.02
+Minco|OK|35.31|-97.97
+Minden|IA|41.47|-95.55
+Minden|NE|40.51|-98.94
+Minden|NV|39.02|-119.73
+Minden|TX|32.00|-94.71
+Minden|WV|37.98|-81.11
+Minden City|MI|43.68|-82.73
+Mindenmines|MO|37.45|-94.58
+Mindoro|WI|44.03|-91.06
+Mine Hill|NJ|40.88|-74.58
+Mineola|IA|41.14|-95.70
+Mineola|NY|40.75|-73.64
+Mineola|TX|32.67|-95.49
+Mineral|CA|40.36|-121.57
+Mineral|IL|41.40|-89.82
+Mineral|TX|28.56|-97.94
+Mineral|VA|38.00|-77.88
+Mineral|WA|46.71|-122.19
+Mineral Bluff|GA|34.93|-84.25
+Mineral City|OH|40.57|-81.34
+Mineral Point|MO|37.92|-90.72
+Mineral Point|PA|40.38|-78.84
+Mineral Point|WI|42.85|-90.16
+Mineral Ridge|OH|41.13|-80.76
+Mineral Springs|AR|33.86|-93.92
+Mineral Springs|NC|34.94|-80.67
+Mineral Springs|PA|41.00|-78.36
+Minersville|PA|40.69|-76.26
+Minersville|UT|38.21|-112.92
+Minerva|KY|38.71|-83.92
+Minerva|NY|43.78|-73.98
+Minerva|OH|40.74|-81.10
+Minetto|NY|43.40|-76.48
+Mineville|NY|44.09|-73.52
+Minford|OH|38.88|-82.86
+Mingo|IA|41.79|-93.29
+Mingo|OH|40.20|-83.65
+Mingo Junction|OH|40.32|-80.62
+Mingoville|PA|40.93|-77.64
+Mingus|TX|32.54|-98.42
+Minidoka|ID|42.77|-113.51
+Minier|IL|40.44|-89.32
+Minisink Hills|PA|41.00|-75.14
+Minneapolis|KS|39.13|-97.67
+Minneapolis|NC|36.10|-81.99
+Minneola|FL|28.57|-81.75
+Minneola|KS|37.44|-100.01
+Minneota|MN|44.56|-95.98
+Minnesota City|MN|44.08|-91.74
+Minnesota Lake|MN|43.83|-93.83
+Minnetonka|MN|44.91|-93.48
+Minnetonka Beach|MN|44.94|-93.59
+Minnewaukan|ND|48.07|-99.27
+Minnie|KY|37.45|-82.76
+Minoa|NY|43.08|-76.01
+Minocqua|WI|45.87|-89.76
+Minong|WI|46.10|-91.85
+Minonk|IL|40.90|-89.03
+Minooka|IL|41.46|-88.28
+Minor Hill|TN|35.05|-87.15
+Minot|MA|42.24|-70.76
+Minot|ME|44.15|-70.34
+Minotola|NJ|39.52|-74.95
+Minster|OH|40.39|-84.37
+Mint Spring|VA|38.18|-79.14
+Minter|AL|32.19|-87.06
+Minter City|MS|33.75|-90.31
+Minto|AK|65.06|-149.69
+Minto|ND|48.26|-97.31
+Minturn|AR|35.97|-91.02
+Minturn|CO|39.58|-106.42
+Mio|MI|44.67|-84.14
+Mira Loma|CA|33.99|-117.52
+Miracle|KY|36.76|-83.58
+Miramar Beach|FL|30.39|-86.35
+Miramonte|CA|36.69|-119.05
+Miranda|CA|40.24|-123.81
+Mirando City|TX|27.45|-99.00
+Mirror Lake|NH|43.64|-71.27
+Misenheimer|NC|35.48|-80.29
+Mishicot|WI|44.26|-87.64
+Mission|SD|43.28|-100.60
+Mission Hill|SD|42.98|-97.33
+Mississippi State|MS|33.42|-88.74
+Missouri City|MO|39.25|-94.29
+Missouri Valley|IA|41.56|-95.89
+Mistletoe|KY|37.31|-83.59
+Mitchell|GA|33.21|-82.68
+Mitchell|IN|38.74|-86.48
+Mitchell|NE|41.95|-103.80
+Mitchell|OR|44.57|-120.15
+Mitchell|SD|43.71|-98.03
+Mitchells|VA|38.37|-78.01
+Mitchellsburg|KY|37.60|-84.95
+Mitchellville|IA|41.66|-93.37
+Mitchellville|TN|36.63|-86.54
+Mittie|LA|30.71|-92.91
+Mize|KY|37.82|-83.33
+Mize|MS|31.85|-89.57
+Mizpah|MN|47.95|-94.15
+Mizpah|NJ|39.50|-74.83
+Moab|UT|38.57|-109.53
+Moatsville|WV|39.22|-79.90
+Mobeetie|TX|35.53|-100.42
+Moberly|MO|39.42|-92.44
+Mobridge|SD|45.54|-100.43
+Moccasin|CA|37.81|-120.30
+Moccasin|MT|47.09|-109.89
+Mocksville|NC|35.92|-80.54
+Moclips|WA|47.24|-124.20
+Modale|IA|41.64|-95.99
+Mode|IL|39.27|-88.73
+Model|CO|37.52|-104.22
+Model City|NY|43.19|-78.98
+Modena|NY|41.65|-74.10
+Modena|PA|39.96|-75.80
+Modena|UT|37.80|-113.92
+Modest Town|VA|37.79|-75.60
+Modesto|IL|39.48|-89.98
+Modoc|IL|38.05|-90.02
+Modoc|IN|40.06|-85.09
+Modoc|SC|33.71|-82.22
+Moffat|CO|38.05|-105.84
+Moffett|OK|35.39|-94.45
+Moffit|ND|46.68|-100.30
+Mogadore|OH|41.04|-81.36
+Mohall|ND|48.73|-101.61
+Mohawk|MI|47.35|-88.29
+Mohawk|NY|42.99|-74.99
+Mohawk|TN|36.19|-83.09
+Mohawk|WV|37.50|-81.92
+Mohegan Lake|NY|41.31|-73.85
+Mohler|WA|47.39|-118.37
+Mohnton|PA|40.26|-75.98
+Mohrsville|PA|40.48|-76.01
+Moira|NY|44.85|-74.56
+Mokane|MO|38.70|-91.89
+Mokelumne Hill|CA|38.32|-120.56
+Mokena|IL|41.53|-87.89
+Molalla|OR|45.12|-122.58
+Molena|GA|33.00|-84.46
+Molina|CO|39.19|-108.06
+Moline|KS|37.36|-96.31
+Moline|MI|42.74|-85.66
+Molino|FL|30.69|-87.39
+Mollusk|VA|37.73|-76.54
+Molt|MT|45.86|-108.97
+Momence|IL|41.16|-87.66
+Mona|UT|39.84|-111.85
+Monaca|PA|40.67|-80.29
+Monahans|TX|31.58|-102.90
+Monarch|CO|38.55|-106.29
+Monarch|MT|47.07|-110.87
+Moncks Corner|SC|33.20|-80.02
+Monclova|OH|41.57|-83.78
+Moncure|NC|35.63|-79.08
+Mondamin|IA|41.71|-96.01
+Mondovi|WI|44.49|-91.68
+Monee|IL|41.42|-87.77
+Monessen|PA|40.15|-79.88
+Moneta|VA|37.18|-79.65
+Monett|MO|36.92|-93.93
+Monetta|SC|33.81|-81.60
+Monette|AR|35.90|-90.34
+Money|MS|33.65|-90.20
+Mongaup Valley|NY|41.68|-74.80
+Mongo|IN|41.68|-85.28
+Monhegan|ME|43.76|-69.32
+Monitor|WA|47.49|-120.42
+Monkton|MD|39.57|-76.60
+Monkton|VT|44.24|-73.13
+Monmouth|IA|42.08|-90.88
+Monmouth|IL|40.91|-90.64
+Monmouth|ME|44.22|-70.03
+Monmouth|OR|44.84|-123.25
+Monmouth Beach|NJ|40.33|-73.98
+Monmouth Junction|NJ|40.39|-74.56
+Mono Hot Springs|CA|37.33|-119.02
+Monon|IN|40.86|-86.86
+Monona|IA|43.03|-91.39
+Monongahela|PA|40.19|-79.92
+Monponsett|MA|42.02|-70.85
+Monroe|AR|34.73|-91.10
+Monroe|CT|41.33|-73.22
+Monroe|IA|41.52|-93.10
+Monroe|IN|40.70|-84.84
+Monroe|ME|44.59|-69.03
+Monroe|NE|41.48|-97.61
+Monroe|NH|44.27|-72.03
+Monroe|OH|39.44|-84.37
+Monroe|OK|34.99|-94.52
+Monroe|OR|44.32|-123.32
+Monroe|SD|43.52|-97.21
+Monroe|TN|36.46|-85.22
+Monroe|UT|38.66|-112.13
+Monroe|VA|37.54|-79.17
+Monroe|WA|47.86|-121.95
+Monroe|WI|42.60|-89.64
+Monroe Bridge|MA|42.72|-72.98
+Monroe Center|IL|42.10|-89.02
+Monroe City|IN|38.60|-87.36
+Monroe City|MO|39.65|-91.72
+Monroe Township|NJ|40.32|-74.43
+Monroeton|PA|41.71|-76.49
+Monroeville|IN|40.99|-84.89
+Monroeville|NJ|39.64|-75.16
+Monroeville|OH|41.22|-82.70
+Monroeville|PA|40.43|-79.76
+Monrovia|IN|39.57|-86.49
+Monrovia|MD|39.35|-77.25
+Monsey|NY|41.12|-74.07
+Monson|MA|42.10|-72.32
+Monson|ME|45.30|-69.49
+Mont Alto|PA|39.84|-77.55
+Mont Belvieu|TX|29.85|-94.89
+Mont Clare|PA|40.14|-75.50
+Mont Vernon|NH|42.90|-71.68
+Montague|CA|41.72|-122.46
+Montague|MA|42.54|-72.53
+Montague|MI|43.42|-86.37
+Montague|NJ|41.30|-74.75
+Montague|TX|33.66|-97.73
+Montalba|TX|31.88|-95.73
+Montana Mines|WV|39.52|-80.09
+Montandon|PA|40.97|-76.86
+Montara|CA|37.54|-122.51
+Montauk|NY|41.05|-71.94
+Montcalm|WV|37.35|-81.25
+Montchanin|DE|39.79|-75.59
+Montclair|CA|34.07|-117.70
+Monte Rio|CA|38.47|-123.02
+Monte Vista|CO|37.57|-106.14
+Monteagle|TN|35.24|-85.82
+Montebello|CA|34.01|-118.11
+Montebello|VA|37.87|-79.08
+Montegut|LA|29.47|-90.54
+Montello|NV|41.26|-114.19
+Montello|WI|43.77|-89.36
+Monterey|IN|41.14|-86.52
+Monterey|LA|31.45|-91.72
+Monterey|MA|42.19|-73.21
+Monterey|TN|36.15|-85.25
+Monterey|VA|38.41|-79.59
+Monterville|WV|38.55|-80.12
+Montesano|WA|47.09|-123.50
+Montevallo|AL|33.12|-86.86
+Montevideo|MN|44.97|-95.68
+Monteview|ID|43.99|-112.58
+Montezuma|GA|32.30|-84.00
+Montezuma|IA|41.59|-92.53
+Montezuma|IN|39.80|-87.36
+Montezuma|KS|37.60|-100.45
+Montezuma|NC|36.07|-81.90
+Montezuma|NM|35.65|-105.28
+Montezuma|NY|43.01|-76.70
+Montezuma|OH|40.49|-84.55
+Montezuma Creek|UT|37.25|-109.11
+Montfort|WI|42.98|-90.44
+Montgomery|IL|41.72|-88.33
+Montgomery|IN|38.65|-87.05
+Montgomery|LA|31.67|-92.84
+Montgomery|MI|41.79|-84.85
+Montgomery|MN|44.44|-93.58
+Montgomery|NY|41.53|-74.25
+Montgomery|PA|41.18|-76.88
+Montgomery|VT|44.90|-72.64
+Montgomery|WV|38.17|-81.32
+Montgomery Center|VT|44.88|-72.60
+Montgomery City|MO|38.98|-91.51
+Montgomery Creek|CA|40.91|-121.92
+Montgomery Village|MD|39.18|-77.19
+Montgomeryville|PA|40.22|-75.23
+Monticello|GA|33.31|-83.71
+Monticello|IA|42.23|-91.20
+Monticello|IL|40.03|-88.57
+Monticello|IN|40.76|-86.75
+Monticello|KY|36.87|-84.83
+Monticello|ME|46.30|-67.84
+Monticello|MN|45.30|-93.80
+Monticello|MO|40.12|-91.71
+Monticello|MS|31.52|-90.13
+Monticello|NM|33.40|-107.45
+Monticello|NY|41.65|-74.70
+Monticello|UT|37.92|-109.32
+Monticello|WI|42.74|-89.61
+Montier|MO|36.99|-91.58
+Montmorenci|IN|40.47|-87.03
+Montmorenci|SC|33.51|-81.60
+Montour|IA|41.97|-92.70
+Montour Falls|NY|42.34|-76.84
+Montoursville|PA|41.27|-76.90
+Montpelier|IA|41.46|-90.81
+Montpelier|ID|42.35|-111.32
+Montpelier|IN|40.56|-85.25
+Montpelier|MS|33.72|-88.95
+Montpelier|ND|46.68|-98.66
+Montpelier|OH|41.60|-84.61
+Montpelier|VA|37.82|-77.69
+Montpelier Station|VA|38.23|-78.18
+Montreal|MO|37.99|-92.55
+Montreal|WI|46.43|-90.25
+Montreat|NC|35.64|-82.32
+Montrose|AL|30.56|-87.90
+Montrose|AR|33.31|-91.52
+Montrose|GA|32.56|-83.16
+Montrose|IA|40.51|-91.42
+Montrose|IL|39.16|-88.33
+Montrose|MI|43.18|-83.88
+Montrose|MN|45.04|-93.91
+Montrose|MO|38.26|-94.00
+Montrose|NY|41.25|-73.94
+Montrose|PA|41.84|-75.88
+Montrose|SD|43.71|-97.19
+Montrose|WV|39.10|-79.79
+Montross|VA|38.11|-76.78
+Montvale|NJ|41.05|-74.04
+Montvale|VA|37.41|-79.72
+Montverde|FL|28.60|-81.68
+Montville|CT|41.48|-72.15
+Montville|NJ|40.90|-74.36
+Montville|OH|41.60|-81.06
+Monument|CO|39.10|-104.85
+Monument|KS|39.08|-101.03
+Monument|NM|32.59|-103.27
+Monument|OR|44.82|-119.42
+Monument Beach|MA|41.72|-70.61
+Monument Valley|UT|37.06|-110.43
+Moodus|CT|41.51|-72.44
+Moody|AL|33.60|-86.47
+Moody|ME|43.28|-70.60
+Moody|MO|36.53|-91.99
+Moody|TX|31.25|-97.41
+Moody Afb|GA|30.98|-83.22
+Moodys|OK|36.05|-94.97
+Mooers|NY|44.96|-73.58
+Mooers Forks|NY|44.96|-73.67
+Moon|VA|37.45|-76.28
+Moonachie|NJ|40.84|-74.06
+Moorcroft|WY|44.42|-104.84
+Moore|ID|43.73|-113.45
+Moore|MT|46.98|-109.70
+Moore|SC|34.86|-82.02
+Moore|TX|29.06|-99.02
+Moore Haven|FL|26.83|-81.22
+Moorefield|KY|38.29|-83.89
+Moorefield|NE|40.58|-100.31
+Moorefield|WV|38.99|-78.97
+Mooreland|IN|39.99|-85.26
+Mooreland|OK|36.44|-99.18
+Moores Hill|IN|39.09|-85.06
+Mooresboro|NC|35.23|-81.75
+Mooresburg|TN|36.36|-83.21
+Moorestown|NJ|39.97|-74.95
+Mooresville|AL|34.63|-86.87
+Mooresville|IN|39.59|-86.36
+Mooresville|MO|39.74|-93.72
+Mooreton|ND|46.27|-96.88
+Mooreville|MS|34.28|-88.59
+Moorhead|IA|41.92|-95.83
+Moorhead|MS|33.48|-90.51
+Mooringsport|LA|32.66|-93.97
+Moorland|IA|42.43|-94.32
+Moose|WY|43.72|-110.74
+Moose Lake|MN|46.45|-92.75
+Moose Pass|AK|60.61|-149.41
+Mooseheart|IL|41.82|-88.33
+Moosic|PA|41.36|-75.68
+Moosup|CT|41.72|-71.89
+Mora|LA|31.40|-92.97
+Mora|MN|45.90|-93.29
+Mora|MO|38.52|-93.23
+Mora|NM|35.97|-105.33
+Moran|KS|37.93|-95.16
+Moran|MI|46.04|-85.01
+Moran|TX|32.55|-99.17
+Moran|WY|43.95|-110.55
+Morann|PA|40.79|-78.37
+Morattico|VA|37.79|-76.61
+Moravia|IA|40.88|-92.85
+Moravia|NY|42.74|-76.40
+Moravian Falls|NC|36.08|-81.18
+Moreauville|LA|31.10|-91.87
+Morehead|KY|38.20|-83.44
+Morehead City|NC|34.73|-76.75
+Morehouse|MO|36.85|-89.68
+Moreland|GA|33.27|-84.76
+Moreland|ID|43.22|-112.44
+Morenci|AZ|33.08|-109.37
+Morenci|MI|41.74|-84.22
+Moretown|VT|44.26|-72.75
+Morgan|GA|31.54|-84.60
+Morgan|MN|44.39|-94.92
+Morgan|PA|40.35|-80.14
+Morgan|TX|32.02|-97.56
+Morgan|UT|41.07|-111.72
+Morgan|VT|44.88|-71.97
+Morgan City|MS|33.38|-90.35
+Morgan Mill|TX|32.39|-98.17
+Morganfield|KY|37.69|-87.94
+Morganton|GA|34.87|-84.21
+Morgantown|IN|39.36|-86.28
+Morgantown|KY|37.20|-86.69
+Morgantown|PA|40.16|-75.90
+Morganville|KS|39.46|-97.25
+Morganville|NJ|40.35|-74.28
+Morganza|LA|30.72|-91.60
+Morganza|MD|38.38|-76.70
+Moriah|NY|44.04|-73.51
+Moriah Center|NY|44.06|-73.51
+Moriarty|NM|34.99|-106.06
+Moriches|NY|40.81|-72.82
+Morland|KS|39.32|-100.07
+Morley|IA|42.01|-91.25
+Morley|MI|43.51|-85.45
+Morley|MO|37.04|-89.61
+Mormon Lake|AZ|34.91|-111.46
+Morning Sun|IA|41.10|-91.26
+Morning View|KY|38.84|-84.51
+Moro|AR|34.80|-91.01
+Moro|IL|38.93|-89.96
+Moro|OR|45.49|-120.70
+Morocco|IN|40.96|-87.42
+Morongo Valley|CA|34.06|-116.57
+Moroni|UT|39.52|-111.59
+Morral|OH|40.70|-83.20
+Morrice|MI|42.84|-84.18
+Morrill|KS|39.94|-95.71
+Morrill|ME|44.41|-69.15
+Morrill|NE|41.97|-103.92
+Morrilton|AR|35.17|-92.74
+Morris|AL|33.74|-86.77
+Morris|CT|41.69|-73.18
+Morris|GA|31.83|-84.93
+Morris|IL|41.37|-88.42
+Morris|IN|39.28|-85.17
+Morris|MN|45.59|-95.92
+Morris|NY|42.55|-75.24
+Morris|OK|35.66|-95.83
+Morris|PA|41.55|-77.29
+Morris Chapel|TN|35.30|-88.32
+Morris Plains|NJ|40.84|-74.48
+Morris Run|PA|41.68|-77.02
+Morrisdale|PA|41.00|-78.24
+Morrison|CO|39.61|-105.17
+Morrison|IA|42.34|-92.67
+Morrison|IL|41.82|-89.97
+Morrison|MO|38.61|-91.66
+Morrison|OK|36.29|-97.02
+Morrison|TN|35.60|-85.92
+Morrisonville|IL|39.42|-89.45
+Morrisonville|NY|44.69|-73.58
+Morrisonville|WI|43.28|-89.36
+Morriston|FL|29.28|-82.49
+Morristown|AZ|33.86|-112.62
+Morristown|IN|39.67|-85.69
+Morristown|MN|44.23|-93.45
+Morristown|NY|44.58|-75.65
+Morristown|OH|40.06|-81.07
+Morristown|SD|45.94|-101.72
+Morrisville|MO|37.47|-93.43
+Morrisville|NC|35.83|-78.85
+Morrisville|NY|42.91|-75.65
+Morrisville|PA|40.21|-74.83
+Morrisville|VT|44.55|-72.60
+Morrow|AR|35.87|-94.44
+Morrow|LA|30.83|-92.04
+Morrow|OH|39.35|-84.12
+Morrowville|KS|39.86|-97.18
+Morse|LA|30.13|-92.48
+Morse|TX|36.06|-101.47
+Morse Bluff|NE|41.42|-96.79
+Morse Mill|MO|38.28|-90.65
+Morton|IL|40.61|-89.46
+Morton|MN|44.57|-95.03
+Morton|MS|32.40|-89.59
+Morton|NY|43.33|-78.00
+Morton|PA|39.91|-75.32
+Morton|TX|33.73|-102.76
+Morton|WA|46.56|-122.25
+Morton Grove|IL|42.04|-87.79
+Mortons Gap|KY|37.25|-87.46
+Morven|GA|30.94|-83.50
+Morven|NC|34.85|-80.00
+Mosby|MO|39.31|-94.29
+Mosby|MT|46.90|-107.79
+Mosca|CO|37.64|-105.81
+Moscow|AR|34.15|-91.80
+Moscow|IA|41.56|-91.09
+Moscow|KS|37.32|-101.24
+Moscow|MI|42.05|-84.50
+Moscow|OH|38.86|-84.20
+Moscow|PA|41.34|-75.53
+Moscow|TN|35.06|-89.36
+Moscow|TX|30.92|-94.85
+Moscow|VT|44.44|-72.72
+Moscow Mills|MO|38.95|-90.91
+Moseley|VA|37.43|-77.76
+Moselle|MS|31.48|-89.32
+Moses Lake|WA|47.14|-119.29
+Moshannon|PA|41.03|-78.01
+Mosheim|TN|36.18|-82.97
+Mosherville|MI|42.06|-84.66
+Mosier|OR|45.65|-121.38
+Mosinee|WI|44.80|-89.68
+Mosquero|NM|35.80|-103.90
+Moss|MS|31.82|-89.18
+Moss|TN|36.60|-85.68
+Moss Beach|CA|37.53|-122.51
+Moss Landing|CA|36.82|-121.78
+Mossville|IL|40.82|-89.57
+Mossy Head|FL|30.74|-86.31
+Mossyrock|WA|46.51|-122.48
+Motley|MN|46.29|-94.56
+Mott|ND|46.37|-102.33
+Mottville|NY|42.97|-76.44
+Moulton|AL|34.51|-87.22
+Moulton|IA|40.69|-92.68
+Moulton|TX|29.57|-97.10
+Moultonborough|NH|43.73|-71.39
+Mound|MN|44.94|-93.66
+Mound|TX|31.35|-97.64
+Mound Bayou|MS|33.89|-90.73
+Mound City|IL|37.09|-89.16
+Mound City|KS|38.16|-94.82
+Mound City|MO|40.14|-95.21
+Mound City|SD|45.68|-100.05
+Mound Valley|KS|37.21|-95.42
+Moundridge|KS|38.21|-97.51
+Mounds|IL|37.12|-89.20
+Mounds|OK|35.89|-96.09
+Moundsville|WV|39.91|-80.73
+Moundville|AL|32.91|-87.59
+Moundville|MO|37.75|-94.45
+Mount Aetna|PA|40.42|-76.29
+Mount Airy|GA|34.57|-83.47
+Mount Airy|LA|30.06|-90.64
+Mount Airy|MD|39.39|-77.17
+Mount Airy|NC|36.50|-80.61
+Mount Alto|WV|38.86|-81.88
+Mount Angel|OR|45.07|-122.79
+Mount Arlington|NJ|40.93|-74.64
+Mount Auburn|IA|42.26|-92.09
+Mount Auburn|IL|39.77|-89.25
+Mount Aukum|CA|38.55|-120.73
+Mount Ayr|IA|40.71|-94.23
+Mount Ayr|IN|40.95|-87.30
+Mount Baldy|CA|34.24|-117.66
+Mount Berry|GA|34.28|-85.18
+Mount Bethel|PA|40.90|-75.11
+Mount Blanchard|OH|40.89|-83.56
+Mount Braddock|PA|39.93|-79.65
+Mount Calm|TX|31.76|-96.89
+Mount Calvary|WI|43.81|-88.24
+Mount Carbon|WV|38.14|-81.29
+Mount Carmel|IL|38.41|-87.79
+Mount Carmel|PA|40.80|-76.42
+Mount Carmel|SC|34.01|-82.53
+Mount Carmel|TN|36.56|-82.65
+Mount Carmel|UT|37.25|-112.66
+Mount Carroll|IL|42.11|-89.98
+Mount Clare|WV|39.21|-80.29
+Mount Cory|OH|40.94|-83.81
+Mount Crawford|VA|38.35|-78.90
+Mount Croghan|SC|34.74|-80.24
+Mount Desert|ME|44.33|-68.31
+Mount Eaton|OH|40.69|-81.70
+Mount Eden|KY|38.04|-85.16
+Mount Enterprise|TX|31.91|-94.62
+Mount Ephraim|NJ|39.88|-75.09
+Mount Erie|IL|38.52|-88.22
+Mount Freedom|NJ|40.81|-74.57
+Mount Gay|WV|37.84|-82.01
+Mount Gilead|NC|35.23|-79.99
+Mount Gilead|OH|40.54|-82.81
+Mount Gretna|PA|40.25|-76.47
+Mount Hamilton|CA|37.35|-121.64
+Mount Hermon|CA|37.05|-122.06
+Mount Hermon|KY|36.77|-85.82
+Mount Hermon|LA|30.95|-90.28
+Mount Holly|AR|33.31|-92.94
+Mount Holly|NC|35.31|-81.03
+Mount Holly|NJ|40.01|-74.79
+Mount Holly|VA|38.12|-76.68
+Mount Holly|VT|43.45|-72.80
+Mount Holly Springs|PA|40.11|-77.19
+Mount Hood Parkdale|OR|45.49|-121.60
+Mount Hope|AL|34.48|-87.48
+Mount Hope|KS|37.87|-97.66
+Mount Hope|OH|40.62|-81.78
+Mount Hope|WI|42.97|-90.87
+Mount Horeb|WI|43.00|-89.74
+Mount Ida|AR|34.56|-93.57
+Mount Jackson|VA|38.79|-78.68
+Mount Jewett|PA|41.72|-78.64
+Mount Joy|PA|40.11|-76.51
+Mount Judea|AR|35.94|-93.07
+Mount Kisco|NY|41.20|-73.73
+Mount Laguna|CA|32.87|-116.42
+Mount Laurel|NJ|39.95|-74.90
+Mount Lemmon|AZ|32.38|-110.76
+Mount Liberty|OH|40.35|-82.63
+Mount Lookout|WV|38.18|-80.91
+Mount Marion|NY|42.04|-74.00
+Mount Meigs|AL|32.23|-86.21
+Mount Morris|IL|42.05|-89.43
+Mount Morris|MI|43.12|-83.69
+Mount Morris|NY|42.68|-77.87
+Mount Morris|PA|39.77|-80.02
+Mount Mourne|NC|35.54|-80.85
+Mount Nebo|WV|38.17|-80.80
+Mount Olive|AL|33.68|-86.87
+Mount Olive|IL|39.07|-89.74
+Mount Olive|MS|31.76|-89.66
+Mount Olive|NC|35.21|-78.10
+Mount Olive|WV|38.24|-81.23
+Mount Olivet|KY|38.52|-84.05
+Mount Orab|OH|39.05|-83.95
+Mount Perry|OH|39.88|-82.19
+Mount Pleasant|AR|35.98|-91.78
+Mount Pleasant|IA|40.96|-91.56
+Mount Pleasant|MS|34.95|-89.52
+Mount Pleasant|NC|35.41|-80.42
+Mount Pleasant|OH|40.18|-80.80
+Mount Pleasant|PA|40.17|-79.51
+Mount Pleasant|TN|35.53|-87.20
+Mount Pleasant|UT|39.52|-111.50
+Mount Pleasant Mills|PA|40.72|-77.01
+Mount Pocono|PA|41.12|-75.35
+Mount Prospect|IL|42.06|-87.94
+Mount Pulaski|IL|40.00|-89.29
+Mount Rainier|MD|38.94|-76.97
+Mount Royal|NJ|39.81|-75.21
+Mount Saint Francis|IN|38.30|-85.90
+Mount Saint Joseph|OH|39.10|-84.64
+Mount Savage|MD|39.70|-78.87
+Mount Shasta|CA|41.32|-122.32
+Mount Sherman|KY|37.43|-85.62
+Mount Sidney|VA|38.26|-78.97
+Mount Sinai|NY|40.93|-73.01
+Mount Solon|VA|38.33|-79.10
+Mount Sterling|IA|40.65|-91.90
+Mount Sterling|IL|39.98|-90.74
+Mount Sterling|KY|38.05|-83.94
+Mount Sterling|MO|38.50|-91.65
+Mount Sterling|OH|39.72|-83.28
+Mount Sterling|WI|43.32|-90.93
+Mount Storm|WV|39.27|-79.23
+Mount Summit|IN|40.00|-85.39
+Mount Tabor|NJ|40.87|-74.48
+Mount Tremper|NY|42.04|-74.25
+Mount Ulla|NC|35.64|-80.72
+Mount Union|IA|41.04|-91.41
+Mount Union|PA|40.39|-77.86
+Mount Upton|NY|42.41|-75.40
+Mount Vernon|AL|31.10|-88.03
+Mount Vernon|AR|35.23|-92.12
+Mount Vernon|GA|32.18|-82.59
+Mount Vernon|IA|41.93|-91.43
+Mount Vernon|IL|38.32|-88.91
+Mount Vernon|IN|37.95|-87.86
+Mount Vernon|KY|37.40|-84.34
+Mount Vernon|ME|44.50|-69.99
+Mount Vernon|MO|37.10|-93.80
+Mount Vernon|OH|40.38|-82.49
+Mount Vernon|OR|44.42|-119.11
+Mount Vernon|SD|43.72|-98.26
+Mount Vernon|TX|33.17|-95.22
+Mount Vernon|VA|38.72|-77.11
+Mount Victoria|MD|38.34|-76.88
+Mount Victory|OH|40.52|-83.49
+Mount Vision|NY|42.61|-75.13
+Mount Washington|KY|38.05|-85.56
+Mount Washington|NH|44.70|-71.39
+Mount Wilson|CA|34.23|-118.07
+Mount Wolf|PA|40.07|-76.70
+Mount Zion|GA|33.64|-85.18
+Mount Zion|WV|38.83|-81.13
+Mountain|ND|48.69|-97.88
+Mountain|WI|45.20|-88.46
+Mountain Center|CA|33.70|-116.73
+Mountain City|GA|34.92|-83.39
+Mountain City|NV|41.84|-115.97
+Mountain City|TN|36.47|-81.81
+Mountain Dale|NY|41.69|-74.54
+Mountain Grove|MO|37.16|-92.28
+Mountain Home|ID|43.14|-115.70
+Mountain Home|NC|35.37|-82.49
+Mountain Home|TN|36.31|-82.37
+Mountain Home|TX|30.17|-99.48
+Mountain Home|UT|40.39|-110.43
+Mountain Home Afb|ID|43.79|-116.40
+Mountain Iron|MN|47.51|-92.62
+Mountain Lake|MN|43.94|-94.93
+Mountain Lakes|NJ|40.89|-74.44
+Mountain Park|OK|34.70|-98.96
+Mountain Pass|CA|35.47|-115.55
+Mountain Pine|AR|34.60|-93.15
+Mountain Ranch|CA|38.23|-120.50
+Mountain Rest|SC|34.85|-83.11
+Mountain Top|PA|41.13|-75.94
+Mountain View|AR|35.82|-92.04
+Mountain View|HI|19.55|-155.09
+Mountain View|MO|36.99|-91.71
+Mountain View|OK|35.07|-98.73
+Mountain View|WY|41.23|-110.34
+Mountain Village|AK|62.11|-163.66
+Mountainair|NM|34.52|-106.26
+Mountainburg|AR|35.65|-94.15
+Mountainhome|PA|41.17|-75.27
+Mountainside|NJ|40.68|-74.36
+Mountainville|NY|41.40|-74.08
+Mountlake Terrace|WA|47.79|-122.31
+Mountville|PA|40.04|-76.43
+Mountville|SC|34.34|-81.96
+Mousie|KY|37.43|-82.90
+Mouth Of Wilson|VA|36.61|-81.40
+Mouthcard|KY|37.38|-82.27
+Moville|IA|42.48|-96.07
+Moweaqua|IL|39.62|-89.02
+Mowrystown|OH|39.04|-83.75
+Moxahala|OH|39.66|-82.14
+Moxee|WA|46.55|-120.37
+Moyers|OK|34.34|-95.66
+Moyie Springs|ID|48.75|-116.18
+Moyock|NC|36.49|-76.11
+Mozelle|KY|37.00|-83.41
+Mozier|IL|39.29|-90.75
+Mt Zion|IL|39.77|-88.87
+Mud Butte|SD|45.03|-102.80
+Muddy|IL|37.77|-88.52
+Muenster|TX|33.66|-97.36
+Muir|MI|43.04|-84.94
+Muir|PA|40.59|-76.52
+Mukilteo|WA|47.92|-122.30
+Mukwonago|WI|42.88|-88.35
+Mulberry|AR|35.52|-93.99
+Mulberry|FL|27.90|-82.00
+Mulberry|IN|40.34|-86.66
+Mulberry|KS|37.54|-94.68
+Mulberry|TN|35.19|-86.42
+Mulberry Grove|IL|38.93|-89.25
+Muldoon|TX|29.80|-97.10
+Muldraugh|KY|37.94|-85.99
+Muldrow|OK|35.40|-94.63
+Mule Creek|NM|33.11|-108.90
+Muleshoe|TX|34.22|-102.75
+Mulga|AL|33.54|-87.05
+Mulhall|OK|36.05|-97.41
+Mulino|OR|45.21|-122.54
+Mulkeytown|IL|37.97|-89.12
+Mullan|ID|47.47|-115.79
+Mullen|NE|42.02|-101.05
+Mullens|WV|37.58|-81.39
+Mullett Lake|MI|45.56|-84.52
+Mullica Hill|NJ|39.73|-75.21
+Mulliken|MI|42.74|-84.90
+Mullin|TX|31.57|-98.66
+Mullins|SC|34.20|-79.25
+Mullinville|KS|37.57|-99.46
+Mulvane|KS|37.48|-97.23
+Mumford|NY|42.99|-77.86
+Mumford|TX|30.73|-96.56
+Muncie|IL|40.12|-87.84
+Muncy|PA|41.21|-76.76
+Muncy Valley|PA|41.34|-76.59
+Munday|TX|33.46|-99.63
+Munday|WV|39.01|-81.21
+Mundelein|IL|42.26|-88.00
+Munden|KS|39.93|-97.54
+Munds Park|AZ|34.94|-111.64
+Munford|AL|33.54|-85.94
+Munford|TN|35.46|-89.82
+Munfordville|KY|37.29|-85.92
+Munger|MI|43.53|-83.77
+Munich|ND|48.67|-98.84
+Munising|MI|46.40|-86.70
+Munith|MI|42.37|-84.25
+Munnsville|NY|42.99|-75.59
+Munroe Falls|OH|41.14|-81.44
+Munson|PA|40.95|-78.17
+Munster|IN|41.55|-87.50
+Murchison|TX|32.33|-95.77
+Murdo|SD|43.90|-100.71
+Murdock|FL|26.90|-82.00
+Murdock|IL|39.80|-88.08
+Murdock|KS|37.61|-97.95
+Murdock|MN|45.22|-95.40
+Murdock|NE|40.92|-96.28
+Murfreesboro|AR|34.10|-93.71
+Murfreesboro|NC|36.43|-77.10
+Murphy|ID|42.85|-116.64
+Murphy|NC|35.13|-84.04
+Murphy|OR|42.31|-123.33
+Murphys|CA|38.13|-120.45
+Murphysboro|IL|37.77|-89.33
+Murray|IA|41.04|-93.95
+Murray|ID|47.63|-115.86
+Murray|KY|36.61|-88.30
+Murray|NE|40.92|-95.92
+Murray City|OH|39.51|-82.17
+Murrayville|GA|34.43|-83.89
+Murrayville|IL|39.57|-90.24
+Murrells Inlet|SC|33.55|-79.05
+Murrysville|PA|40.45|-79.68
+Murtaugh|ID|42.48|-114.16
+Muscadine|AL|33.75|-85.38
+Muscatine|IA|41.43|-91.05
+Muscoda|WI|43.21|-90.46
+Muscotah|KS|39.54|-95.52
+Muse|OK|34.66|-94.72
+Muse|PA|40.29|-80.20
+Musella|GA|32.82|-84.05
+Muses Mills|KY|38.35|-83.53
+Muskego|WI|42.90|-88.12
+Musselshell|MT|46.52|-108.09
+Mustang|OK|35.39|-97.73
+Mustoe|VA|38.39|-79.56
+Mutual|OK|36.21|-99.11
+Myakka City|FL|27.36|-82.18
+Myers Flat|CA|40.28|-123.79
+Myerstown|PA|40.38|-76.31
+Myersville|MD|39.53|-77.55
+Mylo|ND|48.63|-99.60
+Myra|KY|37.29|-82.60
+Myra|TX|33.62|-97.31
+Myra|WV|38.22|-82.14
+Myrtle|MO|36.52|-91.27
+Myrtle|MS|34.54|-89.12
+Myrtle Creek|OR|43.02|-123.29
+Myrtle Point|OR|43.07|-124.12
+Myrtlewood|AL|32.25|-87.95
+Mystic|CT|41.36|-71.98
+Mystic|GA|31.62|-83.25
+Mystic|IA|40.79|-92.93
+Myton|UT|40.19|-110.05

@@ -1,0 +1,1960 @@
+Washington|DC|38.89|-77.01
+Wichita|KS|37.69|-97.34
+Wilmington|DE|39.75|-75.55
+Winston-Salem|NC|36.04|-80.24
+West Palm Beach|FL|26.72|-80.08
+Waco|TX|31.55|-97.16
+Waterbury|CT|41.56|-73.05
+Worcester|MA|42.26|-71.80
+Wilkes Barre|PA|41.27|-75.88
+Wilmington|NC|34.22|-77.88
+Whittier|CA|33.98|-118.03
+Wichita Falls|TX|33.90|-98.51
+Warren|MI|42.49|-83.03
+West Hartford|CT|41.79|-72.73
+White Plains|NY|41.03|-73.77
+Winter Haven|FL|28.02|-81.73
+Warren|OH|41.25|-80.79
+Warner Robins|GA|32.62|-83.64
+Washington Navy Yard|DC|38.90|-77.04
+Woodbridge|VA|38.66|-77.27
+Waldorf|MD|38.61|-76.94
+Wallingford|CT|41.38|-72.90
+Walnut Creek|CA|37.91|-122.06
+Waltham|MA|42.38|-71.24
+Warwick|RI|41.71|-71.41
+Wasilla|AK|61.57|-149.46
+Waterloo|IA|42.48|-92.33
+Waukesha|WI|43.01|-88.25
+Wayne|PA|40.04|-75.39
+Weatherford|TX|32.76|-97.77
+West Bloomfield|MI|42.58|-83.38
+West Chester|PA|39.96|-75.60
+West Columbia|SC|33.94|-81.12
+West Covina|CA|34.07|-117.92
+West Sacramento|CA|38.58|-121.54
+Westminster|CO|39.84|-105.04
+Westport|CT|41.14|-73.35
+Williamsburg|VA|37.31|-76.75
+Williamsport|PA|41.24|-77.01
+Wilson|NC|35.72|-77.92
+Winchester|VA|39.18|-78.19
+Winter Park|FL|28.58|-81.28
+Woburn|MA|42.48|-71.15
+Woodland Hills|CA|34.17|-118.61
+Wahpeton|ND|46.27|-96.61
+Warren|PA|41.84|-79.14
+Warrendale|PA|40.65|-80.08
+Warrenton|VA|38.72|-77.82
+Warsaw|IN|41.24|-85.85
+Waterford|MI|42.64|-83.39
+Watertown|MA|42.37|-71.18
+Waukegan|IL|42.36|-87.86
+Wausau|WI|44.95|-89.71
+Waxahachie|TX|32.38|-96.84
+Waycross|GA|31.21|-82.36
+Wesley Chapel|FL|28.24|-82.33
+West Jordan|UT|40.60|-111.97
+West Lafayette|IN|40.42|-86.92
+West Monroe|LA|32.49|-92.18
+West Valley City|UT|40.69|-112.00
+Westerville|OH|40.11|-82.91
+Westminster|CA|33.75|-118.00
+Williston|ND|48.17|-103.62
+Winter Garden|FL|28.54|-81.59
+Wadsworth|OH|41.03|-81.73
+Wagoner|OK|35.96|-95.43
+Waite Park|MN|45.55|-94.22
+Wake Forest|NC|35.98|-78.50
+Wakefield|RI|41.41|-71.59
+Walled Lake|MI|42.55|-83.48
+Walls|MS|34.96|-90.14
+Walnut|CA|34.02|-117.86
+Warminster|PA|40.27|-75.10
+Washington|MI|42.75|-83.03
+Waterbury|VT|44.34|-72.77
+Watertown|NY|43.94|-75.90
+Watertown|WI|43.23|-88.72
+Waterville|ME|44.55|-69.67
+Watsonville|CA|36.91|-121.76
+Waverly|VA|37.04|-77.16
+Wayne|NJ|40.95|-74.25
+Waynesville|NC|35.52|-82.98
+Wenatchee|WA|47.42|-120.32
+Weslaco|TX|26.16|-97.99
+West Babylon|NY|40.72|-73.35
+West Bend|WI|43.43|-88.19
+West Chester|OH|39.34|-84.40
+West Chicago|IL|41.89|-88.20
+West Des Moines|IA|41.58|-93.77
+West Hills|CA|34.20|-118.64
+West Memphis|AR|35.15|-90.18
+West Mifflin|PA|40.40|-79.95
+West Point|NY|41.39|-73.96
+West Springfield|MA|42.14|-72.62
+Westbrook|ME|43.68|-70.36
+Westfield|MA|42.15|-72.80
+Westfield|NJ|40.66|-74.32
+Westlake Village|CA|34.15|-118.82
+Westland|MI|42.31|-83.38
+Westminster|MA|42.55|-71.91
+Westminster|MD|39.59|-77.01
+Westover|MD|38.10|-75.81
+Westwego|LA|29.90|-90.17
+Wethersfield|CT|41.75|-72.70
+Wetumpka|AL|32.58|-86.16
+Wewahitchka|FL|30.25|-85.20
+Wheat Ridge|CO|39.77|-105.09
+Wheaton|IL|41.86|-88.10
+Whippany|NJ|40.84|-74.50
+White Hall|AR|34.27|-92.09
+White Lake|MI|42.65|-83.51
+White River Junction|VT|43.66|-72.35
+Wickenburg|AZ|33.93|-112.79
+Willard|OH|41.06|-82.73
+Willcox|AZ|32.31|-109.85
+Willis|TX|30.44|-95.50
+Willoughby|OH|41.64|-81.41
+Wilmington|CA|33.78|-118.26
+Winchester|KY|37.99|-84.18
+Windsor|CO|40.48|-104.90
+Windsor|CT|41.85|-72.65
+Winnemucca|NV|41.02|-117.75
+Winnetka|CA|34.21|-118.57
+Winter Springs|FL|28.71|-81.25
+Wisconsin Rapids|WI|44.38|-89.86
+Wood Dale|IL|41.96|-87.96
+Woodinville|WA|47.76|-122.09
+Woodland|CA|38.68|-121.77
+Woodland Park|CO|39.00|-105.06
+Woodstock|GA|34.12|-84.54
+Woodville|TX|30.78|-94.42
+Woodward|OK|36.49|-99.35
+Wyoming|MI|42.91|-85.71
+Waban|MA|42.33|-71.23
+Wabash|AR|34.35|-90.89
+Wabash|IN|40.79|-85.83
+Wabasha|MN|44.37|-92.04
+Wabasso|FL|27.75|-80.44
+Wabasso|MN|44.41|-95.26
+Wabbaseka|AR|34.39|-91.75
+Wabeno|WI|45.43|-88.66
+Waccabuc|NY|41.30|-73.60
+Wachapreague|VA|37.60|-75.69
+Wacissa|FL|30.36|-83.99
+Waco|GA|33.68|-85.22
+Waco|KY|37.74|-84.14
+Waco|NC|35.36|-81.43
+Waco|NE|40.92|-97.45
+Waconia|MN|44.85|-93.78
+Waddell|AZ|33.57|-112.44
+Waddington|NY|44.86|-75.20
+Waddy|KY|38.11|-85.13
+Wade|NC|35.16|-78.72
+Wadena|IA|42.85|-91.66
+Wadena|MN|46.44|-95.13
+Wadesboro|NC|34.98|-80.07
+Wadesville|IN|38.08|-87.75
+Wading River|NY|40.95|-72.83
+Wadley|AL|33.15|-85.55
+Wadley|GA|32.87|-82.40
+Wadmalaw Island|SC|32.65|-80.18
+Wadsworth|IL|42.45|-87.90
+Wadsworth|NV|39.65|-119.29
+Wadsworth|TX|28.83|-95.90
+Waelder|TX|29.69|-97.30
+Wagarville|AL|31.41|-88.07
+Wagener|SC|33.65|-81.40
+Waggoner|IL|39.37|-89.65
+Wagner|SD|43.08|-98.28
+Wagon Mound|NM|35.98|-104.69
+Wagontown|PA|39.98|-75.75
+Wagram|NC|34.90|-79.40
+Wahiawa|HI|21.50|-158.04
+Wahkiacus|WA|45.86|-121.14
+Wahkon|MN|46.11|-93.50
+Wahoo|NE|41.21|-96.62
+Waialua|HI|21.58|-158.13
+Waianae|HI|21.44|-158.18
+Waikoloa|HI|19.97|-155.82
+Wailuku|HI|20.90|-156.50
+Waimanalo|HI|21.34|-157.71
+Waimea|HI|21.96|-159.67
+Wainscott|NY|40.94|-72.24
+Wainwright|AK|70.64|-160.04
+Wainwright|OK|35.61|-95.56
+Waipahu|HI|21.40|-158.01
+Waite|ME|45.35|-67.68
+Waiteville|WV|37.46|-80.46
+Waitsburg|WA|46.27|-118.14
+Waitsfield|VT|44.19|-72.83
+Waka|TX|36.27|-101.04
+Wakarusa|IN|41.54|-86.02
+Wakarusa|KS|38.90|-95.70
+Wake|VA|37.57|-76.43
+Wake Island|HI|19.28|166.64
+Wakeeney|KS|39.02|-99.88
+Wakefield|KS|39.22|-97.02
+Wakefield|LA|30.92|-91.36
+Wakefield|MA|42.50|-71.07
+Wakefield|MI|46.48|-89.94
+Wakefield|NE|42.27|-96.88
+Wakefield|OH|38.97|-83.02
+Wakefield|VA|36.98|-76.98
+Wakeman|OH|41.26|-82.38
+Wakita|OK|36.88|-97.94
+Wakonda|SD|43.00|-97.07
+Wakpala|SD|45.70|-100.53
+Walbridge|OH|41.59|-83.49
+Walburg|TX|30.74|-97.59
+Walcott|AR|36.04|-90.67
+Walcott|IA|41.65|-90.73
+Walcott|ND|46.58|-97.00
+Walcott|WY|41.76|-106.84
+Walden|CO|40.71|-106.28
+Walden|NY|41.56|-74.18
+Waldenburg|AR|35.56|-90.92
+Waldo|AR|33.36|-93.29
+Waldo|FL|29.79|-82.16
+Waldo|KS|39.09|-98.78
+Waldo|OH|40.46|-83.07
+Waldo|WI|43.66|-87.97
+Waldoboro|ME|44.10|-69.37
+Waldorf|MN|43.94|-93.70
+Waldport|OR|44.41|-124.04
+Waldron|AR|34.90|-94.08
+Waldron|IN|39.47|-85.66
+Waldron|KS|37.00|-98.18
+Waldron|MI|41.74|-84.45
+Waldron|MO|39.23|-94.81
+Waldron|WA|48.69|-123.04
+Waldwick|NJ|41.01|-74.12
+Wales|AK|65.61|-168.09
+Wales|MA|42.06|-72.20
+Wales|ND|48.92|-98.56
+Wales|UT|39.49|-111.63
+Wales|WI|43.01|-88.38
+Wales Center|NY|42.77|-78.53
+Waleska|GA|34.32|-84.56
+Walford|IA|41.88|-91.84
+Walhalla|MI|43.95|-86.11
+Walhalla|ND|48.88|-97.80
+Walhalla|SC|34.76|-83.06
+Walhonding|OH|40.34|-82.16
+Walker|IA|42.29|-91.78
+Walker|KS|38.87|-99.08
+Walker|KY|36.89|-83.66
+Walker|LA|30.52|-90.86
+Walker|MN|47.09|-94.58
+Walker|MO|37.89|-94.23
+Walker|SD|45.91|-101.09
+Walker|WV|39.18|-81.39
+Walker Valley|NY|41.63|-74.38
+Walkersville|MD|39.48|-77.35
+Walkersville|WV|38.85|-80.48
+Walkerton|IN|41.47|-86.48
+Walkerton|VA|37.76|-77.02
+Walkertown|NC|36.18|-80.16
+Walkerville|MI|43.76|-86.08
+Wall|SD|43.98|-102.22
+Wall|TX|31.37|-100.31
+Wall Lake|IA|42.27|-95.09
+Walla Walla|WA|46.06|-118.33
+Wallace|CA|38.20|-120.98
+Wallace|ID|47.49|-115.96
+Wallace|IN|39.99|-87.15
+Wallace|KS|38.87|-101.57
+Wallace|MI|45.30|-87.58
+Wallace|NC|34.75|-77.94
+Wallace|NE|40.83|-101.17
+Wallace|SC|34.73|-79.80
+Wallace|SD|45.08|-97.45
+Wallace|WV|39.41|-80.49
+Wallaceton|PA|40.96|-78.29
+Wallagrass|ME|47.13|-68.60
+Walland|TN|35.75|-83.82
+Wallback|WV|38.54|-81.11
+Wallburg|NC|36.01|-80.14
+Waller|TX|30.07|-95.93
+Walling|TN|35.87|-85.62
+Wallingford|IA|43.32|-94.80
+Wallingford|KY|38.34|-83.56
+Wallingford|PA|39.89|-75.37
+Wallingford|VT|43.46|-72.99
+Wallington|NJ|40.85|-74.11
+Wallins Creek|KY|36.82|-83.42
+Wallis|TX|29.64|-96.05
+Wallisville|TX|29.86|-94.68
+Wallkill|NY|41.62|-74.14
+Walloon Lake|MI|45.27|-84.93
+Wallops Island|VA|37.92|-75.49
+Wallowa|OR|45.57|-117.54
+Wallpack Center|NJ|41.13|-74.92
+Wallsburg|UT|40.37|-111.46
+Wallula|WA|46.08|-118.91
+Walnut|IA|41.46|-95.22
+Walnut|IL|41.54|-89.61
+Walnut|KS|37.60|-95.05
+Walnut|MS|34.95|-88.91
+Walnut Bottom|PA|40.09|-77.41
+Walnut Cove|NC|36.32|-80.15
+Walnut Creek|OH|40.54|-81.72
+Walnut Grove|AL|34.07|-86.31
+Walnut Grove|CA|38.24|-121.54
+Walnut Grove|MN|44.23|-95.50
+Walnut Grove|MO|37.39|-93.50
+Walnut Grove|MS|32.61|-89.41
+Walnut Hill|IL|38.47|-89.03
+Walnut Ridge|AR|36.02|-90.93
+Walnut Shade|MO|36.77|-93.21
+Walnut Springs|TX|32.06|-97.75
+Walnutport|PA|40.76|-75.57
+Walpole|MA|42.14|-71.25
+Walpole|ME|43.95|-69.55
+Walpole|NH|43.08|-72.42
+Walsenburg|CO|37.65|-104.78
+Walsh|CO|37.35|-102.25
+Walsh|IL|38.02|-89.83
+Walshville|IL|39.05|-89.64
+Walston|PA|40.97|-78.99
+Walstonburg|NC|35.59|-77.70
+Walterboro|SC|32.91|-80.67
+Walters|OK|34.36|-98.31
+Waltersburg|PA|39.98|-79.77
+Walterville|OR|44.13|-122.64
+Walthall|MS|33.61|-89.28
+Waltham|MN|43.81|-92.87
+Walthill|NE|42.15|-96.48
+Walthourville|GA|31.77|-81.62
+Walton|IN|40.68|-86.28
+Walton|KS|38.12|-97.24
+Walton|KY|38.89|-84.63
+Walton|NE|40.80|-96.54
+Walton|NY|42.18|-75.15
+Walton|OR|44.03|-123.59
+Walton|WV|38.60|-81.40
+Waltonville|IL|38.21|-89.04
+Walworth|NY|43.14|-77.29
+Walworth|WI|42.53|-88.60
+Wamego|KS|39.21|-96.32
+Wampsville|NY|43.08|-75.71
+Wampum|PA|40.88|-80.34
+Wamsutter|WY|41.66|-108.15
+Wana|WV|39.67|-80.32
+Wanakena|NY|44.14|-74.91
+Wanamingo|MN|44.31|-92.81
+Wanaque|NJ|41.05|-74.28
+Wanatah|IN|41.38|-86.88
+Wanblee|SD|43.56|-101.72
+Wanchese|NC|35.86|-75.64
+Wanda|MN|44.31|-95.21
+Waneta|KY|37.47|-84.04
+Wanette|OK|35.00|-97.04
+Wann|OK|36.94|-95.78
+Wannaska|MN|48.65|-95.71
+Wantagh|NY|40.69|-73.51
+Wapakoneta|OH|40.57|-84.18
+Wapanucka|OK|34.39|-96.45
+Wapato|WA|46.45|-120.43
+Wapella|IL|40.23|-88.97
+Wapello|IA|41.21|-91.17
+Wapiti|WY|44.47|-109.44
+Wappapello|MO|36.94|-90.27
+Wappingers Falls|NY|41.59|-73.89
+Wapwallopen|PA|41.07|-76.09
+War|WV|37.30|-81.69
+Warba|MN|47.14|-93.28
+Warbranch|KY|36.98|-83.47
+Ward|AL|32.30|-88.15
+Ward|AR|34.95|-91.90
+Ward|CO|40.07|-105.51
+Ward|SC|33.88|-81.73
+Ward Cove|AK|55.40|-131.68
+Warda|TX|30.07|-96.90
+Wardell|MO|36.35|-89.82
+Warden|WA|46.98|-119.05
+Wardensville|WV|39.06|-78.62
+Wardsboro|VT|43.03|-72.81
+Wardtown|VA|37.53|-75.88
+Wardville|OK|34.67|-96.03
+Ware|MA|42.26|-72.26
+Ware Neck|VA|37.40|-76.45
+Ware Shoals|SC|34.40|-82.27
+Wareham|MA|41.75|-70.71
+Waresboro|GA|31.25|-82.47
+Waretown|NJ|39.79|-74.20
+Warfield|KY|37.88|-82.44
+Warfield|VA|36.90|-77.77
+Warfordsburg|PA|39.77|-78.20
+Waring|TX|29.95|-98.79
+Warm Springs|AR|36.48|-91.05
+Warm Springs|GA|32.91|-84.72
+Warm Springs|MT|46.18|-112.78
+Warm Springs|OR|44.75|-121.29
+Warm Springs|VA|38.14|-79.82
+Warne|NC|35.00|-83.90
+Warner|NH|43.30|-71.84
+Warner|OK|35.49|-95.31
+Warner|SD|45.35|-98.48
+Warner Springs|CA|33.31|-116.65
+Warners|NY|43.09|-76.29
+Warnerville|NY|42.66|-74.51
+Warnock|OH|40.02|-80.94
+Warren|AR|33.61|-92.08
+Warren|ID|45.26|-115.68
+Warren|IL|42.49|-89.99
+Warren|IN|40.69|-85.42
+Warren|MA|42.20|-72.20
+Warren|ME|44.13|-69.25
+Warren|MN|48.26|-96.77
+Warren|NH|43.94|-71.89
+Warren|NJ|40.63|-74.51
+Warren|OR|45.83|-122.86
+Warren|RI|41.73|-71.27
+Warren|TX|30.60|-94.41
+Warren|VT|44.11|-72.86
+Warren Center|PA|41.94|-76.20
+Warrens|WI|44.16|-90.50
+Warrensburg|IL|39.95|-89.07
+Warrensburg|MO|38.77|-93.73
+Warrensburg|NY|43.50|-73.79
+Warrensville|NC|36.46|-81.55
+Warrenton|GA|33.41|-82.64
+Warrenton|MO|38.80|-91.17
+Warrenton|NC|36.35|-78.16
+Warrenton|OR|46.15|-123.93
+Warrenville|IL|41.83|-88.19
+Warrenville|SC|33.53|-81.80
+Warrington|PA|40.25|-75.14
+Warrior|AL|33.85|-86.82
+Warriormine|WV|37.29|-81.70
+Warriors Mark|PA|40.74|-78.08
+Warroad|MN|48.91|-95.35
+Warsaw|IL|40.35|-91.43
+Warsaw|KY|38.78|-84.85
+Warsaw|MN|44.25|-93.39
+Warsaw|MO|38.24|-93.38
+Warsaw|NC|35.02|-78.03
+Warsaw|NY|42.74|-78.14
+Warsaw|OH|40.32|-82.06
+Warsaw|VA|37.97|-76.77
+Wartburg|TN|36.10|-84.57
+Warthen|GA|33.13|-82.80
+Wartrace|TN|35.51|-86.33
+Warwick|GA|31.83|-83.92
+Warwick|MA|42.67|-72.34
+Warwick|MD|39.43|-75.80
+Warwick|ND|47.89|-98.68
+Warwick|NY|41.27|-74.36
+Wasco|CA|35.65|-119.45
+Wasco|IL|41.94|-88.42
+Wasco|OR|45.60|-120.73
+Wascott|WI|46.17|-91.80
+Waseca|MN|44.08|-93.51
+Washburn|IL|40.91|-89.28
+Washburn|ME|46.79|-68.13
+Washburn|MO|36.58|-93.99
+Washburn|ND|47.31|-101.01
+Washburn|TN|36.31|-83.59
+Washburn|WI|46.68|-90.91
+Washington|AR|33.75|-93.67
+Washington|CA|39.36|-120.80
+Washington|CT|41.63|-73.29
+Washington|GA|33.73|-82.74
+Washington|IA|41.30|-91.70
+Washington|IL|40.70|-89.42
+Washington|IN|38.65|-87.17
+Washington|KS|39.82|-97.05
+Washington|KY|38.61|-83.81
+Washington|LA|30.68|-92.03
+Washington|ME|44.27|-69.38
+Washington|MO|38.55|-91.02
+Washington|MS|31.58|-91.30
+Washington|NC|35.59|-77.14
+Washington|NE|41.40|-96.21
+Washington|NH|43.17|-72.08
+Washington|NJ|40.76|-74.99
+Washington|OK|35.13|-97.49
+Washington|PA|40.17|-80.26
+Washington|TX|30.32|-96.22
+Washington|UT|37.14|-113.50
+Washington|VA|38.71|-78.16
+Washington|VT|44.08|-72.43
+Washington|WV|39.21|-81.66
+Washington Boro|PA|39.99|-76.44
+Washington Court House|OH|39.54|-83.45
+Washington Crossing|PA|40.28|-74.88
+Washington Depot|CT|41.66|-73.33
+Washington Grove|MD|39.14|-77.17
+Washington Island|WI|45.37|-86.90
+Washington Mills|NY|43.05|-75.27
+Washingtonville|NY|41.42|-74.16
+Washingtonville|OH|40.90|-80.76
+Washingtonville|PA|41.05|-76.67
+Washoe Valley|NV|39.27|-119.82
+Washougal|WA|45.60|-122.31
+Washta|IA|42.58|-95.73
+Washtucna|WA|46.82|-118.29
+Waskish|MN|48.18|-94.50
+Waskom|TX|32.52|-94.14
+Wasola|MO|36.76|-92.51
+Wassaic|NY|41.78|-73.55
+Wasta|SD|44.23|-102.43
+Wataga|IL|41.02|-90.27
+Watauga|SD|45.93|-101.51
+Watauga|TN|36.37|-82.27
+Watchung|NJ|40.64|-74.45
+Water Mill|NY|40.92|-72.35
+Water Valley|KY|36.57|-88.81
+Water Valley|MS|34.15|-89.64
+Water Valley|TX|31.65|-100.72
+Water View|VA|37.71|-76.62
+Waterboro|ME|43.57|-70.74
+Waterbury|NE|42.46|-96.74
+Waterbury Center|VT|44.38|-72.71
+Waterfall|PA|40.13|-78.06
+Waterflow|NM|36.76|-108.52
+Waterford|CA|37.65|-120.73
+Waterford|CT|41.35|-72.15
+Waterford|ME|44.19|-70.72
+Waterford|MS|34.55|-89.61
+Waterford|NY|42.81|-73.70
+Waterford|OH|39.52|-81.66
+Waterford|PA|41.96|-80.00
+Waterford|VA|39.19|-77.63
+Waterford|WI|42.76|-88.20
+Waterford Works|NJ|39.72|-74.86
+Waterloo|AL|34.94|-87.96
+Waterloo|IL|38.32|-90.15
+Waterloo|IN|41.44|-85.02
+Waterloo|NE|41.27|-96.31
+Waterloo|NY|42.90|-76.88
+Waterloo|OH|38.72|-82.52
+Waterloo|SC|34.34|-82.09
+Waterloo|WI|43.18|-88.98
+Waterman|IL|41.75|-88.78
+Waterport|NY|43.33|-78.24
+Waterproof|LA|31.81|-91.39
+Waters|MI|44.87|-84.66
+Watersmeet|MI|46.25|-89.21
+Watertown|CT|41.61|-73.12
+Watertown|MN|44.96|-93.85
+Watertown|OH|39.47|-81.63
+Watertown|SD|44.90|-97.12
+Watertown|TN|36.10|-86.14
+Waterville|IA|43.21|-91.30
+Waterville|KS|39.70|-96.75
+Waterville|MN|44.22|-93.58
+Waterville|NY|42.93|-75.38
+Waterville|OH|41.50|-83.73
+Waterville|PA|41.31|-77.36
+Waterville|VT|44.71|-72.76
+Waterville|WA|47.63|-119.99
+Waterville Valley|NH|43.95|-71.50
+Watervliet|MI|42.19|-86.26
+Watervliet|NY|42.73|-73.71
+Watford City|ND|47.80|-103.26
+Wathena|KS|39.76|-94.93
+Watkins|CO|39.76|-104.58
+Watkins|IA|41.90|-92.00
+Watkins|MN|45.31|-94.43
+Watkins Glen|NY|42.38|-76.90
+Watkinsville|GA|33.85|-83.41
+Watonga|OK|35.85|-98.42
+Watrous|NM|35.79|-104.98
+Watseka|IL|40.77|-87.73
+Watson|AL|33.54|-86.93
+Watson|AR|33.89|-91.28
+Watson|IL|38.99|-88.56
+Watson|LA|30.55|-90.96
+Watson|MN|45.04|-95.83
+Watson|MO|40.48|-95.62
+Watson|OK|34.42|-94.56
+Watsontown|PA|41.10|-76.85
+Watton|MI|46.54|-88.60
+Watts|OK|36.12|-94.63
+Wattsburg|PA|42.04|-79.84
+Wattsville|AL|33.71|-86.26
+Wattsville|VA|37.94|-75.50
+Waubay|SD|45.38|-97.30
+Waubun|MN|47.19|-95.89
+Wauchula|FL|27.55|-81.81
+Waucoma|IA|43.04|-92.03
+Wauconda|IL|42.26|-88.13
+Wauconda|WA|48.82|-118.95
+Waukau|WI|43.99|-88.77
+Waukee|IA|41.59|-93.86
+Waukena|CA|36.13|-119.52
+Waukomis|OK|36.28|-97.90
+Waukon|IA|43.26|-91.48
+Wauna|WA|47.38|-122.64
+Waunakee|WI|43.18|-89.45
+Wauneta|NE|40.44|-101.38
+Waupaca|WI|44.35|-89.11
+Waupun|WI|43.63|-88.74
+Wauregan|CT|41.74|-71.91
+Waurika|OK|34.17|-98.00
+Wausa|NE|42.50|-97.56
+Wausau|FL|30.63|-85.59
+Wausaukee|WI|45.35|-87.91
+Wauseon|OH|41.57|-84.15
+Wautoma|WI|44.07|-89.27
+Wauzeka|WI|43.11|-90.92
+Waveland|IN|39.90|-87.02
+Waveland|MS|30.29|-89.38
+Waverley|MA|42.39|-71.18
+Waverly|AL|32.76|-85.51
+Waverly|FL|27.98|-81.61
+Waverly|GA|31.04|-81.57
+Waverly|IA|42.77|-92.40
+Waverly|IL|39.59|-89.94
+Waverly|KS|38.38|-95.60
+Waverly|KY|37.74|-87.81
+Waverly|MN|45.07|-93.97
+Waverly|MO|39.21|-93.53
+Waverly|NE|40.92|-96.53
+Waverly|NY|42.02|-76.53
+Waverly|OH|39.13|-83.00
+Waverly|PA|41.52|-75.69
+Waverly|TN|36.10|-87.80
+Waverly|WA|47.34|-117.23
+Waverly|WV|39.32|-81.38
+Waverly Hall|GA|32.68|-84.74
+Waves|NC|35.56|-75.47
+Wawaka|IN|41.46|-85.48
+Wawarsing|NY|41.76|-74.35
+Waxhaw|NC|34.93|-80.73
+Wayan|ID|43.03|-111.25
+Wayland|IA|41.14|-91.66
+Wayland|KY|37.44|-82.80
+Wayland|MA|42.35|-71.36
+Wayland|MI|42.66|-85.62
+Wayland|MO|40.40|-91.58
+Wayland|NY|42.56|-77.59
+Wayland|OH|41.16|-81.07
+Waymart|PA|41.57|-75.41
+Wayne|IL|41.95|-88.25
+Wayne|ME|44.35|-70.07
+Wayne|MI|42.28|-83.38
+Wayne|NE|42.23|-97.02
+Wayne|NY|42.47|-77.10
+Wayne|OH|41.30|-83.47
+Wayne|OK|34.92|-97.33
+Wayne|WV|38.23|-82.43
+Wayne City|IL|38.33|-88.58
+Waynesboro|GA|33.10|-81.99
+Waynesboro|MS|31.68|-88.68
+Waynesboro|PA|39.76|-77.57
+Waynesboro|TN|35.32|-87.74
+Waynesboro|VA|38.08|-78.90
+Waynesburg|KY|37.35|-84.67
+Waynesburg|OH|40.68|-81.27
+Waynesburg|PA|39.89|-80.18
+Waynesfield|OH|40.61|-83.96
+Waynesville|GA|31.24|-81.80
+Waynesville|IL|40.24|-89.11
+Waynesville|MO|37.77|-92.21
+Waynesville|OH|39.53|-84.08
+Waynetown|IN|40.09|-87.05
+Waynoka|OK|36.59|-98.85
+Wayside|MS|33.27|-91.03
+Wayside|TX|34.79|-101.55
+Wayside|WV|37.59|-80.75
+Wayzata|MN|44.98|-93.54
+Weare|NH|43.07|-71.70
+Weatherby|MO|39.93|-94.24
+Weatherford|OK|35.53|-98.70
+Weatherly|PA|40.94|-75.83
+Weatogue|CT|41.84|-72.83
+Weaubleau|MO|37.89|-93.54
+Weaver|AL|33.76|-85.81
+Weaverville|CA|40.73|-122.94
+Weaverville|NC|35.71|-82.55
+Webb|AL|31.27|-85.25
+Webb|IA|42.95|-95.00
+Webb|MS|33.95|-90.34
+Webb City|MO|37.14|-94.47
+Webber|KS|39.94|-98.03
+Webbers Falls|OK|35.51|-95.17
+Webberville|MI|42.66|-84.17
+Webbville|KY|38.16|-82.79
+Weber City|VA|36.61|-82.56
+Webster|FL|28.55|-82.08
+Webster|IA|41.44|-92.18
+Webster|IN|39.91|-84.94
+Webster|KY|37.92|-86.34
+Webster|MA|42.05|-71.85
+Webster|MN|44.50|-93.38
+Webster|NC|35.35|-83.22
+Webster|ND|48.32|-98.87
+Webster|NY|43.22|-77.46
+Webster|PA|40.19|-79.85
+Webster|SD|45.32|-97.53
+Webster|TX|29.56|-95.14
+Webster|WI|45.87|-92.32
+Webster City|IA|42.47|-93.83
+Webster Springs|WV|38.48|-80.45
+Websterville|VT|44.16|-72.47
+Wedderburn|OR|42.61|-124.39
+Wedgefield|SC|33.90|-80.50
+Wedowee|AL|33.30|-85.47
+Wedron|IL|41.44|-88.77
+Weed|CA|41.42|-122.39
+Weed|NM|32.81|-105.51
+Weedsport|NY|43.05|-76.54
+Weedville|PA|41.27|-78.50
+Weehawken|NJ|40.77|-74.02
+Weeksbury|KY|37.32|-82.70
+Weems|VA|37.68|-76.43
+Weeping Water|NE|40.87|-96.15
+Weesatche|TX|28.85|-97.45
+Weidman|MI|43.65|-85.00
+Weikert|PA|40.86|-77.30
+Weimar|CA|39.04|-120.97
+Weimar|TX|29.68|-96.75
+Weiner|AR|35.63|-90.93
+Weinert|TX|33.32|-99.67
+Weippe|ID|46.38|-115.94
+Weir|KS|37.29|-94.73
+Weir|MS|33.26|-89.28
+Weir|TX|30.67|-97.59
+Weirsdale|FL|28.98|-81.89
+Weirton|WV|40.41|-80.57
+Weiser|ID|44.25|-116.97
+Welaka|FL|29.49|-81.65
+Welch|MN|44.60|-92.73
+Welch|OK|36.90|-95.13
+Welch|TX|32.93|-102.13
+Welch|WV|37.43|-81.58
+Welches|OR|45.34|-121.96
+Welcome|MD|38.47|-77.09
+Welcome|MN|43.67|-94.59
+Welcome|NC|35.90|-80.26
+Weld|ME|44.70|-70.42
+Welda|KS|38.17|-95.31
+Weldon|CA|35.64|-118.29
+Weldon|IA|40.87|-93.74
+Weldon|IL|40.12|-88.75
+Weldon|NC|36.42|-77.60
+Weldona|CO|40.37|-103.97
+Weleetka|OK|35.34|-96.11
+Wellborn|FL|30.18|-82.85
+Wellborn|TX|30.53|-96.30
+Wellersburg|PA|39.73|-78.84
+Wellesley|MA|42.29|-71.30
+Wellesley Hills|MA|42.31|-71.27
+Wellesley Island|NY|44.32|-76.02
+Wellfleet|MA|41.93|-70.02
+Wellfleet|NE|40.80|-100.71
+Wellford|SC|34.95|-82.09
+Welling|OK|35.88|-94.87
+Wellington|AL|33.82|-85.89
+Wellington|CO|40.73|-105.03
+Wellington|FL|26.66|-80.24
+Wellington|IL|40.53|-87.66
+Wellington|KS|37.28|-97.39
+Wellington|KY|37.98|-83.47
+Wellington|MO|39.13|-93.99
+Wellington|NV|38.84|-119.35
+Wellington|OH|41.17|-82.23
+Wellington|TX|34.87|-100.22
+Wellington|UT|39.54|-110.73
+Wellman|IA|41.47|-91.84
+Wellman|TX|33.05|-102.43
+Wellpinit|WA|47.87|-117.99
+Wells|ME|43.31|-70.60
+Wells|MI|45.78|-87.07
+Wells|MN|43.74|-93.73
+Wells|NV|41.11|-114.96
+Wells|NY|43.40|-74.29
+Wells|TX|31.49|-94.94
+Wells|VT|43.43|-73.20
+Wells Bridge|NY|42.37|-75.25
+Wells River|VT|44.15|-72.05
+Wells Tannery|PA|40.10|-78.14
+Wellsboro|PA|41.74|-77.31
+Wellsburg|IA|42.45|-92.94
+Wellsburg|NY|42.03|-76.77
+Wellsburg|WV|40.25|-80.60
+Wellston|MI|44.21|-85.96
+Wellston|OH|39.12|-82.55
+Wellston|OK|35.68|-97.06
+Wellsville|KS|38.71|-95.09
+Wellsville|MO|39.08|-91.56
+Wellsville|NY|42.11|-77.94
+Wellsville|OH|40.62|-80.66
+Wellsville|PA|40.06|-76.94
+Wellsville|UT|41.63|-111.93
+Wellton|AZ|32.69|-114.16
+Welsh|LA|30.24|-92.82
+Welton|IA|41.91|-90.60
+Wendel|CA|40.34|-120.28
+Wendel|PA|40.29|-79.69
+Wendell|ID|42.76|-114.72
+Wendell|MA|42.57|-72.40
+Wendell|MN|46.06|-96.11
+Wendell|NC|35.80|-78.39
+Wendell Depot|MA|42.55|-72.39
+Wenden|AZ|34.04|-113.46
+Wendover|KY|37.11|-83.36
+Wendover|UT|40.74|-114.04
+Wenham|MA|42.60|-70.88
+Wenona|IL|41.05|-89.04
+Wenonah|NJ|39.80|-75.15
+Wentworth|MO|37.02|-94.05
+Wentworth|NC|36.39|-79.77
+Wentworth|NH|43.87|-71.91
+Wentworth|SD|43.99|-96.96
+Wentzville|MO|38.80|-90.85
+Weogufka|AL|33.02|-86.30
+Weott|CA|40.32|-123.92
+Wernersville|PA|40.33|-76.09
+Wesco|MO|37.86|-91.43
+Weskan|KS|38.86|-101.95
+Wesley|AR|36.01|-93.85
+Wesley|IA|43.10|-94.00
+Wesley|ME|44.99|-67.70
+Wessington|SD|44.41|-98.69
+Wessington Springs|SD|44.07|-98.68
+Wesson|MS|31.69|-90.41
+West|MS|33.19|-89.77
+West|TX|31.78|-97.13
+West Alexander|PA|40.11|-80.50
+West Alexandria|OH|39.73|-84.54
+West Alton|MO|38.88|-90.24
+West Augusta|VA|38.27|-79.32
+West Baden Springs|IN|38.62|-86.59
+West Baldwin|ME|43.83|-70.75
+West Barnstable|MA|41.70|-70.37
+West Bend|IA|42.96|-94.46
+West Berlin|NJ|39.81|-74.93
+West Bethel|ME|44.40|-70.86
+West Blocton|AL|33.14|-87.14
+West Bloomfield|NY|42.91|-77.55
+West Boothbay Harbor|ME|43.85|-69.64
+West Boxford|MA|42.71|-71.06
+West Boylston|MA|42.36|-71.78
+West Branch|IA|41.67|-91.31
+West Branch|MI|44.28|-84.23
+West Bridgewater|MA|42.03|-71.02
+West Brookfield|MA|42.24|-72.15
+West Brooklyn|IL|41.73|-89.19
+West Burke|VT|44.66|-71.96
+West Burlington|IA|40.83|-91.18
+West Burlington|NY|42.70|-75.18
+West Camp|NY|42.12|-73.93
+West Charleston|VT|44.87|-72.05
+West Chatham|MA|41.68|-69.99
+West Chazy|NY|44.80|-73.51
+West Chester|IA|41.36|-91.81
+West Chesterfield|MA|42.39|-72.87
+West Chesterfield|NH|42.90|-72.51
+West Clarksville|NY|42.12|-78.22
+West College Corner|IN|39.57|-84.82
+West Columbia|TX|29.14|-95.67
+West Columbia|WV|38.96|-82.05
+West Concord|MN|44.15|-92.88
+West Cornwall|CT|41.87|-73.33
+West Coxsackie|NY|42.40|-73.83
+West Creek|NJ|39.66|-74.29
+West Danville|VT|44.45|-72.22
+West Davenport|NY|42.45|-74.96
+West Decatur|PA|40.95|-78.31
+West Dennis|MA|41.66|-70.17
+West Dover|VT|42.95|-72.87
+West Dummerston|VT|42.93|-72.62
+West Eaton|NY|42.85|-75.66
+West Edmeston|NY|42.79|-75.31
+West Elizabeth|PA|40.27|-79.90
+West Elkton|OH|39.59|-84.56
+West End|NC|35.25|-79.54
+West Enfield|ME|45.24|-68.53
+West Fairlee|VT|43.92|-72.27
+West Falls|NY|42.71|-78.68
+West Falmouth|MA|41.60|-70.64
+West Fargo|ND|46.89|-96.93
+West Farmington|ME|44.66|-70.15
+West Farmington|OH|41.35|-80.97
+West Finley|PA|39.99|-80.44
+West Fork|AR|35.91|-94.23
+West Forks|ME|45.38|-69.98
+West Frankfort|IL|37.90|-88.93
+West Friendship|MD|39.29|-76.97
+West Fulton|NY|42.55|-74.46
+West Glacier|MT|48.50|-113.98
+West Granby|CT|41.96|-72.86
+West Green|GA|31.61|-82.72
+West Greene|AL|32.92|-88.09
+West Greenwich|RI|41.64|-71.64
+West Groton|MA|42.60|-71.63
+West Grove|PA|39.83|-75.84
+West Halifax|VT|42.78|-72.75
+West Hamlin|WV|38.29|-82.18
+West Harrison|IN|39.30|-84.88
+West Harrison|NY|41.06|-73.74
+West Hartford|VT|43.71|-72.42
+West Hartland|CT|42.01|-72.97
+West Harwich|MA|41.67|-70.11
+West Hatfield|MA|42.39|-72.65
+West Haven|CT|41.27|-72.96
+West Haverstraw|NY|41.21|-73.98
+West Helena|AR|34.55|-90.65
+West Hempstead|NY|40.69|-73.65
+West Henrietta|NY|43.04|-77.69
+West Hickory|PA|41.57|-79.41
+West Hollywood|CA|34.09|-118.38
+West Hurley|NY|42.00|-74.10
+West Hyannisport|MA|41.64|-70.32
+West Islip|NY|40.71|-73.30
+West Jefferson|NC|36.38|-81.49
+West Jefferson|OH|39.94|-83.29
+West Kennebunk|ME|43.41|-70.57
+West Kill|NY|42.20|-74.36
+West Kingston|RI|41.51|-71.62
+West Lafayette|OH|40.27|-81.74
+West Lebanon|IN|40.27|-87.44
+West Lebanon|NH|43.64|-72.30
+West Lebanon|NY|42.49|-73.47
+West Lebanon|PA|40.60|-79.35
+West Leisenring|PA|39.96|-79.70
+West Leyden|NY|43.46|-75.51
+West Liberty|IA|41.57|-91.27
+West Liberty|IL|38.90|-88.10
+West Liberty|KY|37.92|-83.26
+West Liberty|OH|40.26|-83.75
+West Liberty|WV|40.17|-80.60
+West Linn|OR|45.37|-122.65
+West Long Branch|NJ|40.29|-74.02
+West Louisville|KY|37.70|-87.29
+West Manchester|OH|39.90|-84.62
+West Mansfield|OH|40.40|-83.52
+West Mclean|VA|38.83|-77.29
+West Medford|MA|42.42|-71.13
+West Middlesex|PA|41.17|-80.45
+West Middleton|IN|40.44|-86.22
+West Middletown|PA|40.24|-80.42
+West Milford|NJ|41.09|-74.38
+West Milford|WV|39.20|-80.40
+West Millbury|MA|42.17|-71.80
+West Millgrove|OH|41.24|-83.49
+West Milton|OH|39.95|-84.32
+West Milton|PA|41.02|-76.87
+West Mineral|KS|37.29|-94.93
+West Minot|ME|44.17|-70.37
+West Monroe|NY|43.29|-76.08
+West Mystic|CT|41.34|-71.98
+West New York|NJ|40.79|-74.01
+West Newbury|MA|42.79|-70.98
+West Newbury|VT|44.06|-72.12
+West Newfield|ME|43.60|-70.90
+West Newton|IN|39.65|-86.28
+West Newton|MA|42.35|-71.23
+West Newton|PA|40.21|-79.76
+West Nottingham|NH|43.18|-71.14
+West Nyack|NY|41.10|-73.98
+West Olive|MI|42.91|-86.13
+West Oneonta|NY|42.50|-75.14
+West Orange|NJ|40.79|-74.26
+West Ossipee|NH|43.81|-71.19
+West Paducah|KY|37.09|-88.76
+West Paris|ME|44.33|-70.57
+West Park|NY|41.80|-73.98
+West Pawlet|VT|43.37|-73.23
+West Peterborough|NH|42.89|-71.93
+West Pittsburg|PA|40.93|-80.36
+West Plains|MO|36.73|-91.87
+West Point|AR|35.20|-91.61
+West Point|CA|38.42|-120.48
+West Point|GA|32.83|-85.12
+West Point|IA|40.72|-91.44
+West Point|IL|40.26|-91.18
+West Point|KY|38.00|-85.95
+West Point|MS|33.61|-88.65
+West Point|NE|41.84|-96.73
+West Point|OH|40.71|-80.70
+West Point|PA|40.20|-75.30
+West Point|TX|29.95|-97.04
+West Point|VA|37.56|-76.82
+West Poland|ME|44.04|-70.45
+West Portsmouth|OH|38.75|-83.13
+West Richland|WA|46.32|-119.37
+West Ridge|AR|35.68|-90.26
+West River|MD|38.83|-76.54
+West Rockport|ME|44.19|-69.12
+West Roxbury|MA|42.28|-71.16
+West Rupert|VT|43.26|-73.19
+West Rutland|VT|43.58|-73.04
+West Salem|IL|38.52|-88.00
+West Salem|OH|40.95|-82.11
+West Salem|WI|43.91|-91.09
+West Salisbury|PA|39.75|-79.09
+West Sand Lake|NY|42.64|-73.61
+West Sayville|NY|40.73|-73.10
+West Shokan|NY|41.97|-74.29
+West Simsbury|CT|41.87|-72.86
+West Somerset|KY|37.11|-84.59
+West Springfield|PA|41.95|-80.47
+West Stewartstown|NH|44.70|-71.39
+West Stockbridge|MA|42.33|-73.38
+West Stockholm|NY|44.71|-74.90
+West Suffield|CT|42.01|-72.74
+West Sunbury|PA|41.00|-79.88
+West Swanzey|NH|42.87|-72.32
+West Terre Haute|IN|39.50|-87.47
+West Tisbury|MA|41.42|-70.64
+West Topsham|VT|44.12|-72.27
+West Townsend|MA|42.67|-71.75
+West Townshend|VT|43.13|-72.72
+West Union|IA|42.94|-91.83
+West Union|IL|39.24|-87.65
+West Union|MN|45.80|-95.08
+West Union|OH|38.80|-83.53
+West Union|SC|34.75|-83.04
+West Union|WV|39.28|-80.79
+West Unity|OH|41.58|-84.44
+West Valley|NY|42.43|-78.63
+West Van Lear|KY|37.79|-82.78
+West Wardsboro|VT|43.05|-72.88
+West Wareham|MA|41.78|-70.76
+West Warren|MA|42.20|-72.23
+West Warwick|RI|41.70|-71.52
+West Wendover|NV|40.74|-114.07
+West Willow|PA|39.97|-76.29
+West Winfield|NY|42.88|-75.18
+West Yarmouth|MA|41.66|-70.24
+West Yellowstone|MT|44.66|-111.10
+West York|IL|39.19|-87.71
+Westboro|MO|40.54|-95.31
+Westboro|WI|45.34|-90.31
+Westborough|MA|42.27|-71.62
+Westbrook|CT|41.29|-72.46
+Westbrook|MN|44.07|-95.42
+Westbrook|TX|32.36|-101.04
+Westbrookville|NY|41.50|-74.56
+Westbury|NY|40.76|-73.57
+Westby|MT|48.86|-104.12
+Westby|WI|43.66|-90.87
+Westchester|IL|41.85|-87.88
+Westcliffe|CO|38.12|-105.43
+Westdale|NY|43.41|-75.82
+Westerlo|NY|42.52|-74.04
+Westerly|RI|41.37|-71.81
+Western|NE|40.42|-97.20
+Western Grove|AR|36.08|-92.97
+Western Springs|IL|41.80|-87.90
+Westernport|MD|39.49|-79.01
+Westernville|NY|43.33|-75.32
+Westerville|NE|41.42|-99.38
+Westfall|OR|43.99|-117.69
+Westfield|IA|42.70|-96.49
+Westfield|IL|39.46|-88.00
+Westfield|IN|40.05|-86.15
+Westfield|ME|46.59|-67.93
+Westfield|NC|36.47|-80.37
+Westfield|NY|42.32|-79.57
+Westfield|PA|41.92|-77.52
+Westfield|VT|44.88|-72.44
+Westfield|WI|43.90|-89.50
+Westfield Center|OH|41.03|-81.93
+Westfir|OR|43.76|-122.48
+Westford|MA|42.59|-71.44
+Westford|NY|42.68|-74.77
+Westford|VT|44.62|-73.01
+Westgate|IA|42.78|-92.01
+Westhampton|NY|40.82|-72.67
+Westhampton Beach|NY|40.83|-72.65
+Westhoff|TX|29.18|-97.46
+Westhope|ND|48.91|-101.03
+Westlake|LA|30.26|-93.27
+Westlake|OH|41.45|-81.92
+Westlake|OR|43.91|-124.03
+Westland|PA|40.28|-80.27
+Westley|CA|37.55|-121.23
+Westminster|SC|34.70|-83.15
+Westminster|TX|33.36|-96.46
+Westminster|VT|43.08|-72.47
+Westminster Station|VT|43.09|-72.46
+Westmont|IL|41.77|-87.98
+Westmoreland|KS|39.41|-96.44
+Westmoreland|NH|42.97|-72.44
+Westmoreland|NY|43.10|-75.45
+Westmoreland|TN|36.58|-86.24
+Westmoreland City|PA|40.33|-79.68
+Westmorland|CA|33.04|-115.59
+Weston|CO|37.17|-104.82
+Weston|CT|41.22|-73.37
+Weston|GA|31.96|-84.58
+Weston|ID|42.04|-111.97
+Weston|MA|42.36|-71.30
+Weston|MI|41.77|-84.11
+Weston|MO|39.45|-94.91
+Weston|NE|41.18|-96.77
+Weston|OH|41.35|-83.80
+Weston|OR|45.81|-118.37
+Weston|PA|40.94|-76.15
+Weston|TX|33.35|-96.66
+Weston|VT|43.29|-72.79
+Weston|WV|39.04|-80.47
+Weston|WY|44.77|-105.36
+Westons Mills|NY|42.06|-78.38
+Westover|AL|33.34|-86.54
+Westover|PA|40.76|-78.74
+Westphalia|IA|41.72|-95.40
+Westphalia|IN|38.86|-87.23
+Westphalia|KS|38.17|-95.47
+Westphalia|MI|42.93|-84.81
+Westphalia|MO|38.43|-92.04
+Westpoint|IN|40.36|-87.06
+Westpoint|TN|35.14|-87.54
+Westport|CA|39.68|-123.77
+Westport|IN|39.17|-85.59
+Westport|KY|38.49|-85.45
+Westport|MA|41.62|-71.09
+Westport|NY|44.20|-73.47
+Westport|PA|41.27|-77.93
+Westport|SD|45.67|-98.58
+Westport|TN|35.88|-88.29
+Westport|WA|46.88|-124.11
+Westport Point|MA|41.52|-71.07
+Westside|IA|42.11|-95.13
+Westtown|NY|41.32|-74.55
+Westtown|PA|39.93|-75.54
+Westview|KY|37.68|-86.43
+Westville|FL|30.87|-85.91
+Westville|IL|40.05|-87.64
+Westville|IN|41.54|-86.90
+Westville|NJ|39.86|-75.13
+Westville|OH|40.10|-83.84
+Westville|OK|35.99|-94.59
+Westville|SC|34.44|-80.60
+Westwood|CA|40.30|-121.02
+Westwood|MA|42.21|-71.21
+Westwood|NJ|41.01|-74.00
+Wetmore|CO|38.12|-105.15
+Wetmore|KS|39.64|-95.82
+Wetmore|MI|46.35|-86.63
+Wetumka|OK|35.24|-96.24
+Wever|IA|40.71|-91.23
+Wevertown|NY|43.63|-73.94
+Wewoka|OK|35.15|-96.63
+Wexford|PA|40.61|-80.06
+Weyanoke|LA|30.95|-91.46
+Weyauwega|WI|44.32|-88.94
+Weyerhaeuser|WI|45.43|-91.43
+Weyers Cave|VA|38.29|-78.92
+Weymouth|MA|42.21|-70.96
+Whaleyville|MD|38.41|-75.28
+Wharncliffe|WV|37.56|-81.97
+Wharton|NJ|40.91|-74.59
+Wharton|OH|40.86|-83.46
+Wharton|TX|29.32|-96.09
+Wharton|WV|37.90|-81.68
+What Cheer|IA|41.40|-92.35
+Whately|MA|42.44|-72.65
+Whatley|AL|31.64|-87.66
+Wheatcroft|KY|37.49|-87.87
+Wheatfield|IN|41.18|-87.07
+Wheatland|CA|39.03|-121.42
+Wheatland|IA|41.83|-90.84
+Wheatland|IN|38.67|-87.31
+Wheatland|MO|37.91|-93.40
+Wheatland|ND|46.83|-97.35
+Wheatland|OK|35.40|-97.65
+Wheatland|PA|41.20|-80.50
+Wheatland|WY|42.05|-104.97
+Wheatley|AR|34.92|-91.11
+Wheaton|MN|45.81|-96.49
+Wheaton|MO|36.77|-94.05
+Wheeler|IL|39.02|-88.32
+Wheeler|IN|41.51|-87.18
+Wheeler|MI|43.40|-84.42
+Wheeler|MS|34.61|-88.58
+Wheeler|OR|45.69|-123.88
+Wheeler|TX|35.43|-100.26
+Wheeler|WI|45.07|-91.89
+Wheeler Army Airfield|HI|21.49|-158.04
+Wheelersburg|OH|38.74|-82.82
+Wheeling|IL|42.13|-87.93
+Wheeling|MO|39.80|-93.39
+Wheeling|WV|40.10|-80.65
+Wheelock|TX|30.90|-96.39
+Wheelwright|KY|37.33|-82.72
+Wheelwright|MA|42.36|-72.14
+Whelen Springs|AR|33.83|-93.13
+Whick|KY|37.41|-83.37
+Whigham|GA|30.88|-84.32
+Whipple|OH|39.51|-81.37
+Whippleville|NY|44.81|-74.25
+Whiskeytown|CA|40.64|-122.56
+Whitakers|NC|36.08|-77.72
+White|GA|34.27|-84.74
+White|PA|40.07|-79.43
+White|SD|44.41|-96.61
+White Bird|ID|45.75|-116.29
+White Bluff|TN|36.13|-87.22
+White Castle|LA|30.15|-91.18
+White City|KS|38.79|-96.76
+White City|OR|42.43|-122.83
+White Cloud|KS|39.96|-95.30
+White Cloud|MI|43.54|-85.76
+White Cottage|OH|39.87|-82.10
+White Deer|PA|41.08|-76.87
+White Deer|TX|35.43|-101.17
+White Earth|MN|47.10|-95.84
+White Earth|ND|48.30|-102.77
+White Hall|IL|39.43|-90.40
+White Hall|MD|39.66|-76.57
+White Hall|VA|38.12|-78.66
+White Haven|PA|41.08|-75.77
+White Heath|IL|40.10|-88.52
+White Horse Beach|MA|41.93|-70.56
+White House|TN|36.46|-86.67
+White Lake|NY|41.65|-74.87
+White Lake|SD|43.76|-98.71
+White Lake|WI|45.17|-88.76
+White Marsh|MD|39.39|-76.41
+White Marsh|VA|37.36|-76.53
+White Mills|KY|37.54|-86.04
+White Mills|PA|41.53|-75.20
+White Mountain|AK|64.68|-163.41
+White Mountain Lake|AZ|34.27|-110.20
+White Oak|GA|31.00|-81.78
+White Oak|NC|34.77|-78.73
+White Oak|TX|32.54|-94.86
+White Oak|WV|37.69|-81.07
+White Owl|SD|44.62|-102.45
+White Pigeon|MI|41.79|-85.67
+White Pine|MI|46.75|-89.58
+White Pine|TN|36.08|-83.30
+White Plains|GA|33.46|-83.08
+White Plains|KY|37.18|-87.36
+White Plains|MD|38.60|-76.99
+White Plains|NC|36.40|-80.71
+White Plains|VA|36.63|-77.96
+White Post|VA|39.06|-78.11
+White River|SD|43.57|-100.74
+White Rock|NM|35.83|-106.20
+White Rock|SC|34.15|-81.26
+White Salmon|WA|45.76|-121.48
+White Sands Missile Range|NM|32.38|-106.49
+White Springs|FL|30.34|-82.78
+White Stone|SC|34.89|-81.97
+White Stone|VA|37.69|-76.36
+White Sulphur Springs|MT|46.63|-111.05
+White Sulphur Springs|NY|41.80|-74.83
+White Sulphur Springs|WV|37.78|-80.31
+White Swan|WA|46.37|-120.75
+Whiteclay|NE|43.00|-102.55
+Whiteface|TX|33.60|-102.62
+Whitefield|ME|44.19|-69.58
+Whitefield|NH|44.37|-71.60
+Whitefield|OK|35.26|-95.26
+Whitefish|MT|48.40|-114.35
+Whiteford|MD|39.71|-76.32
+Whitehall|MI|43.39|-86.33
+Whitehall|MT|45.88|-112.12
+Whitehall|NY|43.55|-73.39
+Whitehall|PA|40.66|-75.50
+Whitehall|WI|44.38|-91.30
+Whitehorse|SD|45.27|-100.89
+Whitehouse|NJ|40.62|-74.74
+Whitehouse|OH|41.52|-83.81
+Whitehouse|TX|32.22|-95.23
+Whitehouse Station|NJ|40.62|-74.77
+Whiteland|IN|39.56|-86.07
+Whitelaw|WI|44.16|-87.83
+Whiteman Air Force Base|MO|38.73|-93.57
+Whiteoak|MO|36.31|-90.17
+Whiteriver|AZ|33.80|-109.99
+Whiterocks|UT|40.47|-109.93
+Whites City|NM|32.18|-104.38
+Whites Creek|TN|36.27|-86.83
+Whitesboro|NJ|39.04|-74.86
+Whitesboro|NY|43.12|-75.31
+Whitesboro|OK|34.69|-94.89
+Whitesboro|TX|33.66|-96.88
+Whitesburg|GA|33.51|-84.93
+Whitesburg|KY|37.14|-82.86
+Whitesburg|TN|36.26|-83.15
+Whiteside|MO|39.19|-91.02
+Whiteside|TN|34.99|-85.50
+Whitestone|NY|40.79|-73.81
+Whitestown|IN|40.00|-86.35
+Whitesville|KY|37.68|-86.87
+Whitesville|NY|42.05|-77.81
+Whitesville|WV|37.99|-81.54
+Whitetail|MT|48.90|-105.16
+Whitethorn|CA|40.02|-124.01
+Whitetop|VA|36.61|-81.58
+Whiteville|NC|34.32|-78.72
+Whiteville|TN|35.32|-89.13
+Whitewater|CA|33.99|-116.66
+Whitewater|CO|38.97|-108.40
+Whitewater|KS|37.96|-97.13
+Whitewater|MO|37.28|-89.81
+Whitewater|MT|48.76|-107.63
+Whitewater|WI|42.83|-88.74
+Whitewood|SD|44.46|-103.64
+Whitewood|VA|37.23|-81.86
+Whitewright|TX|33.52|-96.45
+Whitfield|MS|32.23|-90.07
+Whitharral|TX|33.74|-102.34
+Whiting|IA|42.15|-96.18
+Whiting|IN|41.68|-87.50
+Whiting|KS|39.60|-95.62
+Whiting|ME|44.76|-67.25
+Whiting|VT|43.89|-73.20
+Whitingham|VT|42.79|-72.89
+Whitinsville|MA|42.12|-71.66
+Whitlash|MT|48.91|-111.11
+Whitley City|KY|36.72|-84.47
+Whitleyville|TN|36.52|-85.69
+Whitman|MA|42.08|-70.94
+Whitman|NE|41.96|-101.52
+Whitman|WV|37.80|-82.05
+Whitmer|WV|38.75|-79.58
+Whitmire|SC|34.50|-81.61
+Whitmore|CA|40.65|-121.88
+Whitmore Lake|MI|42.43|-83.78
+Whitney|NE|42.76|-103.24
+Whitney|PA|40.25|-79.41
+Whitney|TX|31.97|-97.35
+Whitney Point|NY|42.34|-75.95
+Whitsett|NC|36.03|-79.60
+Whitsett|TX|28.64|-98.26
+Whitt|TX|32.96|-98.02
+Whittaker|MI|42.12|-83.59
+Whittemore|IA|43.06|-94.43
+Whittemore|MI|44.23|-83.81
+Whitten|IA|42.27|-93.02
+Whittier|AK|60.77|-148.68
+Whittier|NC|35.45|-83.29
+Whittington|IL|38.09|-88.90
+Whitwell|TN|35.20|-85.50
+Wibaux|MT|46.96|-104.19
+Wickatunk|NJ|40.35|-74.25
+Wickes|AR|34.31|-94.34
+Wickett|TX|31.57|-103.01
+Wickhaven|PA|40.12|-79.76
+Wickliffe|KY|36.97|-89.02
+Wickliffe|OH|41.60|-81.47
+Wicomico|VA|37.29|-76.51
+Wicomico Church|VA|37.80|-76.36
+Wiconisco|PA|40.57|-76.69
+Wideman|AR|36.19|-92.01
+Widen|WV|38.47|-80.86
+Widener|AR|35.06|-90.63
+Widnoon|PA|40.96|-79.47
+Wiergate|TX|31.04|-93.80
+Wiggins|CO|40.16|-104.05
+Wiggins|MS|30.86|-89.13
+Wikieup|AZ|34.70|-113.61
+Wilber|NE|40.48|-96.98
+Wilberforce|OH|39.71|-83.88
+Wilbraham|MA|42.12|-72.45
+Wilbur|OR|43.33|-123.33
+Wilbur|WA|47.74|-118.71
+Wilburn|AR|35.51|-91.86
+Wilburton|OK|34.91|-95.34
+Wilburton|PA|40.81|-76.39
+Wilcoe|WV|37.38|-81.65
+Wilcox|NE|40.37|-99.15
+Wilcox|PA|41.57|-78.68
+Wild Horse|CO|38.80|-103.08
+Wild Rose|WI|44.18|-89.20
+Wilder|ID|43.66|-116.91
+Wilder|TN|36.28|-85.09
+Wilder|VT|43.67|-72.31
+Wildersville|TN|35.77|-88.44
+Wilderville|OR|42.38|-123.56
+Wildie|KY|37.42|-84.30
+Wildomar|CA|33.60|-117.26
+Wildorado|TX|35.19|-102.21
+Wildrose|ND|48.57|-103.15
+Wildsville|LA|31.61|-91.78
+Wildwood|FL|28.85|-82.03
+Wildwood|GA|34.98|-85.43
+Wildwood|NJ|38.99|-74.84
+Wildwood|PA|40.59|-79.97
+Wiley|CO|38.16|-102.71
+Wiley|GA|34.80|-83.42
+Wiley Ford|WV|39.61|-78.78
+Wilkesboro|NC|36.14|-81.16
+Wilkeson|WA|47.11|-122.04
+Wilkesville|OH|39.14|-82.37
+Wilkinson|IN|39.90|-85.61
+Wilkinson|WV|37.83|-82.00
+Willacoochee|GA|31.35|-83.04
+Willamina|OR|45.08|-123.50
+Willard|KY|38.20|-82.91
+Willard|MO|37.30|-93.43
+Willard|MT|46.19|-104.37
+Willard|NC|34.68|-78.02
+Willard|NM|34.58|-106.03
+Willard|NY|42.68|-76.87
+Willard|UT|41.40|-112.03
+Willard|WI|44.73|-90.75
+Willards|MD|38.39|-75.36
+Willernie|MN|45.05|-92.96
+Willet|NY|42.45|-75.90
+Williams|AZ|35.54|-112.17
+Williams|CA|39.13|-122.22
+Williams|IA|42.49|-93.54
+Williams|IN|38.77|-86.63
+Williams|MN|48.80|-94.96
+Williams|OR|42.22|-123.28
+Williams|SC|33.03|-80.84
+Williams Bay|WI|42.58|-88.54
+Williamsburg|IA|41.64|-92.02
+Williamsburg|IN|39.96|-85.00
+Williamsburg|KS|38.49|-95.42
+Williamsburg|KY|36.75|-84.14
+Williamsburg|MA|42.41|-72.78
+Williamsburg|MI|44.80|-85.43
+Williamsburg|MO|38.89|-91.77
+Williamsburg|NM|33.12|-107.29
+Williamsburg|OH|39.08|-84.04
+Williamsburg|PA|40.40|-78.26
+Williamsburg|WV|37.97|-80.49
+Williamsfield|IL|40.93|-90.03
+Williamsfield|OH|41.54|-80.60
+Williamson|GA|33.16|-84.38
+Williamson|IA|41.10|-93.26
+Williamson|NY|43.24|-77.17
+Williamson|WV|37.69|-82.26
+Williamsport|IN|40.31|-87.40
+Williamsport|KY|37.83|-82.73
+Williamsport|MD|39.59|-77.81
+Williamsport|OH|39.61|-83.13
+Williamsport|TN|35.65|-87.23
+Williamston|MI|42.70|-84.29
+Williamston|NC|35.82|-77.10
+Williamston|SC|34.62|-82.51
+Williamstown|KY|38.63|-84.57
+Williamstown|MA|42.71|-73.20
+Williamstown|MO|40.25|-91.79
+Williamstown|NJ|39.66|-74.97
+Williamstown|NY|43.41|-75.90
+Williamstown|OH|40.83|-83.65
+Williamstown|PA|40.58|-76.62
+Williamstown|VT|44.12|-72.54
+Williamstown|WV|39.38|-81.46
+Williamsville|IL|39.95|-89.55
+Williamsville|MO|36.96|-90.49
+Williamsville|VA|38.19|-79.59
+Williamsville|VT|42.94|-72.66
+Williford|AR|36.25|-91.38
+Willimantic|CT|41.71|-72.21
+Willingboro|NJ|40.03|-74.88
+Willington|CT|41.90|-72.26
+Willis|MI|42.13|-83.57
+Willis|VA|36.87|-80.49
+Willis Wharf|VA|37.52|-75.81
+Willisburg|KY|37.84|-85.14
+Williston|FL|29.40|-82.49
+Williston|NC|34.79|-76.51
+Williston|OH|41.60|-83.34
+Williston|SC|33.39|-81.42
+Williston|TN|35.16|-89.37
+Williston|VT|44.44|-73.10
+Williston Park|NY|40.76|-73.64
+Willisville|AR|33.70|-93.29
+Willisville|IL|37.98|-89.59
+Willits|CA|39.45|-123.37
+Willmar|MN|45.14|-95.05
+Willow|AK|61.90|-150.00
+Willow|NY|42.08|-74.24
+Willow|OK|35.07|-99.54
+Willow Beach|AZ|35.78|-114.50
+Willow City|ND|48.61|-100.30
+Willow City|TX|30.45|-98.66
+Willow Creek|CA|40.95|-123.63
+Willow Creek|MT|45.78|-111.63
+Willow Grove|PA|40.16|-75.13
+Willow Hill|IL|38.98|-88.02
+Willow Hill|PA|40.11|-77.80
+Willow Island|NE|40.89|-100.07
+Willow Lake|SD|44.63|-97.67
+Willow River|MN|46.29|-92.83
+Willow Spring|NC|35.55|-78.67
+Willow Springs|IL|41.74|-87.88
+Willow Springs|MO|37.00|-91.94
+Willow Street|PA|39.97|-76.28
+Willow Wood|OH|38.59|-82.45
+Willowbrook|IL|41.74|-87.93
+Willows|CA|39.54|-122.26
+Wills Point|TX|32.73|-96.01
+Willsboro|NY|44.36|-73.40
+Willseyville|NY|42.30|-76.39
+Willshire|OH|40.73|-84.78
+Wilmar|AR|33.62|-91.93
+Wilmer|AL|30.81|-88.33
+Wilmer|TX|32.60|-96.68
+Wilmerding|PA|40.39|-79.80
+Wilmette|IL|42.08|-87.72
+Wilmington|IL|41.31|-88.15
+Wilmington|MA|42.56|-71.17
+Wilmington|NY|44.38|-73.84
+Wilmington|OH|39.45|-83.84
+Wilmington|VT|42.88|-72.86
+Wilmont|MN|43.77|-95.83
+Wilmore|KS|37.33|-99.18
+Wilmore|KY|37.86|-84.67
+Wilmore|PA|40.39|-78.72
+Wilmot|AR|33.06|-91.57
+Wilmot|NH|43.45|-71.92
+Wilmot|OH|40.66|-81.64
+Wilmot|SD|45.41|-96.86
+Wilmot|WI|42.51|-88.18
+Wilsall|MT|45.95|-110.61
+Wilsey|KS|38.64|-96.68
+Wilseyville|CA|38.38|-120.46
+Wilson|AR|35.57|-90.04
+Wilson|KS|38.81|-98.44
+Wilson|LA|30.95|-91.07
+Wilson|MI|45.66|-87.40
+Wilson|NY|43.30|-78.82
+Wilson|OK|34.14|-97.43
+Wilson|TX|33.33|-101.71
+Wilson|WI|44.95|-92.20
+Wilson|WY|43.50|-110.87
+Wilson Creek|WA|47.47|-119.18
+Wilsondale|WV|37.95|-82.33
+Wilsons|VA|37.12|-77.84
+Wilsons Mills|NC|35.59|-78.36
+Wilsonville|AL|33.23|-86.53
+Wilsonville|IL|39.07|-89.86
+Wilsonville|NE|40.11|-100.12
+Wilsonville|OR|45.30|-122.77
+Wilton|AL|33.08|-86.88
+Wilton|AR|33.75|-94.15
+Wilton|CA|38.40|-121.23
+Wilton|CT|41.20|-73.44
+Wilton|IA|41.59|-91.01
+Wilton|ME|44.59|-70.23
+Wilton|MN|47.50|-95.00
+Wilton|ND|47.17|-100.79
+Wilton|NH|42.84|-71.75
+Wilton|WI|43.83|-90.52
+Wimauma|FL|27.70|-82.32
+Wimberley|TX|30.03|-98.11
+Wimbledon|ND|47.14|-98.43
+Winamac|IN|41.06|-86.63
+Winburne|PA|40.97|-78.15
+Winchendon|MA|42.68|-72.05
+Winchester|AR|33.75|-91.46
+Winchester|CA|33.62|-117.09
+Winchester|ID|46.24|-116.62
+Winchester|IL|39.63|-90.47
+Winchester|IN|40.17|-85.00
+Winchester|KS|39.32|-95.27
+Winchester|MA|42.45|-71.14
+Winchester|NH|42.78|-72.34
+Winchester|OH|38.94|-83.67
+Winchester|OR|43.29|-123.31
+Winchester|TN|35.19|-86.11
+Winchester Center|CT|41.90|-73.15
+Wind Gap|PA|40.82|-75.33
+Wind Ridge|PA|39.90|-80.46
+Windber|PA|40.23|-78.83
+Winder|GA|34.00|-83.71
+Windermere|FL|28.50|-81.54
+Windfall|IN|40.37|-85.95
+Windham|CT|41.70|-72.15
+Windham|ME|43.80|-70.41
+Windham|NH|42.81|-71.31
+Windham|NY|42.32|-74.26
+Windham|OH|41.24|-81.05
+Windom|KS|38.38|-97.90
+Windom|MN|43.88|-95.14
+Windom|TX|33.56|-96.00
+Window Rock|AZ|35.67|-109.08
+Windsor|CA|38.54|-122.81
+Windsor|IL|39.43|-88.59
+Windsor|KY|37.16|-84.88
+Windsor|MA|42.52|-73.04
+Windsor|ME|44.30|-69.58
+Windsor|MO|38.53|-93.53
+Windsor|NC|36.02|-76.93
+Windsor|NJ|40.24|-74.58
+Windsor|NY|42.08|-75.64
+Windsor|OH|41.56|-80.97
+Windsor|PA|39.92|-76.56
+Windsor|SC|33.47|-81.51
+Windsor|VA|36.84|-76.73
+Windsor|VT|43.48|-72.41
+Windsor|WI|43.21|-89.34
+Windsor Heights|IA|41.60|-93.72
+Windsor Heights|WV|40.19|-80.67
+Windsor Locks|CT|41.93|-72.65
+Windsor Mill|MD|39.33|-76.78
+Windthorst|TX|33.58|-98.44
+Windyville|MO|37.72|-92.94
+Winesburg|OH|40.62|-81.70
+Winfall|NC|36.22|-76.47
+Winfield|AL|33.93|-87.80
+Winfield|IA|41.13|-91.44
+Winfield|IL|41.87|-88.15
+Winfield|KS|37.24|-96.98
+Winfield|MO|38.99|-90.82
+Winfield|PA|40.89|-76.87
+Winfield|TN|36.56|-84.43
+Winfield|TX|33.17|-95.11
+Winfield|WV|38.51|-81.89
+Winfred|SD|44.00|-97.36
+Wing|AL|31.02|-86.63
+Wing|ND|47.15|-100.31
+Wingate|IN|40.17|-87.07
+Wingate|MD|38.29|-76.09
+Wingate|NC|34.98|-80.45
+Wingate|TX|32.03|-100.12
+Wingdale|NY|41.65|-73.56
+Winger|MN|47.54|-95.99
+Wingett Run|OH|39.54|-81.28
+Wingina|VA|37.64|-78.72
+Wingo|KY|36.63|-88.74
+Winifred|MT|47.64|-109.24
+Winifrede|WV|38.19|-81.56
+Winigan|MO|40.04|-92.93
+Wink|TX|31.75|-103.16
+Winkelman|AZ|33.01|-110.77
+Winlock|WA|46.49|-122.92
+Winn|ME|45.46|-68.36
+Winn|MI|43.52|-84.90
+Winnabow|NC|34.16|-78.06
+Winnebago|IL|42.27|-89.24
+Winnebago|MN|43.78|-94.16
+Winnebago|NE|42.23|-96.47
+Winnebago|WI|44.07|-88.52
+Winneconne|WI|44.12|-88.72
+Winner|SD|43.33|-99.80
+Winnetka|IL|42.11|-87.75
+Winnetoon|NE|42.53|-98.00
+Winnett|MT|46.94|-108.32
+Winnfield|LA|31.92|-92.64
+Winnie|TX|29.82|-94.34
+Winnisquam|NH|43.50|-71.52
+Winnsboro|LA|32.16|-91.71
+Winnsboro|SC|34.38|-81.11
+Winnsboro|TX|32.91|-95.27
+Winona|KS|39.06|-101.22
+Winona|MN|44.03|-91.70
+Winona|MO|37.02|-91.31
+Winona|MS|33.49|-89.73
+Winona|OH|40.83|-80.90
+Winona|TX|32.47|-95.12
+Winona|WV|38.05|-80.99
+Winona Lake|IN|41.21|-85.83
+Winooski|VT|44.49|-73.19
+Winside|NE|42.17|-97.18
+Winslow|AR|35.83|-94.12
+Winslow|AZ|35.02|-110.70
+Winslow|IL|42.48|-89.81
+Winslow|IN|38.36|-87.22
+Winslow|NE|41.61|-96.50
+Winslow|NJ|39.65|-74.87
+Winsted|CT|41.93|-73.07
+Winsted|MN|44.96|-94.06
+Winston|GA|33.66|-84.86
+Winston|MO|39.85|-94.15
+Winston|MT|46.45|-111.65
+Winston|NM|33.31|-107.67
+Winston|OR|43.10|-123.43
+Winstonville|MS|33.91|-90.75
+Winter|WI|45.83|-91.01
+Winter Beach|FL|27.72|-80.42
+Winter Harbor|ME|44.39|-68.08
+Winter Park|CO|39.89|-105.78
+Winterhaven|CA|32.98|-114.69
+Winterport|ME|44.66|-68.89
+Winters|CA|38.53|-121.97
+Winters|TX|31.96|-99.96
+Winterset|IA|41.34|-94.01
+Winterthur|DE|39.80|-75.59
+Winterville|GA|33.95|-83.29
+Winterville|MS|33.50|-91.06
+Winterville|NC|35.53|-77.39
+Winthrop|AR|33.86|-94.40
+Winthrop|IA|42.49|-91.73
+Winthrop|MA|42.38|-70.98
+Winthrop|ME|44.32|-69.96
+Winthrop|MN|44.54|-94.37
+Winthrop|NY|44.76|-74.81
+Winthrop|WA|48.48|-120.18
+Winthrop Harbor|IL|42.48|-87.83
+Winton|CA|37.40|-120.60
+Winton|MN|47.93|-91.80
+Winton|NC|36.38|-76.94
+Wiota|IA|41.38|-94.84
+Wirt|MN|47.75|-93.96
+Wirtz|VA|37.08|-79.76
+Wiscasset|ME|44.01|-69.68
+Wisconsin Dells|WI|43.65|-89.77
+Wisdom|MT|45.65|-113.47
+Wise|NC|36.49|-78.17
+Wise|VA|36.98|-82.59
+Wise River|MT|45.74|-113.00
+Wiseman|AR|36.23|-91.82
+Wishek|ND|46.19|-99.61
+Wishon|CA|37.28|-119.56
+Wishram|WA|45.66|-120.97
+Wisner|LA|31.99|-91.68
+Wisner|NE|42.00|-96.92
+Wister|OK|34.96|-94.78
+Withams|VA|37.95|-75.60
+Withee|WI|44.98|-90.60
+Witherbee|NY|44.08|-73.53
+Witmer|PA|40.05|-76.21
+Witt|IL|39.25|-89.34
+Witten|SD|43.45|-100.08
+Wittenberg|WI|44.82|-89.17
+Wittensville|KY|37.87|-82.81
+Witter|AR|35.94|-93.62
+Witter Springs|CA|39.18|-122.97
+Wittman|MD|38.78|-76.30
+Wittmann|AZ|33.76|-112.61
+Witts Springs|AR|35.77|-92.87
+Wixom|MI|42.53|-83.53
+Woden|IA|43.22|-93.91
+Woden|TX|31.50|-94.53
+Wofford Heights|CA|35.72|-118.46
+Wolbach|NE|41.42|-98.40
+Wolcott|CO|39.70|-106.68
+Wolcott|CT|41.60|-72.98
+Wolcott|IN|40.75|-87.03
+Wolcott|NY|43.23|-76.82
+Wolcott|VT|44.56|-72.48
+Wolcottville|IN|41.56|-85.31
+Wolf|WY|44.79|-107.22
+Wolf Creek|MT|47.09|-112.15
+Wolf Creek|OR|42.65|-123.42
+Wolf Island|MO|36.74|-89.21
+Wolf Lake|IL|37.51|-89.44
+Wolf Lake|MN|46.80|-95.35
+Wolf Point|MT|48.11|-105.63
+Wolf Run|OH|40.47|-80.89
+Wolfcreek|WV|37.55|-80.54
+Wolfe|WV|37.31|-81.33
+Wolfe City|TX|33.36|-96.07
+Wolfeboro|NH|43.59|-71.19
+Wolfeboro Falls|NH|43.59|-71.22
+Wolfforth|TX|33.51|-102.01
+Wolflake|IN|41.34|-85.50
+Wolford|ND|48.48|-99.66
+Wolford|VA|37.29|-82.03
+Wolftown|VA|38.36|-78.35
+Wolsey|SD|44.40|-98.47
+Wolverine|MI|45.29|-84.61
+Wolverton|MN|46.55|-96.61
+Womelsdorf|PA|40.37|-76.20
+Wonalancet|NH|43.91|-71.35
+Wonder Lake|IL|42.38|-88.35
+Wonewoc|WI|43.63|-90.24
+Wood|PA|40.17|-78.14
+Wood|SD|43.54|-100.44
+Wood Lake|MN|44.64|-95.54
+Wood Lake|NE|42.63|-100.29
+Wood Ridge|NJ|40.85|-74.09
+Wood River|IL|38.86|-90.09
+Wood River|NE|40.81|-98.61
+Wood River Junction|RI|41.45|-71.71
+Woodacre|CA|38.01|-122.64
+Woodberry Forest|VA|38.29|-78.12
+Woodbine|GA|30.94|-81.68
+Woodbine|IA|41.74|-95.70
+Woodbine|KS|38.81|-96.96
+Woodbine|KY|36.86|-84.03
+Woodbine|MD|39.35|-77.06
+Woodbine|NJ|39.27|-74.80
+Woodbourne|NY|41.77|-74.59
+Woodbridge|CA|38.16|-121.31
+Woodbridge|NJ|40.56|-74.28
+Woodburn|IA|41.00|-93.61
+Woodburn|IN|41.13|-84.85
+Woodburn|KY|36.86|-86.56
+Woodburn|OR|45.14|-122.86
+Woodbury|CT|41.55|-73.21
+Woodbury|GA|32.98|-84.60
+Woodbury|KY|37.18|-86.63
+Woodbury|NY|40.82|-73.47
+Woodbury|PA|40.22|-78.37
+Woodbury|TN|35.81|-86.05
+Woodbury|VT|44.45|-72.40
+Woodbury Heights|NJ|39.81|-75.15
+Woodcliff Lake|NJ|41.02|-74.06
+Woodford|VA|38.08|-77.44
+Woodford|WI|42.65|-89.86
+Woodgate|NY|43.52|-75.14
+Woodhaven|NY|40.69|-73.86
+Woodhull|IL|41.18|-90.28
+Woodhull|NY|42.07|-77.42
+Woodlake|CA|36.43|-119.09
+Woodlake|TX|31.03|-95.03
+Woodland|AL|33.37|-85.40
+Woodland|GA|32.79|-84.57
+Woodland|IL|40.72|-87.73
+Woodland|MI|42.71|-85.13
+Woodland|MS|33.81|-89.03
+Woodland|NC|36.33|-77.21
+Woodland|PA|41.01|-78.32
+Woodland|WA|45.92|-122.71
+Woodland|WI|43.37|-88.52
+Woodland Mills|TN|36.46|-89.23
+Woodlawn|IL|38.38|-89.07
+Woodlawn|TN|36.51|-87.54
+Woodlawn|TX|32.65|-94.34
+Woodlawn|VA|36.79|-80.88
+Woodleaf|NC|35.79|-80.61
+Woodlyn|PA|39.88|-75.35
+Woodman|WI|43.06|-90.82
+Woodmere|NY|40.63|-73.71
+Woodridge|IL|41.75|-88.05
+Woodridge|NY|41.72|-74.58
+Woodrow|CO|39.80|-103.58
+Woodruff|AZ|34.78|-110.04
+Woodruff|SC|34.76|-82.04
+Woodruff|UT|41.49|-111.19
+Woodruff|WI|45.92|-89.70
+Woods Cross|UT|40.89|-111.90
+Woods Cross Roads|VA|37.48|-76.64
+Woods Hole|MA|41.53|-70.66
+Woodsboro|MD|39.53|-77.30
+Woodsboro|TX|28.22|-97.32
+Woodsfield|OH|39.75|-81.08
+Woodside|DE|39.07|-75.57
+Woodside|NY|40.74|-73.91
+Woodson|AR|34.53|-92.21
+Woodson|IL|39.63|-90.22
+Woodson|TX|33.07|-99.05
+Woodstock|AL|33.21|-87.15
+Woodstock|CT|41.96|-72.00
+Woodstock|IL|42.32|-88.45
+Woodstock|MD|39.35|-76.85
+Woodstock|MN|43.99|-96.12
+Woodstock|NH|43.98|-71.69
+Woodstock|NY|42.03|-74.11
+Woodstock|OH|40.18|-83.55
+Woodstock|VA|38.89|-78.52
+Woodstock|VT|43.62|-72.54
+Woodstock Valley|CT|41.92|-72.09
+Woodston|KS|39.44|-99.10
+Woodstown|NJ|39.65|-75.32
+Woodsville|NH|44.15|-72.04
+Woodville|AL|34.67|-86.23
+Woodville|FL|30.32|-84.27
+Woodville|MA|42.24|-71.56
+Woodville|MS|31.15|-91.31
+Woodville|OH|41.45|-83.36
+Woodville|VA|38.65|-78.17
+Woodville|WI|44.94|-92.28
+Woodville|WV|38.16|-81.89
+Woodward|IA|41.85|-93.91
+Woodward|PA|40.91|-77.35
+Woodway|TX|31.51|-97.23
+Woodworth|LA|31.16|-92.53
+Woodworth|ND|47.16|-99.34
+Woodworth|WI|42.56|-88.00
+Woody|CA|35.71|-118.84
+Woody Creek|CO|39.28|-106.90
+Wooldridge|MO|38.90|-92.57
+Woolford|MD|38.50|-76.18
+Woolrich|PA|41.19|-77.38
+Woolstock|IA|42.58|-93.82
+Woolwich|ME|43.95|-69.79
+Woolwine|VA|36.79|-80.28
+Woonsocket|RI|41.98|-71.52
+Woonsocket|SD|44.06|-98.24
+Wooster|AR|35.16|-92.45
+Wooster|OH|40.81|-81.95
+Woosung|IL|41.90|-89.54
+Wooton|KY|37.17|-83.29
+Worcester|NY|42.60|-74.73
+Worcester|PA|40.19|-75.36
+Worcester|VT|44.39|-72.56
+Worden|IL|38.94|-89.85
+Worden|MT|45.98|-108.15
+Worland|WY|44.01|-107.96
+Worley|ID|47.43|-116.91
+Woronoco|MA|42.16|-72.83
+Worth|IL|41.69|-87.79
+Worth|MO|40.39|-94.44
+Wortham|TX|31.79|-96.42
+Worthing|SD|43.33|-96.76
+Worthington|IA|42.39|-91.11
+Worthington|IN|39.12|-87.00
+Worthington|KY|38.55|-82.74
+Worthington|MA|42.38|-72.93
+Worthington|MN|43.63|-95.61
+Worthington|MO|40.41|-92.69
+Worthington|PA|40.84|-79.63
+Worthington|WV|39.45|-80.29
+Worthington Springs|FL|29.93|-82.43
+Worthville|KY|38.62|-85.07
+Worthville|PA|41.02|-79.14
+Worton|MD|39.30|-76.10
+Wounded Knee|SD|43.14|-102.37
+Woxall|PA|40.31|-75.45
+Wrangell|AK|56.43|-132.35
+Wray|CO|40.07|-102.39
+Wray|GA|31.60|-83.11
+Wren|OH|40.80|-84.78
+Wrens|GA|33.21|-82.38
+Wrenshall|MN|46.59|-92.37
+Wrentham|MA|42.06|-71.34
+Wright|AR|34.43|-92.06
+Wright|KS|37.78|-99.89
+Wright|MN|46.67|-93.01
+Wright|WY|43.75|-105.49
+Wright City|MO|38.81|-91.03
+Wright City|OK|34.08|-94.99
+Wrights|IL|39.38|-90.29
+Wrightsboro|TX|29.37|-97.56
+Wrightstown|NJ|40.07|-74.57
+Wrightstown|WI|44.33|-88.17
+Wrightsville|AR|34.60|-92.19
+Wrightsville|GA|32.72|-82.73
+Wrightsville|PA|40.00|-76.53
+Wrightsville Beach|NC|34.22|-77.79
+Wrightwood|CA|34.36|-117.62
+Wrigley|KY|37.91|-83.23
+Wurtsboro|NY|41.59|-74.50
+Wyaconda|MO|40.37|-91.91
+Wyalusing|PA|41.70|-76.28
+Wyandanch|NY|40.75|-73.38
+Wyandotte|MI|42.21|-83.16
+Wyandotte|OK|36.78|-94.70
+Wyanet|IL|41.38|-89.57
+Wyano|PA|40.20|-79.69
+Wyarno|WY|44.75|-106.69
+Wyatt|IN|41.53|-86.17
+Wyatt|MO|36.91|-89.22
+Wyatt|WV|39.44|-80.35
+Wyckoff|NJ|41.00|-74.17
+Wyco|WV|37.60|-81.34
+Wycombe|PA|40.27|-75.02
+Wye Mills|MD|38.93|-76.08
+Wykoff|MN|43.71|-92.27
+Wylie|TX|33.00|-96.54
+Wylliesburg|VA|36.84|-78.60
+Wymore|NE|40.11|-96.66
+Wynantskill|NY|42.69|-73.64
+Wyncote|PA|40.09|-75.15
+Wyndmere|ND|46.29|-97.13
+Wynnburg|TN|36.33|-89.47
+Wynne|AR|35.23|-90.79
+Wynnewood|OK|34.64|-97.18
+Wynnewood|PA|40.00|-75.28
+Wynona|OK|36.55|-96.33
+Wynot|NE|42.74|-97.17
+Wyocena|WI|43.50|-89.31
+Wyola|MT|45.11|-107.43
+Wyoming|IA|42.06|-90.99
+Wyoming|IL|41.06|-89.78
+Wyoming|MN|45.34|-92.97
+Wyoming|NY|42.83|-78.08
+Wyoming|PA|41.32|-75.85
+Wyoming|RI|41.50|-71.66
+Wyoming|WV|37.58|-81.60
+Wysox|PA|41.78|-76.38
+Wytheville|VA|36.94|-81.09
+Wytopitlock|ME|45.66|-68.11

@@ -1,0 +1,1105 @@
+Fresno|CA|36.75|-119.64
+Fort Worth|TX|32.77|-97.29
+Fort Lauderdale|FL|26.12|-80.18
+Fort Wayne|IN|41.09|-85.07
+Flint|MI|43.01|-83.71
+Fort Myers|FL|26.56|-81.87
+Fargo|ND|46.88|-96.79
+Fort Smith|AR|35.39|-94.40
+Fort Pierce|FL|27.40|-80.36
+Fairbanks|AK|64.84|-147.72
+Fayetteville|NC|35.05|-78.91
+Fairfax|VA|38.85|-77.29
+Fort Collins|CO|40.59|-105.08
+Frankfort|KY|38.23|-84.87
+Fredericksburg|VA|38.30|-77.48
+Flushing|NY|40.76|-73.83
+Fullerton|CA|33.88|-117.92
+Falls Church|VA|38.87|-77.18
+Farmington|MI|42.47|-83.38
+Flagstaff|AZ|35.20|-111.65
+Florence|SC|34.15|-79.69
+Frederick|MD|39.43|-77.40
+Fall River|MA|41.69|-71.16
+Florence|AL|34.87|-87.71
+Fontana|CA|34.09|-117.46
+Framingham|MA|42.45|-71.46
+Franklin|TN|35.93|-86.88
+Fremont|CA|37.56|-121.97
+Far Rockaway|NY|40.61|-73.79
+Fayetteville|AR|36.08|-94.16
+Federal Way|WA|47.32|-122.31
+Florissant|MO|38.80|-90.32
+Fort Mill|SC|35.01|-80.94
+Frisco|TX|33.15|-96.82
+Fairfield|CT|41.17|-73.24
+Fallon|NV|39.47|-118.78
+Farmington|CT|41.79|-72.72
+Farmington|NM|36.77|-108.15
+Fishers|IN|39.96|-86.01
+Floral Park|NY|40.72|-73.71
+Flower Mound|TX|33.04|-97.12
+Fond Du Lac|WI|43.77|-88.44
+Fort Walton Beach|FL|30.42|-86.63
+Freeport|ME|43.86|-70.10
+Fairfax|CA|37.99|-122.59
+Fairfield|CA|38.25|-122.08
+Fairfield|IA|41.01|-91.96
+Fairfield|OH|39.38|-84.56
+Fairhope|AL|30.49|-87.87
+Fairmont|WV|39.50|-80.22
+Fallbrook|CA|33.37|-117.24
+Falmouth|MA|41.56|-70.62
+Farmingdale|NY|40.73|-73.44
+Farmville|VA|37.30|-78.40
+Fayetteville|GA|33.43|-84.48
+Fenton|MO|38.57|-90.45
+Fergus Falls|MN|46.28|-96.08
+Fernandina Beach|FL|30.67|-81.46
+Fillmore|CA|34.40|-118.92
+Findlay|OH|41.04|-83.65
+Fleming Island|FL|30.10|-81.72
+Florence|CO|38.39|-105.12
+Florence|KY|38.98|-84.69
+Foley|AL|30.41|-87.70
+Folsom|CA|38.67|-121.16
+Forest Park|GA|33.56|-84.36
+Forrest City|AR|35.01|-90.79
+Fort Benning|GA|32.44|-84.95
+Fort Bliss|TX|31.81|-106.41
+Fort Bragg|NC|35.10|-78.90
+Fort Huachuca|AZ|31.72|-110.05
+Fort Knox|KY|37.89|-85.96
+Fort Mohave|AZ|35.00|-114.57
+Fort Myers Beach|FL|26.50|-81.95
+Fort Payne|AL|34.46|-85.74
+Fort Stewart|GA|31.88|-81.61
+Fort Washington|MD|38.80|-76.93
+Fountain Hills|AZ|33.61|-111.72
+Fountain Valley|CA|33.71|-117.94
+Frackville|PA|40.78|-76.23
+Frankenmuth|MI|43.34|-83.75
+Franklin|KY|36.72|-86.57
+Franklin|NC|35.18|-83.38
+Freeport|TX|28.99|-95.35
+Fremont|MI|43.51|-85.88
+Fremont|NE|41.44|-96.50
+Fresh Meadows|NY|40.73|-73.80
+Friendswood|TX|29.53|-95.19
+Fabens|TX|31.47|-106.16
+Faber|VA|37.85|-78.76
+Fabius|NY|42.85|-75.98
+Fabyan|CT|42.02|-71.94
+Fackler|AL|34.83|-85.98
+Factoryville|PA|41.58|-75.77
+Fagus|MO|36.51|-90.27
+Fair Bluff|NC|34.30|-79.02
+Fair Grove|MO|37.37|-93.14
+Fair Haven|MI|42.70|-82.67
+Fair Haven|NJ|40.36|-74.04
+Fair Haven|NY|43.43|-76.20
+Fair Haven|VT|43.62|-73.27
+Fair Lawn|NJ|40.93|-74.12
+Fair Oaks|CA|38.66|-121.26
+Fair Oaks|IN|41.08|-87.26
+Fair Play|MO|37.63|-93.61
+Fair Play|SC|34.51|-82.99
+Fairacres|NM|32.30|-106.88
+Fairbank|IA|42.62|-92.03
+Fairbank|PA|39.94|-79.85
+Fairbanks|IN|39.19|-87.55
+Fairbanks|LA|32.64|-92.04
+Fairborn|OH|39.81|-84.02
+Fairburn|GA|33.56|-84.58
+Fairburn|SD|43.66|-103.21
+Fairbury|IL|40.74|-88.52
+Fairbury|NE|40.15|-97.18
+Fairchance|PA|39.82|-79.76
+Fairchild|WI|44.60|-90.99
+Fairchild Air Force Base|WA|47.63|-117.65
+Fairdale|KY|38.11|-85.75
+Fairdale|ND|48.48|-98.21
+Fairdale|WV|37.78|-81.36
+Fairdealing|MO|36.67|-90.63
+Fairfax|IA|41.92|-91.78
+Fairfax|MN|44.53|-94.73
+Fairfax|MO|40.33|-95.38
+Fairfax|OK|36.56|-96.70
+Fairfax|SC|32.95|-81.26
+Fairfax|SD|43.04|-98.83
+Fairfax|VT|44.69|-73.02
+Fairfax Station|VA|38.76|-77.31
+Fairfield|AL|33.47|-86.92
+Fairfield|FL|29.35|-82.28
+Fairfield|ID|43.37|-114.79
+Fairfield|IL|38.38|-88.36
+Fairfield|KY|37.93|-85.39
+Fairfield|ME|44.65|-69.68
+Fairfield|MT|47.61|-112.00
+Fairfield|NC|35.57|-76.23
+Fairfield|ND|47.23|-103.31
+Fairfield|NE|40.43|-98.11
+Fairfield|NJ|40.88|-74.30
+Fairfield|PA|39.78|-77.36
+Fairfield|TX|31.74|-96.16
+Fairfield|VA|37.88|-79.30
+Fairfield|VT|44.78|-73.02
+Fairfield|WA|47.40|-117.19
+Fairfield Bay|AR|35.60|-92.27
+Fairforest|SC|34.96|-82.01
+Fairgrove|MI|43.51|-83.58
+Fairhaven|MA|41.64|-70.89
+Fairhope|PA|39.87|-78.84
+Fairland|IN|39.63|-85.89
+Fairland|OK|36.74|-94.83
+Fairlawn|OH|41.13|-81.61
+Fairlea|WV|37.77|-80.46
+Fairlee|VT|43.90|-72.19
+Fairless Hills|PA|40.17|-74.85
+Fairmont|MN|43.64|-94.45
+Fairmont|NC|34.47|-79.14
+Fairmont|NE|40.64|-97.59
+Fairmont|OK|36.34|-97.68
+Fairmount|GA|34.44|-84.70
+Fairmount|IL|40.04|-87.84
+Fairmount|IN|40.42|-85.67
+Fairmount|ND|46.04|-96.63
+Fairmount City|PA|41.04|-79.28
+Fairplay|CO|39.23|-106.00
+Fairplay|MD|39.56|-77.76
+Fairpoint|OH|40.12|-80.94
+Fairport|NY|43.09|-77.44
+Fairton|NJ|39.38|-75.22
+Fairview|IL|40.64|-90.17
+Fairview|KS|39.84|-95.71
+Fairview|KY|36.84|-87.30
+Fairview|MI|44.72|-84.05
+Fairview|MO|36.83|-94.09
+Fairview|MT|47.89|-104.23
+Fairview|NC|35.53|-82.40
+Fairview|NJ|40.82|-74.00
+Fairview|OH|40.06|-81.26
+Fairview|OK|36.29|-98.60
+Fairview|OR|45.55|-122.44
+Fairview|PA|42.04|-80.24
+Fairview|SD|43.20|-96.51
+Fairview|TN|35.98|-87.13
+Fairview|UT|39.63|-111.44
+Fairview|WV|39.61|-80.25
+Fairview|WY|42.69|-110.98
+Fairview Heights|IL|38.60|-90.01
+Fairview Village|PA|40.16|-75.39
+Fairwater|WI|43.75|-88.87
+Faison|NC|35.12|-78.12
+Faith|NC|35.58|-80.46
+Faith|SD|44.99|-102.05
+Falcon|KY|37.78|-83.01
+Falcon|MO|37.61|-92.35
+Falcon|MS|34.39|-90.26
+Falcon|NC|35.19|-78.65
+Falcon Heights|TX|26.56|-99.13
+Falconer|NY|42.12|-79.19
+Falfurrias|TX|27.22|-98.14
+Falkland|NC|35.70|-77.51
+Falkner|MS|34.84|-88.95
+Falkville|AL|34.35|-86.91
+Fall Branch|TN|36.42|-82.63
+Fall City|WA|47.57|-121.89
+Fall Creek|OR|43.95|-122.69
+Fall Creek|WI|44.77|-91.29
+Fall River|KS|37.62|-96.04
+Fall River|WI|43.40|-89.06
+Fall River Mills|CA|41.04|-121.46
+Fall Rock|KY|37.22|-83.79
+Fallentimber|PA|40.69|-78.50
+Falling Rock|WV|38.50|-81.40
+Falling Waters|WV|39.59|-77.89
+Fallon|MT|46.79|-105.12
+Falls|PA|41.47|-75.86
+Falls City|NE|40.07|-95.59
+Falls City|OR|44.87|-123.45
+Falls City|TX|28.98|-98.02
+Falls Creek|PA|41.15|-78.81
+Falls Mills|VA|37.27|-81.32
+Falls Of Rough|KY|37.55|-86.48
+Falls Village|CT|41.96|-73.36
+Fallsburg|NY|41.73|-74.62
+Fallston|MD|39.53|-76.43
+Fallston|NC|35.43|-81.50
+Falmouth|IN|39.73|-85.33
+Falmouth|KY|38.66|-84.35
+Falmouth|ME|43.73|-70.26
+Falmouth|MI|44.25|-85.02
+False Pass|AK|54.85|-163.41
+Falun|KS|38.66|-97.76
+Fancher|NY|43.24|-78.09
+Fancy Farm|KY|36.78|-88.79
+Fancy Gap|VA|36.66|-80.69
+Fannettsburg|PA|40.07|-77.82
+Fannin|TX|28.70|-97.24
+Fanrock|WV|37.55|-81.63
+Fanshawe|OK|34.95|-94.90
+Fanwood|NJ|40.64|-74.39
+Far Hills|NJ|40.70|-74.65
+Farber|MO|39.27|-91.58
+Fargo|GA|30.68|-82.57
+Fargo|OK|36.38|-99.62
+Faribault|MN|44.29|-93.28
+Farina|IL|38.85|-88.76
+Farley|IA|42.45|-91.01
+Farley|MO|39.28|-94.83
+Farlington|KS|37.62|-94.85
+Farmdale|OH|41.39|-80.66
+Farmer|OH|41.39|-84.63
+Farmer City|IL|40.24|-88.66
+Farmers|KY|38.14|-83.53
+Farmersburg|IA|42.95|-91.34
+Farmersburg|IN|39.27|-87.50
+Farmersville|CA|36.30|-119.21
+Farmersville|IL|39.44|-89.62
+Farmersville|OH|39.69|-84.42
+Farmersville|TX|33.17|-96.37
+Farmersville Station|NY|42.43|-78.36
+Farmerville|LA|32.75|-92.32
+Farmingdale|ME|44.25|-69.79
+Farmingdale|NJ|40.20|-74.18
+Farmington|AR|36.04|-94.25
+Farmington|CA|37.93|-121.00
+Farmington|GA|33.76|-83.42
+Farmington|IA|40.64|-91.74
+Farmington|IL|40.68|-90.03
+Farmington|KY|36.60|-88.52
+Farmington|ME|44.67|-70.13
+Farmington|MN|44.66|-93.15
+Farmington|MO|37.78|-90.41
+Farmington|NH|43.39|-71.06
+Farmington|NY|42.96|-77.31
+Farmington|PA|39.81|-79.58
+Farmington|UT|40.99|-111.89
+Farmington|WA|47.08|-117.08
+Farmington|WV|39.50|-80.26
+Farmington Falls|ME|44.62|-70.08
+Farmingville|NY|40.84|-73.04
+Farmland|IN|40.19|-85.13
+Farmville|NC|35.58|-77.58
+Farnam|NE|40.71|-100.21
+Farner|TN|35.14|-84.32
+Farnham|NY|42.59|-79.08
+Farnham|VA|37.87|-76.61
+Farnhamville|IA|42.27|-94.42
+Farnsworth|TX|36.30|-100.98
+Farragut|IA|40.72|-95.48
+Farrar|MO|37.71|-89.69
+Farrell|MS|34.26|-90.67
+Farrell|PA|41.21|-80.49
+Farson|WY|42.08|-109.42
+Farwell|MI|43.83|-84.88
+Farwell|MN|45.72|-95.67
+Farwell|NE|41.22|-98.65
+Farwell|TX|34.39|-102.99
+Fate|TX|32.94|-96.38
+Faucett|MO|39.59|-94.79
+Faulkner|MD|38.44|-76.97
+Faulkton|SD|45.09|-99.20
+Faunsdale|AL|32.42|-87.62
+Fawn Grove|PA|39.75|-76.44
+Fawnskin|CA|34.26|-116.95
+Faxon|OK|34.46|-98.56
+Fay|OK|35.82|-98.66
+Fayette|AL|33.70|-87.83
+Fayette|IA|42.85|-91.81
+Fayette|MO|39.14|-92.66
+Fayette|MS|31.71|-91.06
+Fayette|NY|42.82|-76.80
+Fayette|OH|41.67|-84.33
+Fayette|UT|39.23|-111.85
+Fayette City|PA|40.10|-79.84
+Fayetteville|NY|43.03|-76.01
+Fayetteville|OH|39.19|-83.95
+Fayetteville|PA|39.91|-77.53
+Fayetteville|TN|35.15|-86.57
+Fayetteville|TX|29.89|-96.65
+Fayetteville|WV|38.06|-81.09
+Fayville|MA|42.29|-71.50
+Faywood|NM|32.56|-108.02
+Fe Warren Afb|WY|41.14|-104.86
+Feasterville Trevose|PA|40.15|-74.99
+Feather Falls|CA|39.62|-121.27
+Federal Dam|MN|47.21|-94.26
+Federalsburg|MD|38.71|-75.78
+Fedora|SD|43.98|-97.79
+Fedscreek|KY|37.43|-82.26
+Feeding Hills|MA|42.07|-72.68
+Feesburg|OH|38.88|-84.01
+Felch|MI|46.00|-87.83
+Felda|FL|26.54|-81.44
+Felicity|OH|38.83|-84.10
+Fellows|CA|35.18|-119.54
+Fellsmere|FL|27.76|-80.60
+Felt|ID|43.87|-111.19
+Felt|OK|36.57|-102.80
+Felton|CA|37.07|-122.06
+Felton|DE|39.02|-75.58
+Felton|GA|33.88|-85.23
+Felton|MN|47.07|-96.51
+Felton|PA|39.84|-76.59
+Felts Mills|NY|44.02|-75.75
+Fence|WI|45.74|-88.42
+Fence Lake|NM|34.73|-108.69
+Fenelton|PA|40.86|-79.74
+Fenn|ID|45.96|-116.26
+Fennimore|WI|42.99|-90.66
+Fennville|MI|42.58|-86.12
+Fenton|IA|43.24|-94.40
+Fenton|IL|41.73|-90.05
+Fenton|LA|30.37|-92.91
+Fenton|MI|42.79|-83.73
+Fentress|TX|29.76|-97.78
+Fenwick|MI|43.15|-85.07
+Fenwick|WV|38.24|-80.64
+Fenwick Island|DE|38.49|-75.06
+Ferdinand|ID|46.13|-116.40
+Ferdinand|IN|38.23|-86.86
+Ferguson|IA|41.94|-92.86
+Ferguson|KY|37.07|-84.59
+Ferguson|NC|36.13|-81.39
+Ferndale|CA|40.53|-124.25
+Ferndale|FL|28.62|-81.70
+Ferndale|MI|42.46|-83.14
+Ferndale|NY|41.73|-74.73
+Ferndale|PA|40.53|-75.18
+Ferndale|WA|48.86|-122.60
+Ferney|SD|45.33|-98.08
+Fernley|NV|39.60|-119.23
+Fernwood|ID|47.12|-116.38
+Fernwood|MS|31.19|-90.45
+Ferriday|LA|31.66|-91.55
+Ferris|IL|40.47|-91.17
+Ferris|TX|32.52|-96.66
+Ferrisburgh|VT|44.21|-73.25
+Ferron|UT|39.07|-111.15
+Ferrum|VA|36.92|-80.03
+Ferrysburg|MI|43.08|-86.22
+Ferryville|WI|43.40|-91.04
+Fertile|IA|43.26|-93.42
+Fertile|MN|47.54|-96.28
+Fessenden|ND|47.63|-99.64
+Festus|MO|38.19|-90.43
+Feura Bush|NY|42.55|-73.92
+Fiatt|IL|40.56|-90.18
+Fiddletown|CA|38.52|-120.68
+Fidelity|IL|39.15|-90.16
+Fieldale|VA|36.71|-79.97
+Fielding|UT|41.81|-112.12
+Fieldon|IL|39.11|-90.53
+Fields|OR|42.19|-118.48
+Fields Landing|CA|40.73|-124.22
+Fieldton|TX|34.05|-102.21
+Fife Lake|MI|44.57|-85.25
+Fifield|WI|45.81|-90.45
+Fifty Lakes|MN|46.75|-94.07
+Fifty Six|AR|35.99|-92.22
+Filer|ID|42.57|-114.61
+Filer City|MI|44.22|-86.29
+Filion|MI|43.90|-82.98
+Filley|NE|40.29|-96.53
+Fillmore|IL|39.10|-89.29
+Fillmore|IN|39.65|-86.75
+Fillmore|MO|40.01|-94.96
+Fillmore|NY|42.45|-78.10
+Fillmore|UT|38.98|-112.33
+Fincastle|VA|37.49|-79.85
+Finchville|KY|38.16|-85.35
+Findlay|IL|39.52|-88.75
+Findley Lake|NY|42.12|-79.73
+Fine|NY|44.25|-75.14
+Fingal|ND|46.77|-97.78
+Finger|TN|35.35|-88.59
+Fingerville|SC|35.13|-82.01
+Finksburg|MD|39.50|-76.91
+Finland|MN|47.42|-91.21
+Finlayson|MN|46.21|-92.94
+Finley|CA|39.00|-122.88
+Finley|ND|47.53|-97.74
+Finley|OK|34.34|-95.54
+Finley|TN|36.02|-89.51
+Finleyville|PA|40.26|-79.98
+Finly|IN|39.82|-85.77
+Firebaugh|CA|36.87|-120.47
+Firestone|CO|40.11|-104.94
+Firth|ID|43.30|-112.16
+Firth|NE|40.56|-96.61
+Fischer|TX|29.96|-98.21
+Fish Camp|CA|37.48|-119.64
+Fish Creek|WI|45.12|-87.21
+Fish Haven|ID|42.05|-111.46
+Fisher|AR|35.51|-90.95
+Fisher|IL|40.30|-88.36
+Fisher|LA|31.49|-93.46
+Fisher|MN|47.80|-96.80
+Fisher|PA|41.27|-79.24
+Fisher|WV|39.08|-79.03
+Fishers|NY|43.01|-77.47
+Fishers Hill|VA|38.98|-78.40
+Fishers Island|NY|41.26|-72.02
+Fishers Landing|NY|44.28|-76.00
+Fishersville|VA|38.10|-78.99
+Fishertown|PA|40.12|-78.59
+Fisherville|KY|38.17|-85.43
+Fishing Creek|MD|38.32|-76.22
+Fishkill|NY|41.54|-73.90
+Fishs Eddy|NY|41.97|-75.16
+Fishtail|MT|45.40|-109.58
+Fisk|MO|36.78|-90.22
+Fiskdale|MA|42.12|-72.12
+Fiskeville|RI|41.73|-71.55
+Fisty|KY|37.31|-83.09
+Fitchburg|MA|42.58|-71.80
+Fithian|IL|40.12|-87.88
+Fittstown|OK|34.61|-96.63
+Fitzgerald|GA|31.72|-83.25
+Fitzhugh|OK|34.66|-96.77
+Fitzpatrick|AL|32.22|-85.89
+Fitzwilliam|NH|42.76|-72.14
+Five Points|AL|33.04|-85.32
+Five Points|CA|36.34|-120.11
+Five Points|TN|35.03|-87.30
+Flag Pond|TN|36.01|-82.56
+Flagler|CO|39.31|-103.06
+Flagler Beach|FL|29.48|-81.13
+Flagtown|NJ|40.52|-74.68
+Flanagan|IL|40.88|-88.86
+Flanders|NJ|40.85|-74.70
+Flandreau|SD|44.07|-96.62
+Flasher|ND|46.60|-101.32
+Flat|TX|31.30|-97.58
+Flat Lick|KY|36.83|-83.77
+Flat Rock|AL|34.81|-85.71
+Flat Rock|IL|38.91|-87.68
+Flat Rock|IN|39.38|-85.77
+Flat Rock|MI|42.11|-83.28
+Flat Rock|NC|35.29|-82.39
+Flat Rock|OH|41.24|-82.86
+Flat Top|WV|37.55|-81.13
+Flatgap|KY|37.92|-82.92
+Flatonia|TX|29.71|-97.10
+Flatwoods|KY|38.52|-82.72
+Flatwoods|LA|31.38|-92.88
+Flatwoods|WV|38.72|-80.65
+Flaxton|ND|48.88|-102.38
+Flaxville|MT|48.75|-105.16
+Fleetville|PA|41.60|-75.71
+Fleetwood|NC|36.28|-81.51
+Fleetwood|PA|40.45|-75.82
+Fleischmanns|NY|42.18|-74.55
+Fleming|CO|40.64|-102.87
+Fleming|GA|31.86|-81.42
+Fleming|OH|39.41|-81.61
+Fleming|PA|40.90|-77.88
+Flemingsburg|KY|38.43|-83.71
+Flemington|MO|37.78|-93.45
+Flemington|NJ|40.52|-74.85
+Flemington|WV|39.27|-80.13
+Flensburg|MN|45.96|-94.53
+Fletcher|MO|38.17|-90.73
+Fletcher|NC|35.45|-82.50
+Fletcher|OH|40.14|-84.10
+Fletcher|OK|34.78|-98.20
+Flint|TX|32.21|-95.39
+Flint Hill|VA|38.76|-78.10
+Flinthill|MO|38.75|-90.54
+Flinton|PA|40.69|-78.55
+Flintstone|GA|34.93|-85.35
+Flintstone|MD|39.70|-78.57
+Flintville|TN|35.06|-86.41
+Flippin|AR|36.27|-92.58
+Flom|MN|47.16|-96.13
+Flomaton|AL|31.04|-87.27
+Flomot|TX|34.23|-101.00
+Floodwood|MN|46.91|-92.92
+Flora|IL|38.67|-88.49
+Flora|IN|40.54|-86.50
+Flora|LA|31.61|-93.10
+Flora|MS|32.56|-90.32
+Flora Vista|NM|36.80|-108.08
+Florahome|FL|29.76|-81.86
+Floral|AR|35.60|-91.73
+Floral City|FL|28.73|-82.31
+Florala|AL|31.02|-86.34
+Florence|AZ|33.00|-111.36
+Florence|IN|38.82|-84.94
+Florence|KS|38.24|-96.93
+Florence|MA|42.32|-72.69
+Florence|MO|38.61|-93.00
+Florence|MS|32.15|-90.13
+Florence|MT|46.63|-114.09
+Florence|NJ|40.12|-74.81
+Florence|OR|43.99|-124.10
+Florence|SD|45.06|-97.29
+Florence|TX|30.81|-97.78
+Florence|VT|43.71|-73.08
+Florence|WI|45.90|-88.23
+Floresville|TX|29.17|-98.19
+Florham Park|NJ|40.78|-74.39
+Florida|NY|41.33|-74.35
+Florien|LA|31.43|-93.52
+Floris|IA|40.86|-92.32
+Florissant|CO|38.85|-105.31
+Floriston|CA|39.39|-120.02
+Flossmoor|IL|41.54|-87.68
+Flournoy|CA|39.90|-122.49
+Flourtown|PA|40.11|-75.21
+Flovilla|GA|33.25|-83.91
+Floweree|MT|47.66|-111.12
+Flowery Branch|GA|34.18|-83.90
+Flowood|MS|32.33|-90.09
+Floyd|IA|43.14|-92.72
+Floyd|NM|34.25|-103.58
+Floyd|VA|36.90|-80.33
+Floydada|TX|33.97|-101.33
+Floyds Knobs|IN|38.35|-85.90
+Fluker|LA|30.81|-90.52
+Flushing|MI|43.07|-83.84
+Flushing|OH|40.15|-81.08
+Fluvanna|TX|32.85|-101.10
+Fly Creek|NY|42.73|-74.99
+Flynn|TX|31.16|-96.12
+Fogelsville|PA|40.59|-75.66
+Folcroft|PA|39.89|-75.28
+Foley|MN|45.69|-93.91
+Foley|MO|39.05|-90.78
+Folkston|GA|30.85|-82.01
+Follansbee|WV|40.33|-80.58
+Follett|TX|36.43|-100.21
+Folly Beach|SC|32.66|-79.93
+Folsom|LA|30.61|-90.19
+Folsom|NM|36.87|-103.84
+Folsom|PA|39.89|-75.33
+Folsom|WV|39.47|-80.53
+Fombell|PA|40.81|-80.21
+Fonda|IA|42.61|-94.83
+Fonda|NY|42.96|-74.40
+Fontana|KS|38.41|-94.87
+Fontana|WI|42.54|-88.57
+Fontana Dam|NC|35.42|-83.78
+Fontanelle|IA|41.29|-94.54
+Fontanet|IN|39.57|-87.25
+Foosland|IL|40.36|-88.42
+Foothill Ranch|CA|33.67|-117.66
+Footville|WI|42.67|-89.21
+Forbes|MN|47.27|-92.68
+Forbes|ND|46.01|-98.81
+Forbes Road|PA|40.35|-79.52
+Forbestown|CA|39.52|-121.24
+Force|PA|41.26|-78.53
+Ford|KS|37.63|-99.76
+Ford|VA|37.13|-77.74
+Ford|WA|47.92|-117.81
+Ford City|PA|40.74|-79.51
+Ford Cliff|PA|40.76|-79.54
+Fordland|MO|37.14|-92.91
+Fordoche|LA|30.60|-91.62
+Fords|NJ|40.54|-74.31
+Fords Branch|KY|37.43|-82.51
+Fordsville|KY|37.63|-86.73
+Fordville|ND|48.22|-97.80
+Fordyce|AR|33.82|-92.42
+Fordyce|NE|42.73|-97.36
+Foreman|AR|33.72|-94.39
+Forest|IN|40.38|-86.32
+Forest|LA|32.82|-91.40
+Forest|MS|32.35|-89.47
+Forest|OH|40.78|-83.54
+Forest|VA|37.34|-79.28
+Forest City|IA|43.27|-93.64
+Forest City|IL|40.36|-89.83
+Forest City|MO|39.99|-95.19
+Forest City|NC|35.33|-81.85
+Forest City|PA|41.65|-75.47
+Forest Dale|VT|43.83|-73.05
+Forest Falls|CA|34.09|-116.94
+Forest Grove|MT|46.99|-109.08
+Forest Grove|OR|45.60|-123.18
+Forest Grove|PA|40.29|-75.06
+Forest Hill|LA|31.02|-92.51
+Forest Hill|MD|39.58|-76.40
+Forest Hill|WV|37.56|-80.81
+Forest Hills|KY|37.64|-82.30
+Forest Hills|NY|40.72|-73.85
+Forest Home|AL|31.85|-86.84
+Forest Junction|WI|44.21|-88.14
+Forest Knolls|CA|38.01|-122.69
+Forest Lake|MN|45.27|-92.97
+Forest Lakes|AZ|34.45|-110.86
+Forest Park|IL|41.87|-87.81
+Forest Ranch|CA|39.88|-121.67
+Forest River|ND|48.23|-97.46
+Forestburg|TX|33.54|-97.58
+Forestburgh|NY|41.57|-74.72
+Forestdale|MA|41.68|-70.51
+Forestdale|RI|42.00|-71.56
+Foresthill|CA|39.07|-120.72
+Foreston|MN|45.70|-93.70
+Forestport|NY|43.47|-75.18
+Forestville|CA|38.49|-122.90
+Forestville|MI|43.66|-82.61
+Forestville|NY|42.45|-79.16
+Forestville|PA|41.11|-80.01
+Forestville|WI|44.70|-87.52
+Forgan|OK|36.91|-100.54
+Foristell|MO|38.76|-90.93
+Fork|MD|39.47|-76.45
+Fork|SC|34.29|-79.25
+Fork Union|VA|37.77|-78.24
+Forked River|NJ|39.84|-74.20
+Forkland|AL|32.61|-87.84
+Forks|WA|47.93|-124.40
+Forks Of Salmon|CA|41.22|-123.24
+Forksville|PA|41.53|-76.60
+Forman|ND|46.07|-97.70
+Formoso|KS|39.78|-97.99
+Forney|TX|32.75|-96.46
+Forrest|IL|40.75|-88.41
+Forreston|IL|42.12|-89.58
+Forreston|TX|32.25|-96.82
+Forsan|TX|32.11|-101.37
+Forsyth|GA|33.05|-83.94
+Forsyth|IL|39.92|-88.97
+Forsyth|MO|36.70|-93.11
+Forsyth|MT|46.28|-106.70
+Fort Ann|NY|43.43|-73.48
+Fort Apache|AZ|33.79|-109.99
+Fort Ashby|WV|39.50|-78.77
+Fort Atkinson|IA|43.13|-91.91
+Fort Atkinson|WI|42.92|-88.85
+Fort Bayard|NM|32.76|-108.01
+Fort Belvoir|VA|38.69|-77.14
+Fort Benton|MT|47.92|-110.61
+Fort Bidwell|CA|41.86|-120.16
+Fort Blackmore|VA|36.74|-82.61
+Fort Bragg|CA|39.44|-123.77
+Fort Branch|IN|38.25|-87.57
+Fort Bridger|WY|41.32|-110.38
+Fort Calhoun|NE|41.44|-96.03
+Fort Campbell|KY|36.65|-87.46
+Fort Cobb|OK|35.12|-98.43
+Fort Covington|NY|44.97|-74.49
+Fort Davis|AL|32.25|-85.75
+Fort Davis|TX|30.61|-103.94
+Fort Defiance|AZ|35.74|-109.08
+Fort Defiance|VA|38.21|-78.93
+Fort Deposit|AL|32.00|-86.58
+Fort Dick|CA|41.87|-124.15
+Fort Dodge|IA|42.51|-94.18
+Fort Dodge|KS|37.73|-99.94
+Fort Drum|NY|44.04|-75.75
+Fort Duchesne|UT|40.30|-109.86
+Fort Edward|NY|43.27|-73.58
+Fort Eustis|VA|37.16|-76.58
+Fort Fairfield|ME|46.76|-67.84
+Fort Gaines|GA|31.63|-85.05
+Fort Garland|CO|37.43|-105.40
+Fort Gay|WV|38.13|-82.55
+Fort George G Meade|MD|39.11|-76.75
+Fort Gibson|OK|35.79|-95.23
+Fort Gratiot|MI|43.09|-82.49
+Fort Greely|AK|63.95|-146.45
+Fort Hall|ID|43.03|-112.43
+Fort Hancock|TX|31.30|-105.85
+Fort Harrison|MT|46.62|-112.11
+Fort Hill|PA|39.80|-79.25
+Fort Hood|TX|31.13|-97.78
+Fort Howard|MD|39.21|-76.45
+Fort Hunter|NY|42.94|-74.29
+Fort Irwin|CA|35.26|-116.70
+Fort Jennings|OH|40.95|-84.24
+Fort Johnson|NY|42.98|-74.25
+Fort Jones|CA|41.62|-122.88
+Fort Kent|ME|47.26|-68.59
+Fort Kent Mills|ME|47.24|-68.58
+Fort Klamath|OR|42.64|-122.04
+Fort Laramie|WY|42.21|-104.52
+Fort Lawn|SC|34.70|-80.91
+Fort Leavenworth|KS|39.35|-94.93
+Fort Lee|NJ|40.85|-73.97
+Fort Lee|VA|37.24|-77.33
+Fort Leonard Wood|MO|37.77|-92.11
+Fort Littleton|PA|40.08|-77.95
+Fort Loramie|OH|40.33|-84.37
+Fort Loudon|PA|39.95|-77.90
+Fort Lupton|CO|40.11|-104.80
+Fort Lyon|CO|37.96|-103.07
+Fort Madison|IA|40.63|-91.34
+Fort Mc Coy|FL|29.39|-81.86
+Fort Mc Kavett|TX|30.83|-100.08
+Fort Mcdowell|AZ|33.61|-111.68
+Fort Meade|FL|27.75|-81.78
+Fort Meade|SD|44.41|-103.46
+Fort Mitchell|AL|32.30|-85.00
+Fort Mitchell|VA|36.92|-78.49
+Fort Monmouth|NJ|40.32|-74.04
+Fort Monroe|VA|37.02|-76.30
+Fort Montgomery|NY|41.33|-73.99
+Fort Morgan|CO|40.25|-103.80
+Fort Myer|VA|38.89|-77.08
+Fort Necessity|LA|32.04|-91.83
+Fort Ogden|FL|27.19|-81.81
+Fort Oglethorpe|GA|34.95|-85.24
+Fort Peck|MT|48.01|-106.45
+Fort Pierre|SD|44.34|-100.40
+Fort Plain|NY|42.94|-74.64
+Fort Polk|LA|31.05|-93.21
+Fort Ransom|ND|46.45|-97.91
+Fort Recovery|OH|40.40|-84.76
+Fort Riley|KS|39.06|-96.79
+Fort Ripley|MN|46.21|-94.25
+Fort Rock|OR|43.36|-121.05
+Fort Rucker|AL|31.35|-85.72
+Fort Scott|KS|37.82|-94.71
+Fort Shafter|HI|21.34|-157.89
+Fort Shaw|MT|47.51|-111.81
+Fort Sheridan|IL|42.21|-87.81
+Fort Sill|OK|34.66|-98.40
+Fort Smith|MT|45.31|-107.94
+Fort Stanton|NM|33.50|-105.52
+Fort Stockton|TX|30.89|-102.88
+Fort Sumner|NM|34.46|-104.23
+Fort Supply|OK|36.57|-99.57
+Fort Thomas|AZ|33.03|-109.97
+Fort Thomas|KY|39.08|-84.45
+Fort Thompson|SD|44.05|-99.40
+Fort Totten|ND|47.98|-99.03
+Fort Towson|OK|34.05|-95.25
+Fort Valley|GA|32.55|-83.89
+Fort Valley|VA|38.84|-78.43
+Fort Wainwright|AK|64.83|-147.66
+Fort Washakie|WY|43.00|-108.90
+Fort Washington|PA|40.14|-75.20
+Fort White|FL|29.92|-82.69
+Fort Wingate|NM|35.52|-108.49
+Fort Yates|ND|46.09|-100.65
+Fort Yukon|AK|66.56|-145.27
+Fortescue|NJ|39.22|-75.14
+Fortine|MT|48.76|-114.88
+Fortson|GA|32.63|-85.00
+Fortuna|CA|40.58|-124.15
+Fortuna|MO|38.57|-92.80
+Fortuna|ND|48.88|-103.74
+Fortville|IN|39.93|-85.85
+Foss|OK|35.45|-99.17
+Fossil|OR|44.93|-120.13
+Fosston|MN|47.58|-95.74
+Foster|KY|38.75|-84.16
+Foster|MO|38.17|-94.51
+Foster|OK|34.64|-97.55
+Foster|OR|44.38|-122.54
+Foster|RI|41.78|-71.72
+Foster|VA|37.45|-76.38
+Foster|WV|38.09|-81.77
+Foster City|MI|45.94|-87.76
+Fosters|AL|33.08|-87.70
+Fosterville|TN|35.66|-86.40
+Fostoria|IA|43.08|-95.15
+Fostoria|KS|39.44|-96.51
+Fostoria|MI|43.26|-83.38
+Fostoria|OH|41.16|-83.41
+Fouke|AR|33.30|-93.90
+Fountain|CO|38.70|-104.70
+Fountain|FL|30.48|-85.43
+Fountain|MI|44.04|-86.22
+Fountain|MN|43.73|-92.14
+Fountain|NC|35.67|-77.64
+Fountain City|IN|39.96|-84.91
+Fountain City|WI|44.14|-91.68
+Fountain Green|UT|39.63|-111.64
+Fountain Hill|AR|33.36|-91.91
+Fountain Inn|SC|34.66|-82.24
+Fountain Run|KY|36.72|-85.95
+Fountaintown|IN|39.68|-85.78
+Fountainville|PA|40.36|-75.17
+Four Corners|WY|44.08|-104.14
+Four Lakes|WA|47.56|-117.60
+Four Oaks|NC|35.40|-78.42
+Four States|WV|39.48|-80.31
+Fourmile|KY|36.79|-83.74
+Fowler|CA|36.63|-119.67
+Fowler|CO|38.12|-104.03
+Fowler|IL|39.99|-91.25
+Fowler|IN|40.63|-87.31
+Fowler|KS|37.35|-100.20
+Fowler|MI|42.99|-84.76
+Fowler|OH|41.33|-80.61
+Fowlerton|IN|40.41|-85.57
+Fowlerton|TX|28.49|-98.85
+Fowlerville|MI|42.66|-84.07
+Fowlstown|GA|30.80|-84.55
+Fox|AR|35.77|-92.30
+Fox|OK|34.35|-97.49
+Fox Island|WA|47.25|-122.63
+Fox Lake|IL|42.39|-88.16
+Fox Lake|WI|43.58|-88.90
+Fox River Grove|IL|42.19|-88.22
+Fox Valley|IL|41.84|-88.09
+Foxboro|MA|42.06|-71.24
+Foxboro|WI|46.49|-92.15
+Foxburg|PA|41.14|-79.68
+Foxhome|MN|46.26|-96.32
+Foxworth|MS|31.25|-89.93
+Foyil|OK|36.43|-95.52
+Frakes|KY|36.61|-83.95
+Frametown|WV|38.63|-80.86
+Francestown|NH|42.99|-71.81
+Francesville|IN|40.97|-86.86
+Francis|OK|34.87|-96.60
+Francis Creek|WI|44.20|-87.72
+Francisco|IN|38.33|-87.45
+Francitas|TX|28.86|-96.34
+Franconia|NH|44.21|-71.75
+Franconia|PA|40.31|-75.36
+Frankewing|TN|35.18|-86.85
+Frankford|DE|38.52|-75.20
+Frankford|MO|39.49|-91.30
+Frankford|WV|37.92|-80.34
+Frankfort|IL|41.51|-87.82
+Frankfort|IN|40.30|-86.47
+Frankfort|KS|39.73|-96.52
+Frankfort|ME|44.60|-68.93
+Frankfort|MI|44.63|-86.22
+Frankfort|NY|43.04|-75.11
+Frankfort|OH|39.39|-83.20
+Frankfort|SD|44.81|-98.29
+Frankfort Heights|IL|37.99|-88.94
+Franklin|AL|31.72|-87.44
+Franklin|AR|36.17|-91.78
+Franklin|GA|33.28|-85.13
+Franklin|ID|42.03|-111.79
+Franklin|IL|39.62|-90.09
+Franklin|IN|39.49|-86.06
+Franklin|KS|37.52|-94.71
+Franklin|LA|29.79|-91.50
+Franklin|MA|42.09|-71.41
+Franklin|ME|44.61|-68.24
+Franklin|MI|42.52|-83.25
+Franklin|MN|44.54|-94.89
+Franklin|MO|39.07|-92.83
+Franklin|NE|40.11|-98.95
+Franklin|NH|43.44|-71.65
+Franklin|NJ|41.12|-74.59
+Franklin|NY|42.34|-75.15
+Franklin|OH|39.54|-84.30
+Franklin|PA|41.40|-79.83
+Franklin|TX|31.00|-96.52
+Franklin|VA|36.68|-76.94
+Franklin|VT|44.96|-72.90
+Franklin|WI|42.90|-88.01
+Franklin|WV|38.64|-79.35
+Franklin Furnace|OH|38.63|-82.81
+Franklin Grove|IL|41.86|-89.32
+Franklin Lakes|NJ|41.01|-74.21
+Franklin Park|IL|41.93|-87.87
+Franklin Park|NJ|40.44|-74.54
+Franklin Springs|GA|34.27|-83.15
+Franklin Springs|NY|43.04|-75.40
+Franklin Square|NY|40.70|-73.68
+Franklinton|LA|30.86|-90.12
+Franklinton|NC|36.10|-78.45
+Franklintown|PA|40.08|-77.03
+Franklinville|NC|35.79|-79.71
+Franklinville|NJ|39.62|-75.04
+Franklinville|NY|42.34|-78.44
+Frankston|TX|32.05|-95.52
+Franksville|WI|42.79|-87.99
+Frankton|IN|40.23|-85.78
+Franktown|CO|39.37|-104.73
+Franktown|VA|37.46|-75.90
+Frankville|AL|31.65|-88.13
+Frannie|WY|44.97|-108.62
+Fraser|CO|39.95|-105.82
+Fraser|MI|42.54|-82.95
+Frazee|MN|46.76|-95.52
+Frazer|MT|48.30|-106.03
+Frazeysburg|OH|40.13|-82.13
+Frazier Park|CA|34.83|-119.04
+Fraziers Bottom|WV|38.55|-82.01
+Fred|TX|30.57|-94.18
+Frederic|MI|44.84|-84.68
+Frederic|WI|45.67|-92.35
+Frederica|DE|39.03|-75.45
+Frederick|CO|40.10|-104.93
+Frederick|IL|40.07|-90.43
+Frederick|OK|34.40|-99.01
+Frederick|PA|40.33|-75.57
+Frederick|SD|45.85|-98.52
+Fredericksburg|IA|42.96|-92.20
+Fredericksburg|IN|38.43|-86.19
+Fredericksburg|OH|40.69|-81.85
+Fredericksburg|PA|40.45|-76.43
+Fredericksburg|TX|30.28|-98.88
+Fredericktown|MO|37.49|-90.34
+Fredericktown|OH|40.50|-82.59
+Fredericktown|PA|40.00|-80.00
+Frederika|IA|42.88|-92.31
+Fredonia|AZ|36.90|-112.50
+Fredonia|KS|37.57|-95.75
+Fredonia|KY|37.21|-88.01
+Fredonia|ND|46.37|-99.17
+Fredonia|NY|42.43|-79.33
+Fredonia|PA|41.32|-80.27
+Fredonia|TX|30.92|-99.12
+Fredonia|WI|43.48|-87.96
+Free Soil|MI|44.11|-86.27
+Free Union|VA|38.19|-78.58
+Freeborn|MN|43.77|-93.56
+Freeburg|IL|38.41|-89.92
+Freeburg|MO|38.36|-91.93
+Freeburg|PA|40.77|-76.94
+Freeburn|KY|37.55|-82.14
+Freedom|CA|36.94|-121.78
+Freedom|IN|39.22|-86.85
+Freedom|ME|44.46|-69.32
+Freedom|NH|43.82|-71.06
+Freedom|NY|42.49|-78.35
+Freedom|OK|36.81|-99.13
+Freedom|PA|40.68|-80.21
+Freedom|WI|44.42|-88.46
+Freedom|WY|43.02|-111.03
+Freehold|NJ|40.25|-74.28
+Freehold|NY|42.38|-74.06
+Freeland|MD|39.69|-76.72
+Freeland|MI|43.52|-84.18
+Freeland|PA|41.02|-75.89
+Freeland|WA|48.03|-122.56
+Freelandville|IN|38.86|-87.31
+Freeman|MO|38.62|-94.50
+Freeman|SD|43.36|-97.46
+Freeman|VA|36.79|-77.72
+Freeman|WV|37.33|-81.30
+Freeman Spur|IL|37.86|-89.00
+Freeport|FL|30.49|-86.17
+Freeport|IL|42.30|-89.63
+Freeport|KS|37.19|-97.86
+Freeport|MI|42.77|-85.31
+Freeport|MN|45.67|-94.68
+Freeport|NY|40.65|-73.59
+Freeport|OH|40.19|-81.28
+Freeport|PA|40.70|-79.66
+Freer|TX|27.88|-98.61
+Freetown|IN|39.00|-86.12
+Freeville|NY|42.50|-76.36
+Freistatt|MO|37.02|-93.90
+Fremont|IA|41.21|-92.44
+Fremont|IN|41.73|-84.95
+Fremont|MO|36.92|-91.14
+Fremont|NC|35.56|-77.96
+Fremont|NH|42.98|-71.12
+Fremont|OH|41.35|-83.12
+Fremont|WI|44.24|-88.84
+Fremont Center|NY|41.88|-75.03
+French Camp|CA|37.88|-121.28
+French Camp|MS|33.29|-89.40
+French Creek|WV|38.90|-80.23
+French Gulch|CA|40.70|-122.62
+French Lick|IN|38.53|-86.62
+French Settlement|LA|30.30|-90.80
+French Village|MO|38.00|-90.40
+Frenchboro|ME|44.12|-68.36
+Frenchburg|KY|37.95|-83.61
+Frenchglen|OR|42.71|-119.01
+Frenchmans Bayou|AR|35.46|-90.19
+Frenchton|WV|38.90|-80.23
+Frenchtown|MT|47.05|-114.27
+Frenchtown|NJ|40.52|-75.03
+Frenchville|ME|47.28|-68.39
+Frenchville|PA|41.10|-78.23
+Fresno|OH|40.37|-81.76
+Fresno|TX|29.53|-95.46
+Frewsburg|NY|42.05|-79.13
+Friant|CA|37.04|-119.68
+Friars Point|MS|34.37|-90.64
+Friday Harbor|WA|48.55|-123.09
+Friedens|PA|40.01|-78.90
+Friedensburg|PA|40.60|-76.24
+Friedheim|MO|37.57|-89.84
+Friend|NE|40.64|-97.27
+Friendly|WV|39.50|-81.06
+Friendship|AR|34.22|-93.00
+Friendship|IN|38.97|-85.15
+Friendship|MD|38.74|-76.58
+Friendship|ME|43.98|-69.33
+Friendship|NY|42.19|-78.14
+Friendship|OH|38.70|-83.09
+Friendship|TN|35.91|-89.25
+Friendship|WI|43.99|-89.81
+Friendsville|MD|39.67|-79.42
+Friendsville|PA|41.92|-76.03
+Friendsville|TN|35.75|-84.11
+Frierson|LA|32.24|-93.69
+Fries|VA|36.72|-81.00
+Friesland|WI|43.59|-89.06
+Friona|TX|34.64|-102.72
+Frisco|CO|39.56|-106.13
+Frisco|NC|35.23|-75.61
+Frisco City|AL|31.42|-87.38
+Fritch|TX|35.64|-101.58
+Frohna|MO|37.67|-89.66
+Froid|MT|48.33|-104.50
+Fromberg|MT|45.40|-108.91
+Front Royal|VA|38.93|-78.18
+Frontenac|KS|37.45|-94.69
+Frontenac|MN|44.52|-92.36
+Frontier|MI|41.78|-84.60
+Frontier|WY|41.81|-110.54
+Frost|MN|43.56|-93.94
+Frost|TX|32.03|-96.77
+Frostburg|MD|39.65|-78.93
+Frostproof|FL|27.72|-81.51
+Fruita|CO|39.16|-108.72
+Fruitdale|AL|31.35|-88.38
+Fruithurst|AL|33.77|-85.44
+Fruitland|IA|41.35|-91.12
+Fruitland|ID|44.00|-116.91
+Fruitland|MD|38.32|-75.62
+Fruitland|NM|36.69|-108.42
+Fruitland|UT|40.16|-110.82
+Fruitland|WA|47.98|-118.22
+Fruitland Park|FL|28.86|-81.90
+Fruitport|MI|43.14|-86.14
+Fruitvale|TN|35.75|-89.03
+Fruitvale|TX|32.68|-95.79
+Fryburg|PA|41.37|-79.41
+Fryeburg|ME|44.03|-70.97
+Ft Mitchell|KY|39.03|-84.56
+Fulda|IN|38.11|-86.84
+Fulda|MN|43.88|-95.60
+Fulks Run|VA|38.63|-78.94
+Fullerton|ND|46.20|-98.39
+Fullerton|NE|41.36|-97.97
+Fulshear|TX|29.72|-95.90
+Fulton|AL|31.79|-87.72
+Fulton|AR|33.63|-93.81
+Fulton|CA|38.49|-122.78
+Fulton|IL|41.85|-90.15
+Fulton|IN|40.95|-86.26
+Fulton|KS|38.01|-94.72
+Fulton|KY|36.55|-88.87
+Fulton|MD|39.15|-76.93
+Fulton|MI|42.14|-85.32
+Fulton|MO|38.85|-91.96
+Fulton|MS|34.27|-88.38
+Fulton|NY|43.32|-76.40
+Fulton|OH|40.46|-82.83
+Fulton|SD|43.76|-97.87
+Fulton|TX|28.06|-97.04
+Fultondale|AL|33.60|-86.83
+Fultonham|NY|42.59|-74.44
+Fultonham|OH|39.86|-82.14
+Fultonville|NY|42.90|-74.36
+Fults|IL|38.18|-90.20
+Funk|NE|40.50|-99.25
+Funkstown|MD|39.61|-77.70
+Funston|GA|31.21|-83.88
+Fuquay Varina|NC|35.58|-78.79
+Furlong|PA|40.29|-75.06
+Furman|AL|32.01|-86.98
+Furman|SC|32.68|-81.19
+Fyffe|AL|34.44|-85.93
