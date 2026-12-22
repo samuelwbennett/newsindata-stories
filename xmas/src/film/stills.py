@@ -34,6 +34,6 @@ def leg(x,y,w,f,h):
     for v in (0,25,50,75,100): X=x+w*v/100; c.move_to(X,y+h); c.line_to(X,y+h+6); c.stroke(); F.text(c,X,y+h+8+f*.86,f'{v}%',f,F.INK,1,'c')
 if kind=='reddit':
     F.text(c,540,98,'Your Odds Of A White Christmas',67,F.INK,1); F.block(c,540,152,['Chance of at least 1 inch of snow on the ground on Dec. 25,','from 1991–2020 weather records. Height and color show the odds.'],32,1,0,1.2,F.MUTED,b=0)
-    leg(290,1168,500,25,24); F.text(c,540,1276,'In 70% of the lower 48, a white Christmas is less likely than not.',33,F.INK); F.text(c,40,1326,'Source: NOAA, 1991–2020 U.S. Climate Normals',21,F.MUTED,0,'l'); F.text(c,1040,1326,'thenewsindata.com',22,F.GREEN,1,'r'); cv2.imwrite('xmas-reddit-3d.png',o[...,:3])
+    leg(290,1168,500,25,24); F.text(c,540,1276,'Only 30% of the lower 48 is likely to have a white Christmas.',33,F.INK); F.text(c,40,1326,'Source: NOAA, 1991–2020 U.S. Climate Normals',21,F.MUTED,0,'l'); F.text(c,1040,1326,'thenewsindata.com',22,F.GREEN,1,'r'); cv2.imwrite('xmas-reddit-3d.png',o[...,:3])
 elif kind=='hero': leg(470,955,500,23,22); cv2.imwrite('xmas-tall.jpg',o[...,:3],[cv2.IMWRITE_JPEG_QUALITY,90])
 else: F.text(c,600,66,'Your Odds Of A White Christmas',60,F.INK,1); F.text(c,600,100,'Chance of at least 1 inch of snow on the ground on Dec. 25',25,F.MUTED); F.brand(c,24,604,17,'l'); im=cv2.resize(o[...,:3],(1200,630),interpolation=cv2.INTER_AREA); cv2.imwrite('white-christmas-3d-og.png',im)
