@@ -1,4 +1,4 @@
-/* The News in Data: "Use This Chart" box (share, download, embed, credit) + Keep Reading.
+/* The News in Data: a share link under every chart, the "Use This Chart" box (pick a chart, then share, download, embed or credit it) + Keep Reading.
    Cards use each story's real featured chart, pulled live from the blog feed.
    PICKS sets the order and the card headline; any other published story fills in after them. */
 (function(){
@@ -134,8 +134,21 @@ var CSS=[
 ".nid-use .pr:hover{background:#00653f;border-color:#00653f}",
 ".nid-use .nat{display:none}",
 ".nid-use.can .nat{display:inline-block}",
+".nid-use .pk{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin-top:16px}",
+".nid-use .pk button{border-radius:6px;padding:4px;border:1px solid #d9e6df;aspect-ratio:1;overflow:hidden;display:block}",
+".nid-use .pk button[aria-pressed=true]{border-color:#007a55;box-shadow:0 0 0 2px #007a55}",
+".nid-use .pk img{display:block;width:100%;height:100%;object-fit:contain;margin:0}",
+".nid-use button:focus-visible,.nid-use a:focus-visible{outline:3px solid #7fc4a6;outline-offset:2px}",
+".nid-use.many .top{grid-template-columns:260px 1fr}.nid-use.many .th{height:260px;object-fit:contain}",
+".nid-use.nid-mini{margin:0 auto;padding:0;border:0;border-radius:0;background:none;text-align:right}",
+".nid-use.nid-mini .o{border:0;background:none;padding:6px 2px;font-size:15px;font-weight:400;color:#007a55!important;display:inline-flex;align-items:center;gap:6px;border-radius:4px}",
+".nid-use.nid-mini .o:hover{text-decoration:underline!important}",
+".nid-use.nid-mini .o svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}",
+".nid-use.nid-mini .p{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;padding:4px 0 6px}",
+".nid-use.nid-mini .p[hidden]{display:none}",
+".nid-use.nid-mini .p a,.nid-use.nid-mini .p button{font-size:14px;padding:7px 12px}",
 ".nid-use .cr{margin-top:14px;font-size:14px;color:#34473c;background:#fff;border:1px dashed #c9d6cf;border-radius:6px;padding:8px 12px;word-break:break-word}",
-"@media(max-width:640px){.nid-use{padding:16px}.nid-use .top{grid-template-columns:1fr;gap:12px}.nid-use .ti{font-size:21px}.nid-use a,.nid-use button{font-size:14px;padding:8px 13px}}"
+"@media(max-width:640px){.nid-use{padding:16px}.nid-use .top,.nid-use.many .top{grid-template-columns:1fr;gap:12px}.nid-use .pk{grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px}.nid-use .ti{font-size:21px}.nid-use a,.nid-use button{font-size:14px;padding:8px 13px}}"
 ].join('\n');
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
@@ -162,7 +175,7 @@ function nidLog(path,title,ev){
 function nidKey(el){
   var c=el.classList,h=el.getAttribute('href')||'';
   return c.contains('nat')?'share-chart':c.contains('cl')?'copy-link':c.contains('dl')?'download-chart':c.contains('csv')?'download-data':
-    c.contains('em')?'copy-embed':c.contains('cc')?'copy-credit':/reddit\.com/.test(h)?'reddit':/x\.com/.test(h)?'x':
+    c.contains('ci')?'copy-image':c.contains('em')?'copy-embed':c.contains('cc')?'copy-credit':/reddit\.com/.test(h)?'reddit':/x\.com/.test(h)?'x':
     /facebook\.com/.test(h)?'facebook':/linkedin\.com/.test(h)?'linkedin':/^mailto:/.test(h)?'email':'';
 }
 
@@ -172,66 +185,134 @@ function copy(btn,text,done){
   setTimeout(function(){btn.textContent=reset;},2200);
 }
 
-function useBox(){
-  var url=SITE+location.pathname.replace(/\/$/,''), t=document.title.split(' — ')[0];
-  var slug=location.pathname.replace(/\/$/,'').split('/').pop();
-  var img=chartUrl(), big=img?img+'?format=2500w':'', thumb=img?img+'?format=500w':'';
-  var u=encodeURIComponent(url), tt=encodeURIComponent(t);
-  var credit='Chart: Samuel W. Bennett, The News in Data ('+url.replace('https://www.','')+')';
-  var embed='<figure style="margin:0"><a href="'+url+'"><img src="'+(img?img+'?format=1500w':'')+'" alt="'+esc(t)+'" style="max-width:100%;height:auto"></a>'+
-            '<figcaption>Chart: <a href="'+url+'">The News in Data</a></figcaption></figure>';
-  var d=document.createElement('div'); d.className='nid-use';
-  d.innerHTML=
-   '<div class="top">'+(img?'<img class="th" src="'+thumb+'" alt="" loading="lazy">':'<span></span>')+
-   '<div><p class="ti">Use This Chart</p><p class="sb">Free to share, post or republish. Just credit The News in Data and link back to this story.</p></div></div>'+
-   '<div class="row"><span class="lbl">Share it</span>'+
-    '<button class="nat pr" type="button">Share chart</button>'+
-    '<a target="_blank" rel="noopener" href="https://www.reddit.com/submit?url='+u+'&title='+tt+'">Reddit</a>'+
-    '<a target="_blank" rel="noopener" href="https://x.com/intent/post?url='+u+'&text='+tt+'">X</a>'+
-    '<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+u+'">Facebook</a>'+
-    '<a target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url='+u+'">LinkedIn</a>'+
-    '<a href="mailto:?subject='+tt+'&body='+encodeURIComponent(t+'\n\n'+url)+'">Email</a>'+
-    '<button class="cl" type="button">Copy link</button></div>'+
-   '<div class="row"><span class="lbl">Use it</span>'+
-    (img?'<button class="dl" type="button">Download chart</button>':'')+
-    '<a class="csv" style="display:none" href="'+BASE.replace('/more/','/data/')+slug+'.csv" download>Download data (CSV)</a>'+
-    (img?'<button class="em" type="button">Copy embed code</button>':'')+
-    '<button class="cc" type="button">Copy credit line</button></div>'+
-   '<div class="cr">'+esc(credit)+'</div>';
+/* ---------- the charts in this story ----------
+   s/index.json, made by share/build.py, lists the charts that have their own share page. That page shows the chart in link
+   previews, then opens the story at it. A chart without one shares the story's link. */
+var SH='https://stories.thenewsindata.com/',IDX={},BLOBS={};
+var STORY=SITE+location.pathname.replace(/\/$/,''),SLUG=STORY.split('/').pop(),TITLE=document.title.split(' — ')[0];
+var CREDIT='Chart: Samuel W. Bennett, The News in Data ('+STORY.replace('https://www.','')+')';
+function srcOf(im){return im.getAttribute('data-src')||im.getAttribute('src')||im.currentSrc||'';}
+function abs(u){try{return new URL(u,location.href).href.replace(/^http:/,'https:');}catch(e){return '';}}
+function sized(u,w){return /squarespace/.test(u)?u.split('?')[0]+'?format='+w+'w':u;}
+/* the same rule as chart_name() in share/build.py: chiefs/chiefs-gap.png is chiefs-gap, fly/ntsb-rates.png is fly-ntsb-rates */
+function nameOf(u){u=abs(u).split('?')[0];if(u.indexOf(SH)!==0)return '';var p=u.slice(SH.length).replace(/\.\w+$/,'').split('/'),l=p.pop();return l.indexOf(p[0])===0?l:p.concat(l).join('-');}
+function isPhoto(im){var f=im.closest('figure,.sqs-block-image');return /upload\.wikimedia\.org|unsplash/.test(srcOf(im))||!!(f&&/Photo:|Photo by |Wikimedia Commons/.test(f.textContent));}
+function shown(c){return c.img&&document.contains(c.img)?c.img:null;}
 
-  d.addEventListener('click',function(ev){var el=ev.target.closest?ev.target.closest('a,button'):null;if(!el)return;var k=nidKey(el);if(k)nidLog('share/'+k+'/'+slug,k+': '+t,true);},true);
-  d.querySelector('.cl').onclick=function(){copy(this,url,'Link copied');};
-  d.querySelector('.cc').onclick=function(){copy(this,credit,'Credit copied');};
-  var em=d.querySelector('.em'); if(em)em.onclick=function(){copy(this,embed,'Embed copied');};
+function findCharts(){
+  var root=document.querySelector('.blog-item-content')||document.querySelector('article'),out=[],used=[],byBox={};if(!root)return out;
+  Object.keys(IDX).forEach(function(n){var e=IDX[n];if(e.s===SLUG&&e.b)(byBox[e.b]=byBox[e.b]||[]).push(n);});
+  [].forEach.call(root.querySelectorAll('img,[id^="nid-"]'),function(x){
+    if(x.closest('.nid-rel,.nid-more,.nid-use,.nie,.nig-story')||used.some(function(u){return u.contains(x);}))return;
+    if(x.tagName==='IMG'){
+      var s=srcOf(x);if(!s||/^data:|\.svg(\?|$)/.test(s)||isPhoto(x)||(x.offsetWidth&&x.offsetWidth<200))return;
+      var b=x.closest('figure')||x.closest('.sqs-block-image')||x.closest('[id^="nid-"]')||x;used.push(b);out.push({box:b,img:x,name:nameOf(s)});
+    }else{
+      var own=x.id.slice(4),names=byBox[x.id]||(IDX[own]&&IDX[own].s===SLUG?[own]:null);if(!names)return;used.push(x);
+      var ims=[].slice.call(x.querySelectorAll('img')),at=function(n){for(var k=0;k<ims.length;k++)if(nameOf(srcOf(ims[k]))===n)return k;return 99;};
+      names.slice().sort(function(a,b){return at(a)-at(b);}).forEach(function(n,k){out.push({box:k?null:x,name:n,img:ims[at(n)]});});
+    }
+  });
+  return out;
+}
+/* the picture to post or download: the one on the page now, or the still made for an interactive chart */
+function file(c){var im=shown(c),s=im?srcOf(im):'';if(/^(data|blob):/.test(s))s='';
+  if(s&&!(IDX[c.name]&&nameOf(s)===c.name))return abs(s);
+  return IDX[c.name]?SH+IDX[c.name].f:(s?abs(s):c.url||'');}
+function linkTo(c,via){var im=shown(c),n=im?nameOf(srcOf(im)):c.name;if(!IDX[n])n='';var u=n?SH+'s/'+n:STORY;
+  return via?u+'?utm_source='+via+'&utm_campaign=share-'+(n||'story'):u;}
+function fileName(c,b){return 'the-news-in-data-'+(c.name||SLUG)+(/jpe?g/.test(b.type)?'.jpg':'.png');}
+/* The CDN may answer with WebP; convert anything that isn't PNG/JPEG to PNG so it opens and posts everywhere. */
+function toPng(b,strict){
+  if((strict?/png/:/png|jpe?g/).test(b.type)||!window.createImageBitmap)return Promise.resolve(b);
+  return createImageBitmap(b).then(function(bm){var c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;
+    c.getContext('2d').drawImage(bm,0,0);return new Promise(function(res){c.toBlob(function(p){res(p||b);},'image/png');});});
+}
+function getBlob(c){var u=sized(file(c),2500);return BLOBS[u]||(BLOBS[u]=fetch(u).then(function(r){if(!r.ok)throw 0;return r.blob();}).then(toPng).catch(function(e){delete BLOBS[u];throw e;}));}
 
-  var blob=null;
-  /* The CDN may answer with WebP; convert anything that isn't PNG/JPEG to PNG so it opens and posts everywhere. */
-  function toPng(b){
-    if(/png|jpe?g/.test(b.type)||!window.createImageBitmap)return Promise.resolve(b);
-    return createImageBitmap(b).then(function(bm){var c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;
-      c.getContext('2d').drawImage(bm,0,0);return new Promise(function(res){c.toBlob(function(p){res(p||b);},'image/png');});});
-  }
-  function getBlob(){return blob?Promise.resolve(blob):fetch(big).then(function(r){if(!r.ok)throw 0;return r.blob();}).then(toPng).then(function(b){blob=b;return b;});}
-  function ext(b){return /jpe?g/.test(b.type)?'.jpg':'.png';}
-  var dl=d.querySelector('.dl');
-  if(dl)dl.onclick=function(){var b0=this;b0.textContent='Preparing…';
-    getBlob().then(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='the-news-in-data-'+slug+ext(b);
-      document.body.appendChild(a);a.click();a.remove();b0.textContent='Downloaded';},function(){window.open(big,'_blank');b0.textContent='Download chart';})
-    .then(function(){setTimeout(function(){b0.textContent='Download chart';},2200);});};
-
+/* Buttons that act on whichever chart get() returns at the time. */
+function wire(d,get){
+  function fill(){var c=get(),t=encodeURIComponent(TITLE),u=function(v){return encodeURIComponent(linkTo(c,v));},h={
+      reddit:'https://www.reddit.com/submit?type=LINK&url='+u('reddit')+'&title='+t, x:'https://x.com/intent/post?url='+u('x')+'&text='+t,
+      facebook:'https://www.facebook.com/sharer/sharer.php?u='+u('facebook'), linkedin:'https://www.linkedin.com/sharing/share-offsite/?url='+u('linkedin'),
+      email:'mailto:?subject='+t+'&body='+encodeURIComponent(TITLE+'\n\n'+linkTo(c,'email'))};
+    [].forEach.call(d.querySelectorAll('a[data-n]'),function(a){a.href=h[a.getAttribute('data-n')];});}
+  function on(cl,f){var b=d.querySelector('.'+cl);if(b)b.onclick=function(){f.call(this,get());};}
+  function say(b,t){var o=b.getAttribute('data-t')||b.textContent;b.setAttribute('data-t',o);b.textContent=t;clearTimeout(b.__t);b.__t=setTimeout(function(){b.textContent=o;},2200);}
+  fill();['pointerdown','focusin'].forEach(function(e){d.addEventListener(e,fill);});
+  on('cl',function(c){copy(this,linkTo(c),'Link copied');});
+  on('cc',function(){copy(this,CREDIT,'Credit copied');});
+  on('em',function(c){var u=linkTo(c),at=u===STORY?u:STORY+'#chart-'+u.split('/').pop();
+    copy(this,'<figure style="margin:0"><a href="'+at+'"><img src="'+sized(file(c),1500).split('?v=')[0]+'" alt="'+esc(TITLE)+'" style="max-width:100%;height:auto"></a><figcaption>Chart: <a href="'+STORY+'">The News in Data</a></figcaption></figure>','Embed copied');});
+  on('dl',function(c){var b0=this;say(b0,'Preparing…');getBlob(c).then(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fileName(c,b);
+      document.body.appendChild(a);a.click();a.remove();say(b0,'Downloaded');},function(){window.open(sized(file(c),2500),'_blank');});});
+  if(navigator.clipboard&&navigator.clipboard.write&&window.ClipboardItem)on('ci',function(c){var b0=this,png=getBlob(c).then(function(b){return toPng(b,true);});
+      navigator.clipboard.write([new ClipboardItem({'image/png':png})]).then(function(){say(b0,'Image copied');},function(){say(b0,'Use Download');});});
+  else{var ci=d.querySelector('.ci');if(ci)ci.remove();}
   /* Phones: share the chart image itself (Instagram, Messages, WhatsApp), with the link. */
-  if(navigator.share){d.classList.add('can');
-    d.querySelector('.nat').onclick=function(){
-      getBlob().then(function(b){var f=new File([b],'the-news-in-data-'+slug+ext(b),{type:b.type});
-        var data={title:t,text:t+' '+url,files:[f]};
-        if(navigator.canShare&&navigator.canShare(data))return navigator.share(data);
-        return navigator.share({title:t,url:url});
-      },function(){return navigator.share({title:t,url:url});}).catch(function(){});};}
+  if(navigator.share){d.classList.add('can');on('nat',function(c){var u=linkTo(c);
+      getBlob(c).then(function(b){var data={title:TITLE,text:TITLE+' '+u,files:[new File([b],fileName(c,b),{type:b.type})]};
+        return navigator.canShare&&navigator.canShare(data)?navigator.share(data):navigator.share({title:TITLE,url:u});
+      },function(){return navigator.share({title:TITLE,url:u});}).catch(function(){});});}
+  d.addEventListener('click',function(ev){var el=ev.target.closest?ev.target.closest('a,button'):null;if(!el)return;var k=nidKey(el);if(k)nidLog('share/'+k+'/'+SLUG,k+': '+TITLE,true);},true);
+  return fill;
+}
+var NETS='<a target="_blank" rel="noopener" data-n="reddit">Reddit</a><a target="_blank" rel="noopener" data-n="x">X</a><a target="_blank" rel="noopener" data-n="facebook">Facebook</a><a target="_blank" rel="noopener" data-n="linkedin">LinkedIn</a><a data-n="email">Email</a><button class="cl" type="button">Copy link</button>';
 
+/* The box at the end of the story. It starts with the featured image and gains the picker once the charts are known. */
+function useBox(){
+  var one={name:'',url:chartUrl()},list=[one],cur=0,d=document.createElement('div');d.className='nid-use';
+  d.innerHTML='<div class="top"><img class="th" alt="" loading="lazy"><div><p class="ti">Use This Chart</p><p class="sb">Free to share, post or republish. Just credit The News in Data and link back to this story.</p></div></div>'+
+   '<div class="row"><span class="lbl">Share it</span><button class="nat pr" type="button">Share chart</button>'+NETS+'</div>'+
+   '<div class="row"><span class="lbl">Use it</span><button class="dl" type="button">Download chart</button><button class="ci" type="button">Copy image</button>'+
+   '<a class="csv" style="display:none" href="'+BASE.replace('/more/','/data/')+SLUG+'.csv" download>Download data (CSV)</a><button class="em" type="button">Copy embed code</button><button class="cc" type="button">Copy credit line</button></div>'+
+   '<div class="cr">'+esc(CREDIT)+'</div>';
+  var fill=wire(d,function(){return list[cur];}),th=d.querySelector('.th');
+  function pick(k){cur=k;var f=file(list[k]);th.src=sized(f,750);th.style.display=f?'':'none';fill();
+    [].forEach.call(d.querySelectorAll('.pk button'),function(b,i){b.setAttribute('aria-pressed',i===k);});}
+  pick(0);
+  d.pickChart=function(c){var k=list.indexOf(c);if(k>-1)pick(k);d.scrollIntoView({behavior:'smooth',block:'center'});};
+  d.setCharts=function(cs){if(!cs.length)return;list=cs;
+    if(cs.length>1){d.classList.add('many');d.querySelector('.ti').textContent='Use These Charts';
+      d.querySelector('.sb').textContent='Pick any chart from this story. It’s free to share, post or republish. Just credit The News in Data and link back to this story.';
+      var pk=document.createElement('div');pk.className='pk';pk.setAttribute('role','group');pk.setAttribute('aria-label','Charts in this story');
+      cs.forEach(function(c,k){var b=document.createElement('button'),im=shown(c),t=document.createElement('img');b.type='button';b.setAttribute('aria-label','Chart '+(k+1)+' of '+cs.length+(im&&im.alt?': '+im.alt:''));
+        t.loading='lazy';t.alt='';t.src=sized(file(c),500);b.appendChild(t);b.onclick=function(){pick(k);};pk.appendChild(b);});
+      d.querySelector('.top').insertAdjacentElement('afterend',pk);}
+    pick(0);};
   /* Show the data button only when a CSV has been published for this story. */
   var csv=d.querySelector('.csv');
   fetch(csv.href,{method:'HEAD'}).then(function(r){if(r.ok)csv.style.display='';}).catch(function(){});
   return d;
+}
+
+/* The small link under a chart. */
+function chartLink(c,box){
+  var d=document.createElement('div'),id='nid-mini-'+(c.name||Math.random().toString(36).slice(2,7));d.className='nid-use nid-mini';
+  d.innerHTML='<button class="o" type="button" aria-expanded="false" aria-controls="'+id+'"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10V1.8M4.8 4.8 8 1.6l3.2 3.2M3 8v5.4h10V8"/></svg>Share this chart</button>'+
+   '<div class="p" id="'+id+'" hidden><button class="nat pr" type="button">Share chart</button>'+NETS+'<button class="ci" type="button">Copy image</button><button class="dl" type="button">Download</button><button class="mo" type="button">Embed</button></div>';
+  wire(d,function(){return c;});
+  var o=d.querySelector('.o'),p=d.querySelector('.p');
+  o.onclick=function(){p.hidden=!p.hidden;o.setAttribute('aria-expanded',!p.hidden);};
+  d.querySelector('.mo').onclick=function(){box.pickChart(c);};
+  var b=c.box;
+  if(b.tagName==='FIGURE')b.appendChild(d);
+  else{b.parentNode.insertBefore(d,b.nextSibling);
+    var mb=parseFloat(getComputedStyle(b).marginBottom)||0,fit=function(){d.style.maxWidth=Math.max(b.offsetWidth,260)+'px';d.style.marginTop='0px';
+      d.style.marginTop=(4-(d.getBoundingClientRect().top-b.getBoundingClientRect().bottom))+'px';};
+    d.style.marginBottom=Math.max(mb-10,14)+'px';fit();setTimeout(fit,1500);setTimeout(fit,4000);window.addEventListener('resize',fit);}
+}
+
+/* #chart-chiefs-gap opens the story at that chart. The first chart stays at the top, where the headline explains it. */
+function jump(cs){
+  var m=location.hash.match(/^#chart-([\w-]+)/),k=-1;if(!m)return;cs.forEach(function(c,i){if(c.name===m[1]&&k<0)k=i;});if(k<1)return;
+  var c=cs[k];while(!c.box&&k>0)c=cs[--k];var stop=false;['wheel','touchstart','keydown','mousedown'].forEach(function(e){addEventListener(e,function(){stop=true;},{once:true,passive:true});});
+  [150,900,2200,4200].forEach(function(t){setTimeout(function(){if(!stop&&c.box)window.scrollTo(0,c.box.getBoundingClientRect().top+window.pageYOffset-90);},t);});
+}
+function start(box){
+  var done=false;function go(j){if(done)return;done=true;IDX=j||{};
+    var cs=findCharts();box.setCharts(cs);cs.forEach(function(c){if(c.box)chartLink(c,box);});jump(cs);}
+  fetch(SH+'s/index.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(go,function(){go({});});setTimeout(function(){go({});},4000);
 }
 
 function cards(el,feed){
@@ -273,7 +354,7 @@ if(all.some(function(e){return !e.hasAttribute('data-inject');})){
 var els=[].slice.call(document.querySelectorAll('.nid-more[data-auto]')).filter(function(e){return !e.getAttribute('data-done');});
 if(!els.length)return;
 els.forEach(function(e){e.setAttribute('data-done','1');
-  if(e.getAttribute('data-share')!=='0')e.parentNode.insertBefore(useBox(),e);});
+  if(e.getAttribute('data-share')!=='0'){var b=useBox();e.parentNode.insertBefore(b,e);start(b);}});
 fetch('/stories?format=json',{credentials:'same-origin'}).then(function(r){return r.json();})
  .then(function(j){els.forEach(function(e){cards(e,j.items||[]);});})
  .catch(function(){els.forEach(function(e){cards(e,null);});});

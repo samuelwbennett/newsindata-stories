@@ -66,7 +66,7 @@ function bars(box,title,dek,rows,max,hiIdx){
  seen(svg,function(){bs.forEach(function(b,i){setTimeout(function(){b[0].style.transition='width .55s';b[0].setAttribute('width',b[2]);b[1].style.transition='opacity .3s .4s';b[1].setAttribute('opacity',1);},i*70);});});
  src(box,SRCI);
 }
-function cope(box){bars(box,'70% Avoided Going Outside In The Hottest Part Of The Day','What U.S. adults did this summer to deal with high temperatures',[['Avoided outdoor activities in the hottest hours',70],['Changed their work routine',15],['Canceled a trip or outing',11],['Left the area to escape the heat',9],['Went to a cooling center',4],['None of these',23,'#c5cec9']],100,0);}
+function cope(box){bars(box,'70% Avoided Going Outside In The Hottest Part Of The Day','What U.S. adults did this summer to deal with high temperatures',[['Avoided the hottest hours',70],['Changed their work routine',15],['Canceled a trip or outing',11],['Left to escape the heat',9],['Went to a cooling center',4],['None of these',23,'#c5cec9']],100,0);}
 function party(box){
  var narrow=box.clientWidth<520;
  frame(box,'Democrats And Republicans Split On Heat And Climate','Share of each party who say...');

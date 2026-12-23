@@ -148,7 +148,7 @@ function storyCard(){
   if(document.querySelector('.nig-story'))return true;
   var slug=m[1], own=Object.keys(REELS).filter(function(k){return REELS[k].s===slug;});
   var keys=own.length?own:['luka','solar','midterms','travel'];
-  var before=document.querySelector('.nid-use')||document.querySelector('.nid-more');
+  var before=document.querySelector('.nid-use:not(.nid-mini)')||document.querySelector('.nid-more');
   var art=document.querySelector('.blog-item-content-wrapper, article .blog-item-content, article');
   if(!before&&!art)return false;
   css();

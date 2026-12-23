@@ -122,7 +122,7 @@ function story(){
   var m=location.pathname.match(/^\/stories\/([^\/?#]+)/); if(!m)return false;
   if(document.querySelector('.nyt-story'))return true;
   var slug=m[1], own=YT.filter(function(v){return v.s===slug;})[0], v=own||YT[0];
-  var before=document.querySelector('.nig-story')||document.querySelector('.nid-use')||document.querySelector('.nid-more');
+  var before=document.querySelector('.nig-story')||document.querySelector('.nid-use:not(.nid-mini)')||document.querySelector('.nid-more');
   if(!before&&tries<12)return false;
   var art=document.querySelector('.blog-item-content-wrapper, article .blog-item-content, article');
   if(!before&&!art)return false;
