@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "penalties-favor-mahomes-chiefs-only-in-the-playoffs",
+   "title": "Penalties Favor Mahomes’ Chiefs Only In The Playoffs",
+   "section": "Sports",
+   "image": "https://stories.thenewsindata.com/chiefs/chiefs-lead.png"
+  },
   {
    "slug": "your-odds-of-a-white-christmas",
    "title": "Only 30% Of The Lower 48 Is Likely To Have A White Christmas",
@@ -705,8 +711,14 @@
    "image": "https://images.squarespace-cdn.com/content/v1/6aca5c2deb6b5d250c28f6f6/1791648963697-RPBWS34PUSABUZNAPWYU/image.png"
   }
  ],
- "pin": {
-  "slug": "your-odds-of-a-white-christmas",
-  "until": "2026-12-26T00:00:00-07:00"
- }
+ "pin": [
+  {
+   "slug": "penalties-favor-mahomes-chiefs-only-in-the-playoffs",
+   "until": "2026-12-24T00:00:00-07:00"
+  },
+  {
+   "slug": "your-odds-of-a-white-christmas",
+   "until": "2026-12-26T00:00:00-07:00"
+  }
+ ]
 }

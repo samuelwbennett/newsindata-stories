@@ -49,8 +49,9 @@ window.__nidHero=Promise.all([getJSON('/stories?format=json',{credentials:'same-
   var cands=items.filter(function(i){return map[i.urlId]&&SKIP.indexOf(map[i.urlId])<0;}).slice(0,POOL+3);
   if(!cands.length)throw 0;
   var pick=(Date.now()-cands[0].publishOn<864e5)?0:(dayKey()%Math.min(POOL,cands.length));
-  /* PIN: set "pin":{"slug":"...","until":"YYYY-MM-DDTHH:MM:SS-07:00"} in more/stories.json to hold a story as the hero */
-  var pin=a[1].pin;if(pin&&pin.slug&&map[pin.slug]&&(!pin.until||Date.now()<Date.parse(pin.until))){
+  /* PIN: set "pin":{"slug":"...","until":"YYYY-MM-DDTHH:MM:SS-07:00"} in more/stories.json to hold a story as the hero.
+     It can also be a list of those; the first one that is published and hasn't expired is used, so pins can follow one another. */
+  var pin=[].concat(a[1].pin||[]).filter(function(p){return p&&p.slug&&map[p.slug]&&(!p.until||Date.now()<Date.parse(p.until))&&items.some(function(i){return i.urlId===p.slug;});})[0];if(pin){
     var pi=-1;cands.forEach(function(c,k){if(c.urlId===pin.slug)pi=k;});
     if(pi<0){var it=items.filter(function(i){return i.urlId===pin.slug;})[0];if(it){cands.unshift(it);pi=0;}}
     if(pi>=0)pick=pi;}
