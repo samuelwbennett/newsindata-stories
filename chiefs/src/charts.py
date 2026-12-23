@@ -112,6 +112,19 @@ def answer():
         fig.text(c, 1 - (top - .45) / H, name, ha="center", va="center", fontsize=17, fontweight="bold", color=INK); fig.text(c, 1 - (top - .17) / H, verdict, ha="center", va="center", fontsize=14, fontweight="bold", color=GREEN)
     b = top + rh * 17 + .55; lines(fig, .767, b, "The Chiefs’ playoff edge\ncovers only 21 games. With\nfair referees, luck alone would\nput some team this far\nahead 37% of the time.", 14.5, .245, ha="center", color=INK)
     lines(fig, .767, b + 1.5, "Playoff ranking includes teams\nwith at least five games.", 11.8, .19, ha="center", color=MUTED); save(fig, "chiefs-answer")
+def answer_phone():
+    """The same figure for phone screens: bigger type, taller rows."""
+    rh = .3; H = 3.02 + rh * 32 + .2; fig = fig_(H); fig.text(.5, 1 - .22 / H, TITLE, ha="center", va="top", fontsize=34, fontweight="bold", color=INK, linespacing=1.04)
+    lines(fig, .5, 1.6, "Net points per game from flags since 2018,\nwhen Mahomes became the starter", 19.5, .3, ha="center", color=MUTED); top = 3.02
+    for key, x, w, x0, x1, name, verdict in (("reg", .01, .44, -3.55, 3.0, "Regular Season", "29th of 32 teams"), ("po", .455, .54, -4.6, 3.44, "Playoffs", "3rd of 17 teams")):
+        d = A[key]; n = len(d); ax = axat(fig, x, top, w, rh * n); bare(ax); ax.set_xlim(x0, x1); ax.set_ylim(n - .5, -.5)
+        for i, (t, v, g) in enumerate(d):
+            m = t == "KC"; c = GREEN if m else INK; k = dict(va="center_baseline", fontweight="bold" if m else "normal"); up = v > 0; ax.barh(i, v, .74, color=GREEN if m else GRAY, zorder=3)
+            ax.text(-.15 if up else .15, i, N[t], ha="right" if up else "left", fontsize=20.5 if m else 18, color=c, **k); ax.text(v + (.12 if up else -.12), i, sg(v), ha="left" if up else "right", fontsize=20.5 if m else 16.5, color=GREEN if m else MUTED, **k)
+        ax.plot([0, 0], [-.5, n - .5], color="black", lw=2.6, zorder=4); c = x + w * -x0 / (x1 - x0)
+        fig.text(c, 1 - (top - .56) / H, name, ha="center", va="center", fontsize=23, fontweight="bold", color=INK); fig.text(c, 1 - (top - .2) / H, verdict, ha="center", va="center", fontsize=19.5, fontweight="bold", color=GREEN)
+    b = top + rh * 17 + .75; lines(fig, .74, b, "The Chiefs’ playoff\nedge covers only 21\ngames. With fair refs,\nluck alone would put\nsome team this far\nahead 37% of the time.", 20.5, .36, ha="center", color=INK)
+    lines(fig, .74, b + 2.3, "Playoff ranking includes\nteams with at least\nfive games.", 16.5, .28, ha="center", color=MUTED); save(fig, "chiefs-answer-phone")
 def wide():
     """The same answer at link-preview size."""
     H = 628 / 150; fig = plt.figure(figsize=(8, H), dpi=DPI, facecolor="white"); fig.text(.5, 1 - .17 / H, "Penalties Favor The Chiefs Only In The Playoffs", ha="center", va="top", fontsize=23, fontweight="bold", color=INK)
@@ -165,5 +178,5 @@ def seasons():
             fig.savefig("s/_.png", dpi=DPI, facecolor="white"); Image.open("s/_.png").convert("RGB").quantize(48, dither=0).save(f"s/{k}.png"); [t.remove() for t in tmp]
         plt.close(fig)
     os.remove("s/_.png"); print(len(todo), "season images")
-ALL = dict(answer=answer, wide=wide, five=five, grid=lambda: (grid(False), grid(True), json.dump(GJ, open("games.json", "w"), ensure_ascii=False, separators=(",", ":"))), ten=ten, rough=rough, ints=ints, playoffs=po, uncalled=uncalled, searches=search, seasons=seasons)
+ALL = dict(answer=answer, phone=answer_phone, wide=wide, five=five, grid=lambda: (grid(False), grid(True), json.dump(GJ, open("games.json", "w"), ensure_ascii=False, separators=(",", ":"))), ten=ten, rough=rough, ints=ints, playoffs=po, uncalled=uncalled, searches=search, seasons=seasons)
 for k in ONLY or ALL: ALL[k]()
