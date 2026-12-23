@@ -4,7 +4,7 @@
    #nid-kc-seasons pick a team or quarterback and swap in its image
    Without it, both blocks still show their charts. */
 (function(){
-var BASE='https://stories.thenewsindata.com/chiefs/',V='2';
+var BASE='https://stories.thenewsindata.com/chiefs/',V='3';
 if(window.__nidKC)return;window.__nidKC=1;
 var me=document.currentScript;if(me&&/^(http:\/\/(127|localhost)|file:)/.test(me.src))BASE=me.src.replace(/embed\.js.*$/,'');
 var G='#007a55',DK='#2f3b35',F='"Times New Roman",Times,serif';
