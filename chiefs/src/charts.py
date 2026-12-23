@@ -6,7 +6,7 @@ import numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
-from matplotlib.colors import LinearSegmentedColormap, Normalize
+from matplotlib.colors import LinearSegmentedColormap, Normalize, to_rgb
 from matplotlib.cm import ScalarMappable
 plt.rcParams["font.family"] = "Liberation Serif"
 GREEN, INK, MUTED, DK, GRAY, FAINT, LG = "#007a55", "#13241b", "#5f7268", "#2f3b35", "#c5cec9", "#eef1ef", "#9fcdb9"
@@ -26,7 +26,15 @@ def note(fig, t, yb=.2): fig.text(.5, yb / fig.get_figheight(), t, ha="center", 
 def lines(fig, x, y, t, fs, gap, **k):
     """Text block with even line spacing; y and gap in inches from the top."""
     for i, r in enumerate(t.split("\n")): fig.text(x, 1 - (y + i * gap) / fig.get_figheight(), r, va="baseline", fontsize=fs, **k)
-def save(fig, n): fig.savefig(f"{OUT}/{n}.png", dpi=DPI, facecolor="white"); plt.close(fig)
+def save(fig, n, dpi=DPI): fig.savefig(f"{OUT}/{n}.png", dpi=dpi, facecolor="white"); plt.close(fig)
+
+def tc(c):
+    """White or dark text, whichever reads better on color c."""
+    L = lambda k: sum(w * (x / 12.92 if x <= .03928 else ((x + .055) / 1.055) ** 2.4) for w, x in zip((.2126, .7152, .0722), to_rgb(k))); a = L(c) + .05; return "white" if 1.25 * 1.05 / a > a / (L(INK) + .05) else INK
+
+def ink(v):
+    """Text color inside a heat map square, set by the rounded number so equal numbers match."""
+    return "white" if round(abs(v)) >= 8 else INK
 
 def ten():
     rows = [("Pass interference erased a Chiefs interception", "Oct. 6, 2025, at Jaguars", -63), ("Pass interference on fourth-and-16", "Sept. 15, 2024, vs. Bengals", 54), ("Offside on Kadarius Toney erased a touchdown", "Dec. 10, 2023, vs. Bills", -43), ("Pass interference on fourth-and-9", "Sept. 26, 2021, vs. Chargers", -41),
@@ -96,33 +104,9 @@ def search():
 
 SJ = json.load(open("seasons.json")); N = SJ["nick"]; GJ = json.load(open("games.json"))
 sg = lambda v, d=1: ("+" if round(v, d) > 0 else "−" if round(v, d) < 0 else "") + f"{abs(v):.{d}f}"
-TITLE = "Penalties Help The Chiefs At Home\nAnd Hurt Them On The Road"; RANK = "The Chiefs Rank 29th In The Regular\nSeason And 3rd In The Playoffs"
+RANK = "The Chiefs Rank 29th In The Regular\nSeason And 3rd In The Playoffs"
+CM = LinearSegmentedColormap.from_list("flags", ["#2f3b35", "#8a9690", "#f3f5f4", "#5fb18f", "#00543b"]); NM = Normalize(-12, 12)
 K4 = [("Regular season at home", "reg_home"), ("Regular season on the road", "reg_road"), ("Playoffs at home", "po_home"), ("Playoffs elsewhere", "po_else")]
-def four(ax, f1, f2, f3, lo, hi):
-    """The Chiefs in four settings. Label sits on the empty side of the zero line."""
-    ax.set_xlim(lo, hi); ax.set_ylim(4.12, -.5); bare(ax)
-    for y, (a, k) in zip((0, 1, 2.45, 3.45), K4):
-        v, n = Q["kc"][k][:2]; up = v > 0; c = GREEN if up else DK; ha = "right" if up else "left"; x = -.16 if up else .16
-        ax.barh(y, v, .62, color=c, zorder=3); ax.text(v + (.13 if up else -.13), y, sg(v), ha="left" if up else "right", va="center", fontsize=f1, fontweight="bold", color=c); ax.text(x, y - .02, a, ha=ha, va="bottom", fontsize=f2, fontweight="bold", color=INK); ax.text(x, y + .04, f"{n} games", ha=ha, va="top", fontsize=f3, color=MUTED)
-    for u, w in ((-.48, 1.48), (1.97, 3.93)): ax.plot([0, 0], [u, w], color="black", lw=2.4, zorder=4)
-def gaps(ax, names, f1, f2):
-    """Home minus road for every team."""
-    d = Q["gap"]; assert d[0][0] == "KC"; ax.set_xlim(-.7, 31.7); bare(ax); ax.bar(range(32), [v for _, v in d], .74, color=[GREEN if t == "KC" else GRAY for t, _ in d], zorder=3); ax.plot([-.7, 31.7], [0, 0], color="black", lw=2.2, zorder=4)
-    if names:
-        for i, (t, v) in enumerate(d): m = t == "KC"; ax.text(i, -.12 if v > -.03 else v - .12, N[t], rotation=90, ha="center", va="top", fontsize=names * (1.12 if m else 1), fontweight="bold" if m else "normal", color=GREEN if m else INK, clip_on=False)
-    ax.text(.62, d[0][1] - .02, f"Chiefs {sg(d[0][1])}", ha="left", va="top", fontsize=f1, fontweight="bold", color=GREEN); ax.text(1.55, d[1][1] + .1, f"{N[d[1][0]]} {sg(d[1][1])}", ha="left", va="bottom", fontsize=f2, color=MUTED)
-def answer():
-    """The one figure: do flags favor the Chiefs? It depends where they play, more than for any other team."""
-    H = 9.0; fig = fig_(H); fig.text(.5, 1 - .24 / H, TITLE, ha="center", va="top", fontsize=24, fontweight="bold", color=INK, linespacing=1.05)
-    lines(fig, .5, 1.24, "Net points per game the Chiefs have gained or lost from flags\nsince Patrick Mahomes became the starter in 2018", 13.5, .215, ha="center", color=MUTED); four(axat(fig, .05, 1.85, .9, 3.05), 20, 14.5, 12.5, -5.2, 4.6)
-    lines(fig, .5, 5.43, "The Gap Between Home And Road Is The NFL’s Widest", 16, .2, ha="center", fontweight="bold", color=INK); lines(fig, .5, 5.7, "Home minus road, points per game, every team’s regular seasons since 2018", 12.6, .2, ha="center", color=MUTED); ax = axat(fig, .05, 5.86, .905, 2.05); gaps(ax, 11.5, 16, 13); ax.set_ylim(-1.0, 4.0); save(fig, "chiefs-answer")
-def answer_phone():
-    H = 9.6; fig = fig_(H); fig.text(.5, 1 - .22 / H, TITLE, ha="center", va="top", fontsize=30, fontweight="bold", color=INK, linespacing=1.04); lines(fig, .5, 1.45, "Net points per game from flags since\n2018, when Mahomes became the starter", 19, .3, ha="center", color=MUTED)
-    four(axat(fig, .015, 2.1, .97, 4.05), 28, 18, 17, -5.0, 5.35); lines(fig, .5, 6.78, "The NFL’s Widest Home-Road Gap", 23, .3, ha="center", fontweight="bold", color=INK); lines(fig, .5, 7.12, "Home minus road, points per game, all 32 teams", 17.5, .3, ha="center", color=MUTED); ax = axat(fig, .04, 7.3, .92, 2.1); gaps(ax, 0, 25, 19); ax.set_ylim(-1.05, 4.05); save(fig, "chiefs-answer-phone")
-def wide():
-    """The same answer at link-preview size."""
-    H = 628 / 150; fig = plt.figure(figsize=(8, H), dpi=DPI, facecolor="white"); fig.text(.5, 1 - .17 / H, TITLE.replace("\n", " "), ha="center", va="top", fontsize=19, fontweight="bold", color=INK); four(axat(fig, .01, .82, .56, 3.1), 18, 12.2, 11, -5.7, 4.7)
-    lines(fig, .785, 1.06, "Home Minus Road, All 32 Teams", 14, .2, ha="center", fontweight="bold", color=INK); ax = axat(fig, .6, 1.2, .37, 2.35); gaps(ax, 0, 17, 13.5); ax.set_ylim(-1.05, 4.05); lines(fig, .785, 3.86, "Points per game from flags since 2018", 12, .2, ha="center", color=MUTED); save(fig, "chiefs-lead")
 def rank():
     """Every team, regular season and playoffs, on one scale."""
     H = 9.0; fig = fig_(H); fig.text(.5, 1 - .26 / H, RANK, ha="center", va="top", fontsize=23, fontweight="bold", color=INK, linespacing=1.05)
@@ -151,38 +135,74 @@ def rank_phone():
         fig.text(c, 1 - (top - .56) / H, name, ha="center", va="center", fontsize=23, fontweight="bold", color=INK); fig.text(c, 1 - (top - .2) / H, verdict, ha="center", va="center", fontsize=19.5, fontweight="bold", color=GREEN)
     b = top + rh * 17 + .75; lines(fig, .74, b, "The Chiefs played\n14 of their 21 playoff\ngames at home. By\nchance alone, some\nteam would be this far\nahead 37% of the time.", 20.5, .36, ha="center", color=INK)
     lines(fig, .74, b + 2.3, "Playoff ranking includes\nteams with at least\nfive games.", 16.5, .28, ha="center", color=MUTED); save(fig, "chiefs-rank-phone")
-def five():
-    """Same split on five ways of counting."""
-    H = 8.1; fig = fig_(H); y = head(fig, "The Split Holds On Five Ways\nOf Counting Penalties", "The Chiefs among NFL teams since 2018. Each gray dot is a team,\nand dots farther right mean flags helped that team more.")
-    T = {(t["sec"], t["name"]): t for t in A["tests"]}; rows = [("Points from all flags", "Points from\nall flags"), ("Flag count", "Number\nof flags"), ("Penalty yards", "Penalty\nyards"), ("Judgment calls", "Judgment\ncalls"), ("Late flags in close games", "Late flags in\nclose games")]; rh = .455; top = y + .32
-    for sec, lab in (("reg", "Regular Season"), ("po", "Playoffs")):
-        ax = axat(fig, .235, top + .18, .565, rh * 5); bare(ax); ax.set_xlim(-3.1, 3.1); ax.set_ylim(4.5, -.5); ax.plot([0, 0], [-.5, 4.5], color="black", lw=2.2, zorder=2); fig.text(.235 + .565 / 2, 1 - (top - .02) / H, lab, ha="center", va="center", fontsize=17, fontweight="bold", color=INK)
-        for i, (k, nm) in enumerate(rows):
-            t = T[(sec, k)]; r = t["rank"]; o = {1: "1st", 2: "2nd", 3: "3rd", 23: "23rd", 32: "32nd"}.get(r, f"{r}th"); ax.plot([-3.1, 3.1], [i, i], color="#dfe5e2", lw=1.4, zorder=1); ax.scatter(np.clip(t["others"], -3, 3), [i] * len(t["others"]), s=58, color=GRAY, edgecolor="#8f9d96", lw=.8, zorder=3); ax.scatter(t["z"], i, s=260, color=GREEN, edgecolor="white", lw=1.6, zorder=5)
-            lines(fig, .235 - .02, top + .18 + rh * (i + .5) - .035, nm, 13.2, .185, ha="right", fontweight="bold", color=INK); ax.text(3.32, i, f"{o} of {t['n']}", ha="left", va="center", fontsize=14, fontweight="bold", color=GREEN)
-        if sec == "reg": fig.text(.235, 1 - (top - .02) / H, "Hurt more", ha="left", va="center", fontsize=13, color=MUTED, style="italic"); fig.text(.8, 1 - (top - .02) / H, "Helped more", ha="right", va="center", fontsize=13, color=MUTED, style="italic")
-        top += rh * 5 + .66
-    save(fig, "chiefs-five")
-CM = LinearSegmentedColormap.from_list("flags", ["#2f3b35", "#8a9690", "#f3f5f4", "#5fb18f", "#00543b"]); NM = Normalize(-12, 12)
-def grid(phone):
-    """Heat map of every start: home games, games away from Arrowhead, playoffs. The page lays an invisible tap layer over it, so positions go into games.json."""
-    G = GJ["games"]; ys = sorted({g[1] for g in G}); blk = lambda g: 2 if g[2] > 18 else (0 if g[3] == 1 else 1); cnt = {}; pos = []
-    for g in G:
-        b = blk(g)
-        if b == 2: pos.append((2, g[2] - 19)); continue
-        cnt[(g[1], b)] = cnt.get((g[1], b), 0) + 1; pos.append((b, cnt[(g[1], b)] - 1))
-    n0, n1 = (max(c for b, c in pos if b == q) + 1 for q in (0, 1)); PG = .8; off = (0, n0 + PG, n0 + n1 + 2 * PG); cols = off[2] + 4; X = [off[b] + c for b, c in pos]; x0, wid = (.075, .915) if not phone else (.1, .89); u = wid * W / cols; rh = u * (.92 if not phone else 1.4); H = 1.72 + rh * len(ys) + 1.36 + (.1 if phone else 0)
-    fig = fig_(H); y = head(fig, "What Flags Were Worth In Every Mahomes Start", "Net points the Chiefs gained (green) or lost (gray) from penalties", fs=19.5); top = y + .62; ax = axat(fig, x0, top, wid, rh * len(ys)); bare(ax); ax.set_xlim(0, cols); ax.set_ylim(len(ys), 0)
-    for g, x in zip(G, X):
-        r, v = ys.index(g[1]), g[7]; ax.add_patch(Rectangle((x, r), 1, 1, facecolor=CM(NM(v)), edgecolor="white", lw=1.6))
-        if not phone: s = f"{abs(v):.0f}"; ax.text(x + .5, r + .52, "0" if s == "0" else ("+" if v > 0 else "−") + s, ha="center", va="center", fontsize=10.4 if abs(v) >= 9.5 else 11.4, color="white" if abs(v) > 5.5 else INK)
+def grid():
+    """Heat map of every start, for the page on wide screens: home games, games away from Arrowhead, playoffs."""
+    ys, B, av = blocks(); n0, n1 = (max(c for _, c, _ in B[q]) + 1 for q in (0, 1)); PG = .8; off = (0, n0 + PG, n0 + n1 + 2 * PG); cols = off[2] + 4; x0, wid = .075, .915; u = wid * W / cols; rh = u * .92; R = len(ys); H = 3.08 + rh * R
+    fig = fig_(H); y = head(fig, "What Flags Were Worth In Every Mahomes Start", "Net points the Chiefs gained (green) or lost (gray) from penalties", fs=19.5); top = y + .62; ax = axat(fig, x0, top, wid, rh * R); bare(ax); ax.set_xlim(0, cols); ax.set_ylim(R, 0); f = lambda q: x0 + wid * q / cols; b0 = top + rh * R; ly = 1 - (top - .1) / H
+    for b in range(3):
+        for r, c, v in B[b]: x = off[b] + c; ax.add_patch(Rectangle((x, r), 1, 1, facecolor=CM(NM(v)), edgecolor="white", lw=1.6)); ax.text(x + .5, r + .52, num(v), ha="center", va="center", fontsize=10.4 if abs(v) >= 9.5 else 11.4, color=ink(v))
     for i, k in enumerate(ys): ax.text(-.2, i + .52, str(k), ha="right", va="center", fontsize=13.5, fontweight="bold", color=INK)
-    for k, n in enumerate(("WC", "Div", "Conf", "SB")): ax.text(off[2] + k + .5, -.12, n, ha="center", va="bottom", fontsize=10, color=MUTED)
-    f = lambda q: x0 + wid * q / cols; b0 = top + rh * len(ys); mid = (off[0] + n0 / 2, off[1] + n1 / 2, off[2] + 2); av = [np.mean([g[7] for g, p in zip(G, pos) if p[0] == q]) for q in range(3)]; ct = [sum(p[0] == q for p in pos) for q in range(3)]
-    for c, n, v, m in zip(mid, ("At Arrowhead", "Away From Arrowhead", "Playoffs"), av, ct):
-        fig.text(f(c), 1 - (top - (.12 if n != "Playoffs" else .33)) / H, n, ha="center", va="bottom", fontsize=14.5, fontweight="bold", color=INK); fig.text(f(c), 1 - (b0 + .12) / H, sg(v) + (" a game" if n != "Playoffs" else ""), ha="center", va="top", fontsize=19 if not phone else 20, fontweight="bold", color=GREEN if v > 0 else DK); fig.text(f(c), 1 - (b0 + .45) / H, f"{m} games", ha="center", va="top", fontsize=12.5 if not phone else 14, color=MUTED)
-    b = b0 + .84; cx = fig.add_axes([f(3), 1 - (b + .18) / H, f(cols - 3) - f(3), .18 / H]); cb = fig.colorbar(ScalarMappable(NM, CM), cax=cx, orientation="horizontal", ticks=[-12, -6, 0, 6, 12]); cb.ax.set_xticklabels(["−12 points", "−6", "0", "+6", "+12 points"], fontsize=12, fontweight="bold", color=INK); cb.outline.set_linewidth(1.6); cb.ax.tick_params(width=1.6, length=4)
-    GJ["col"] = [round(x, 3) for x in X]; GJ["cols"] = round(cols, 3); GJ.setdefault("geo", {})["m" if phone else "d"] = [round(v, 5) for v in (x0, top / H, wid, rh * len(ys) / H)]; print("grid averages", [round(float(v), 2) for v in av], ct); save(fig, "chiefs-grid" + ("-phone" if phone else ""))
+    for k, n in enumerate(("WC", "Div", "Conf", "SB")): fig.text(f(off[2] + k + .5), ly, n, ha="center", va="baseline", fontsize=9.6, color=MUTED)
+    for b, (c, n) in enumerate(((n0 / 2, "At Arrowhead"), (off[1] + n1 / 2, "Away From Arrowhead"), (off[2] + 2, "Playoffs"))):
+        if b < 2: fig.text(f(c), ly, "Regular season", ha="center", va="baseline", fontsize=12.5, color=MUTED)
+        fig.text(f(c), 1 - (top - .33) / H, n, ha="center", va="baseline", fontsize=14.5, fontweight="bold", color=INK); fig.text(f(c), 1 - (b0 + .12) / H, sg(av[b]) + (" a game" if b < 2 else ""), ha="center", va="top", fontsize=19, fontweight="bold", color=GREEN if av[b] > 0 else DK); fig.text(f(c), 1 - (b0 + .45) / H, f"{len(B[b])} games", ha="center", va="top", fontsize=12.5, color=MUTED)
+    b = b0 + .84; key(fig, [f(3), 1 - (b + .18) / H, f(cols - 3) - f(3), .18 / H]); put("d", [(b, r, c, f(off[b] + c), (top + r * rh) / H) for b in range(3) for r, c, _ in B[b]], u / W, rh / H); print("grid averages", [round(float(v), 2) for v in av], [len(q) for q in B]); save(fig, "chiefs-grid", 225)
+def num(v): t = f"{abs(v):.0f}"; return "0" if t == "0" else ("+" if v > 0 else "−") + t
+def key(fig, box): cb = fig.colorbar(ScalarMappable(NM, CM), cax=fig.add_axes(box), orientation="horizontal", ticks=[-12, -6, 0, 6, 12]); cb.ax.set_xticklabels(["−12 points", "−6", "0", "+6", "+12 points"], fontsize=12, fontweight="bold", color=INK); cb.outline.set_linewidth(1.6); cb.ax.tick_params(width=1.6, length=4)
+def blocks():
+    """Mahomes' starts as three lists of (season row, position, points): at Arrowhead, away from it, playoffs."""
+    G = GJ["games"]; ys = sorted({g[1] for g in G}); cnt = {}; B = [[], [], []]; GJ["at"] = []
+    for g in G:
+        r = ys.index(g[1]); b = 2 if g[2] > 18 else (0 if g[3] == 1 else 1)
+        if b == 2: c = g[2] - 19
+        else: c = cnt.get((r, b), 0); cnt[(r, b)] = c + 1
+        B[b].append((r, c, g[7])); GJ["at"].append((b, r, c))
+    return ys, B, [np.mean([v for _, _, v in q]) for q in B]
+def put(kind, cells, w, h):
+    """Where each game's square sits in the image, as fractions from the top left, for the page's tap layer."""
+    d = {(b, r, c): [round(x, 4), round(y, 4)] for b, r, c, x, y in cells}; GJ.setdefault("sq", {})[kind] = dict(w=round(w, 4), h=round(h, 4), p=[d[k] for k in GJ["at"]])
+def tall(phone):
+    """The heat map with seasons across the top, so the squares are wide enough to hold a readable number on a phone. 4:5 with a key for Reddit; taller rows for the page on phones."""
+    ys, B, av = blocks(); ch = .33 if phone else .258; H = 10.08 if phone else 9; fig = fig_(H); X = lambda x: x / W; Y = lambda y: 1 - y / H; x0, cw, y = .74, .69, 1.78; cells = []
+    fig.text(.5, Y(.3), "What Flags Were Worth In Every Mahomes Start", ha="center", va="top", fontsize=21.5, fontweight="bold", color=INK)
+    fig.text(.5, Y(.74), "Net points the Chiefs gained (green) or lost (gray) from penalties", ha="center", va="top", fontsize=15, color=MUTED)
+    for i, k in enumerate(ys): fig.text(X(x0 + (i + .5) * cw), Y(1.38), str(k), ha="center", va="baseline", fontsize=16, fontweight="bold", color=INK)
+    for b, (ny, n, d) in enumerate(((9, "At Arrowhead", f"{len(B[0])} regular-season games"), (9, "Away From Arrowhead", f"{len(B[1])} regular-season games"), (4, "Playoffs", f"{len(B[2])} games"))):
+        ax = fig.add_axes([X(x0), Y(y + .1 + ch * ny), X(cw * 9), ch * ny / H]); bare(ax); ax.set_xlim(0, 9); ax.set_ylim(ny, 0)
+        for r, c, v in B[b]: ax.add_patch(Rectangle((r, c), 1, 1, facecolor=CM(NM(v)), edgecolor="white", lw=2)); ax.text(r + .5, c + .52, num(v), ha="center", va="center", fontsize=15.5 if phone else 13.8, color=ink(v)); cells.append((b, r, c, X(x0 + r * cw), (y + .1 + c * ch) / H))
+        if b == 2: [ax.text(-.1, k + .52, t, ha="right", va="center", fontsize=13, color=MUTED) for k, t in enumerate(("WC", "Div", "Conf", "SB"))]
+        h = fig.text(X(x0), Y(y), n, ha="left", va="baseline", fontsize=16.5, fontweight="bold", color=INK); bb = h.get_window_extent(fig.canvas.get_renderer()); fig.text(bb.x1 / (W * fig.dpi) + .014, Y(y), d, ha="left", va="baseline", fontsize=13, color=MUTED)
+        fig.text(X(x0 + 9 * cw), Y(y), sg(av[b]) + " a game", ha="right", va="baseline", fontsize=17.5, fontweight="bold", color=GREEN if av[b] > 0 else DK); y += ny * ch + .43
+    if phone: put("m", cells, X(cw), ch / H); save(fig, "chiefs-grid-phone")
+    else: key(fig, [X(x0 + 1.4 * cw), Y(8.68), X(6.2 * cw), .14 / H]); save(fig, "chiefs-reddit", 300)
+def wide():
+    """1200x628 for cards and link previews: the heat map without its numbers."""
+    ys, B, av = blocks(); w, H = 8, 628 / 150; fig = plt.figure(figsize=(w, H), dpi=150, facecolor="white"); u, ch, y0 = .302, .248, 1.12; x = .72
+    fig.text(.5, 1 - .2 / H, "What Flags Were Worth In Every Mahomes Start", ha="center", va="top", fontsize=22, fontweight="bold", color=INK)
+    for i, k in enumerate(ys): fig.text((x - .07) / w, 1 - (y0 + (i + .54) * ch) / H, str(k), ha="right", va="center", fontsize=12.5, fontweight="bold", color=INK)
+    for b, (n, t) in enumerate(((9, "At Arrowhead"), (9, "Away From Arrowhead"), (4, "Playoffs"))):
+        ax = fig.add_axes([x / w, 1 - (y0 + 9 * ch) / H, n * u / w, 9 * ch / H]); bare(ax); ax.set_xlim(0, n); ax.set_ylim(9, 0); m = (x + n * u / 2) / w
+        for r, c, v in B[b]: ax.add_patch(Rectangle((c, r), 1, 1, facecolor=CM(NM(v)), edgecolor="white", lw=1.7))
+        fig.text(m, 1 - (y0 - .13) / H, t, ha="center", va="baseline", fontsize=15.5, fontweight="bold", color=INK); fig.text(m, 1 - (y0 + 9 * ch + .4) / H, sg(av[b]) + (" a game" if b < 2 else ""), ha="center", va="baseline", fontsize=24, fontweight="bold", color=GREEN if av[b] > 0 else DK); x += n * u + .22
+    fig.text(.5, .14 / H, "Points the Chiefs gained (green) or lost (gray) from penalties", ha="center", va="baseline", fontsize=13.5, color=MUTED); fig.savefig("chiefs-lead.png", dpi=150, facecolor="white"); plt.close(fig)
+def gap():
+    """Four big numbers in the heat map's squares, then every team's home-road gap as stacked tiles."""
+    H = 9; fig = fig_(H); K = Q["kc"]; NB = Normalize(-3.4, 3.4); Y = lambda y: 1 - y / H; lines(fig, .5, .56, "The Chiefs Have The NFL’s Widest\nHome-Road Gap In Penalties", 23, .37, ha="center", fontweight="bold", color=INK)
+    fig.text(.5, Y(1.27), "Points a game the Chiefs have gained or lost from flags since 2018", ha="center", va="baseline", fontsize=14.5, color=MUTED); y, x0, tw, th = 1.86, 1.25, 2.7, 1.2
+    ax = fig.add_axes([x0 / W, Y(y + 2 * th), 2 * tw / W, 2 * th / H]); bare(ax); ax.set_xlim(0, 2); ax.set_ylim(2, 0)
+    for j, n in enumerate(("At Arrowhead", "Away")): fig.text((x0 + (j + .5) * tw) / W, Y(y - .12), n, ha="center", va="baseline", fontsize=17, fontweight="bold", color=INK)
+    for i, r in enumerate((("reg_home", "72 home games", "reg_road", "72 road games"), ("po_home", "14 home games", "po_else", "2 road, 5 neutral"))):
+        ax.text(-.045, i + .5, ("Regular\nseason", "Playoffs")[i], ha="right", va="center", fontsize=16, fontweight="bold", color=INK, linespacing=1.05)
+        for j in (0, 1): v = K[r[2 * j]][0]; k = CM(NB(v)); ax.add_patch(Rectangle((j, i), 1, 1, facecolor=k, edgecolor="white", lw=5)); ax.text(j + .5, i + .43, sg(v), ha="center", va="center", fontsize=42, fontweight="bold", color=tc(k)); ax.text(j + .5, i + .81, r[2 * j + 1], ha="center", va="center", fontsize=14, color=tc(k))
+    assert (K["reg_home"][1], K["reg_road"][1], K["po_home"][1], K["po_else"][1]) == (72, 72, 14, 7)
+    y += 2 * th + .5; fig.text(.5, Y(y), "Home Minus Road, All 32 Teams", ha="center", va="baseline", fontsize=18.5, fontweight="bold", color=INK); fig.text(.5, Y(y + .28), "Points a game, regular seasons since 2018", ha="center", va="baseline", fontsize=14.5, color=MUTED)
+    top, bot = y + .5, 8.55; n = {}; G = sorted(Q["gap"], key=lambda q: q[1]); at = {}
+    for t, v in G: b = int(np.floor((v + 1) / .5)); at[t] = (b, n.get(b, 0)); n[b] = n.get(b, 0) + 1
+    m = max(n.values()); ax = fig.add_axes([.045, Y(bot), .91, (bot - top) / H]); bare(ax); ax.set_xlim(0, 10); ax.set_ylim(0, m)
+    for t, v in G: b, i = at[t]; k = GREEN if t == "KC" else CM(NB(v)); ax.add_patch(Rectangle((b, i), 1, 1, facecolor=k, edgecolor="white", lw=2.4)); ax.text(b + .5, i + .47, t, ha="center", va="center", fontsize=19 if t == "KC" else 15.5, fontweight="bold" if t == "KC" else "normal", color=tc(k))
+    ax.plot([0, 10], [0, 0], color="black", lw=4, clip_on=False, solid_capstyle="butt"); g = dict(Q["gap"]); w = G[-2][0]
+    for i in range(0, 11, 2): v = i / 2 - 1; ax.text(i, -.2, "0" if v == 0 else ("+" if v > 0 else "−") + f"{abs(v):.0f}", ha="center", va="top", fontsize=14, fontweight="bold", color=INK)
+    ax.text(at["KC"][0] + .5, 1.18, sg(g["KC"]), ha="center", va="bottom", fontsize=24, fontweight="bold", color=GREEN); ax.text(at[w][0] + 1.12, at[w][1] + .47, f"{N[w]} are next, at {sg(g[w])}", ha="left", va="center", fontsize=14.5, color=MUTED); print("gap: next is", w, g[w], "| tallest stack", m); save(fig, "chiefs-gap", 200)
 FULL = dict(ARI="Arizona", ATL="Atlanta", BAL="Baltimore", BUF="Buffalo", CAR="Carolina", CHI="Chicago", CIN="Cincinnati", CLE="Cleveland", DAL="Dallas", DEN="Denver", DET="Detroit", GB="Green Bay", HOU="Houston", IND="Indianapolis", JAX="Jacksonville", KC="Kansas City", LA="Los Angeles", LAC="Los Angeles", LV="Las Vegas", MIA="Miami", MIN="Minnesota", NE="New England", NO="New Orleans", NYG="New York", NYJ="New York", PHI="Philadelphia", PIT="Pittsburgh", SEA="Seattle", SF="San Francisco", TB="Tampa Bay", TEN="Tennessee", WAS="Washington")
 def seasons():
     """One image per team and per quarterback with 48 or more starts, for the picker."""
@@ -201,5 +221,5 @@ def seasons():
             fig.savefig("s/_.png", dpi=DPI, facecolor="white"); Image.open("s/_.png").convert("RGB").quantize(48, dither=0).save(f"s/{k}.png"); [t.remove() for t in tmp]
         plt.close(fig)
     os.remove("s/_.png"); print(len(todo), "season images")
-ALL = dict(answer=answer, phone=answer_phone, wide=wide, rank=rank, rankphone=rank_phone, five=five, grid=lambda: (grid(False), grid(True), json.dump(GJ, open("games.json", "w"), ensure_ascii=False, separators=(",", ":"))), ten=ten, rough=rough, ints=ints, playoffs=po, uncalled=uncalled, searches=search, seasons=seasons)
+ALL = dict(gap=gap, wide=wide, reddit=lambda: tall(False), rank=rank, rankphone=rank_phone, grid=lambda: (grid(), tall(True), [GJ.pop(k, None) for k in ("at", "geo", "col", "cols")], json.dump(GJ, open("games.json", "w"), ensure_ascii=False, separators=(",", ":"))), ten=ten, rough=rough, ints=ints, playoffs=po, uncalled=uncalled, searches=search, seasons=seasons)
 for k in ONLY or ALL: ALL[k]()
