@@ -289,6 +289,8 @@ function useBox(){
 /* The small link under a chart. */
 function chartLink(c,box){
   var d=document.createElement('div'),id='nid-mini-'+(c.name||Math.random().toString(36).slice(2,7));d.className='nid-use nid-mini';
+  /* the site's CSS draws .nid-use as a gray card; this one is only a line of text */
+  [['background','none'],['border','0'],['border-radius','0'],['box-shadow','none'],['padding','0']].forEach(function(v){d.style.setProperty(v[0],v[1],'important');});
   d.innerHTML='<button class="o" type="button" aria-expanded="false" aria-controls="'+id+'"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10V1.8M4.8 4.8 8 1.6l3.2 3.2M3 8v5.4h10V8"/></svg>Share this chart</button>'+
    '<div class="p" id="'+id+'" hidden><button class="nat pr" type="button">Share chart</button>'+NETS+'<button class="ci" type="button">Copy image</button><button class="dl" type="button">Download</button><button class="mo" type="button">Embed</button></div>';
   wire(d,function(){return c;});
