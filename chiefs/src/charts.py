@@ -192,7 +192,7 @@ def quad(ax, big, small, side):
         for j in (0, 1): v = K[r[2 * j]][0]; k = CM(NB(v)); ax.add_patch(Rectangle((j, i), 1, 1, facecolor=k, edgecolor="white", lw=5)); ax.text(j + .5, i + .43, sg(v), ha="center", va="center", fontsize=big, fontweight="bold", color=tc(k)); ax.text(j + .5, i + .81, r[2 * j + 1], ha="center", va="center", fontsize=small, color=tc(k))
 def stack(ax, fs, kc, top, nx, note, axis):
     """Every team as a tile, stacked by its home-road gap in half-point bins."""
-    n = {}; G = sorted(Q["gap"], key=lambda q: q[1]); at = {}
+    n = {}; G = sorted(Q["gap"], key=lambda q: q[1]); at = {}; assert G[-1][0] == "KC", "the Chiefs no longer have the widest gap"
     for t, v in G: b = int(np.floor((v + 1) / .5)); at[t] = (b, n.get(b, 0)); n[b] = n.get(b, 0) + 1
     m = max(n.values()); bare(ax); ax.set_xlim(0, 10); ax.set_ylim(0, m); w = G[-2][0]; g = dict(Q["gap"])
     for t, v in G: b, i = at[t]; k = GREEN if t == "KC" else CM(NB(v)); ax.add_patch(Rectangle((b, i), 1, 1, facecolor=k, edgecolor="white", lw=2.4)); ax.text(b + .5, i + .47, t, ha="center", va="center", fontsize=kc if t == "KC" else fs, fontweight="bold" if t == "KC" else "normal", color=tc(k))

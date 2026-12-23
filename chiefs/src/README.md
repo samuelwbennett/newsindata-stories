@@ -27,7 +27,7 @@ The scripts expect a work folder at `/home/claude/work/chiefs` with `src/` (thes
 | `export.py` | `chiefs/games.json` and `chiefs/seasons.json` |
 | `finaldata.py`, `answer.py` | `data/final.json` and `data/answer.json`, which feed the charts |
 | `location.py` | `site.pkl`, and the Chiefs by home, road and neutral site |
-| `road.py`, `gap.py` | the home-road gap by season, era and kind of flag, its luck test (the 3%), and `data/gap.json` for the lead chart |
+| `road.py`, `gap.py` | the home-road gap by season, era and kind of flag, its luck test (the 3%), and `data/gap.json` for the gap chart |
 | `regress.py` | the playoff gain after each set of adjustments (the +2.2, +2.3 and +1.5) |
 | `stress.py` | 17 of 21 with real schedules, ties and every 21-game stretch (the 4%), and leaving out games and seasons |
 | `exclude.py` | other ways to price flags, quarterbacks with 14 or more playoff starts, and the 2020 season |
@@ -35,11 +35,18 @@ The scripts expect a work folder at `/home/claude/work/chiefs` with `src/` (thes
 | `finish.py` | neutral sites in `games.json`, and home and road averages in `seasons.json` |
 | `verify.py` | the headline numbers a second way, without the models |
 
-3. From `chiefs/`, run `python3 src/charts.py FINAL.json ANSWER.json GAP.json`. It redraws every image and adds the tap positions to `games.json`.
+3. From `chiefs/`, run `python3 src/charts.py FINAL.json ANSWER.json GAP.json`. It redraws every image and adds the tap positions to `games.json`. Add chart names to redraw only some of them.
+
+| Image | Where it goes |
+|---|---|
+| `chiefs-grid.png`, `chiefs-grid-phone.png` | the lead figure in the story and on the home page, with a tap layer from `embed.js` |
+| `chiefs-gap.png` | the home-road section, and a second slide for Reddit |
+| `chiefs-lead.png` | link previews and cards, at 16:9 because Reddit crops to that shape. Upload it in Squarespace as the featured and social image. |
+| `chiefs-reddit.png` | the heat map at 4:5 for posting to Reddit |
 4. Raise `V` in `embed.js` and the `?v=` numbers in `post-body.html` and `home-lead.html`, then update the numbers in the text.
 
 ## Typed in by hand, so check these when updating
 
 - `trends.py`: weekly and monthly Google Trends values for "chiefs refs" in the U.S.
 - `finaldata.py`: fined fouls by team, counted from the NFL's accountability page for 2026 and archived copies of it for 2023 to 2025.
-- `charts.py`: the 10 biggest calls, each team's best 21-game playoff stretch, the 37% note and the "29th of 32" and "3rd of 17" labels. The ranking chart stops with an error if those two ranks change, and the lead chart does if the Chiefs no longer have the widest gap.
+- `charts.py`: the 10 biggest calls, each team's best 21-game playoff stretch, the 37% note and the "29th of 32" and "3rd of 17" labels. The ranking chart stops with an error if those two ranks change. The gap chart does if the Chiefs no longer have the widest gap or if their number of games changes, because the game counts in its squares are typed in.
