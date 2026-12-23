@@ -4,23 +4,24 @@
    #nid-kc-seasons pick a team or quarterback and swap in its image
    Without it, both blocks still show their charts. */
 (function(){
-var BASE='https://stories.thenewsindata.com/chiefs/',V='4';
+var BASE='https://stories.thenewsindata.com/chiefs/',V='5';
 if(window.__nidKC)return;window.__nidKC=1;
 var me=document.currentScript;if(me&&/^(http:\/\/(127|localhost)|file:)/.test(me.src))BASE=me.src.replace(/embed\.js.*$/,'');
-var G='#007a55',DK='#2f3b35',F='"Times New Roman",Times,serif';
-var css='.nkc{font-family:'+F+';color:#13241b;max-width:620px;margin:2.4em auto}.nkc *{box-sizing:border-box}.nkc img{display:block;width:100%;height:auto;border:0!important}'
-+'.nkc .map{position:relative}.nkc .hit{position:absolute;left:0;top:0;width:100%;height:100%;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}.nkc .on{position:absolute;outline:3px solid #000;outline-offset:-1px;pointer-events:none;transition:left .12s,top .12s}'
-+'.nkc .pn{border-top:2px solid #000;margin-top:4px;padding-top:12px;min-height:250px}.nkc .hd{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}'
-+'.nkc .hd b{font-size:21px;line-height:1.15;display:block}.nkc .hd span{font-size:16px;line-height:1.3;color:#5f7268;display:block;margin-top:3px}.nkc .big{font-size:36px;font-weight:700;line-height:1;white-space:nowrap;text-align:right}.nkc .big small{display:block;font-size:14px;font-weight:400;color:#5f7268;margin-top:5px}'
-+'.nkc .ls{margin:10px 0 0}.nkc .r{display:grid;grid-template-columns:54px 1fr;gap:10px;font-size:18px;line-height:1.28;padding:8px 0;border-top:1px solid #dfe5e2}.nkc .r em{font-style:normal;color:#5f7268;white-space:nowrap}'
-+'.nkc .bt{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}.nkc button,.nkc select{font:700 16px/1 '+F+';color:#13241b;background:#fff;border:1.5px solid #13241b;border-radius:3px;padding:0 13px;height:42px;cursor:pointer;margin:0;width:auto;letter-spacing:0;text-transform:none}'
-+'.nkc button:hover{background:#eef6f2}.nkc button[aria-pressed=true]{background:#13241b;color:#fff}.nkc button:focus-visible,.nkc select:focus-visible{outline:3px solid #007a55;outline-offset:2px}.nkc select{max-width:100%;padding:0 8px}'
-+'.nkc .t{font:700 26px/1.12 '+F+';text-align:center;margin:0 0 4px}.nkc .s{font:italic 400 17px/1.35 '+F+';text-align:center;color:#5f7268;margin:2px auto 10px}.nkc .ln{font:400 19px/1.4 '+F+';text-align:center;margin:8px auto 0;max-width:580px;min-height:50px}.nkc .ln b{color:#007a55}'
+var G='#e31837',DK='#2d2a2a',F='"Times New Roman",Times,serif';
+var css='.nkc{font-family:'+F+';color:#1f1b1b;max-width:620px;margin:2.4em auto}.nkc *{box-sizing:border-box}.nkc img{display:block;width:100%;height:auto;border:0!important}'
++'.nkc .map{position:relative}.nkc .hit{position:absolute;left:0;top:0;width:100%;height:100%;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}.nkc .on{position:absolute;box-shadow:0 0 0 2px #ffb81c,0 0 0 3.5px #1f1b1b;pointer-events:none;transition:left .12s,top .12s}'
++'.nkc .pn{border-top:4px solid #e31837;box-shadow:inset 0 3px 0 #ffb81c;margin-top:4px;padding-top:12px;min-height:250px}.nkc .hd{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}'
++'.nkc .hd b{font-size:21px;line-height:1.15;display:block}.nkc .hd span{font-size:16px;line-height:1.3;color:#6d6766;display:block;margin-top:3px}.nkc .big{font-size:36px;font-weight:700;line-height:1;white-space:nowrap;text-align:right}.nkc .big small{display:block;font-size:14px;font-weight:400;color:#6d6766;margin-top:5px}'
++'.nkc .ls{margin:10px 0 0}.nkc .r{display:grid;grid-template-columns:54px 1fr;gap:10px;font-size:18px;line-height:1.28;padding:8px 0;border-top:1px solid #e6e1df}.nkc .r em{font-style:normal;color:#6d6766;white-space:nowrap}'
++'.nkc .bt{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}.nkc button,.nkc select{font:700 16px/1 '+F+';color:#1f1b1b;background:#fff;border:1.5px solid #1f1b1b;border-radius:3px;padding:0 13px;height:42px;cursor:pointer;margin:0;width:auto;letter-spacing:0;text-transform:none}'
++'.nkc button:hover{background:#fff1cf}.nkc button[aria-pressed=true]{background:#e31837;border-color:#e31837;color:#fff}.nkc button:focus-visible,.nkc select:focus-visible{outline:3px solid #e31837;outline-offset:2px}.nkc select{max-width:100%;padding:0 8px}'
++'.nkc .t{font:700 26px/1.12 '+F+';text-align:center;margin:0 0 4px}.nkc .s{font:italic 400 17px/1.35 '+F+';text-align:center;color:#6d6766;margin:2px auto 10px}.nkc .ln{font:400 19px/1.4 '+F+';text-align:center;margin:8px auto 0;max-width:580px;min-height:50px}.nkc .ln b{color:#e31837}'
 +'@media(max-width:520px){.nkc .hd b{font-size:18.5px}.nkc .big{font-size:30px}.nkc .big small{font-size:13px}.nkc .r{grid-template-columns:46px 1fr;font-size:17px}.nkc .pn{min-height:300px}.nkc .four{display:grid;grid-template-columns:1fr 1fr}.nkc button{padding:0 11px;font-size:15px}.nkc .t{font-size:23px}.nkc .ln{font-size:18px}}';
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 function el(t,a,h){var e=document.createElement(t);for(var k in a||{})e.setAttribute(k,a[k]);if(h!=null)e.innerHTML=h;return e}
 function get(f){return fetch(BASE+f+'?v='+V).then(function(r){if(!r.ok)throw 0;return r.json()})}
 function sg(v,d){var a=Math.abs(v).toFixed(d==null?1:d);return +a===0?a:(v>0?'+':'−')+a}
+function bn(v){return '<b style="color:'+(v>=0?G:DK)+'">'+sg(v)+'</b>'}
 function ord(n){var s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
 var MO=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'],RD={19:'Wild card',20:'Divisional round',21:'AFC title game',22:'Super Bowl'};
 function day(s){var p=s.split('-');return MO[+p[1]-1]+' '+(+p[2])+', '+p[0]}
@@ -62,8 +63,8 @@ function seasons(box,J){
   function show(first){
     if(!first){var k=cur,n=new Image();n.onload=function(){if(k===cur){img.src=n.src;img.alt='Line chart of net points per game from penalties by season for '+name(k)}};n.src=BASE+'s/'+k+'.png?v='+V}
     var a,b,t;
-    if(mode==='t'){a=S.t18[cur];b=S.p18[cur];t='The '+N[cur]+' are at <b>'+sg(a[0])+'</b> points a game since 2018, '+ord(a[2])+' of '+S.nt18+' teams, with <b>'+sg(S.hr[cur][0])+'</b> at home and <b>'+sg(S.hr[cur][2])+'</b> on the road.'+(b?' In '+b[1]+' playoff games they are at <b>'+sg(b[0])+'</b>, '+ord(b[2])+' of '+S.np18+'.':' They have played fewer than five playoff games in that time.')}
-    else{a=S.q[cur];b=S.qp[cur];t=J.qbs[cur][0]+' is at <b>'+sg(a[0])+'</b> points a start since 1999, '+ord(a[2])+' of '+S.nq+' quarterbacks with at least 48 regular-season starts.'+(b?' In '+b[1]+' playoff starts he is at <b>'+sg(b[0])+'</b>, '+ord(b[2])+' of '+S.nqp+'.':'')}
+    if(mode==='t'){a=S.t18[cur];b=S.p18[cur];t='The '+N[cur]+' are at '+bn(a[0])+' points a game since 2018, '+ord(a[2])+' of '+S.nt18+' teams, with '+bn(S.hr[cur][0])+' at home and '+bn(S.hr[cur][2])+' on the road.'+(b?' In '+b[1]+' playoff games they are at '+bn(b[0])+', '+ord(b[2])+' of '+S.np18+'.':' They have played fewer than five playoff games in that time.')}
+    else{a=S.q[cur];b=S.qp[cur];t=J.qbs[cur][0]+' is at '+bn(a[0])+' points a start since 1999, '+ord(a[2])+' of '+S.nq+' quarterbacks with at least 48 regular-season starts.'+(b?' In '+b[1]+' playoff starts he is at '+bn(b[0])+', '+ord(b[2])+' of '+S.nqp+'.':'')}
     ln.innerHTML=t;
   }
   bT.onclick=function(){if(mode!=='t'){mode='t';cur='KC';fill();show()}};bQ.onclick=function(){if(mode!=='q'){mode='q';cur='00-0033873';fill();show()}};se.onchange=function(){cur=se.value;show()};

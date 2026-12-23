@@ -13,7 +13,7 @@ Needs: playwright with chromium, pillow, beautifulsoup4, and the Liberation font
 import glob, html, http.server, io, json, os, re, sys, threading, functools
 from urllib.parse import urlparse
 from bs4 import BeautifulSoup
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
@@ -21,6 +21,7 @@ SITE, HOST = "https://www.thenewsindata.com/stories/", "https://stories.thenewsi
 # folders whose name differs from the key in more/more.js PICKS
 KEY = {"hate": "hate26", "sinking": "sinking1126", "fly": "fly26", "luka": "luka40", "canada": "canada26", "coal": "coal1126", "jobs-oct26": "jobs1026", "outages": "nsaout", "retail1026": "retail"}
 SLUG = {"amazon": "amazon-deforestation-has-fallen-to-its-lowest-level-in-a-decade", "overdose": "opioids-killed-44564-americans-in-2025-cannabis-alone-killed-almost-no-one"}
+BRAND = {"chiefs": ("#e31837", "#1f1b1b")}  # stories drawn in a team's colors instead of the site's green
 SKIP = re.compile(r"^fx-people$|(updated|status|notknown|compare|2020|reel|guess|-home\d*|-css)(-|$)")  # text, status lines, quizzes and photos, not charts
 LIVE = {"storm"}  # drawn from live data, so a still picture would be out of date
 WAIT = {"sats": 14000}  # animations that need longer to finish, in milliseconds
@@ -63,7 +64,7 @@ def items(body):
 def font(size, bold=True): return ImageFont.truetype(f"/usr/share/fonts/truetype/liberation/LiberationSerif-{'Bold' if bold else 'Regular'}.ttf", size)
 
 
-def card(chart, headline):
+def card(chart, headline, brand="#007a55", ink="#13241b"):
     """1200x675 on white. Wide charts fill it; tall ones sit beside the headline."""
     c = Image.new("RGB", (1200, 675), "white"); im = chart.convert("RGB"); d = ImageDraw.Draw(c); r = im.width / im.height
     if r >= 1.42:
@@ -77,13 +78,15 @@ def card(chart, headline):
             else: lines.append(word)
         if max(d.textlength(t, f) for t in lines) <= w and len(lines) * size * 1.14 <= 430: break
     lh = round(size * 1.14); y = (675 - len(lines) * lh - 74) // 2; b = font(25)
-    d.rounded_rectangle([60, y, 60 + d.textlength("The News in Data", b) + 34, y + 44], 9, fill="#007a55"); d.text((77, y + 22), "The News in Data", font=b, fill="white", anchor="lm"); y += 74
-    for t in lines: d.text((60, y), t, font=f, fill="#13241b"); y += lh
+    d.rounded_rectangle([60, y, 60 + d.textlength("The News in Data", b) + 34, y + 44], 9, fill=brand); d.text((77, y + 22), "The News in Data", font=b, fill="white", anchor="lm"); y += 74
+    for t in lines: d.text((60, y), t, font=f, fill=ink); y += lh
     return c
 
 
 def save(im, path, colors=200):
-    q = im.convert("RGB").quantize(colors, dither=Image.Dither.NONE); q.save(path, optimize=False)
+    im = im.convert("RGB"); q = im.quantize(colors, dither=Image.Dither.NONE); q.save(path, optimize=False)
+    off = ImageChops.difference(im, q.convert("RGB")).convert("L").point(lambda v: 255 if v > 26 else 0).histogram()[255]
+    if off > 60: im.save(path, optimize=True)  # a small accent color got lost in the palette, so keep every color
     if os.path.getsize(path) > 330_000: im.convert("RGB").quantize(96, dither=Image.Dither.NONE).save(path)
 
 
@@ -148,7 +151,7 @@ def main(only):
                     name = i[1][4:]; full = shots[i[1]]; w = Image.new("RGB", (full.width + 64, full.height + 64), "white"); w.paste(full, (32, 32)); full = w; save(full, f"s/{name}.png"); path = f"s/{name}.png"; t, a = notes[i[1]]; desc = a or t or headline
                 else: name = chart_name(i[1]); full = Image.open(i[1]); full = Image.alpha_composite(Image.new("RGBA", full.size, "white"), full.convert("RGBA")); path = i[1]; desc = i[2] or headline
                 if idx.get(name, {}).get("s", slug) != slug: raise SystemExit(f"two charts are both named {name}")
-                c = card(full, headline); save(c, f"s/{name}-og.png"); page(name, slug, headline, desc[:300], c.size); idx[name] = {"s": slug, "f": path} if i[0] == "box" else {"s": slug, "f": i[4], **({"b": i[3]} if i[3] else {})}
+                c = card(full, headline, *BRAND.get(b.split("/")[0], ())); save(c, f"s/{name}-og.png"); page(name, slug, headline, desc[:300], c.size); idx[name] = {"s": slug, "f": path} if i[0] == "box" else {"s": slug, "f": i[4], **({"b": i[3]} if i[3] else {})}
             print(f"{b}: {sum(1 for v in idx.values() if v['s'] == slug)} charts")
         br.close()
     serve.shutdown(); os.path.exists("_share.html") and os.remove("_share.html")

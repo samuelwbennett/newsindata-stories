@@ -50,3 +50,6 @@ The scripts expect a work folder at `/home/claude/work/chiefs` with `src/` (thes
 - `trends.py`: weekly and monthly Google Trends values for "chiefs refs" in the U.S.
 - `finaldata.py`: fined fouls by team, counted from the NFL's accountability page for 2026 and archived copies of it for 2023 to 2025.
 - `charts.py`: the 10 biggest calls, each team's best 21-game playoff stretch, the 37% note and the "29th of 32" and "3rd of 17" labels. The ranking chart stops with an error if those two ranks change. The gap chart does if the Chiefs no longer have the widest gap or if their number of games changes, because the game counts in its squares are typed in.
+
+## Colors
+The Chiefs' own red (#e31837) and gold (#ffb81c), at Samuel's request on Dec. 23, 2026. In the heat map and the four big squares, gold means flags were worth up to about 5 points to the Chiefs, red means 6 or more, and gray to charcoal means flags cost them. In the ranking and tile charts Kansas City is red with a gold highlight and every other team is gray. Page styles are in `<style id="nid-kc">` in post-body.html, tap panel and picker styles are in embed.js, and share card colors are `BRAND` in share/build.py. Text on white uses red, never gold.
