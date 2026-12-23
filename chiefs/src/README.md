@@ -1,7 +1,7 @@
 # How the Chiefs penalty review was made
 
 Story: https://www.thenewsindata.com/stories/penalties-favor-mahomes-chiefs-only-in-the-playoffs
-Published Dec. 22, 2026, with games through Dec. 21, 2026. It promises an update when the season ends.
+Published Dec. 22, 2026, with games through Dec. 21, 2026, and revised the same day after testing home field. It promises an update when the season ends.
 
 `charts.py` draws every chart with matplotlib. `analysis/` holds the scripts behind the numbers, as they were run, and `analysis/data/` holds their output.
 
@@ -26,13 +26,20 @@ The scripts expect a work folder at `/home/claude/work/chiefs` with `src/` (thes
 | `trends.py`, `crew_before.py`, `desc.py` | search interest, referees and the 2013–17 comparison, the biggest calls |
 | `export.py` | `chiefs/games.json` and `chiefs/seasons.json` |
 | `finaldata.py`, `answer.py` | `data/final.json` and `data/answer.json`, which feed the charts |
+| `location.py` | `site.pkl`, and the Chiefs by home, road and neutral site |
+| `road.py`, `gap.py` | the home-road gap by season, era and kind of flag, its luck test (the 3%), and `data/gap.json` for the lead chart |
+| `regress.py` | the playoff gain after each set of adjustments (the +2.2, +2.3 and +1.5) |
+| `stress.py` | 17 of 21 with real schedules, ties and every 21-game stretch (the 4%), and leaving out games and seasons |
+| `exclude.py` | other ways to price flags, quarterbacks with 14 or more playoff starts, and the 2020 season |
+| `search2.py` | searches with controls for playoffs, prime time, close games, results and season |
+| `finish.py` | neutral sites in `games.json`, and home and road averages in `seasons.json` |
 | `verify.py` | the headline numbers a second way, without the models |
 
-3. From `chiefs/`, run `python3 src/charts.py FINAL.json ANSWER.json`. It redraws every image and adds the tap positions to `games.json`.
+3. From `chiefs/`, run `python3 src/charts.py FINAL.json ANSWER.json GAP.json`. It redraws every image and adds the tap positions to `games.json`.
 4. Raise `V` in `embed.js` and the `?v=` numbers in `post-body.html` and `home-lead.html`, then update the numbers in the text.
 
 ## Typed in by hand, so check these when updating
 
 - `trends.py`: weekly and monthly Google Trends values for "chiefs refs" in the U.S.
 - `finaldata.py`: fined fouls by team, counted from the NFL's accountability page for 2026 and archived copies of it for 2023 to 2025.
-- `charts.py`: the 10 biggest calls, each team's best 21-game playoff stretch, the 37% note and the "29th of 32" and "3rd of 17" labels. The answer chart stops with an error if those two ranks change.
+- `charts.py`: the 10 biggest calls, each team's best 21-game playoff stretch, the 37% note and the "29th of 32" and "3rd of 17" labels. The ranking chart stops with an error if those two ranks change, and the lead chart does if the Chiefs no longer have the widest gap.
