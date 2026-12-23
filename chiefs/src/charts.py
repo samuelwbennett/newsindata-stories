@@ -1,0 +1,169 @@
+"""Every chart in the Chiefs penalty review, Dec. 22, 2026 (matplotlib, phone-first, 1080 px wide).
+Run from chiefs/: python3 src/charts.py FINAL.json ANSWER.json [name ...]
+FINAL.json and ANSWER.json come from the analysis; games.json and seasons.json sit in this folder."""
+import json, sys, datetime as dt
+import numpy as np, matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+from matplotlib.colors import LinearSegmentedColormap, Normalize
+from matplotlib.cm import ScalarMappable
+plt.rcParams["font.family"] = "Liberation Serif"
+GREEN, INK, MUTED, DK, GRAY, FAINT, LG = "#007a55", "#13241b", "#5f7268", "#2f3b35", "#c5cec9", "#eef1ef", "#9fcdb9"
+F, A = json.load(open(sys.argv[1])), json.load(open(sys.argv[2])); OUT = "."; DPI, W = 150, 7.2; ONLY = sys.argv[3:]
+def fig_(h): return plt.figure(figsize=(W, h), dpi=DPI, facecolor="white")
+def head(fig, t, s, fs=21):
+    H = fig.get_figheight(); nl = t.count("\n") + 1
+    fig.text(.5, 1 - .28 / H, t, ha="center", va="top", fontsize=fs, fontweight="bold", color=INK, linespacing=1.08)
+    y = .28 + nl * .34 + .12; fig.text(.5, 1 - y / H, s, ha="center", va="top", fontsize=13.5, color=MUTED, linespacing=1.25)
+    return y + (s.count("\n") + 1) * .25 + .1
+def axat(fig, x0, top, w, h): H = fig.get_figheight(); return fig.add_axes([x0, 1 - (top + h) / H, w, h / H])
+def bare(ax): ax.set_xticks([]); ax.set_yticks([]); [s.set_visible(False) for s in ax.spines.values()]
+def bold(ax, s=12.5):
+    ax.spines[["top", "right"]].set_visible(False); ax.spines[["left", "bottom"]].set_linewidth(2); ax.tick_params(labelsize=s, width=2, length=5)
+    for t in ax.get_xticklabels() + ax.get_yticklabels(): t.set_fontweight("bold")
+def note(fig, t, yb=.2): fig.text(.5, yb / fig.get_figheight(), t, ha="center", va="bottom", fontsize=11.5, color=MUTED, linespacing=1.3)
+def lines(fig, x, y, t, fs, gap, **k):
+    """Text block with even line spacing; y and gap in inches from the top."""
+    for i, r in enumerate(t.split("\n")): fig.text(x, 1 - (y + i * gap) / fig.get_figheight(), r, va="baseline", fontsize=fs, **k)
+def save(fig, n): fig.savefig(f"{OUT}/{n}.png", dpi=DPI, facecolor="white"); plt.close(fig)
+
+def ten():
+    rows = [("Pass interference erased a Chiefs interception", "Oct. 6, 2025, at Jaguars", -63), ("Pass interference on fourth-and-16", "Sept. 15, 2024, vs. Bengals", 54), ("Offside on Kadarius Toney erased a touchdown", "Dec. 10, 2023, vs. Bills", -43), ("Pass interference on fourth-and-9", "Sept. 26, 2021, vs. Chargers", -41),
+            ("Illegal use of hands on fourth-and-1", "Jan. 2, 2022, at Bengals", -36), ("Offside on Dee Ford erased an interception", "Jan. 20, 2019, vs. Patriots, AFC title game", -35), ("Illegal use of hands erased a 21-yard gain", "Sept. 15, 2024, vs. Bengals", -30), ("47-yard pass interference on third-and-20", "Nov. 16, 2025, at Broncos", 29), ("Pass interference on third-and-10", "Nov. 22, 2020, at Raiders", -28), ("Offside erased a fumbled snap", "Nov. 22, 2020, at Raiders", -26)]
+    fig = fig_(9.6); y = head(fig, "Eight Of The 10 Biggest Flags\nWent Against The Chiefs", "Change in the Chiefs’ chance of winning, in percentage points,\nMahomes starts since 2018")
+    ax = axat(fig, .045, y + .02, .91, 9.6 - y - .18); bare(ax); ax.set_xlim(-72, 66); ax.set_ylim(len(rows) - .3, -.62)
+    for i, (a, b, v) in enumerate(rows):
+        c = GREEN if v > 0 else DK; ax.text(-72, i - .27, a, fontsize=14, fontweight="bold", color=INK, va="center"); ax.text(-72, i - .02, b, fontsize=12, color=MUTED, va="center")
+        ax.barh(i + .3, v, .27, color=c, zorder=3); ax.text(v + (1.6 if v > 0 else -1.6), i + .3, f"{'+' if v > 0 else '−'}{abs(v)}", fontsize=14.5, fontweight="bold", color=c, va="center", ha="left" if v > 0 else "right")
+    for i in range(len(rows)): ax.plot([0, 0], [i + .12, i + .48], color="black", lw=2, zorder=4)
+    save(fig, "chiefs-ten")
+
+def rough():
+    fig = fig_(8.4); y = head(fig, "Mahomes Draws Roughing Calls\nAt The League’s Average Rate", "Roughing and late-hit flags, and hits taken (including runs),\nquarterbacks with at least 300 hits, 2018–2026")
+    ax = axat(fig, .1, y + .1, .85, 8.4 - y - .95); R = F["rate"]; ax.set_xlim(200, 1950); ax.set_ylim(0, 72)
+    ax.plot([200, 1950], [200 * R / 100, 1950 * R / 100], color=DK, lw=1.8, ls=(0, (5, 4)), zorder=1); ax.text(1665, 45.2, "League average,\n3.1 per 100 hits", fontsize=13, color=DK, ha="left", va="center", linespacing=1.15, style="italic")
+    L = {"J.Allen": ("Josh Allen", -14, 6, "right"), "L.Jackson": ("Lamar Jackson", 0, -17, "center"), "J.Burrow": ("Joe Burrow", 10, -16, "left"), "J.Hurts": ("Jalen Hurts", 0, -17, "center"), "D.Prescott": ("Dak Prescott", -9, 9, "right"), "B.Mayfield": ("Baker Mayfield", -9, 6, "right"), "R.Fitzpatrick": ("Ryan Fitzpatrick", 9, 8, "left"), "R.Wilson": ("Russell Wilson", 9, -10, "left")}
+    for n, h, c, m in F["rough"]:
+        ax.scatter(h, c, s=210 if m else 62, color=GREEN if m else GRAY, edgecolor="white" if m else "#9aa8a1", lw=1.4 if m else .8, zorder=5 if m else 3)
+        if n in L: t, dx, dy, ha = L[n]; ax.annotate(t, (h, c), (dx, dy), textcoords="offset points", fontsize=12.5, color=INK, ha=ha, va="center")
+        if m: ax.annotate(f"Patrick Mahomes\n{c} flags on {h:,} hits", (h, c), (6, 25), textcoords="offset points", fontsize=15, fontweight="bold", color=GREEN, ha="right", va="center", linespacing=1.15)
+    ax.set_xlabel("Hits Taken", fontsize=14, fontweight="bold", labelpad=6); ax.set_ylabel("Flags Drawn", fontsize=14, fontweight="bold"); ax.set_xticks([500, 1000, 1500]); ax.set_xticklabels(["500", "1,000", "1,500"]); ax.set_yticks([0, 20, 40, 60]); ax.grid(color=FAINT, zorder=0); ax.set_axisbelow(True); bold(ax, 13); save(fig, "chiefs-rough")
+
+def ints():
+    N = {"P.Mahomes": "Patrick Mahomes", "B.Roethlisberger": "Ben Roethlisberger", "J.Burrow": "Joe Burrow", "C.Wentz": "Carson Wentz", "R.Tannehill": "Ryan Tannehill", "A.Rodgers": "Aaron Rodgers", "G.Smith": "Geno Smith", "R.Wilson": "Russell Wilson", "D.Watson": "Deshaun Watson"}
+    rows = [[N.get(r[0], r[0])] + r[1:5] for r in F["ints"]] + [["All quarterbacks"] + F["int_avg"]]
+    fig = fig_(9.0); y = head(fig, "One In Five Mahomes Interceptions\nHas Been Wiped Out", "Share of interceptions erased by a flag or replay since 2018,\nquarterbacks with at least 40 thrown"); H = 9.0
+    x = .055
+    for c, t in ((GREEN, "Free play (offside)"), (LG, "Other fouls"), (GRAY, "Replay")): fig.patches.append(Rectangle((x, 1 - (y + .16) / H), .03, .15 / H, color=c, transform=fig.transFigure, figure=fig)); fig.text(x + .04, 1 - (y + .09) / H, t, va="center", fontsize=13, fontweight="bold", color=INK); x += .04 + len(t) * .0133 + .045
+    ax = axat(fig, .055, y + .4, .89, H - y - .6); bare(ax); ax.set_xlim(0, 24.5); ax.set_ylim(len(rows) - .35, -.55)
+    for i, (n, tot, fr, ju, rp) in enumerate(rows):
+        avg = n == "All quarterbacks"; yb = i + (.18 if avg else 0); m = n.startswith("Patrick"); ax.text(0, yb - .27, n, fontsize=15 if m else 14, fontweight="bold", color=GREEN if m else INK, va="center"); l = 0
+        for v, c in ((fr, GREEN), (ju, LG), (rp, GRAY)): ax.barh(yb + .12, 100 * v / tot, .36, left=l, color=c); l += 100 * v / tot
+        e = fr + ju + rp; ax.text(l + .4, yb + .12, f"{100 * e / tot:.0f}%", fontsize=15 if m else 14, fontweight="bold", color=GREEN if m else INK, va="center"); ax.text(l + (2.5 if e / tot >= .095 else 2.05), yb + .12, f"{e:,} of {tot:,}", fontsize=12, color=MUTED, va="center")
+        if avg: ax.plot([0, 24.5], [yb - .56] * 2, color=INK, lw=1.4)
+    save(fig, "chiefs-interceptions")
+
+def po():
+    rows = [("Chiefs", 17, 3, "2019–2025"), ("Colts", 13, 7, "2000–2014"), ("Patriots", 13, 5, "2014–2026"), ("Steelers", 12, 8, "2003–2017"), ("Packers", 11, 9, "2005–2020"), ("Ravens", 10, 10, "2010–2025"), ("Eagles", 10, 10, "2000–2018"), ("Seahawks", 10, 11, "2000–2016"), ("49ers", 10, 10, "2003–2024"), ("Rams", 9, 7, "2002–2026")]
+    fig = fig_(8.9); H = 8.9; y = head(fig, "The Chiefs’ Opponents Drew More Flags\nIn 17 Of 21 Playoff Games", "Each team’s best stretch of 21 straight playoff games since 1999,\nby which side was flagged more"); x = .12
+    for c, t in ((GREEN, "Opponent"), (FAINT, "Even"), (DK, "Team itself")): fig.patches.append(Rectangle((x, 1 - (y + .16) / H), .026, .15 / H, facecolor=c, edgecolor="#b9c4be" if c == FAINT else c, lw=1, transform=fig.transFigure, figure=fig)); fig.text(x + .036, 1 - (y + .09) / H, t + (" flagged more" if t != "Even" else ""), va="center", fontsize=13, fontweight="bold", color=INK); x += .036 + len(t + (" flagged more" if t != "Even" else "")) * .0128 + .04
+    ax = axat(fig, .05, y + .4, .9, H - y - .55); bare(ax); ax.set_xlim(0, 23.6); ax.set_ylim(len(rows) - .3, -.5)
+    for i, (n, w, l, d) in enumerate(rows):
+        m = i == 0; ax.text(0, i - .29, n, fontsize=15 if m else 14, fontweight="bold", color=GREEN if m else INK, va="center"); ax.text(23.6, i - .29, d, fontsize=12, color=MUTED, ha="right", va="center")
+        for k in range(21): c = GREEN if k < w else (FAINT if k < 21 - l else DK); c = c if m or c == FAINT else (LG if k < w else "#8a9690"); ax.add_patch(Rectangle((k * 1.0 + .06, i - .1), .88, .42, facecolor=c, edgecolor="#b9c4be" if k >= w and k < 21 - l else "none", lw=.9))
+        ax.text(23.6, i + .11, f"{w}", fontsize=18 if m else 16, fontweight="bold", color=GREEN if m else INK, ha="right", va="center")
+    save(fig, "chiefs-playoffs")
+
+def uncalled():
+    rows = F["index"]; fig = fig_(6.9); H = 6.9; y = head(fig, "Chiefs Fouls Get Called More Often\nThan Expected In Four Of Five Checks", "Flags on the Chiefs per chance to throw one, where 100 is\nthe rate expected of an average team")
+    ax = axat(fig, .055, y + .22, .89, H - y - .5); bare(ax); ax.set_xlim(0, 177); ax.set_ylim(len(rows) - .35, -.5); ax.plot([100, 100], [-.42, len(rows) - .38], color=INK, lw=1.6, ls=(0, (4, 3)), zorder=5); ax.text(100, -.52, "Average, 100", ha="center", va="bottom", fontsize=12.5, fontweight="bold", color=INK)
+    for i, (n, v, s) in enumerate(rows):
+        c = DK if v > 100 else GREEN; ax.text(0, i - .23, n, fontsize=14.5, fontweight="bold", color=INK, va="center", bbox=dict(fc="white", ec="none", pad=1.2), zorder=6); ax.barh(i + .13, v, .33, color=c, zorder=3); ax.text(max(v, 100) + 3, i + .13, f"{v}", fontsize=17, fontweight="bold", color=c, va="center"); ax.text(max(v, 100) + 17.5 - (3.5 if v < 100 else 0), i + .13, s.replace(", ", ",\n"), fontsize=11.5, color=MUTED, va="center", linespacing=1.1)
+    save(fig, "chiefs-uncalled")
+
+def search():
+    H = 9.0; fig = fig_(H); y = head(fig, "Few People Search For The Refs\nWhen Flags Hurt The Chiefs", "U.S. Google searches for “chiefs refs” by week, and what flags\nwere worth to the Chiefs in each game, August 2022 to now")
+    a = axat(fig, .1, y + .3, .86, 2.75); b = axat(fig, .1, y + 3.75, .86, H - y - 4.25); D = lambda s: dt.date.fromisoformat(s); x0, x1 = dt.date(2022, 7, 20), dt.date(2027, 1, 25)
+    w = F["week"]; X = [D(i) + dt.timedelta(days=3) for i, _ in w]; Y = [v for _, v in w]; a.fill_between(X, Y, color=LG, lw=0); a.plot(X, Y, color=GREEN, lw=1.8); a.set_ylim(0, 112); a.set_yticks([0, 50, 100])
+    for s, v, t, dx, ha in (("2025-01-29", 100, "Bills in the\nAFC title game", -9, "right"), ("2023-02-01", 22, "Bengals,\nAFC title game", 0, "center"), ("2025-10-15", 24, "Lions", 0, "center"), ("2026-12-20", 25, "Patriots,\nMonday", 6, "right")): a.annotate(t, (D(s), v), (dx, 7 if ha != "right" or v < 90 else -12), textcoords="offset points", fontsize=12.5, fontweight="bold", color=GREEN, ha=ha, va="bottom" if v < 90 else "center", linespacing=1.1)
+    fig.text(.1, 1 - (y + .13) / H, "Search interest, 100 = peak week", fontsize=13.5, fontweight="bold", color=INK, va="center"); fig.text(.1, 1 - (y + 3.55) / H, "Points gained or lost from flags, by game", fontsize=13.5, fontweight="bold", color=INK, va="center")
+    for d, v, s, o, p in F["games"]: b.bar(D(d), v, width=6.2, color=GREEN if v > 0 else DK, zorder=3)
+    b.axhline(0, color="black", lw=2, zorder=4); b.set_ylim(-19, 19); b.set_yticks([-10, 0, 10]); b.set_yticklabels(["−10", "0", "+10"])
+    for s, v, t, dx in (("2022-12-18", -14.6, "at Texans", 0), ("2023-09-17", -13.5, "at Jaguars", 0), ("2025-10-06", -14.3, "at Jaguars", 0), ("2025-11-16", 15.2, "at Broncos", 0), ("2023-12-17", 10.1, "at Patriots", 0)): b.annotate(t, (D(s), v), (dx, 4 if v > 0 else -4), textcoords="offset points", fontsize=12, color=INK, ha="center", va="bottom" if v > 0 else "top")
+    for ax in (a, b): ax.set_xlim(x0, x1); ax.set_xticks([dt.date(k, 1, 1) for k in range(2023, 2028)]); ax.set_xticklabels([str(k) for k in range(2023, 2028)]); ax.grid(axis="x", color="#dfe5e2", zorder=0); ax.set_axisbelow(True); bold(ax, 13)
+    save(fig, "chiefs-searches")
+
+SJ = json.load(open("seasons.json")); N = SJ["nick"]; GJ = json.load(open("games.json"))
+sg = lambda v, d=1: ("+" if round(v, d) > 0 else "−" if round(v, d) < 0 else "") + f"{abs(v):.{d}f}"
+TITLE = "Penalties Favor The Chiefs\nOnly In The Playoffs"
+def answer():
+    """The one figure: does the whistle favor the Chiefs? Every team, regular season and playoffs, on one scale."""
+    H = 9.0; fig = fig_(H); fig.text(.5, 1 - .26 / H, TITLE, ha="center", va="top", fontsize=25, fontweight="bold", color=INK, linespacing=1.05)
+    fig.text(.5, 1 - 1.13 / H, "Net points per game each NFL team has gained or lost from\nflags since Patrick Mahomes became the starter in 2018", ha="center", va="top", fontsize=13.5, color=MUTED, linespacing=1.22)
+    top, rh, x0, x1, w = 2.42, .1965, -3.9, 3.0, .455
+    for key, x, name, verdict in (("reg", .035, "Regular Season", "Chiefs rank 29th of 32"), ("po", .51, "Playoffs", "Chiefs rank 3rd of 17")):
+        d = A[key]; n = len(d); ax = axat(fig, x, top, w, rh * n); bare(ax); ax.set_xlim(x0, x1); ax.set_ylim(n - .5, -.5)
+        assert [t for t, _, _ in d].index("KC") + 1 == (29 if key == "reg" else 3) and n == (32 if key == "reg" else 17)
+        for i, (t, v, g) in enumerate(d):
+            m = t == "KC"; c = GREEN if m else INK; k = dict(va="center_baseline", fontweight="bold" if m else "normal"); up = v > 0; ax.barh(i, v, .74, color=GREEN if m else GRAY, zorder=3)
+            ax.text(-.13 if up else .13, i, N[t], ha="right" if up else "left", fontsize=14 if m else 11.8, color=c, **k); ax.text(v + (.1 if up else -.1), i, sg(v), ha="left" if up else "right", fontsize=14 if m else 11, color=GREEN if m else MUTED, **k)
+        ax.plot([0, 0], [-.5, n - .5], color="black", lw=2.2, zorder=4); c = x + w * -x0 / (x1 - x0)
+        fig.text(c, 1 - (top - .45) / H, name, ha="center", va="center", fontsize=17, fontweight="bold", color=INK); fig.text(c, 1 - (top - .17) / H, verdict, ha="center", va="center", fontsize=14, fontweight="bold", color=GREEN)
+    b = top + rh * 17 + .55; lines(fig, .767, b, "The Chiefs’ playoff edge\ncovers only 21 games. With\nfair referees, luck alone would\nput some team this far\nahead 37% of the time.", 14.5, .245, ha="center", color=INK)
+    lines(fig, .767, b + 1.5, "Playoff ranking includes teams\nwith at least five games.", 11.8, .19, ha="center", color=MUTED); save(fig, "chiefs-answer")
+def wide():
+    """The same answer at link-preview size."""
+    H = 628 / 150; fig = plt.figure(figsize=(8, H), dpi=DPI, facecolor="white"); fig.text(.5, 1 - .17 / H, "Penalties Favor The Chiefs Only In The Playoffs", ha="center", va="top", fontsize=23, fontweight="bold", color=INK)
+    for key, x, w, name, verdict in (("reg", .035, .56, "Regular Season", "29th of 32 teams"), ("po", .655, .31, "Playoffs", "3rd of 17 teams")):
+        d = A[key]; n = len(d); ax = axat(fig, x, 1.28, w, H - 1.42); bare(ax); ax.set_xlim(-.7, n - .3); ax.set_ylim(-3.75, 2.6); ax.bar(range(n), [v for _, v, _ in d], .76, color=[GREEN if t == "KC" else GRAY for t, _, _ in d], zorder=3); ax.plot([-.7, n - .3], [0, 0], color="black", lw=2.2, zorder=4)
+        i = [t for t, _, _ in d].index("KC"); v = d[i][1]; ax.annotate(f"Chiefs {sg(v)}", (i, v), (0, 5 if v > 0 else -5), textcoords="offset points", ha="center" if v > 0 else "right", va="bottom" if v > 0 else "top", fontsize=19, fontweight="bold", color=GREEN) if key == "reg" else ax.text(i + 1.1, v + .12, f"Chiefs {sg(v)}", fontsize=19, fontweight="bold", color=GREEN, va="center", ha="left")
+        fig.text(x + w / 2, 1 - .87 / H, name, ha="center", va="center", fontsize=17, fontweight="bold", color=INK); fig.text(x + w / 2, 1 - 1.13 / H, verdict, ha="center", va="center", fontsize=14.5, fontweight="bold", color=GREEN)
+    fig.text(.035 + .56 / 2, .13 / H, "Net points per game from flags since 2018, every NFL team", ha="center", va="bottom", fontsize=12.5, color=MUTED); save(fig, "chiefs-lead")
+def five():
+    """Same split on five ways of counting."""
+    H = 8.1; fig = fig_(H); y = head(fig, "The Split Holds On Five Ways\nOf Counting Penalties", "The Chiefs among NFL teams since 2018. Each gray dot is a team,\nand dots farther right mean flags helped that team more.")
+    T = {(t["sec"], t["name"]): t for t in A["tests"]}; rows = [("Points from all flags", "Points from\nall flags"), ("Flag count", "Number\nof flags"), ("Penalty yards", "Penalty\nyards"), ("Judgment calls", "Judgment\ncalls"), ("Late flags in close games", "Late flags in\nclose games")]; rh = .455; top = y + .32
+    for sec, lab in (("reg", "Regular Season"), ("po", "Playoffs")):
+        ax = axat(fig, .235, top + .18, .565, rh * 5); bare(ax); ax.set_xlim(-3.1, 3.1); ax.set_ylim(4.5, -.5); ax.plot([0, 0], [-.5, 4.5], color="black", lw=2.2, zorder=2); fig.text(.235 + .565 / 2, 1 - (top - .02) / H, lab, ha="center", va="center", fontsize=17, fontweight="bold", color=INK)
+        for i, (k, nm) in enumerate(rows):
+            t = T[(sec, k)]; r = t["rank"]; o = {1: "1st", 2: "2nd", 3: "3rd", 23: "23rd", 32: "32nd"}.get(r, f"{r}th"); ax.plot([-3.1, 3.1], [i, i], color="#dfe5e2", lw=1.4, zorder=1); ax.scatter(np.clip(t["others"], -3, 3), [i] * len(t["others"]), s=58, color=GRAY, edgecolor="#8f9d96", lw=.8, zorder=3); ax.scatter(t["z"], i, s=260, color=GREEN, edgecolor="white", lw=1.6, zorder=5)
+            lines(fig, .235 - .02, top + .18 + rh * (i + .5) - .035, nm, 13.2, .185, ha="right", fontweight="bold", color=INK); ax.text(3.32, i, f"{o} of {t['n']}", ha="left", va="center", fontsize=14, fontweight="bold", color=GREEN)
+        if sec == "reg": fig.text(.235, 1 - (top - .02) / H, "Hurt more", ha="left", va="center", fontsize=13, color=MUTED, style="italic"); fig.text(.8, 1 - (top - .02) / H, "Helped more", ha="right", va="center", fontsize=13, color=MUTED, style="italic")
+        top += rh * 5 + .66
+    save(fig, "chiefs-five")
+CM = LinearSegmentedColormap.from_list("flags", ["#2f3b35", "#8a9690", "#f3f5f4", "#5fb18f", "#00543b"]); NM = Normalize(-12, 12)
+def grid(phone):
+    """Heat map of every start. The page lays an invisible tap layer over it, so its geometry is written to games.json."""
+    G = GJ["games"]; ys = sorted({g[1] for g in G}); PG = .75; cols = 22 + PG; x0, wid = (.075, .915) if not phone else (.095, .895); u = wid * W / cols; rh = u * (1.0 if not phone else 1.62); H = 1.72 + rh * len(ys) + .78
+    fig = fig_(H); y = head(fig, "What Flags Were Worth In Every Mahomes Start", "Net points the Chiefs gained (green) or lost (gray) from penalties", fs=19.5); top = y + .62; ax = axat(fig, x0, top, wid, rh * len(ys)); bare(ax); ax.set_xlim(0, cols); ax.set_ylim(len(ys), 0); X = lambda w: w - 1 + (PG if w > 18 else 0)
+    for g in G:
+        x, r, v = X(g[2]), ys.index(g[1]), g[7]; ax.add_patch(Rectangle((x, r), 1, 1, facecolor=CM(NM(v)), edgecolor="white", lw=1.6))
+        if not phone: s = f"{abs(v):.0f}"; ax.text(x + .5, r + .52, "0" if s == "0" else ("+" if v > 0 else "−") + s, ha="center", va="center", fontsize=10.2 if abs(v) >= 9.5 else 11.3, color="white" if abs(v) > 5.5 else INK)
+    for i, k in enumerate(ys): ax.text(-.2, i + .52, str(k) if not phone else str(k), ha="right", va="center", fontsize=13 if not phone else 13.5, fontweight="bold", color=INK)
+    for w in ((1, 3, 6, 9, 12, 15, 18) if not phone else (1, 6, 12, 18)): ax.text(X(w) + .5, -.12, str(w), ha="center", va="bottom", fontsize=12.5, color=MUTED)
+    for k, n in enumerate(("WC", "Div", "Conf", "SB")): ax.text(X(19 + k) + .5, -.12, n, ha="center", va="bottom", fontsize=10, color=MUTED)
+    f = lambda q: x0 + wid * q / cols
+    for c, n in ((f(9), "Regular Season, By Week"), (f(20 + PG), "Playoffs")): fig.text(c, 1 - (top - .33) / H, n, ha="center", va="bottom", fontsize=14.5, fontweight="bold", color=INK)
+    b = top + rh * len(ys) + .2; cx = fig.add_axes([f(3), 1 - (b + .2) / H, f(15) - f(3), .2 / H]); cb = fig.colorbar(ScalarMappable(NM, CM), cax=cx, orientation="horizontal", ticks=[-12, -6, 0, 6, 12]); cb.ax.set_xticklabels(["−12 points", "−6", "0", "+6", "+12 points"], fontsize=12.5, fontweight="bold", color=INK); cb.outline.set_linewidth(1.6); cb.ax.tick_params(width=1.6, length=4)
+    H_ = fig.get_figheight(); GJ.setdefault("geo", {})["m" if phone else "d"] = [round(v, 5) for v in (x0, top / H_, wid, rh * len(ys) / H_, PG, W / H_)]; save(fig, "chiefs-grid" + ("-phone" if phone else ""))
+FULL = dict(ARI="Arizona", ATL="Atlanta", BAL="Baltimore", BUF="Buffalo", CAR="Carolina", CHI="Chicago", CIN="Cincinnati", CLE="Cleveland", DAL="Dallas", DEN="Denver", DET="Detroit", GB="Green Bay", HOU="Houston", IND="Indianapolis", JAX="Jacksonville", KC="Kansas City", LA="Los Angeles", LAC="Los Angeles", LV="Las Vegas", MIA="Miami", MIN="Minnesota", NE="New England", NO="New Orleans", NYG="New York", NYJ="New York", PHI="Philadelphia", PIT="Pittsburgh", SEA="Seattle", SF="San Francisco", TB="Tampa Bay", TEN="Tennessee", WAS="Washington")
+def seasons():
+    """One image per team and per quarterback with 48 or more starts, for the picker."""
+    import os; from PIL import Image; os.makedirs("s", exist_ok=True); Y = 6.4; allT = {k: v for k, v in SJ["teams"].items()}; allQ = {k: v[2] for k, v in SJ["qbs"].items()}; todo = [("t", k) for k in allT] + [("q", k) for k, v in SJ["qbs"].items() if v[1] >= 48]
+    for mode, base in (("t", allT), ("q", allQ)):
+        H = 6.1; fig = fig_(H); ttl = fig.text(.5, 1 - .2 / H, "", ha="center", va="top", fontsize=22, fontweight="bold", color=INK); fig.text(.5, 1 - .66 / H, "Net points per " + ("game" if mode == "t" else "start") + " from flags in each regular season.\nEach gray dot is another " + ("team." if mode == "t" else "quarterback with at least eight starts."), ha="center", va="top", fontsize=13.5, color=MUTED, linespacing=1.22)
+        ax = axat(fig, .085, 1.34, .895, H - 1.77); pts = np.array([(d[0], np.clip(d[1], -Y + .1, Y - .1)) for v in base.values() for d in v]); ax.scatter(pts[:, 0], pts[:, 1], s=17, color=GRAY, lw=0, zorder=2); ax.axhline(0, color="black", lw=2, zorder=3); ax.set_xlim(1998.2, 2026.8); ax.set_ylim(-Y, Y); ax.set_yticks([-6, -4, -2, 0, 2, 4, 6]); ax.set_yticklabels(["−6", "−4", "−2", "0", "+2", "+4", "+6"]); ax.set_xticks([2000, 2005, 2010, 2015, 2020, 2025]); ax.grid(axis="y", color=FAINT, zorder=0); ax.set_axisbelow(True); bold(ax, 13)
+        ax.text(1998.55, Y - .1, "Flags helped", fontsize=12.5, style="italic", color=MUTED, va="top"); ax.text(1998.55, -Y + .15, "Flags hurt", fontsize=12.5, style="italic", color=MUTED, va="bottom")
+        for m, k in todo:
+            if m != mode: continue
+            v = base[k]; ttl.set_text(FULL[k] + " " + N[k] if m == "t" else SJ["qbs"][k][0]); tmp = []; x = [d[0] for d in v]; yv = [np.clip(d[1], -Y + .1, Y - .1) for d in v]; seg = [[]]
+            for j in range(len(x)): (seg.append([]) if j and x[j] != x[j - 1] + 1 else None); seg[-1].append(j)
+            for q in seg: tmp += ax.plot([x[j] for j in q], [yv[j] for j in q], color=GREEN, lw=2.6, zorder=4)
+            tmp.append(ax.scatter(x, yv, s=95, color=GREEN, edgecolor="white", lw=1.4, zorder=5))
+            if k == "KC": tmp += [ax.axvspan(2017.5, 2026.8, color="#e6f2ec", zorder=0), ax.text(2017.75, Y - .1, "Mahomes era", fontsize=14, fontweight="bold", color=GREEN, va="top")]
+            fig.savefig("s/_.png", dpi=DPI, facecolor="white"); Image.open("s/_.png").convert("RGB").quantize(48, dither=0).save(f"s/{k}.png"); [t.remove() for t in tmp]
+        plt.close(fig)
+    os.remove("s/_.png"); print(len(todo), "season images")
+ALL = dict(answer=answer, wide=wide, five=five, grid=lambda: (grid(False), grid(True), json.dump(GJ, open("games.json", "w"), ensure_ascii=False, separators=(",", ":"))), ten=ten, rough=rough, ints=ints, playoffs=po, uncalled=uncalled, searches=search, seasons=seasons)
+for k in ONLY or ALL: ALL[k]()
