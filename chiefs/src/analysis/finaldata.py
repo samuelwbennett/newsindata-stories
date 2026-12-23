@@ -17,5 +17,5 @@ k=pd.read_pickle('kcgames.pkl'); w=pd.read_csv('data/trends_week.csv',index_col=
 v=y.s.values; d=a2.s.mean()-b2.s.mean(); sim=[(lambda p:p[-10:].mean()-p[:10].mean())(rng.permutation(v)) for _ in range(20000)]; print('chance of a gap that big if searches ignored the calls %.1f%%'%(100*np.mean(np.array(sim)>=d)))
 hp=x[x.all_v>=5]; hn=x[x.all_v<=-5]; print('games worth 5+ to KC',len(hp),'mean searches %.1f median %.1f'%(hp.s.mean(),hp.s.median()),'cost 5+',len(hn),'%.1f median %.1f'%(hn.s.mean(),hn.s.median())); hp=hp[~hp.po.astype(bool)]; hn=hn[~hn.po.astype(bool)]; print('   regular season: helped 5+',len(hp),'%.1f'%hp.s.mean(),'hurt 5+',len(hn),'%.1f'%hn.s.mean())
 F['games']=[[str(r.gameday)[:10],round(float(r.all_v),2),int(r.s),r.opp,bool(r.po)] for r in x.sort_values('d').itertuples()]; F['week']=[[str(i.date()),int(v)] for i,v in w.items()]
-G=json.load(open('/home/claude/newsindata-stories/chiefs/games.json'))['games']; s=sorted([g[7] for g in G],reverse=True); print('Dec 21 rank',s.index(G[-1][7])+1,G[-1][7],G[-1][12])
+u=k[(k.qb==M)&(k.season>=2018)].sort_values('all_v',ascending=False).gameday.astype(str).tolist(); print('Dec 21 rank, from unrounded values',u.index('2026-12-21')+1,'of',len(u))
 json.dump(F,open('data/final.json','w'))
