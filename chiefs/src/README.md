@@ -1,0 +1,38 @@
+# How the Chiefs penalty review was made
+
+Story: https://www.thenewsindata.com/stories/penalties-favor-mahomes-chiefs-only-in-the-playoffs
+Published Dec. 22, 2026, with games through Dec. 21, 2026. It promises an update when the season ends.
+
+`charts.py` draws every chart with matplotlib. `analysis/` holds the scripts behind the numbers, as they were run, and `analysis/data/` holds their output.
+
+## To update it
+
+The scripts expect a work folder at `/home/claude/work/chiefs` with `src/` (these scripts), `data/` and `raw/`. Change the paths if you work somewhere else.
+
+1. Put these [nflverse files](https://github.com/nflverse/nflverse-data/releases) in `raw/`: `play_by_play_1999` to `play_by_play_2026`, `games`, `officials`, `players`, `ngs_passing`, `snap_counts_2012` to `2026`, and `pbp_participation_2016` to `2025` (all `.parquet`). For an update, only the 2026 files and `games`, `officials` and `players` change.
+2. Run, in this order, from the work folder:
+
+| Script | Makes |
+|---|---|
+| `load.py` | `plays.pkl`, every play since 1999 |
+| `models.py` | `ep.txt`, `wp.txt`, `extra.pkl`, the expected-points and win-probability models |
+| `flags.py` | `flags.pkl`, one row per flag with its price |
+| `tg.py` | `teamgames.pkl`, each team's flags in each game, and the raw ranks |
+| `style.py`, `luck.py` | the playing-style adjustment and the 10,000 fair leagues (the 37%) |
+| `qb.py`, `qb2.py`, `erase.py` | roughing rates, erased interceptions, free plays |
+| `helmet.py`, `chance.py` | same players on other teams, holding and coverage flags per chance |
+| `poflags.py`, `poflags2.py`, `poflags3.py` | the 17-of-21 playoff flag count and its checks |
+| `paper.py` | the rerun of the 2025 Financial Review study |
+| `trends.py`, `crew_before.py`, `desc.py` | search interest, referees and the 2013–17 comparison, the biggest calls |
+| `export.py` | `chiefs/games.json` and `chiefs/seasons.json` |
+| `finaldata.py`, `answer.py` | `data/final.json` and `data/answer.json`, which feed the charts |
+| `verify.py` | the headline numbers a second way, without the models |
+
+3. From `chiefs/`, run `python3 src/charts.py FINAL.json ANSWER.json`. It redraws every image and adds the tap positions to `games.json`.
+4. Raise `V` in `embed.js` and the `?v=` numbers in `post-body.html` and `home-lead.html`, then update the numbers in the text.
+
+## Typed in by hand, so check these when updating
+
+- `trends.py`: weekly and monthly Google Trends values for "chiefs refs" in the U.S.
+- `finaldata.py`: fined fouls by team, counted from the NFL's accountability page for 2026 and archived copies of it for 2023 to 2025.
+- `charts.py`: the 10 biggest calls, each team's best 21-game playoff stretch, the 37% note and the "29th of 32" and "3rd of 17" labels. The answer chart stops with an error if those two ranks change.
