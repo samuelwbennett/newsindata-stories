@@ -5,7 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
-["chiefs","Sports","Penalties Favor The Chiefs Only In The Playoffs","penalties-favor-mahomes-chiefs-only-in-the-playoffs"],
+["chiefs","Sports","Penalties Help The Chiefs At Home And Hurt Them On The Road","penalties-favor-mahomes-chiefs-only-in-the-playoffs"],
 ["xmas","Science","30% Of The Lower 48 Is Likely To Have A White Christmas","your-odds-of-a-white-christmas"],
 ["opening","Culture","“Endgame” Still Has The Biggest Opening After Inflation","after-inflation-avengers-endgame-still-has-the-biggest-opening"],
 ["cfphome","Sports","Home Teams Are 9-3 In First-Round Playoff Games","home-teams-are-9-3-in-first-round-college-football-playoff-games"],
