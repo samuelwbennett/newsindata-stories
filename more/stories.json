@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-26",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "holiday-spending-on-electronics-and-software-rose-18-percent",
+   "title": "Holiday Spending On Electronics And Software Rose 18.4%, About Three Times The Overall 5.7% Gain",
+   "section": "Business",
+   "image": "https://stories.thenewsindata.com/holiday26/holiday26-lead.png"
+  },
+  {
+   "slug": "ten-drugs-now-cost-3-million-or-more-up-from-none-in-2021",
+   "title": "Ten Drugs Now Cost $3 Million Or More, Up From None In 2021",
+   "section": "Science",
+   "image": "https://stories.thenewsindata.com/drugprice/drugprice-lead.png"
+  },
   {
    "slug": "penalties-favor-mahomes-chiefs-only-in-the-playoffs",
    "title": "Penalties Help Mahomes’ Chiefs At Home And Hurt Them On The Road",
@@ -711,14 +723,5 @@
    "image": "https://images.squarespace-cdn.com/content/v1/6aca5c2deb6b5d250c28f6f6/1791648963697-RPBWS34PUSABUZNAPWYU/image.png"
   }
  ],
- "pin": [
-  {
-   "slug": "penalties-favor-mahomes-chiefs-only-in-the-playoffs",
-   "until": "2026-12-24T00:00:00-07:00"
-  },
-  {
-   "slug": "your-odds-of-a-white-christmas",
-   "until": "2026-12-26T00:00:00-07:00"
-  }
- ]
+ "pin": []
 }

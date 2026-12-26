@@ -5,6 +5,8 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+["holiday26","Business","Holiday Tech Spending Rose 18.4%, Triple The Overall Gain","holiday-spending-on-electronics-and-software-rose-18-percent"],
+["drugprice","Science","Ten Drugs Now Cost $3 Million Or More","ten-drugs-now-cost-3-million-or-more-up-from-none-in-2021"],
 ["chiefs","Sports","Penalties Help The Chiefs At Home And Hurt Them On The Road","penalties-favor-mahomes-chiefs-only-in-the-playoffs"],
 ["xmas","Science","30% Of The Lower 48 Is Likely To Have A White Christmas","your-odds-of-a-white-christmas"],
 ["opening","Culture","“Endgame” Still Has The Biggest Opening After Inflation","after-inflation-avengers-endgame-still-has-the-biggest-opening"],
