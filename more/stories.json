@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
+  {
+   "slug": "congressional-stock-trading-is-the-one-example-of-corruption-both-parties-agree-on",
+   "title": "Congressional Stock Trading Is The Only Example Of Corruption That At Least 70% Of Both Republicans And Democrats Agree On",
+   "section": "Trending",
+   "image": "https://stories.thenewsindata.com/corrupt/corrupt-lead.png"
+  },
+  {
+   "slug": "corruption-topped-voters-list-of-most-urgent-issues-at-23-percent",
+   "title": "Corruption Topped Voters’ List Of Most Urgent Issues At 23%",
+   "section": "Trending",
+   "image": "https://stories.thenewsindata.com/urgent/urgent-lead.png"
+  },
   {
    "slug": "holiday-spending-on-electronics-and-software-rose-18-percent",
    "title": "Holiday Spending On Electronics And Software Rose 18.4%, About Three Times The Overall 5.7% Gain",

@@ -5,6 +5,8 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+["corrupt","Trending","Both Parties Call Stock Trading In Congress Corruption","congressional-stock-trading-is-the-one-example-of-corruption-both-parties-agree-on"],
+["urgent","Trending","Corruption Topped Voters’ List Of Urgent Issues At 23%","corruption-topped-voters-list-of-most-urgent-issues-at-23-percent"],
 ["holiday26","Business","Holiday Tech Spending Rose 18.4%, Triple The Overall Gain","holiday-spending-on-electronics-and-software-rose-18-percent"],
 ["drugprice","Science","Ten Drugs Now Cost $3 Million Or More","ten-drugs-now-cost-3-million-or-more-up-from-none-in-2021"],
 ["chiefs","Sports","Penalties Help The Chiefs At Home And Hurt Them On The Road","penalties-favor-mahomes-chiefs-only-in-the-playoffs"],
