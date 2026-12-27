@@ -1,0 +1,20 @@
+approved,therapy,disease,gene,first_therapy_for_gene,genes_so_far,protein_length_amino_acids,coding_letters,letters_delivered,carrier,note
+2017-12,Luxturna,Inherited blindness,RPE65,yes,1,533,1602,1602,AAV2,
+2019-05,Zolgensma,Spinal muscular atrophy,SMN1,yes,2,294,885,885,AAV9,
+2022-08,Zynteglo,Beta thalassemia,HBB,yes,3,147,444,444,lentivirus,
+2022-09,Skysona,Adrenoleukodystrophy,ABCD1,yes,4,745,2238,2238,lentivirus,
+2022-11,Hemgenix,Hemophilia B,F9,yes,5,461,1386,1386,AAV5,
+2023-05,Vyjuvek,Blistering skin disease,COL7A1,yes,6,2944,8835,8835,herpes simplex virus 1,Carried in a larger virus
+2023-06,Elevidys,Duchenne muscular dystrophy,DMD,yes,7,3685,11058,3579,AAVrh74,Shortened; delivered length estimated from the protein (138 of 427 kilodaltons)
+2023-06,Roctavian,Hemophilia A,F8,yes,8,2351,7056,4374,AAV5,Shortened; withdrawn from the market in 2026
+2023-12,Lyfgenia,Sickle cell disease,HBB,no,8,147,444,444,lentivirus,
+2024-03,Lenmeldy,Metachromatic leukodystrophy,ARSA,yes,9,507,1524,1524,lentivirus,
+2024-04,Beqvez,Hemophilia B,F9,no,9,461,1386,1386,AAVrh74var,Discontinued in 2025
+2024-11,Kebilidi,AADC deficiency,DDC,yes,10,480,1443,1443,AAV2,
+2025-04,Zevaskyn,Blistering skin disease,COL7A1,no,10,2944,8835,8835,retrovirus,Carried in a larger virus
+2025-11,Itvisma,Spinal muscular atrophy,SMN1,no,10,294,885,885,AAV9,
+2025-12,Waskyra,Wiskott-Aldrich syndrome,WAS,yes,11,502,1509,1509,lentivirus,
+2026-03,Kresladi,LAD-I immune deficiency,ITGB2,yes,12,769,2310,2310,lentivirus,
+2026-04,Otarmeni,Inherited deafness,OTOF,yes,13,1997,5994,5994,two AAV1 viruses,Split between two viruses
+2026-08,Genglycos,Glycogen storage disease,G6PC1,yes,14,357,1074,1074,AAV8,
+2026-09,Fayuvi,Sanfilippo syndrome,SGSH,yes,15,502,1509,1509,AAV9,
