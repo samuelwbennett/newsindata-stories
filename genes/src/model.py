@@ -1,4 +1,4 @@
-"""3D models for the gene therapy diagram. Usage, in a Python with bpy: python model.py <gene|virus|cell> <pixels> <samples> [out]"""
+"""3D models for the gene therapy diagram. Usage, in a Python with bpy: python model.py <sick|virus|cell|gene> <pixels> <samples> [out]"""
 import bpy, sys, math, random
 from mathutils import Vector, Matrix, Quaternion, noise
 import numpy as np
@@ -118,13 +118,35 @@ def skin(r, m, amp, freq, parent=None, loc=(0, 0, 0), seed=0.):
     bm.to_mesh(me); bm.free()
     for f in me.polygons: f.use_smooth = True
     me.materials.append(m); o = link(bpy.data.objects.new('s', me), parent); o.location = loc; return o
+GREYB, GREYR = mat('greyb', '#74837c', .42, 0, .15), mat('greyr', '#bccac3', .5, 0, .1)
+def broken(L, R, pitch, rb, rr, per, parent, phase, m, mr, gap, bend=14, drop=.12, bits=7, seed=4):
+    """The same gene, burst in the middle: two halves knocked out of line, frayed ends and loose pieces."""
+    rnd = random.Random(seed)
+    for side in (-1, 1):
+        h = empty((drop * side * R * 2, 0, side * gap * .12), (0, math.radians(bend * side), 0)); h.parent = parent
+        def at(z, ph):
+            k = max(0, 1 - (abs(z) - gap / 2) / (.42 * pitch)); q = R * (1 + .95 * k * k); a = 2 * math.pi * (z / pitch + ph) + phase; return Vector((q * math.cos(a), q * math.sin(a), z))
+        for ph in (0, .42):
+            end = gap / 2 + (.10 * pitch if (ph > 0) == (side > 0) else 0); zs = [side * (end + (L / 2 - end) * i / 90) for i in range(91)]; pts = [at(z, ph) for z in zs]; tube(pts, rb, m, h); ball(pts[-1], rb, m, h, 24)
+        z = gap / 2 + .10 * pitch; n = 0
+        while z < L / 2 - .03 * pitch:
+            a, b = at(side * z, 0), at(side * z, .42); tube([a, a.lerp(b, .38 if n == 0 else 1)], rr, mr, h); z += pitch / per; n += 1
+    for k in range(bits):                                                     # loose pieces around the break
+        c = Vector((rnd.uniform(-1, 1) * R * 1.5, rnd.uniform(-.7, .3) * R, rnd.uniform(-.5, .5) * gap * 1.15)); d = Vector((rnd.gauss(0, 1), rnd.gauss(0, .5), rnd.gauss(0, 1))).normalized() * rnd.uniform(.10, .2) * pitch * .5
+        tube([c - d, c + d], rb * .8 if k % 3 == 0 else rr, m if k % 3 == 0 else mr, parent)
+if piece == 'sick':
+    SKIN = film('skin', '#a3b3ab', .06, .74, 2.0, .32, .05); NUC = film('nuc', '#84958d', .10, .74, 1.6, .32, .06)
+    skin(1.95, SKIN, .085, 1.25, None, seed=5.); skin(1.33, NUC, .05, 1.4, None, (-.04, 0, 0), seed=2.)
+    broken(2.15, .36, 1.12, .092, .046, 6.5, empty((-.04, 0, 0), (math.radians(-6), math.radians(58), 0)), .6, GREYB, GREYR, .46); stage(4.75, None, look=(0, 0, 0))
 if piece == 'cell':
-    SKIN = film('skin', '#86cfae', .055, .78, 2.0, .25, .12); NUC = film('nuc', '#45b087', .13, .80, 1.6, .28, .22)
-    skin(1.95, SKIN, .05, 1.1, None, seed=3.); c = Vector((-.42, 0, -.02)); skin(.98, NUC, .05, 1.4, None, c, seed=8.)
-    e = empty(c, (math.radians(-6), math.radians(58), 0)); helix([(0, 0, z) for z in np.linspace(-.66, .66, 60)], .235, .82, .062, .032, 6.5, e, phase=.6)
-    for k, (x, y, z, r) in enumerate([(.98, -.4, .66, .25), (1.27, -.3, -.12, .27), (.80, -.5, -.86, .24), (.32, -.4, 1.32, .22), (2.12, -.3, .92, .26), (2.42, -.2, .06, .28), (2.08, -.3, -.84, .25)]): blob((x, y, z), r, PROT, None, k + 1)
-    v = empty((-2.02, -1.0, .64), (math.radians(8), math.radians(20), math.radians(16)), .36); virus(1.0, False, v, (0, -1, .1), .35, mat('shell2', '#a3b9af', .42, .1, .1))
-    stage(5.9, None, look=(.14, 0, 0))
+    SKIN = film('skin', '#86cfae', .055, .78, 2.0, .25, .12); NUC = film('nuc', '#45b087', .11, .78, 1.6, .28, .20)
+    skin(2.08, SKIN, .05, 1.1, None, seed=3.); c = Vector((-.52, 0, -.02)); skin(1.26, NUC, .045, 1.4, None, c, seed=8.)
+    ax, up = Vector((math.sin(math.radians(58)), 0, math.cos(math.radians(58)))), Vector((-math.cos(math.radians(58)), 0, math.sin(math.radians(58))))
+    rot = (math.radians(-6), math.radians(58), 0); e = empty(c + up * .36, rot); helix([(0, 0, z) for z in np.linspace(-.86, .86, 70)], .29, .98, .076, .039, 6.5, e, phase=.6)
+    broken(1.5, .215, .78, .055, .028, 6.5, empty(c - up * .52 + ax * .02, rot), .6, GREYB, GREYR, .32, bits=5)
+    for k, (x, y, z, r) in enumerate([(1.13, -.4, .92, .25), (1.42, -.3, .02, .27), (1.05, -.5, -.88, .24), (2.26, -.3, 1.0, .26), (2.58, -.2, .08, .28), (2.24, -.3, -.86, .25)]): blob((x, y, z), r, PROT, None, k + 1)
+    v = empty((-2.16, -1.0, .72), (math.radians(8), math.radians(20), math.radians(16)), .36); virus(1.0, False, v, (0, -1, .1), .35, mat('shell2', '#a3b9af', .42, .1, .1))
+    stage(6.2, None, look=(.16, 0, 0))
 if __import__('os').environ.get('MASK'): S.render.film_transparent = True; S.cycles.use_denoising = False; S.cycles.samples = 12      # quick outline of the piece
 S.render.filepath = __import__('os').path.abspath(OUT)
 bpy.ops.render.render(write_still=True); print('saved', OUT)
