@@ -9,3 +9,4 @@ T = [("Luxturna","RPE65","Inherited blindness","AAV",date(2017,12,18)),("Zolgens
  ("Lenmeldy","ARSA","Metachromatic leukodystrophy","lentivirus",date(2024,3,18)),("Beqvez","F9","Hemophilia B","AAV",date(2024,4,25)),("Kebilidi","DDC","AADC deficiency","AAV",date(2024,11,13)),
  ("Zevaskyn","COL7A1","Blistering skin disease","retrovirus",date(2025,4,28)),("Itvisma","SMN1","Spinal muscular atrophy","AAV",date(2025,11,24)),("Waskyra","WAS","Wiskott-Aldrich syndrome","lentivirus",date(2025,12,9)),
  ("Kresladi","ITGB2","LAD-I immune deficiency","lentivirus",date(2026,3,27)),("Otarmeni","OTOF","Inherited deafness","two AAVs",date(2026,4,23)),("Genglycos","G6PC1","Glycogen storage disease","AAV",date(2026,8,19)),("Fayuvi","SGSH","Sanfilippo syndrome","AAV",date(2026,9,17))]
+ROW, R, RB, RR = 1.145, .30, .072, .033                                # row height and strand sizes, in thousands of letters

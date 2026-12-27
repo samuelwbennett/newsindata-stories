@@ -2,10 +2,10 @@
 1 unit = 1,000 letters = one full twist; 1 rung = 100 letters. Usage, in a Python with bpy: python strands.py 96 64 out/strands.png, then python compose.py"""
 import sys; PPU, SPP0, OUTF = float(sys.argv[1]), int(sys.argv[2]), sys.argv[3]; sys.argv = ["model.py", "none", "64", "8"]
 exec(open('model.py').read().split("if piece == 'gene':")[0])
-from data import T, CDS, SENT
-ROW, XR = 1.095, (0, 9.4); n = len(T); HT = n * ROW + .1
+from data import T, CDS, SENT, ROW, R, RB, RR
+XR = (0, 9.4); n = len(T); HT = n * ROW + .1
 GREY, GREYP = mat('grey', '#7f948a', .34, 0, .3), mat('greyp', '#cfd9d4', .4)
-R, RB, RR, Z = .285, .068, .031, .385
+Z = .4
 def strand(x0, x1, y, m, p, rungs):
     k = max(2, int((x1 - x0) * 40)); path = [(x0 + (x1 - x0) * i / k, y, Z) for i in range(k + 1)]
     helix(path, R, 1.0, RB, RR, 0, None, phase=.35 + 2 * math.pi * (x0 % 1), groove=.42, m1=m, m2=m)
