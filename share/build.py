@@ -61,7 +61,10 @@ def items(body):
     return out
 
 
-def font(size, bold=True): return ImageFont.truetype(f"/usr/share/fonts/truetype/liberation/LiberationSerif-{'Bold' if bold else 'Regular'}.ttf", size)
+def font(size, bold=True):
+    """Real Times New Roman when TIMES points at its files (conda-forge package mscorefonts), otherwise the look-alike."""
+    t = os.path.join(os.environ.get("TIMES", "fonts"), "timesbd.ttf" if bold else "times.ttf")
+    return ImageFont.truetype(t if os.path.isfile(t) else f"/usr/share/fonts/truetype/liberation/LiberationSerif-{'Bold' if bold else 'Regular'}.ttf", size)
 
 
 def card(chart, headline, brand="#007a55", ink="#13241b"):
