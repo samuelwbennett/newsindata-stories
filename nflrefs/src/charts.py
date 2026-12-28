@@ -45,10 +45,10 @@ def what_phone():
         for i, v in enumerate(A[k]): c, ink = paint(v); y = Y0 + i * H; P.box(x + 2, y + 2, ww - 4, H - 4, c, 6); P.text(x + ww / 2, y + H / 2, sign(v), 44 if j == 0 else 32, ink, j == 0, 'center', 'center')
     for i, r in enumerate(A.referee): P.text(X0 / 2 + 2, Y0 + (i + .5) * H, r, 36, INK, True, 'center', 'center')
     P.box(X0 - 2, Y0 - 4, W0 + 4, 16 * H + 8, 'none', 10, INK, 5, 7); key(P, 262, 738, 1754, 34, 38); P.text(500, 1826, 'PERCENT ABOVE OR BELOW LEAGUE\nAVERAGE (ADJUSTED FOR SAMPLE SIZE)', 34, INK, True, 'center', 'center'); return P
-def tiles():   # 16:9 for link previews and cards: the first column alone, big
-    P = Page(2400, 1350); P.title('Some NFL Refs Call Roughing The\nPasser Twice As Often As Others', 138, 180); X0, Y0, W, H = 100, 452, 275, 368
+def tiles():   # 16:9 for link previews and cards: the first column alone, big. Nothing sits in the 46 pixels at the top and bottom that Facebook and LinkedIn cut off
+    P = Page(2400, 1350); P.title('Some NFL Refs Call Roughing The\nPasser Twice As Often As Others', 138, 180); X0, Y0, W, H = 100, 440, 275, 350
     for i, (r, v) in enumerate(zip(A.referee, A.iloc[:, 1])): c, ink = paint(v); x, y = X0 + i % 8 * W, Y0 + i // 8 * H; P.box(x + 8, y + 8, W - 16, H - 16, c, 18); P.text(x + W / 2, y + 74, 'Ref ' + r, 52, ink, True, 'center', 'center'); P.text(x + W / 2, y + H / 2 + 38, sign(v), 124, ink, True, 'center', 'center')
-    P.text(1200, 1266, 'ROUGHING FLAGS, PERCENT ABOVE OR BELOW\nLEAGUE AVERAGE (ADJUSTED FOR SAMPLE SIZE)', 50, INK, True, 'center', 'center'); return P
+    P.text(1200, 1218, 'ROUGHING FLAGS, PERCENT ABOVE OR BELOW\nLEAGUE AVERAGE (ADJUSTED FOR SAMPLE SIZE)', 50, INK, True, 'center', 'center'); return P
 def when(phone=False):
     v = B.iloc[:, 1].values; n = len(v); assert (v < 100).all()
     if phone: P = Page(1000, 1400); P.title('NFL Refs Throw 27%\nFewer Judgment Flags\nIn The Playoffs', 86, 96); X0, X1, Y0, Y1, a, b, num, tick = 96, 984, 1254, 470, 31, 36, 30, 36

@@ -353,14 +353,6 @@ function cards(el,feed){
   }).catch(function(){});
 })();
 
-/* Text corrections: for a story whose text changed before its Squarespace copy could be edited. more/fixes.json holds
-   {"<slug>": [["words found only in the old paragraph", "the new HTML"], ...]}. Nothing matches once the Squarespace copy
-   is updated; then take the story out of FIX and out of the file. */
-var FIX=['some-nfl-refs-call-roughing-the-passer-twice-as-often-as-others'];
-if(FIX.indexOf(SLUG)>-1)fetch(BASE+'fixes.json?d='+new Date().toISOString().slice(0,13)).then(function(r){return r.json();}).then(function(j){
-  (j[SLUG]||[]).forEach(function(x){[].slice.call(document.querySelectorAll('.nid-a > p')).some(function(p){if(p.textContent.indexOf(x[0])<0)return false;p.outerHTML=x[1];return true;});});
-}).catch(function(){});
-
 if(!document.getElementById('nid-more-css')){var st=document.createElement('style');st.id='nid-more-css';st.textContent=CSS;document.head.appendChild(st);}
 var all=[].slice.call(document.querySelectorAll('.nid-more[data-auto]'));
 /* Site-wide injection (data-inject) yields to a block placed in the article itself. */
