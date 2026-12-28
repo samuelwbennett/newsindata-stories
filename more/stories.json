@@ -3,6 +3,12 @@
  "note": "Newest first. Add each new story at the top when it is published on thenewsindata.com.",
  "stories": [
   {
+   "slug": "some-nfl-refs-call-roughing-the-passer-twice-as-often-as-others",
+   "title": "Some NFL Refs Call Roughing The Passer Twice As Often As Others",
+   "section": "Sports",
+   "image": "https://stories.thenewsindata.com/nflrefs/refs-lead.png"
+  },
+  {
    "slug": "gene-therapy-raised-survival-from-26-to-91-percent-in-a-fatal-infant-disease",
    "title": "Gene Therapy Raised Survival From 26% To 91% In A Fatal Infant Disease",
    "section": "Science",
