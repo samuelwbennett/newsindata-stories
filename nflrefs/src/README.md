@@ -29,7 +29,7 @@ Make the flags and games first with steps 1 and 2 of `chiefs/src/README.md` (`fl
 | Image | Where it goes |
 |---|---|
 | `refs-calls`, `refs-playoffs`, `refs-teams` | the three charts in the story, each with a `-phone` version and a 4:5 `-reddit` version |
-| `refs-lead` | link previews and cards, 16:9 |
+| `refs-lead` | link previews and cards, 16:9: the whole first chart |
 | `refs-teams-wide` | the link preview for the team chart's own share page, 16:9 |
 
 ## Colors

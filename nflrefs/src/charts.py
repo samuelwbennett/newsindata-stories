@@ -29,26 +29,25 @@ SHORT = {'Unsportsmanlike conduct and taunting': 'Unsports-\nmanlike', 'Offensiv
 UPRIGHT = {'Unsportsmanlike conduct and taunting': 'Unsportsmanlike', 'Offensive pass interference': 'Off. pass interf.', 'Illegal use of hands': 'Illegal hands', 'Illegal formation, shift or motion': 'Formation', 'Offensive holding': 'Off. holding', 'Defensive holding': 'Def. holding',
            'Personal fouls': 'Personal fouls', 'Delay of game': 'Delay of game', 'Offside': 'Offside', 'Defensive pass interference': 'Def. pass interf.', 'False start': 'False start'}
 short, last = lambda r: r[0] + '. ' + r.split()[-1], lambda r: r.split()[-1]
-def what(X0=166, px=24):
-    P = Page(1080, 1350); P.title('Some NFL Refs Call Roughing The\nPasser Twice As Often As Others', 64, 80); Y0, H, W0 = 306, 56, 136; w = (1080 - 26 - X0 - W0 - 10) / 11; k_ = min(1, w / 73); P.text(X0 - 13, 258, '16\nrefs', 27, INK, True, 'right', 'center', 1.06)
+def upright(P, x, y, t, px): P.t.append(P.ax.text(x, y, t, rotation=90, ha='center', va='bottom', fontsize=px * 72 / DPI, fontweight='bold', color=INK))
+def fouls(P, X0, Y0, w, h, num, gap=2, r=6):   # 16 referees by 12 fouls, every column alike. The colors fade from left to right because the referees differ less and less
     for j, k in enumerate(A.columns[1:]):
-        x, ww = (X0, W0) if j == 0 else (X0 + W0 + 10 + (j - 1) * w, w); lab = 'Roughing\nthe passer' if j == 0 else SHORT[k]; P.text(x + ww / 2, 258, lab, 27 if j == 0 else (16.5 if lab[:2] == 'Un' else 18.5) * k_, INK, True, 'center', 'center', 1.06)
-        for i, v in enumerate(A[k]): c, ink = paint(v); y = Y0 + i * H; P.box(x + 2, y + 2, ww - 4, H - 4, c, 6); P.text(x + ww / 2, y + H / 2, sign(v), 34 if j == 0 else 25, ink, j == 0, 'center', 'center')
-    for i, r in enumerate(A.referee): P.text(X0 - 13, Y0 + (i + .5) * H, short(r), px, INK, True, 'right', 'center')
-    P.box(X0 - 3, Y0 - 5, W0 + 6, 16 * H + 10, 'none', 10, INK, 4, 7); key(P, 330, 750, 1246, 26, 28); P.text(540, 1306, 'PERCENT ABOVE OR BELOW LEAGUE AVERAGE (ADJUSTED FOR SAMPLE SIZE)', 26, INK, True, 'center', 'center'); return P
+        for i, v in enumerate(A[k]): c, ink = paint(v); x, y = X0 + j * w, Y0 + i * h; P.box(x + gap, y + gap, w - 2 * gap, h - 2 * gap, c, r); P.text(x + w / 2, y + h / 2, sign(v), num, ink, False, 'center', 'center')
+def what():
+    P = Page(1080, 1350); P.title('How Often Roughing Gets Called\nDepends On The NFL Ref', 70, 78); X0, Y0, h = 164, 377, 53; w = (1080 - 22 - X0) / 12
+    for j, k in enumerate(A.columns[1:]): upright(P, X0 + (j + .5) * w, Y0 - 9, 'Roughing' if j == 0 else UPRIGHT[k], 25.5)
+    for i, r in enumerate(A.referee): P.text(X0 - 12, Y0 + (i + .5) * h, short(r), 24, INK, True, 'right', 'center')
+    fouls(P, X0, Y0, w, h, 27); key(P, 330, 750, 1259, 25, 28); P.text(540, 1312, 'PERCENT ABOVE OR BELOW LEAGUE AVERAGE (ADJUSTED FOR SAMPLE SIZE)', 26, INK, True, 'center', 'center'); return P
 def what_phone():
-    P = Page(1000, 1890); P.title('Some NFL Refs Call\nRoughing The Passer\nTwice As Often As Others', 80, 92); X0, Y0, H, W0 = 163, 590, 70, 116; w = (1000 - 12 - X0 - W0 - 8) / 11; P.text(X0 - 12, Y0 - 58, '16\nrefs', 37, INK, True, 'right', 'center', 1.02)
-    for j, k in enumerate(A.columns[1:]):
-        x, ww = (X0, W0) if j == 0 else (X0 + W0 + 8 + (j - 1) * w, w)
-        if j == 0: P.text(x + ww / 2, Y0 - 78, 'Rough-\ning the\npasser', 35, INK, True, 'center', 'center', 1.02)
-        else: P.t.append(P.ax.text(x + ww / 2, Y0 - 16, UPRIGHT[k], rotation=90, ha='center', va='bottom', fontsize=32 * 72 / DPI, fontweight='bold', color=INK))
-        for i, v in enumerate(A[k]): c, ink = paint(v); y = Y0 + i * H; P.box(x + 2, y + 2, ww - 4, H - 4, c, 6); P.text(x + ww / 2, y + H / 2, sign(v), 43 if j == 0 else 30, ink, j == 0, 'center', 'center')
-    for i, r in enumerate(A.referee): P.text(X0 - 12, Y0 + (i + .5) * H, last(r), 31.5, INK, True, 'right', 'center')
-    P.box(X0 - 2, Y0 - 4, W0 + 4, 16 * H + 8, 'none', 10, INK, 5, 7); key(P, 262, 738, 1754, 34, 38); P.text(500, 1826, 'PERCENT ABOVE OR BELOW LEAGUE\nAVERAGE (ADJUSTED FOR SAMPLE SIZE)', 34, INK, True, 'center', 'center'); return P
-def tiles():   # 16:9 for link previews and cards: the first column alone, big. Nothing sits in the 46 pixels at the top and bottom that Facebook and LinkedIn cut off
-    P = Page(2400, 1350); P.title('Some NFL Refs Call Roughing The\nPasser Twice As Often As Others', 138, 180); X0, Y0, W, H = 100, 440, 275, 350
-    for i, (r, v) in enumerate(zip(A.referee, A.iloc[:, 1])): c, ink = paint(v); x, y = X0 + i % 8 * W, Y0 + i // 8 * H; P.box(x + 8, y + 8, W - 16, H - 16, c, 18); P.text(x + W / 2, y + 74, last(r), 52, ink, True, 'center', 'center'); P.text(x + W / 2, y + H / 2 + 38, sign(v), 124, ink, True, 'center', 'center')
-    P.text(1200, 1218, 'ROUGHING FLAGS, PERCENT ABOVE OR BELOW\nLEAGUE AVERAGE (ADJUSTED FOR SAMPLE SIZE)', 50, INK, True, 'center', 'center'); return P
+    P = Page(1000, 1945); P.title('How Often Roughing\nGets Called Depends\nOn The NFL Ref', 100, 104); X0, Y0, h = 163, 645, 70; w = (1000 - 12 - X0) / 12
+    for j, k in enumerate(A.columns[1:]): upright(P, X0 + (j + .5) * w, Y0 - 14, 'Roughing' if j == 0 else UPRIGHT[k], 33)
+    for i, r in enumerate(A.referee): P.text(X0 - 12, Y0 + (i + .5) * h, last(r), 31.5, INK, True, 'right', 'center')
+    fouls(P, X0, Y0, w, h, 33); key(P, 262, 738, 1809, 34, 38); P.text(500, 1881, 'PERCENT ABOVE OR BELOW LEAGUE\nAVERAGE (ADJUSTED FOR SAMPLE SIZE)', 34, INK, True, 'center', 'center'); return P
+def what_wide():   # 16:9 for link previews and cards: the whole heat map. Nothing sits in the 46 pixels at the top and bottom that Facebook and LinkedIn cut off
+    P = Page(2400, 1350); P.title('How Often Roughing Gets Called Depends On The NFL Ref', 87, 124); X0, Y0, h = 270, 262, 58; w = (2400 - 44 - X0) / 12
+    for j, k in enumerate(A.columns[1:]): P.text(X0 + (j + .5) * w, Y0 - 50, 'Roughing\nthe passer' if j == 0 else {'Unsports-\nmanlike': 'Unsports-\nmanlike', 'Forma-\ntion': 'Formation\nor motion'}.get(SHORT[k], SHORT[k]), 39, INK, True, 'center', 'center', 1.02)
+    for i, r in enumerate(A.referee): P.text(X0 - 16, Y0 + (i + .5) * h, last(r), 49, INK, True, 'right', 'center')
+    fouls(P, X0, Y0, w, h, 46, 2.5, 8); key(P, 270, 600, 1253, 40, 42); P.text(2356, 1253, 'PERCENT ABOVE OR BELOW LEAGUE AVERAGE (ADJUSTED FOR SAMPLE SIZE)', 36, INK, True, 'right', 'center'); return P
 def when(phone=False):
     v = B.iloc[:, 1].values; n = len(v); assert (v < 100).all()
     if phone: P = Page(1000, 1400); P.title('NFL Refs Throw 27%\nFewer Judgment Flags\nIn The Playoffs', 86, 96); X0, X1, Y0, Y1, a, b, num, tick = 96, 984, 1254, 470, 31, 36, 30, 36
@@ -66,7 +65,6 @@ def pairs(P, X0, Y0, w, h, num, line, gap=1.5, r=4, wide=False, zero=True):   # 
     for q in D.itertuples():
         i, j = (TEAMS.index(q.team), REFS.index(q.referee)) if wide else (REFS.index(q.referee), TEAMS.index(q.team)); x, y, v = X0 + i * w, Y0 + j * h, q.net_adjusted_for_sample_size; c, ink = paint(v / .5 * 42); P.box(x + gap, y + gap, w - 2 * gap, h - 2 * gap, c, r)
         if q.stands_out: P.box(x + gap, y + gap, w - 2 * gap, h - 2 * gap, 'none', r, INK, line, 7); P.text(x + w / 2, y + h / 2, tenth(v, zero), num, ink, True, 'center', 'center')
-def upright(P, x, y, t, px): P.t.append(P.ax.text(x, y, t, rotation=90, ha='center', va='bottom', fontsize=px * 72 / DPI, fontweight='bold', color=INK))
 def who():
     P = Page(1080, 1350); P.title('11 Of 472 NFL Ref And\nTeam Pairings Stand Out', 74, 84); X0, Y0, h = 158, 318, 29; w = (1080 - 18 - X0) / 16
     for i, r in enumerate(REFS): upright(P, X0 + (i + .5) * w, Y0 - 9, last(r), 25)
@@ -85,4 +83,4 @@ def who_wide():   # 16:9 for link previews, with the teams across the top. The 4
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     both(what, 'refs-calls'); both(when, 'refs-playoffs'); both(who, 'refs-teams')
-    save(what_phone(), 'refs-calls-phone'); save(when(True), 'refs-playoffs-phone'); save(who_phone(), 'refs-teams-phone'); save(tiles(), 'refs-lead'); save(who_wide(), 'refs-teams-wide')
+    save(what_phone(), 'refs-calls-phone'); save(when(True), 'refs-playoffs-phone'); save(who_phone(), 'refs-teams-phone'); save(what_wide(), 'refs-lead'); save(who_wide(), 'refs-teams-wide')
