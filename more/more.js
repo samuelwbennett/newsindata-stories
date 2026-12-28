@@ -5,6 +5,7 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+["lives","Science","Survival Rose From 26% To 91% With Gene Therapy","gene-therapy-raised-survival-from-26-to-91-percent-in-a-fatal-infant-disease"],
 ["corrupt","Trending","Both Parties Call Stock Trading In Congress Corruption","congressional-stock-trading-is-the-one-example-of-corruption-both-parties-agree-on"],
 ["urgent","Trending","Corruption Topped Voters’ List Of Urgent Issues At 23%","corruption-topped-voters-list-of-most-urgent-issues-at-23-percent"],
 ["holiday26","Business","Holiday Tech Spending Rose 18.4%, Triple The Overall Gain","holiday-spending-on-electronics-and-software-rose-18-percent"],
