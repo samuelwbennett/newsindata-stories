@@ -28,9 +28,9 @@ def reshuffle(d, measures, who='Referee', draws=20000, least=5, games=40):
     met = np.bincount(np.r_[ref, ref] * 32 + np.r_[home, away], minlength=len(people) * 32); often = met[met >= least].mean()   # games in the average pairing
     out = {}
     for j, k in enumerate(E):
-        real, luck = X[0, j, :5], X[1:, j, :5]; q = X[:, j, 5:].reshape(draws + 1, -1, 2); teams = q[0, :, 1]; spread = q[:, :, 0] / np.maximum(q[:, :, 1], 1); ok = teams >= 10
+        real, shuffled = X[0, j, :5], X[1:, j, :5]; q = X[:, j, 5:].reshape(draws + 1, -1, 2); teams = q[0, :, 1]; spread = q[:, :, 0] / np.maximum(q[:, :, 1], 1); ok = teams >= 10
         p = ((spread[1:] >= spread[0]).sum(0) + 1) / (draws + 1); rank = (np.argsort(np.argsort(-spread[1:], 0), 0) + 1) / draws; c = (rank[:, ok] < .05).sum(1); n = int((p[ok] < .05).sum())
-        out[k] = dict(pairings=int(real[0]), past=int(real[1]), past_luck=float(luck[:, 1].mean()), past_p=float((luck[:, 1] >= real[1]).mean()), past20=int(real[2]), past20_luck=float(luck[:, 2].mean()), spread_p=float((luck[:, 3] / luck[:, 0] >= real[3] / real[0]).mean()),
-                      people=int(ok.sum()), uneven=n, uneven_luck=float(c.mean()), uneven_p=float((c >= n).mean()), sd=float(E[k].std()), lean=float(E[k].std() * np.sqrt(max(0, real[3] / real[0] - (luck[:, 3] / luck[:, 0]).mean()) / often)),
+        out[k] = dict(pairings=int(real[0]), past=int(real[1]), past_expected=float(shuffled[:, 1].mean()), past_p=float((shuffled[:, 1] >= real[1]).mean()), past20=int(real[2]), past20_expected=float(shuffled[:, 2].mean()), spread_p=float((shuffled[:, 3] / shuffled[:, 0] >= real[3] / real[0]).mean()),
+                      people=int(ok.sum()), uneven=n, uneven_expected=float(c.mean()), uneven_p=float((c >= n).mean()), sd=float(E[k].std()), lean=float(E[k].std() * np.sqrt(max(0, real[3] / real[0] - (shuffled[:, 3] / shuffled[:, 0]).mean()) / often)),
                       each=dict(spread=spread[0][ok], low=np.percentile(spread[1:], 5, axis=0)[ok], mid=np.percentile(spread[1:], 50, axis=0)[ok], high=np.percentile(spread[1:], 95, axis=0)[ok], p=p[ok]))
     return out

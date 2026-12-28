@@ -10,10 +10,10 @@ d = reg[(reg.Referee.map(reg.Referee.value_counts()) >= 40)].reset_index(drop=Tr
 pop = lambda c: share.reindex(pd.MultiIndex.from_arrays([d.season, d[c]])).fillna(0).values; center = lambda x: x - x.mean()
 X = {'home teams': np.ones(len(d)), 'favorites': center(d.spread_line.astype(float).fillna(0).values), 'prime-time teams': center(pop('home_team') - pop('away_team'))}
 def slopes(i): return np.stack([np.bincount(i, weights=x * y, minlength=len(who)) / np.bincount(i, weights=x * x, minlength=len(who)) for x in X.values()])
-real, luck = slopes(r), []
-for _ in range(5000): i = np.empty(len(d), int); i[order] = r[np.argsort(rng.random(len(d)) + wk, kind='stable')]; luck.append(slopes(i))
-luck = np.array(luck); lo, hi = np.percentile(luck, [2.5, 97.5], axis=0); past = ((real < lo) | (real > hi)).sum(1); usual = ((luck < lo) | (luck > hi)).sum(2).mean(0)
-out['referees outside luck\'s range'] = {k: [int(a), len(who), round(float(b), 1)] for k, a, b in zip(X, past, usual)}
+real, shuffled = slopes(r), []
+for _ in range(5000): i = np.empty(len(d), int); i[order] = r[np.argsort(rng.random(len(d)) + wk, kind='stable')]; shuffled.append(slopes(i))
+shuffled = np.array(shuffled); lo, hi = np.percentile(shuffled, [2.5, 97.5], axis=0); past = ((real < lo) | (real > hi)).sum(1); usual = ((shuffled < lo) | (shuffled > hi)).sum(2).mean(0)
+out['referees outside the expected range'] = {k: [int(a), len(who), round(float(b), 1)] for k, a, b in zip(X, past, usual)}
 a = acc[acc.season >= 2010].merge(g[['game_id', 'home_team']], on='game_id').sort_values(['game_id', 'order_sequence', 'play_id'], kind='stable'); k = pd.factorize(a.game_id)[0]; t = (a.team == a.home_team).values; same = k[1:] == k[:-1]; turn = lambda v: float(((v[1:] != v[:-1]) & same).sum() / same.sum())
 out['make-up calls since 2010: flags, next one on the other team, shuffled order'] = [int(len(a)), turn(t), float(np.mean([turn(t[np.lexsort((rng.random(len(t)), k))]) for _ in range(1000)]))]
 out['roughing flags a game since 2018, holding flags a game'] = [float(v) for v in (lambda q, th: [th[th.game_id.isin(q.game_id) & (th.foul == f)].shape[0] / len(q) for f in ('Roughing the Passer', 'Offensive Holding')])(g[(g.game_type == 'REG') & (g.season >= 2018)], pd.read_parquet('thrown.parquet'))]
