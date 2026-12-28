@@ -1,0 +1,6 @@
+disease,group,measured,children_studied,children_surviving,percent,source
+Spinal muscular atrophy type 1,untreated,alive without permanent ventilation at 14 months,23,6,26,Lancet Neurology 2021 (PNCR records)
+Spinal muscular atrophy type 1,Zolgensma,alive without permanent ventilation at 14 months,22,20,91,Lancet Neurology 2021 (STR1VE)
+"Metachromatic leukodystrophy, late infantile form",untreated,alive at age 6,,,58,"FDA, March 18, 2024"
+"Metachromatic leukodystrophy, late infantile form","Lenmeldy, treated before symptoms",alive at age 6,,,100,"FDA, March 18, 2024"
+"LAD-I, severe",Kresladi,alive without a transplant after at least 1 year,9,9,100,"UCLA and Rocket Pharmaceuticals, March 2026"

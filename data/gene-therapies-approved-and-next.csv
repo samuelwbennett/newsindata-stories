@@ -1,0 +1,33 @@
+status,approved_or_expected,therapy,disease,what_it_does_to_the_gene,company,timeline,source
+approved,2017-12-18,Luxturna,Inherited blindness,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2019-05-24,Zolgensma,Spinal muscular atrophy,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2022-08-17,Zynteglo,Beta thalassemia,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2022-09-16,Skysona,Adrenoleukodystrophy,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2022-11-22,Hemgenix,Hemophilia B,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2023-05-19,Vyjuvek,Blistering skin disease,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2023-06-22,Elevidys,Duchenne muscular dystrophy,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2023-06-29,Roctavian,Hemophilia A,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2023-12-08,Casgevy,Sickle cell disease,edits,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2023-12-08,Lyfgenia,Sickle cell disease,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2024-03-18,Lenmeldy,Metachromatic leukodystrophy,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2024-04-25,Beqvez,Hemophilia B,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2024-11-13,Kebilidi,AADC deficiency,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2025-04-28,Zevaskyn,Blistering skin disease,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2025-11-24,Itvisma,Spinal muscular atrophy,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2025-12-09,Waskyra,Wiskott-Aldrich syndrome,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2026-03-27,Kresladi,LAD-I immune deficiency,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2026-04-23,Otarmeni,Inherited deafness,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2026-08-19,Genglycos,Glycogen storage disease,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+approved,2026-09-17,Fayuvi,Sanfilippo syndrome,adds,,,https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products
+candidate,2027,lonvo-z,Hereditary angioedema,edits,Intellia Therapeutics,"FDA decision due by March 10, 2027",https://ir.intelliatx.com/press-releases
+candidate,2027,AMT-130,Huntington's disease,silences,uniQure,"FDA decision due by May 1, 2027",https://uniqure.gcs-web.com/news-releases/news-release-details/uniqure-announces-fda-acceptance-and-priority-review-biologics
+candidate,2027,Mogenry,Retinitis pigmentosa,adds,Nanoscope Therapeutics,FDA decision expected in the first half of 2027,https://nanostherapeutics.com/2026/12/17/nanoscope-therapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference/
+candidate,2027,ST-920,Fabry disease,adds,PTC Therapeutics,"Filing due by the end of 2026, approval possible in 2027",https://ir.ptcbio.com/news-releases/news-release-details/ptc-therapeutics-provides-corporate-update-and-reports-third-4
+candidate,2027,RGX-202,Duchenne muscular dystrophy,adds,Regenxbio,"Filing planned for early 2027, approval possible in the second half of 2027",https://regenxbio.gcs-web.com/news-releases/news-release-details/regenxbio-reports-third-quarter-2026-financial-results-and
+candidate,2027,OCU400,Retinitis pigmentosa,adds,Ocugen,"Trial results due in early 2027, approval possible late in 2027",https://www.investing.com/news/transcripts/ocugen-at-piper-sandler-conference-gene-therapy-push-nears-key-data-93CH-5062576
+candidate,2027 or 2028,risto-cel,Sickle cell disease,edits,Beam Therapeutics,Filing planned as early as the end of 2026,https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-announces-positive-topline-pivotal-data-beacon
+candidate,2027 or 2028,laru-zova,X-linked retinitis pigmentosa,adds,Beacon Therapeutics,Filing planned to begin by the end of 2026,https://www.beacontx.com/news-and-events/beacon-therapeutics-presents-data-from-pivotal-vista-trial-of-laru-zova-at-aao-2026/
+candidate,2027 or 2028,bota-vec,X-linked retinitis pigmentosa,adds,MeiraGTx,Filing planned for early 2027,https://investors.meiragtx.com/news-releases/news-release-details/meiragtx-reports-third-quarter-2026-financial-and-operational
+candidate,2027 or 2028,TSHA-102,Rett syndrome,adds,Taysha Gene Therapies,Trial results and FDA advice due in the first half of 2027,https://www.globenewswire.com/news-release/2026/11/12/3401459/0/en/taysha-gene-therapies-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html
+candidate,2027 or 2028,DTX301,OTC enzyme deficiency,adds,Ultragenyx,Final trial results due in the first half of 2027,https://www.globenewswire.com/news-release/2026/11/03/3394751/20739/en/ultragenyx-reports-third-quarter-2026-financial-results-announces-substantial-expense-reductions-and-reaffirms-profitability-in-2027.html
+candidate,2027 or 2028,OCU410ST,Stargardt disease,adds,Ocugen,"Trial results due in the second quarter of 2027, then filing",https://www.sec.gov/Archives/edgar/data/1372299/000110465926023288/tm267731d1_ex99-1.htm
