@@ -45,8 +45,9 @@ def chart_name(path):
 
 
 def items(body):
-    """Charts in reading order: ('img', path, alt, container, picture to post) or ('box', container id).
-    Put data-share="https://stories.thenewsindata.com/..." on an <img> when a different file is better for posting, such as a 4:5 version."""
+    """Charts in reading order: ('img', path, alt, container, picture to post, picture for the link preview, title for the link preview) or ('box', container id).
+    On an <img>, put data-share="https://stories.thenewsindata.com/..." when a different file is better for posting, such as a 4:5 version,
+    data-og="https://stories.thenewsindata.com/..." when there is a 16:9 version for the link preview, and data-headline="..." when the preview should carry the chart's own title."""
     d = BeautifulSoup(open(body).read(), "html.parser"); out = []; seen = set()
     for x in d.find_all(True):
         if x.find_parent(class_=re.compile(r"nid-(rel|more|use)")): continue
@@ -55,7 +56,7 @@ def items(body):
             src = x.get("data-src") or x.get("src") or ""; fig = x.find_parent("figure")
             if not src.startswith(HOST) or (fig and re.search("Photo:|Wikimedia", fig.get_text())): continue
             path = urlparse(src).path.lstrip("/")
-            if os.path.exists(path) and path not in seen: seen.add(path); out.append(("img", path, x.get("alt", ""), box.get("id") if box else "", urlparse(x.get("data-share", "")).path.lstrip("/") or path))
+            if os.path.exists(path) and path not in seen: seen.add(path); out.append(("img", path, x.get("alt", ""), box.get("id") if box else "", urlparse(x.get("data-share", "")).path.lstrip("/") or path, urlparse(x.get("data-og", "")).path.lstrip("/") or path, x.get("data-headline")))
         elif x is box and x.name not in ("style", "script") and not SKIP.search(x["id"][4:]) and not x.find("img") and not x.parent.find_parent(id=re.compile("^nid-")) and x["id"] not in seen:
             seen.add(x["id"]); out.append(("box", x["id"]))
     return out
@@ -152,9 +153,9 @@ def main(only):
                 if i[0] == "box":
                     if i[1] not in shots: continue
                     name = i[1][4:]; full = shots[i[1]]; w = Image.new("RGB", (full.width + 64, full.height + 64), "white"); w.paste(full, (32, 32)); full = w; save(full, f"s/{name}.png"); path = f"s/{name}.png"; t, a = notes[i[1]]; desc = a or t or headline
-                else: name = chart_name(i[1]); full = Image.open(i[1]); full = Image.alpha_composite(Image.new("RGBA", full.size, "white"), full.convert("RGBA")); path = i[1]; desc = i[2] or headline
+                else: name = chart_name(i[1]); full = Image.open(i[5]); full = Image.alpha_composite(Image.new("RGBA", full.size, "white"), full.convert("RGBA")); path = i[1]; desc = i[2] or headline
                 if idx.get(name, {}).get("s", slug) != slug: raise SystemExit(f"two charts are both named {name}")
-                c = card(full, headline, *BRAND.get(b.split("/")[0], ())); save(c, f"s/{name}-og.png"); page(name, slug, headline, desc[:300], c.size); idx[name] = {"s": slug, "f": path} if i[0] == "box" else {"s": slug, "f": i[4], **({"b": i[3]} if i[3] else {})}
+                c = card(full, headline, *BRAND.get(b.split("/")[0], ())); save(c, f"s/{name}-og.png"); page(name, slug, (i[0] == "img" and i[6]) or headline, desc[:300], c.size); idx[name] = {"s": slug, "f": path} if i[0] == "box" else {"s": slug, "f": i[4], **({"b": i[3]} if i[3] else {})}
             print(f"{b}: {sum(1 for v in idx.values() if v['s'] == slug)} charts")
         br.close()
     serve.shutdown(); os.path.exists("_share.html") and os.remove("_share.html")

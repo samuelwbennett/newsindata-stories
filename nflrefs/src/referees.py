@@ -1,5 +1,5 @@
 """Step 3. Every number about who the calls fall on, and the referee rates in the first chart. Run in the folder with step 1's tables.
-The first chart's tables (a.csv and a-detail.csv) name the 16 referees. The team chart's table (c.csv) only numbers them, because about two of the six above the expected range are probably there by coincidence."""
+The first chart's tables (a.csv and a-detail.csv) name the 16 referees. The table for the wider test of 35 referees (c.csv) only numbers them. pairings.py makes the team chart, which names the 16."""
 import json, sys, numpy as np, pandas as pd
 from fouls import *; from lean import net, reshuffle
 rng = np.random.default_rng(12); out = {}

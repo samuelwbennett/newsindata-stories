@@ -1,9 +1,8 @@
-"""Step 6. Draws the three charts from a.csv, which names the 16 referees in the first chart, and from b.csv and c.csv, which only number them. matplotlib, real Times New Roman, one-sentence titles. The heat map runs from blue through gray to red; the other two charts use greens and flag yellow.
+"""Step 6. Draws the three charts from a.csv and d.csv, which name the 16 referees in the first two charts, and from b.csv, which only numbers the referees in the playoff chart. matplotlib, real Times New Roman, one-sentence titles. The two heat maps run from blue through gray to red; the playoff chart uses greens and flag yellow.
 python3 charts.py DATA_FOLDER OUT_FOLDER   (set TIMES to the folder with the Times New Roman files)"""
 import os, sys, numpy as np, pandas as pd
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'corrupt', 'src')); from kit import *
-from matplotlib.patches import Circle
-DATA, OUT = (sys.argv[1:] + ['.', 'out'])[:2] if len(sys.argv) > 2 else ('.', 'out'); A, B, C = (pd.read_csv(f'{DATA}/{x}.csv') for x in 'abc'); FLAG, PALE, SOFT = '#ffd21f', '#f1f4f1', '#d6e6de'
+DATA, OUT = (sys.argv[1:] + ['.', 'out'])[:2] if len(sys.argv) > 2 else ('.', 'out'); A, B, D = (pd.read_csv(f'{DATA}/{x}.csv') for x in 'abd'); FLAG, PALE, SOFT = '#ffd21f', '#f1f4f1', '#d6e6de'
 whole = lambda v: int(np.floor(abs(v) + .5)) * (1 if v >= 0 else -1); sign = lambda v: ('+' if v > 0 else '−' if v < 0 else '') + str(abs(v))
 def light(L, C, h):   # OKLCH color as linear light
     a, b = C * np.cos(np.radians(h)), C * np.sin(np.radians(h)); l, m, s = (L + .3963377774 * a + .2158037573 * b) ** 3, (L - .1055613458 * a - .0638541728 * b) ** 3, (L - .0894841775 * a - 1.291485548 * b) ** 3
@@ -61,19 +60,29 @@ def when(phone=False):
     if phone: P.text((X0 + X1) / 2, Y0 + 80, '20 REFEREES WITH FOUR OR MORE\nPLAYOFF GAMES SINCE 2010', a + 1, INK, True, 'center', 'center')
     else: P.text((X0 + X1) / 2, Y0 + 58, '20 REFEREES WITH FOUR OR MORE PLAYOFF GAMES SINCE 2010', a, INK, True, 'center', 'center')
     return P
-def who(phone=False):
-    y, lo, hi, up = (C.iloc[:, k].values for k in range(1, 5)); n = len(C); assert up.sum() == 6 and n == 35
-    if phone: P = Page(1000, 1480); P.title('6 Of 35 NFL Refs Split\nJudgment Calls More\nUnevenly Than Expected', 80, 88); X0, X1, Y0, Y1, a, b, tick, rad = 104, 984, 1350, 460, 30, 38, 36, 1.18
-    else: P = Page(1080, 1350); P.title('6 Of 35 NFL Refs Split Judgment Calls\nMore Unevenly Than Expected', 61, 88); X0, X1, Y0, Y1, a, b, tick, rad = 112, 1046, 1220, 330, 25, 33, 32, 1.
-    w = (X1 - X0 - 10) / n; sy = lambda q: Y0 - (q - 60) / 90 * (Y0 - Y1); sx = lambda i: X0 + 10 + (i + .5) * w; P.text(X0 - 72 if not phone else 20, Y1 - (66 if not phone else 74), 'HOW UNEVENLY CALLS SPLIT BETWEEN TEAMS (EXPECTED = 100)', a if not phone else 28.5, INK, True, 'left', 'center')
-    for q in range(60, 151, 10):
-        if q % 20 == 0: P.text(X0 - 16, sy(q), str(q), tick, INK, True, 'right', 'center')
-    for i in range(n): P.box(sx(i) - w / 2 + 1.5, sy(hi[i]), w - 3, sy(lo[i]) - sy(hi[i]), SOFT, 5)
-    P.line(X0, sy(100), X1, sy(100), GREEN, 3, 4)
-    for i in range(n): u = bool(up[i]); P.ax.add_patch(Circle((sx(i), sy(y[i])), (15.5 if u else 10.5) * rad, fc=FLAG if u else DK, ec=INK if u else 'white', lw=1.6 if u else .8, zorder=7 if u else 6))
-    P.text(sx(17), sy(66.5), 'Pale bars show the expected range', b, '#00563c', True, 'center', 'center'); P.text(sx(27.6), sy(141), 'Six referees\nland above it', b, INK, True, 'right', 'center')
-    P.line(X0, Y0, X1, Y0, INK, 5, 6); P.line(X0, Y1 - 6, X0, Y0 + 2, INK, 5, 6); P.text((X0 + X1) / 2, Y0 + 58, '35 REFEREES SINCE 2001', a + (0 if not phone else 1), INK, True, 'center', 'center'); return P
+REFS, TEAMS = list(dict.fromkeys(D.referee)), sorted(D.team.unique()); tenth = lambda v, zero=True: ('+' if v > 0 else '−') + (f'{abs(v):.1f}' if zero else f'{abs(v):.1f}'[1:])
+def pairs(P, X0, Y0, w, h, num, line, gap=1.5, r=4, wide=False, zero=True):   # every referee against every team; only the pairings that stand out get an outline and a number
+    assert len(REFS) == 16 and len(TEAMS) == 32 and len(D) == 472 and D.stands_out.sum() == 11
+    for q in D.itertuples():
+        i, j = (TEAMS.index(q.team), REFS.index(q.referee)) if wide else (REFS.index(q.referee), TEAMS.index(q.team)); x, y, v = X0 + i * w, Y0 + j * h, q.net_adjusted_for_sample_size; c, ink = paint(v / .5 * 42); P.box(x + gap, y + gap, w - 2 * gap, h - 2 * gap, c, r)
+        if q.stands_out: P.box(x + gap, y + gap, w - 2 * gap, h - 2 * gap, 'none', r, INK, line, 7); P.text(x + w / 2, y + h / 2, tenth(v, zero), num, ink, True, 'center', 'center')
+def upright(P, x, y, t, px): P.t.append(P.ax.text(x, y, t, rotation=90, ha='center', va='bottom', fontsize=px * 72 / DPI, fontweight='bold', color=INK))
+def who():
+    P = Page(1080, 1350); P.title('11 Of 472 NFL Ref And\nTeam Pairings Stand Out', 74, 84); X0, Y0, h = 158, 318, 29; w = (1080 - 18 - X0) / 16
+    for i, r in enumerate(REFS): upright(P, X0 + (i + .5) * w, Y0 - 9, last(r), 25)
+    for j, t in enumerate(TEAMS): P.text(X0 - 11, Y0 + (j + .5) * h, t, 23, INK, True, 'right', 'center')
+    pairs(P, X0, Y0, w, h, 21, 4); key(P, 330, 750, 1277, 24, 27); P.text(540, 1322, 'NET JUDGMENT FLAGS PER GAME ON THE TEAM (ADJUSTED FOR SAMPLE SIZE)', 25, INK, True, 'center', 'center'); return P
+def who_phone():
+    P = Page(1000, 2220); P.title('11 Of 472 NFL Ref\nAnd Team Pairings\nStand Out', 92, 104); X0, Y0, h = 207, 520, 48; w = (1000 - 12 - X0) / 16
+    for i, r in enumerate(REFS): upright(P, X0 + (i + .5) * w, Y0 - 12, last(r), 36)
+    for j, t in enumerate(TEAMS): P.text(X0 - 9, Y0 + (j + .5) * h, t, 32, INK, True, 'right', 'center')
+    pairs(P, X0, Y0, w, h, 32, 5, 1.7, 6, zero=False); key(P, 262, 738, 2094, 34, 38); P.text(500, 2162, 'NET JUDGMENT FLAGS PER GAME ON THE\nTEAM (ADJUSTED FOR SAMPLE SIZE)', 34, INK, True, 'center', 'center'); return P
+def who_wide():   # 16:9 for link previews, with the teams across the top. The 46 pixels at the top and bottom stay empty here too
+    P = Page(2400, 1350); P.title('11 Of 472 NFL Ref And Team Pairings Stand Out', 104, 130); X0, Y0, h = 262, 442, 47; w = (2400 - 40 - X0) / 32
+    for i, t in enumerate(TEAMS): upright(P, X0 + (i + .5) * w, Y0 - 12, t, 45)
+    for j, r in enumerate(REFS): P.text(X0 - 16, Y0 + (j + .5) * h, last(r), 46, INK, True, 'right', 'center')
+    pairs(P, X0, Y0, w, h, 38, 6, 2.2, 7, True, False); key(P, 262, 560, 1262, 40, 42); P.text(2356, 1262, 'NET JUDGMENT FLAGS PER GAME ON THE TEAM (ADJUSTED FOR SAMPLE SIZE)', 36, INK, True, 'right', 'center'); return P
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     both(what, 'refs-calls'); both(when, 'refs-playoffs'); both(who, 'refs-teams')
-    save(what_phone(), 'refs-calls-phone'); save(when(True), 'refs-playoffs-phone'); save(who(True), 'refs-teams-phone'); save(tiles(), 'refs-lead')
+    save(what_phone(), 'refs-calls-phone'); save(when(True), 'refs-playoffs-phone'); save(who_phone(), 'refs-teams-phone'); save(tiles(), 'refs-lead'); save(who_wide(), 'refs-teams-wide')
