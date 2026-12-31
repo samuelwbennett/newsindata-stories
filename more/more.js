@@ -5,6 +5,9 @@
 var BASE='https://stories.thenewsindata.com/more/';
 var SITE='https://www.thenewsindata.com';
 var PICKS=[
+["born2100","Science","3 In 4 Babies Born In 2027 Are On Track To See 2100","three-in-four-babies-born-in-2027-are-on-track-to-see-the-year-2100"],
+["rateyear","Trending","Only 36% Of Americans Rate 2026 A Good Year Or Better","only-36-percent-of-americans-rate-2026-a-good-year-or-better"],
+["hemisphere","Trending","46% Want The U.S. As The Hemisphere’s Dominant Power","americans-say-46-to-24-that-the-us-should-be-the-dominant-power-in-the-western-hemisphere"],
 ["nflrefs","Sports","How Often Roughing Gets Called Depends On The NFL Ref","some-nfl-refs-call-roughing-the-passer-twice-as-often-as-others"],
 ["lives","Science","Survival Rose From 26% To 91% With Gene Therapy","gene-therapy-raised-survival-from-26-to-91-percent-in-a-fatal-infant-disease"],
 ["corrupt","Trending","Both Parties Call Stock Trading In Congress Corruption","congressional-stock-trading-is-the-one-example-of-corruption-both-parties-agree-on"],
