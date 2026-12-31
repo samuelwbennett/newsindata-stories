@@ -16,7 +16,7 @@ function el(t,a,h){var e=document.createElement(t);for(var k in a||{})e.setAttri
 function go(box,J){
   var A={},i;for(i=0;i<J.a.length;i++)A[J.a[i]]=i;
   box.className+=' nbn';box.innerHTML='';box.appendChild(el('div',{'class':'t'},'Find Your Birth Year'));
-  var c=el('div',{'class':'c'}),place=el('select',{'aria-label':'Where you were born'}),year=el('select',{'aria-label':'The year you were born'});
+  var c=el('div',{'class':'c hint'}),place=el('select',{'aria-label':'Where you were born'}),year=el('select',{'aria-label':'The year you were born'});
   J.c.forEach(function(r,k){var o=el('option',{value:k});o.textContent=r[0];place.appendChild(o)});for(i=2026;i>=1950;i--){var o=el('option',{value:i});o.textContent=i;year.appendChild(o)}
   [['Born in',place],['in',year]].forEach(function(q){var l=el('span',{'class':'l'});l.appendChild(el('span',{},q[0]));l.appendChild(q[1]);c.appendChild(l)});box.appendChild(c);
   var g=el('div',{'class':'g','aria-live':'polite'}),P=[0,1].map(function(){var b=el('div',{'class':'b'}),f=el('div',{'class':'f','aria-hidden':'true'}),x=el('div'),n=el('div',{'class':'n'}),w=el('div',{'class':'w'});f.style.backgroundImage='url('+BASE+'flowers.png?v='+V+')';x.appendChild(n);x.appendChild(w);b.appendChild(f);b.appendChild(x);g.appendChild(b);return {f:f,n:n,w:w}});box.appendChild(g);
