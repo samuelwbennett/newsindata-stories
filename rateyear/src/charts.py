@@ -39,7 +39,7 @@ def run():
     glasses("rateyear-glasses", 1240, 1270, "Only 36% Of Americans Rate 2026\nA Good Year Or Better", 66, 84, 1130, 890, (150, 684), 334, 29, 68, 29, 23, 27, 44, 7, {"One of the best ever": "One of the best ever"}, 124)
     glasses("rateyear-glasses-phone", 1000, 1500, "Only 36% Of Americans\nRate 2026 A Good Year\nOr Better", 80, 96, 1350, 990, (122, 566), 236, 31, 64, 33, 27, 30, 50, 7, {"One of the best ever": "Best ever", "Fair or not sure": "Fair or\nnot sure"}, 106)
     glasses("rateyear-reddit", 2160, 2700, "Only 36% Of Americans Rate 2026\nA Good Year Or Better", 118, 148, 2440, 1960, (280, 1234), 586, 52, 122, 54, 42, 48, 78, 12, {}, 228)
-    glasses("rateyear-lead", 2400, 1350, T, 84, 124, 1190, 950, (560, 1420), 540, 36, 104, 44, 34, 40, 58, 9, {}, 500)
+    glasses("rateyear-lead", 2400, 1350, T, 84, 124, 1146, 902, (560, 1420), 540, 36, 104, 44, 34, 40, 58, 9, {}, 500)
 G = (("All adults", 16, 24, 16), ("Republicans", 10, 49, 30), ("Democrats", 27, 6, 5))
 def grid(name, W, H, title, tpx, ty, x0, top, cw, ch, gap, lab, num, head, axis):
     p = Page(W, H); p.title(title, tpx, ty)
