@@ -11,6 +11,11 @@ if(window.__nidYT)return; window.__nidYT=1;
 var CHANNEL='https://www.youtube.com/channel/UCx8lDIcLH8i2UcVhasDKVcg';
 var WEB='https://stories.thenewsindata.com/social/web/';
 var YT=[
+  {id:'0o-OZrL4_Po',len:'1:17',
+   t:'How Often Roughing Gets Called Depends On The NFL Ref',
+   d:'We counted roughing the passer flags for 16 of this season\u2019s refs since 2018, then checked 12 kinds of foul, the playoffs and all 32 teams.',
+   s:'some-nfl-refs-call-roughing-the-passer-twice-as-often-as-others',
+   img:'yt-0o-OZrL4_Po.jpg'},
   {id:'wyD4hOgyo-4',len:'1:18',
    t:'Fauci Warned Congress About Measles In 2019, Then Came 5,838 Cases',
    d:'In 2019, Fauci and the CDC told Congress how contagious measles is. We cut their testimony against our charts of falling kindergarten vaccination and this year\u2019s record caseload.',
