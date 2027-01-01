@@ -1,5 +1,5 @@
 """Charts for the story on how Americans rate 2026.
-Glasses: Rasmussen Reports, 1,192 adults, Dec. 21-23, 2026, and 1,234 adults, Dec. 21-23, 2025. "Fair or not sure" is what is left after the four published answers.
+Bars: Rasmussen Reports, 1,192 adults, Dec. 21-23, 2026, and 1,234 adults, Dec. 21-23, 2025. "Fair or not sure" is what is left after the four published answers.
 Grid: YouGov, share calling the year good or great for the country, December 2024, 2025 and 2026."""
 import os, sys, numpy as np; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import *
@@ -8,32 +8,30 @@ OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/"
 Y = {"2025": (6, 14, 19, 38), "2026": (5, 10, 21, 34)}                      # one of the best ever, excellent, good, poor
 TOP = {k: sum(v[:3]) for k, v in Y.items()}; assert TOP == {"2025": 39, "2026": 36}
 BANDS = (("One of the best ever", "#00573c", "white"), ("Excellent", "#0f8a61", "white"), ("Good", "#7cc6a6", INK), ("Fair or not sure", "#eef2f0", INK), ("Poor", "#cdd6d1", INK))
-def glass(p, x, y0, w, h, vals, px, wall, names):
-    """a straight-sided glass, so height is exact: y0 is the 0% line, h is 100%"""
-    v = list(vals[:3]) + [100 - sum(vals), vals[3]]; b = 0; base = wall * 5
-    p.ax.add_patch(Polygon([(x - wall, y0 + base * .1), (x + w + wall, y0 + base * .1), (x + w - w * .012, y0 + base), (x + w * .012, y0 + base)], closed=True, fc="#e3ebe7", ec="#9fb0a7", lw=wall * .55 * 72 / DPI, zorder=3))
+def bar(p, x, y0, w, h, vals, px, gap, names):
+    """one stacked bar: y0 is the 0% line, h is 100%"""
+    v = list(vals[:3]) + [100 - sum(vals), vals[3]]; b = 0
     for (n, c, tc), q in zip(BANDS, v):
-        ya, yb = y0 - h * (b + q) / 100, y0 - h * b / 100; p.box(x, ya, w, yb - ya, c, z=3); b += q
-        if q != v[0] or n != BANDS[0][0]: p.line(x, yb, x + w, yb, "white", wall * .7, 4)
-        t = (names.get(n, n) + (" " if "\n" not in names.get(n, n) else "\n") + f"{q}%"); p.text(x + w / 2, (ya + yb) / 2 + px * .03, t, px if q > 5 else px * .92, tc, True, "center", lh=1.08)
-    for xx in (x - wall / 2, x + w + wall / 2): p.line(xx, y0 - h - h * .035, xx, y0 + base * .1, "#9fb0a7", wall, 5)
+        ya, yb = y0 - h * (b + q) / 100, y0 - h * b / 100; p.box(x, ya, w, yb - ya, c, z=3)
+        if b: p.line(x, yb, x + w, yb, "white", gap, 4)
+        b += q; t = names.get(n, n) + (" " if "\n" not in names.get(n, n) else "\n") + f"{q}%"; p.text(x + w / 2, (ya + yb) / 2 + px * .03, t, px if q > 5 else px * .92, tc, True, "center", lh=1.08)
 def bracket(p, x, ya, yb, d, lw):
     p.line(x, ya, x + d, ya, GREEN, lw); p.line(x, yb, x + d, yb, GREEN, lw); p.line(x + d, ya - lw / 2, x + d, yb + lw / 2, GREEN, lw)
-def glasses(name, W, H, title, tpx, ty, y0, h, xs, w, px, big, small, axis, tick, year, wall, names, ax):
+def bars(name, W, H, title, tpx, ty, y0, h, xs, w, px, big, small, axis, tick, year, gap, names, ax):
     p = Page(W, H); p.title(title, tpx, ty); k = max(5, W / 270)
     for v in (0, 25, 50, 75, 100): y = y0 - h * v / 100; p.text(ax - tick * .45, y, f"{v}%", tick, "black", True, "right"); p.line(ax - tick * .28, y, ax, y, lw=k * .7)
     p.line(ax, y0 - h, ax, y0 + k / 2, lw=k)
     for yr, x in zip(Y, xs):
-        glass(p, x, y0, w, h, Y[yr], px, wall, names); p.text(x + w / 2, y0 + wall * 5 + year * .85, yr, year, INK, True, "center")
-        f = y0 - h * TOP[yr] / 100; bx = x + w + wall + small * .35; bracket(p, bx, f, y0, small * .4, k * .8); p.text(bx + small * .75, (f + y0) / 2 - big * .42, f"{TOP[yr]}%", big, GREEN, True); p.text(bx + small * .75, (f + y0) / 2 + big * .42, "good or\nbetter", small, GREEN, True, lh=1.05)
+        bar(p, x, y0, w, h, Y[yr], px, gap, names); p.text(x + w / 2, y0 + year * .85, yr, year, INK, True, "center")
+        f = y0 - h * TOP[yr] / 100; bx = x + w + small * .35; bracket(p, bx, f, y0, small * .4, k * .8); p.text(bx + small * .75, (f + y0) / 2 - big * .42, f"{TOP[yr]}%", big, GREEN, True); p.text(bx + small * .75, (f + y0) / 2 + big * .42, "good or\nbetter", small, GREEN, True, lh=1.05)
     p.save(OUT + name + ".png")
 T = "Only 36% Of Americans Rate 2026 A Good Year Or Better"
 ALL = {"Fair or not sure": "Fair or not sure"}
 def run():
-    glasses("rateyear-glasses", 1240, 1270, "Only 36% Of Americans Rate 2026\nA Good Year Or Better", 66, 84, 1130, 890, (150, 684), 334, 29, 68, 29, 23, 27, 44, 7, {"One of the best ever": "One of the best ever"}, 124)
-    glasses("rateyear-glasses-phone", 1000, 1500, "Only 36% Of Americans\nRate 2026 A Good Year\nOr Better", 80, 96, 1350, 990, (122, 566), 236, 31, 64, 33, 27, 30, 50, 7, {"One of the best ever": "Best ever", "Fair or not sure": "Fair or\nnot sure"}, 106)
-    glasses("rateyear-reddit", 2160, 2700, "Only 36% Of Americans Rate 2026\nA Good Year Or Better", 118, 148, 2440, 1960, (280, 1234), 586, 52, 122, 54, 42, 48, 78, 12, {}, 228)
-    glasses("rateyear-lead", 2400, 1350, T, 84, 124, 1146, 902, (560, 1420), 540, 36, 104, 44, 34, 40, 58, 9, {}, 500)
+    bars("rateyear-glasses", 1240, 1270, "Only 36% Of Americans Rate 2026\nA Good Year Or Better", 66, 84, 1160, 920, (150, 684), 334, 29, 68, 29, 23, 27, 44, 7, {"One of the best ever": "One of the best ever"}, 124)
+    bars("rateyear-glasses-phone", 1000, 1500, "Only 36% Of Americans\nRate 2026 A Good Year\nOr Better", 80, 96, 1390, 1030, (122, 566), 236, 31, 64, 33, 27, 30, 50, 7, {"One of the best ever": "Best ever", "Fair or not sure": "Fair or\nnot sure"}, 106)
+    bars("rateyear-reddit", 2160, 2700, "Only 36% Of Americans Rate 2026\nA Good Year Or Better", 118, 148, 2500, 2020, (280, 1234), 586, 52, 122, 54, 42, 48, 78, 12, {}, 228)
+    bars("rateyear-lead", 2400, 1350, T, 84, 124, 1184, 940, (560, 1420), 540, 36, 104, 44, 34, 40, 58, 9, {}, 500)
 G = (("All adults", 16, 24, 16), ("Republicans", 10, 49, 30), ("Democrats", 27, 6, 5))
 def grid(name, W, H, title, tpx, ty, x0, top, cw, ch, gap, lab, num, head, axis):
     p = Page(W, H); p.title(title, tpx, ty)
