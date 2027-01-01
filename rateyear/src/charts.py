@@ -3,25 +3,19 @@ Glasses: Rasmussen Reports, 1,192 adults, Dec. 21-23, 2026, and 1,234 adults, De
 Grid: YouGov, share calling the year good or great for the country, December 2024, 2025 and 2026."""
 import os, sys, numpy as np; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import *
-from matplotlib.patches import Circle, Polygon, FancyBboxPatch
+from matplotlib.patches import Polygon, FancyBboxPatch
 OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/"
 Y = {"2025": (6, 14, 19, 38), "2026": (5, 10, 21, 34)}                      # one of the best ever, excellent, good, poor
 TOP = {k: sum(v[:3]) for k, v in Y.items()}; assert TOP == {"2025": 39, "2026": 36}
 BANDS = (("One of the best ever", "#00573c", "white"), ("Excellent", "#0f8a61", "white"), ("Good", "#7cc6a6", INK), ("Fair or not sure", "#eef2f0", INK), ("Poor", "#cdd6d1", INK))
-def glass(p, x, y0, w, h, vals, px, wall, names, seed):
+def glass(p, x, y0, w, h, vals, px, wall, names):
     """a straight-sided glass, so height is exact: y0 is the 0% line, h is 100%"""
-    v = list(vals[:3]) + [100 - sum(vals), vals[3]]; b = 0; rng = np.random.default_rng(seed); base = wall * 5
+    v = list(vals[:3]) + [100 - sum(vals), vals[3]]; b = 0; base = wall * 5
     p.ax.add_patch(Polygon([(x - wall, y0 + base * .1), (x + w + wall, y0 + base * .1), (x + w - w * .012, y0 + base), (x + w * .012, y0 + base)], closed=True, fc="#e3ebe7", ec="#9fb0a7", lw=wall * .55 * 72 / DPI, zorder=3))
     for (n, c, tc), q in zip(BANDS, v):
         ya, yb = y0 - h * (b + q) / 100, y0 - h * b / 100; p.box(x, ya, w, yb - ya, c, z=3); b += q
         if q != v[0] or n != BANDS[0][0]: p.line(x, yb, x + w, yb, "white", wall * .7, 4)
         t = (names.get(n, n) + (" " if "\n" not in names.get(n, n) else "\n") + f"{q}%"); p.text(x + w / 2, (ya + yb) / 2 + px * .03, t, px if q > 5 else px * .92, tc, True, "center", lh=1.08)
-    for lo, hi, word in ((vals[0], vals[0] + vals[1], f"Excellent {vals[1]}%"), (vals[0] + vals[1], sum(vals[:3]), f"Good {vals[2]}%")):   # bubbles beside the words, only in the green part
-        room = min(.17, (w - p.width(word, px, True)) / 2 / w - .06)
-        for side in (0, 1):
-            for _ in range(max(2, round((hi - lo) / 2.6))):
-                r = rng.uniform(.006, .016) * w; bx = .03 + rng.uniform(0, max(.012, room)); bx = (1 - bx if side else bx) * w; by = y0 - h * rng.uniform(lo, hi) / 100; by = min(max(by, y0 - h * hi / 100 + r * 2 + wall), y0 - h * lo / 100 - r * 2 - wall)
-                p.ax.add_patch(Circle((x + bx, by), r, fc="none", ec=(1, 1, 1, .8), lw=max(1, r * .28) * 72 / DPI, zorder=5))
     for xx in (x - wall / 2, x + w + wall / 2): p.line(xx, y0 - h - h * .035, xx, y0 + base * .1, "#9fb0a7", wall, 5)
 def bracket(p, x, ya, yb, d, lw):
     p.line(x, ya, x + d, ya, GREEN, lw); p.line(x, yb, x + d, yb, GREEN, lw); p.line(x + d, ya - lw / 2, x + d, yb + lw / 2, GREEN, lw)
@@ -29,8 +23,8 @@ def glasses(name, W, H, title, tpx, ty, y0, h, xs, w, px, big, small, axis, tick
     p = Page(W, H); p.title(title, tpx, ty); k = max(5, W / 270)
     for v in (0, 25, 50, 75, 100): y = y0 - h * v / 100; p.text(ax - tick * .45, y, f"{v}%", tick, "black", True, "right"); p.line(ax - tick * .28, y, ax, y, lw=k * .7)
     p.line(ax, y0 - h, ax, y0 + k / 2, lw=k)
-    for i, (yr, x) in enumerate(zip(Y, xs)):
-        glass(p, x, y0, w, h, Y[yr], px, wall, names, 7 + i); p.text(x + w / 2, y0 + wall * 5 + year * .85, yr, year, INK, True, "center")
+    for yr, x in zip(Y, xs):
+        glass(p, x, y0, w, h, Y[yr], px, wall, names); p.text(x + w / 2, y0 + wall * 5 + year * .85, yr, year, INK, True, "center")
         f = y0 - h * TOP[yr] / 100; bx = x + w + wall + small * .35; bracket(p, bx, f, y0, small * .4, k * .8); p.text(bx + small * .75, (f + y0) / 2 - big * .42, f"{TOP[yr]}%", big, GREEN, True); p.text(bx + small * .75, (f + y0) / 2 + big * .42, "good or\nbetter", small, GREEN, True, lh=1.05)
     p.save(OUT + name + ".png")
 T = "Only 36% Of Americans Rate 2026 A Good Year Or Better"
